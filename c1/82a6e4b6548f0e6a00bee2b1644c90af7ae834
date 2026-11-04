@@ -1,0 +1,19 @@
+tests/unit/joint_weight_gradient_scatter_test.py
+  s_1902a5d2fa0267::t_8770b000ff13e4 51-54,133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c182a6e4b6548f0e6a00bee2b1644c90af7ae834",
+  "prompts": {},
+  "sessions": {
+    "s_1902a5d2fa0267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186ee-4cc2-7b23-a7b7-9c65987f62a9",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
