@@ -1,0 +1,29 @@
+.github/workflows/ling3-plus-vl-256k-fp8.yml
+  s_c1f7a0e85bcb92::t_d86734e42ba2da 15
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_c1f7a0e85bcb92::t_9ce5dd46bc33eb 29
+.github/workflows/ling3-plus-vl-256k-validation.yml
+  s_c1f7a0e85bcb92::t_acda136c40de8a 19
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_c1f7a0e85bcb92::t_2b9e50fa1af7ef 14-18
+tests/unit/plus_vl_256k_ci_test.py
+  s_c1f7a0e85bcb92::t_657717aa1cc02c 565-567,572-573,630-631,1174-1176
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_c1f7a0e85bcb92::t_c509f5a144189b 134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "858723a3179a5bd7bc76573f7fd3f2275359e5ca",
+  "prompts": {},
+  "sessions": {
+    "s_c1f7a0e85bcb92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19fec-6f0b-74d3-83f8-afc4cfc0eee6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
