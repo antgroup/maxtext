@@ -1,0 +1,25 @@
+tests/unit/plus_vl_enhance_ci_test.py
+  s_1e34323d7fa09b::t_709e72bd01aae9 80,85-86,513,617-640
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_1e34323d7fa09b::t_709e72bd01aae9 31,58-65
+.github/ci/ling3-plus-vl-256k-enhance-256chips-fp8-ag-aot.yaml
+  s_1e34323d7fa09b::t_709e72bd01aae9 205-206,217
+scripts/ci/plus_vl_enhance_ci.py
+  s_1e34323d7fa09b::t_709e72bd01aae9 156-157,159,344-347
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "385c211384d81730dfe87d3295e6a5191e127202",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
