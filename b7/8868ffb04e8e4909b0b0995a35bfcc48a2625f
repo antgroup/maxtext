@@ -1,0 +1,32 @@
+tests/unit/hlo/hlo_post_program_test.py
+  h_44a71ae2c427b5 28,42,45
+tests/unit/hlo/hlo_collective_pre_stage_test.py
+  h_44a71ae2c427b5 502-504,1190-1192
+src/maxtext/tools/hlo/cost/cost_features.cc
+  h_44a71ae2c427b5 627-638,818-820,839-846,881
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  h_44a71ae2c427b5 303-305,438-440
+tests/unit/hlo/hlo_cost_model_test.py
+  h_44a71ae2c427b5 37-113
+src/maxtext/tools/hlo/cost/cost_model.cc
+  h_44a71ae2c427b5 1033-1041,1093-1095,1856-1915
+src/maxtext/tools/hlo/cost/profile_data.cc
+  h_44a71ae2c427b5 617-618,641-656
+src/maxtext/tools/hlo/cost/profile_cost.h
+  h_44a71ae2c427b5 143,159-161
+src/maxtext/tools/hlo/cost/profile_cost.cc
+  h_44a71ae2c427b5 190-205,226-255,820-825
+src/maxtext/tools/hlo/cost/cost_features.h
+  h_44a71ae2c427b5 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b78868ffb04e8e4909b0b0995a35bfcc48a2625f",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
