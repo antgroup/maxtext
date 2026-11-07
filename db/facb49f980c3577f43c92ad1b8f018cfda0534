@@ -1,0 +1,38 @@
+src/maxtext/tools/hlo/analysis/communication_analysis.cc
+  h_44a71ae2c427b5 10-71
+src/maxtext/tools/hlo/analysis/communication_analysis.h
+  h_44a71ae2c427b5 12-32
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.cc
+  h_44a71ae2c427b5 3
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
+  h_44a71ae2c427b5 233,235-239
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  h_44a71ae2c427b5 500-503
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
+  h_44a71ae2c427b5 71-74,152-160
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.h
+  h_44a71ae2c427b5 54-56,112-116,158
+src/maxtext/tools/hlo/scheduling/runtime_order.cc
+  h_44a71ae2c427b5 6,151-154,333-393,397-402
+src/maxtext/tools/hlo/scheduling/runtime_order.h
+  h_44a71ae2c427b5 20-22,26,50-53
+tests/unit/hlo/hlo_collective_pre_stage_test.py
+  h_44a71ae2c427b5 502,663-674,1188
+tests/unit/hlo/hlo_post_program_test.py
+  h_44a71ae2c427b5 40-57
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  h_44a71ae2c427b5 303,436,769,1057-1152
+tests/unit/hlo/placement_rebinding_probe.cc
+  h_44a71ae2c427b5 458-469
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "dbfacb49f980c3577f43c92ad1b8f018cfda0534",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
