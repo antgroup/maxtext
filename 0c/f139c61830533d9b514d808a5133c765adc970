@@ -13,7 +13,7 @@ src/maxtext/tools/hlo/cost/profile_data.cc
 tests/unit/hlo/hlo_collective_pre_stage_test.py
   h_44a71ae2c427b5 502-504,1190-1192
 tests/unit/hlo/hlo_cost_model_test.py
-  h_44a71ae2c427b5 37-113
+  h_44a71ae2c427b5 37-113,38
 tests/unit/hlo/hlo_post_program_test.py
   h_44a71ae2c427b5 28,42,45
 tests/unit/hlo/hlo_scheduling_graph_test.py
