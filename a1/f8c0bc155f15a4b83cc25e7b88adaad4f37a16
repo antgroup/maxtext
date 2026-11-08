@@ -1,0 +1,26 @@
+src/maxtext/tools/hlo/passes/collective_pipeline/ab_planning.cc
+  h_44a71ae2c427b5 453-457,471-642
+src/maxtext/tools/hlo/passes/collective_pipeline/ab_planning.h
+  h_44a71ae2c427b5 10,36-39,427-430,438-440,458-474,476-480,482-503,505,508-519,530-531
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
+  h_44a71ae2c427b5 712-862,868-869,871-886,888,890-891,896,898-899,902-903,905,923-925,928-929,936-941,944-946,948-987,989-1014,1016,1018-1021,1023,1025-1032,1034,1040-1054,1057-1059,1061,1066,1072-1073,1076-1080,1082-1083,1085-1109,1111-1112,1116,1124-1136,1138-1147,1150-1151,1153,1155,1157-1161,1165-1280,1283,1287,1291,1345,1347
+src/maxtext/tools/hlo/utils/min_cut.cc
+  h_44a71ae2c427b5 6-37,41-50,52-53,55,57-65,67-73,76,78-85,89-113
+src/maxtext/tools/hlo/utils/min_cut.h
+  h_44a71ae2c427b5 3,16-38
+tests/unit/hlo/ab_planning_probe.cc
+  h_44a71ae2c427b5 110-116,133-134,142-157,207,211-219
+tests/unit/hlo/hlo_ab_planning_test.py
+  h_44a71ae2c427b5 167-223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a1f8c0bc155f15a4b83cc25e7b88adaad4f37a16",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
