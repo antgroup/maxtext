@@ -1,0 +1,18 @@
+src/maxtext/tools/hlo/cost/cost_features.cc
+  h_44a71ae2c427b5 818-819,824-843,920-927
+src/maxtext/tools/hlo/cost/cost_model.cc
+  h_44a71ae2c427b5 1093-1096
+tests/unit/hlo/hlo_cost_model_test.py
+  h_44a71ae2c427b5 114-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c51198c164bb34e3de88fb90bd6e65905049565e",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
