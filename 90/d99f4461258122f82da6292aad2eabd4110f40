@@ -1,0 +1,18 @@
+src/maxtext/tools/hlo/utils/min_cut.cc
+  h_44a71ae2c427b5 11-12,17-19,28,43,55,60,62,71-72
+src/maxtext/tools/hlo/utils/min_cut.h
+  h_44a71ae2c427b5 15-17
+tests/unit/hlo/hlo_ab_planning_test.py
+  h_44a71ae2c427b5 47-48,133-157,162-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "90d99f4461258122f82da6292aad2eabd4110f40",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
