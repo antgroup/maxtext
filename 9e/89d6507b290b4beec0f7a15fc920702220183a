@@ -1,0 +1,18 @@
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.cc
+  h_44a71ae2c427b5 720-723,797-798,926-928,954-956
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  h_44a71ae2c427b5 1187-1212
+tests/unit/hlo/placement_rebinding_probe.cc
+  h_44a71ae2c427b5 4365-4415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9e89d6507b290b4beec0f7a15fc920702220183a",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
