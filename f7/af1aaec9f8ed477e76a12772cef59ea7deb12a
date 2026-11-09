@@ -1,0 +1,30 @@
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  h_44a71ae2c427b5 500-503
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
+  h_44a71ae2c427b5 74,152-155,157-160
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.h
+  h_44a71ae2c427b5 56,112-116,158
+src/maxtext/tools/hlo/scheduling/runtime_order.cc
+  h_44a71ae2c427b5 154,333-334,346-348,352-357,362-369,371-378,380-383,385-390,401-402
+src/maxtext/tools/hlo/scheduling/runtime_order.h
+  h_44a71ae2c427b5 22,26,50-52
+tests/unit/hlo/hlo_collective_pre_stage_test.py
+  h_44a71ae2c427b5 502,663-674,1188
+tests/unit/hlo/hlo_post_program_test.py
+  h_44a71ae2c427b5 40-57
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  h_44a71ae2c427b5 303,436,1099-1105,1107,1116-1125,1129,1134,1140-1142,1144,1149-1150
+tests/unit/hlo/placement_rebinding_probe.cc
+  h_44a71ae2c427b5 458-469
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f7af1aaec9f8ed477e76a12772cef59ea7deb12a",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+docs/guides/optimization/two_stage_reduce_scatter.md
+  h_44a71ae2c427b5 50-59
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  h_44a71ae2c427b5 668-673,703-704
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
+  h_44a71ae2c427b5 70
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
+  h_44a71ae2c427b5 325-331
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
+  h_44a71ae2c427b5 181-201,459,469,488-491,508-512,530
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.h
+  h_44a71ae2c427b5 27
+tests/unit/hlo/hlo_runtime_template_compile_test.py
+  h_44a71ae2c427b5 533-577
+tests/unit/hlo/hlo_two_stage_plan_test.py
+  h_44a71ae2c427b5 18,35-90
+tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
+  h_44a71ae2c427b5 31,53-84
+tests/unit/hlo/oracles/collectives.py
+  h_44a71ae2c427b5 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "706d8a2b15d88bc3bcad4a82f53f90a21ff16c70",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
