@@ -1,0 +1,56 @@
+src/maxtext/tools/hlo/analysis/communication_analysis.cc
+  h_44a71ae2c427b5 62,72-80
+src/maxtext/tools/hlo/analysis/communication_analysis.h
+  h_44a71ae2c427b5 6,16-19,38-40
+src/maxtext/tools/hlo/analysis/resource_effects.h
+  h_44a71ae2c427b5 1-18
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/abi.h
+  h_44a71ae2c427b5 8,45-47
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  h_44a71ae2c427b5 1739-1756
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
+  h_44a71ae2c427b5 74-75,153-157,159,162-163
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.h
+  h_44a71ae2c427b5 57,113-116,159
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/columns.h
+  h_44a71ae2c427b5 41-43
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/evaluation.h
+  h_44a71ae2c427b5 2,10-20
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.cc
+  h_44a71ae2c427b5 683,842,848,872
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/schedule.cc
+  h_44a71ae2c427b5 7,12,21-24,151,154-158,286-451,455-456,508,514-516
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/schedule.h
+  h_44a71ae2c427b5 39-40
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/search.cc
+  h_44a71ae2c427b5 18-19,29,75-76,117,165,191,202,259-263,274-303,504,1170-1171,2236-2437,2458-2459,2495,2504,2512,2635-2636,2743-2746
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session.cc
+  h_44a71ae2c427b5 87-88
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/state.h
+  h_44a71ae2c427b5 140-148
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/views.cc
+  h_44a71ae2c427b5 24
+src/maxtext/tools/hlo/scheduling/resource_fences.h
+  h_44a71ae2c427b5 1-85
+src/maxtext/tools/hlo/scheduling/runtime_order.cc
+  h_44a71ae2c427b5 3,82,155-156,206,289,335-336,351,354-356,360-374,381-384,389-390
+src/maxtext/tools/hlo/scheduling/runtime_order.h
+  h_44a71ae2c427b5 3,24,28,34,53-55
+tests/unit/hlo/hlo_placement_analysis_test.py
+  h_44a71ae2c427b5 1204-1234
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  h_44a71ae2c427b5 1107,1111-1114,1116-1117,1120-1164,1173,1181-1202,1204-1388
+tests/unit/hlo/placement_rebinding_probe.cc
+  h_44a71ae2c427b5 25,99,102-108,122-124,468-469,472,1377-1382,4218-4337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a721b5826c6b1721a88523e6d3631ea7302317a5",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
