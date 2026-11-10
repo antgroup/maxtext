@@ -1,0 +1,23 @@
+docs/reference/core_concepts/batch_size.md
+  s_17f08b24d13429::t_87317ffbdd0778 75-117
+tests/unit/fixed_eval_test.py
+  s_17f08b24d13429::t_1385a9355cf450 35-43
+tests/unit/batch_schedule_test.py
+  s_17f08b24d13429::t_1385a9355cf450 145-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9db3cc3011d4441ecf2ebb6e1317bd54a4262200",
+  "prompts": {},
+  "sessions": {
+    "s_17f08b24d13429": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14025-f23b-7412-9716-04d2dd4e54ee",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}
