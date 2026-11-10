@@ -1,0 +1,31 @@
+docs/guides.md
+  s_46328e3cb19eda::t_848c839ca9a59e 88
+tests/unit/ga_segment_length_test.py
+  s_46328e3cb19eda::t_848c839ca9a59e 1,55,57-59,61-68,73-103,106-108,113,115
+  s_46328e3cb19eda::t_6fbb277bb661fe 2-54,56,60,69-72,104-105,109-112,114,116-202
+docs/guides/ga_segment_length.md
+  s_46328e3cb19eda::t_848c839ca9a59e 41-42
+  s_46328e3cb19eda::t_6fbb277bb661fe 1-40
+src/maxtext/configs/base.yml
+  s_46328e3cb19eda::t_defb6e51bbbb75 1032
+src/maxtext/configs/types.py
+  s_46328e3cb19eda::t_182d1d25ae7805 2391-2397
+src/maxtext/utils/gradient_accumulation.py
+  s_46328e3cb19eda::t_6ae043b1911e7a 27-33,52-53,79,84-86,208-210,259
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a68d95b6d141c4a1784021d602f0ff3e64eda726",
+  "prompts": {},
+  "sessions": {
+    "s_46328e3cb19eda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c013-ca88-7221-ba6e-fdcf595ea599",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
