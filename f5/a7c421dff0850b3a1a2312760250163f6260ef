@@ -1,0 +1,23 @@
+docs/guides/vl_compact_input.md
+  s_dfe186bf7d67ef::t_de9156d92fc9a5 68-69,73-74
+src/maxtext/layers/mtp_output_loss.py
+  s_dfe186bf7d67ef::t_13d517e32b954c 16,32-33
+src/maxtext/utils/max_utils.py
+  s_dfe186bf7d67ef::t_dfff4c6090afbf 37,1025-1029,1032
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f5a7c421dff0850b3a1a2312760250163f6260ef",
+  "prompts": {},
+  "sessions": {
+    "s_dfe186bf7d67ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c35e-6f2d-7451-a5b0-33aeb5f32228",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
