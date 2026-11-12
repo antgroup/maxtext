@@ -1,0 +1,24 @@
+src/maxtext/tools/hlo/analysis/fusion.cc
+  h_44a71ae2c427b5 10,671-676,1377-1396,1398-1400,1462,1465,1471,1473,1475-1477,1486,1491-1497,1499-1510,1529-1534
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  h_44a71ae2c427b5 1039-1045,1047
+src/maxtext/tools/hlo/ir/fusion_slicing.h
+  h_44a71ae2c427b5 50-51,57-60
+src/maxtext/tools/hlo/passes/collective_pipeline/fusion_planning.cc
+  h_44a71ae2c427b5 381-385,448-449
+tests/unit/hlo/collective_planning_probe.cc
+  h_44a71ae2c427b5 11-12,430-432,446-459,471-473
+tests/unit/hlo/hlo_fusion_planning_test.py
+  h_44a71ae2c427b5 233-234
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ab663b6b41399e21c86c643bd2da1335f8593c4c",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

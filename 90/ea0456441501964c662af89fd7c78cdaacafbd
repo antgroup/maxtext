@@ -1,0 +1,61 @@
+src/maxtext/tools/hlo/passes/memory_optimization/model.py
+  s_9128c46ba57206::t_4065b1f3475a7f 35
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.cc
+  s_9128c46ba57206::t_fc5ef2f2763944 35-36,39-42,48-49,257-259,262-263,303-304,309-310,316-317,343-344,354-357,363,389-392,516-517,546-547,563,567-569,589-645,653-654,661-670,683-684,694-695,708-712
+  s_9128c46ba57206::t_40e8cad021fd6c 52,54,113,176-178,186-189,219,221-223,247-256,260-261,264-302,305-308,311-315,318-320,342,345,352-353,358,393-401,413,504-506,508-514,519-524,526,533,541-545,548-550,560,562,565,579,582,587-588,658,723,727-728,734-735
+  s_9128c46ba57206::t_93583dddba22bd 67-70,705-707,713
+  s_9128c46ba57206::t_9348934cd3460a 11,44,59,507,515,518,996
+tests/unit/hlo/fixtures/memory.py
+  s_9128c46ba57206::t_1b410ab2cbdf16 204,206
+  s_9128c46ba57206::t_4065b1f3475a7f 205,207-233
+src/maxtext/tools/hlo/passes/memory_optimization/motion.h
+  s_9128c46ba57206::t_40e8cad021fd6c 189-190
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.h
+  s_9128c46ba57206::t_40e8cad021fd6c 202,265,273
+  s_9128c46ba57206::t_93583dddba22bd 301-302
+src/maxtext/configs/base.yml
+  s_9128c46ba57206::t_96c844ef5a5dc8 976
+src/maxtext/tools/hlo/passes/execution/pre_stage.cc
+  s_9128c46ba57206::t_fc5ef2f2763944 15-16,30-32
+  s_9128c46ba57206::t_9348934cd3460a 21-29,33-37,226,234-235
+src/maxtext/configs/types.py
+  s_9128c46ba57206::t_4065b1f3475a7f 3032-3035
+src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
+  s_9128c46ba57206::t_40e8cad021fd6c 751,758
+src/maxtext/tools/hlo/passes/registry.py
+  s_9128c46ba57206::t_4065b1f3475a7f 68-71
+src/maxtext/tools/hlo/bindings/pass_codec.cc
+  s_9128c46ba57206::t_93583dddba22bd 613-615,636-638
+  s_9128c46ba57206::t_fc5ef2f2763944 616-618
+  s_9128c46ba57206::t_9348934cd3460a 441,495
+  s_9128c46ba57206::t_5d68d5a6dea401 442
+src/maxtext/tools/hlo/hook.py
+  s_9128c46ba57206::t_3d7de2d42b203f 703
+  s_9128c46ba57206::t_96c844ef5a5dc8 145,643,789,957,1246
+  s_9128c46ba57206::t_4065b1f3475a7f 196,702,704,726,843,894,1013,1138,1295-1298,1431
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.py
+  s_9128c46ba57206::t_4065b1f3475a7f 14,17
+tests/unit/hlo/hlo_memory_optimization_test.py
+  s_9128c46ba57206::t_3d7de2d42b203f 48,95,113
+  s_9128c46ba57206::t_4065b1f3475a7f 36-37,39-40,42,44-47,49-50,52-63,66-94,96-97,99,101,104-112,114
+  s_9128c46ba57206::t_fc5ef2f2763944 38,41,43,51
+  s_9128c46ba57206::t_a4bac90f5b6598 64-65,98,100,102-103
+src/maxtext/tools/hlo/passes/memory_optimization/README.md
+  s_9128c46ba57206::t_ba61ad94580af4 31,71-73,131-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "90ea0456441501964c662af89fd7c78cdaacafbd",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

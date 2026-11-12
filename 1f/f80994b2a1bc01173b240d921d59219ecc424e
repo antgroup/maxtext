@@ -1,0 +1,14 @@
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  h_44a71ae2c427b5 1231-1240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1ff80994b2a1bc01173b240d921d59219ecc424e",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

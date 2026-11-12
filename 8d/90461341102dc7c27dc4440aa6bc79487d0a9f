@@ -1,0 +1,29 @@
+src/maxtext/tools/hlo/analysis/control_frontier.h
+  s_9128c46ba57206::t_cd0acd4f6bf82a 30-34
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  s_9128c46ba57206::t_0b2ab8e7f2d962 99-128
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
+  s_9128c46ba57206::t_fdf17411289a96 24-25,428-438,502-503,513-576,601-602,664-676
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  s_9128c46ba57206::t_ae540858ebe1d7 1848-1857
+tests/unit/hlo/hlo_closed_dcn_parallel_test.py
+  s_9128c46ba57206::t_5e78a85bed5f56 161-202
+tests/unit/hlo/hlo_collective_handoff_test.py
+  s_9128c46ba57206::t_0b6c2d84f6221d 5,10-11,92-223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8d90461341102dc7c27dc4440aa6bc79487d0a9f",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
