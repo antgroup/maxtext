@@ -1,0 +1,29 @@
+tests/unit/vldata_config_test.py
+  s_2805335e658a36::t_ab6d684bd7ba7b 233
+tests/unit/antvl/producer_wait_failure_test.py
+  s_2805335e658a36::t_ab6d684bd7ba7b 75,159
+tools/antvl/README.md
+  s_2805335e658a36::t_e862e50e456ce9 389-399
+src/maxtext/input_pipeline/antvl/chunk_cache.py
+  s_2805335e658a36::t_273b9f269d3000 35-38,96,386,416,509-518,525-528,544,560,562-563,920,939-941,947-948,1017,1023-1024,1030,1096-1100,1123-1124,1126,1134,1156-1157,1286-1288,1290-1293
+tests/unit/antvl/preprocessing_pool_test.py
+  s_2805335e658a36::t_ab6d684bd7ba7b 215,217-218,234,236-239,241,249-255,270,304-308,310-311,316-320,322-323,327-328,332-352,532-533
+  s_2805335e658a36::t_680c5faad63f5d 525-527
+  s_2805335e658a36::t_a8eb6a72db692f 353-354
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9324bcb9dfacdcfaebd02dc8c6e112114d68007b",
+  "prompts": {},
+  "sessions": {
+    "s_2805335e658a36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a12f83-34a8-7e61-910c-a37abd3e8591",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
