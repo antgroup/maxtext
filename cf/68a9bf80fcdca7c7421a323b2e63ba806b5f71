@@ -1,0 +1,39 @@
+tests/unit/moe_test.py
+  s_f4a73227e9d98b::t_84a7ab3bafa2f6 647-651
+tests/unit/mx_qat_test.py
+  s_f4a73227e9d98b::t_dae930b9be7234 163,364,369
+  s_f4a73227e9d98b::t_59d12531d586b4 94,291-292,297-298,300-301
+  s_f4a73227e9d98b::t_84a7ab3bafa2f6 308,310,315,318-322,325-328,349-351,360-363,365,370-371
+  s_f4a73227e9d98b::t_bd222187b82c41 289
+  s_f4a73227e9d98b::t_7622db1de0e62f 367-368
+  s_f4a73227e9d98b::t_1e532f60616aec 93,95,111,138-140,156,271-275,290,294-295,302-305
+  s_f4a73227e9d98b::t_a87ae762c46097 366
+  s_f4a73227e9d98b::t_472d3e3425df7e 161-162,164-182,316-317,323-324
+  s_6ed008bd318a7c::t_102e6ee7c5e7c4 307,372
+src/maxtext/layers/quantizations.py
+  s_6ed008bd318a7c::t_0cefc984dd959c 1003,1022,1025,1028,1031-1041,1044-1049,1109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cf68a9bf80fcdca7c7421a323b2e63ba806b5f71",
+  "prompts": {},
+  "sessions": {
+    "s_6ed008bd318a7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c993-1e1f-7420-9a30-7446e25f4011",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    },
+    "s_f4a73227e9d98b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cedd-b93a-75b0-a83a-8aa86c23761e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  }
+}
