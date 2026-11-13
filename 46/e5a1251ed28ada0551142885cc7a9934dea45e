@@ -8,6 +8,16 @@ src/maxtext/layers/attention_kda.py
   s_268238866b6f5b::t_23db58b5cb3f52 901-910,912-913,942-943
 src/maxtext/configs/types.py
   s_268238866b6f5b::t_d1be26ce604af3 873-886,889-892,4996-5000,5007-5019
+pyproject.toml
+  s_5d71e4a5e224e3::t_f4eb8577200d35 42-43,48
+tests/unit/mla_segment_splash_test.py
+  s_5d71e4a5e224e3::t_f4eb8577200d35 316
+src/maxtext/layers/attention_op.py
+  s_5d71e4a5e224e3::t_f4eb8577200d35 1588-1589
+src/maxtext/layers/segment_splash.py
+  s_5d71e4a5e224e3::t_f4eb8577200d35 271-287,305
+tests/unit/vocabulary_tiling_weights_test.py
+  s_5d71e4a5e224e3::t_92332be7c5ef08 128-137,200,207-210
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -20,6 +30,14 @@ src/maxtext/configs/types.py
         "tool": "codex",
         "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
         "model": "gpt-6-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    },
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
       },
       "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
     }
