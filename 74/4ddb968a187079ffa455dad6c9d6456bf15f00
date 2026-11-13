@@ -3,6 +3,7 @@ tests/unit/vl_global_batch_test.py
   s_4ac8a246897bee::t_6c0d3feadd61a3 133-136,138-142,148-158,161-166,168-171,176,178-179
   s_4ac8a246897bee::t_2fa801ae63b082 143-147
   s_4ac8a246897bee::t_dd6e59b3430e10 160,167
+  s_5d71e4a5e224e3::t_9ae920ea954565 137,159
 src/maxtext/input_pipeline/antvl/periodic_schedule.py
   s_4ac8a246897bee::t_60d0ed926a3bc9 95,103
   s_4ac8a246897bee::t_34e6196cdee7d5 141
@@ -18,12 +19,14 @@ src/maxtext/configs/types.py
   s_4ac8a246897bee::t_34e6196cdee7d5 1908,1920,1986
   s_4ac8a246897bee::t_ce23586cf97349 1978
   s_4ac8a246897bee::t_7502531f39cb01 1981-1982
+  s_5d71e4a5e224e3::t_9ae920ea954565 1907,1917-1918
 src/maxtext/input_pipeline/antvl/external_state.py
   s_4ac8a246897bee::t_a29769baad6d88 447-450
   s_4ac8a246897bee::t_60d0ed926a3bc9 503-506
 src/maxtext/input_pipeline/vl_data_processing.py
   s_4ac8a246897bee::t_6ca0a55542d37f 844,871,905,927-954,957-960,962-976,981-983,1209,1229,1255-1256,1264-1273,1440-1441
   s_4ac8a246897bee::t_b3e7898745f561 851-852,955-956,961,1156-1159
+  s_5d71e4a5e224e3::t_9ae920ea954565 977-980,984-986
 tools/antvl/antmmf_config.py
   s_4ac8a246897bee::t_34e6196cdee7d5 110
 ---
@@ -37,6 +40,14 @@ tools/antvl/antmmf_config.py
       "agent_id": {
         "tool": "codex",
         "id": "01a1cec5-8983-7b72-8d42-4e710797c76d",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    },
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
         "model": "gpt-6.1-sol"
       },
       "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
