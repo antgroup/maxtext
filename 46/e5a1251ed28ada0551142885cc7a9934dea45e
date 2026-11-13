@@ -1,0 +1,27 @@
+src/maxtext/kernels/kda/pallas.py
+  s_268238866b6f5b::t_23db58b5cb3f52 46-47,81-86,91-131
+tests/unit/kda_kernel_dispatch_test.py
+  s_268238866b6f5b::t_23db58b5cb3f52 1-152
+src/maxtext/kernels/kda/__init__.py
+  s_268238866b6f5b::t_23db58b5cb3f52 53-54,102-105,137-138
+src/maxtext/layers/attention_kda.py
+  s_268238866b6f5b::t_23db58b5cb3f52 901-910,912-913,942-943
+src/maxtext/configs/types.py
+  s_268238866b6f5b::t_d1be26ce604af3 873-886,889-892,4996-5000,5007-5019
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "46e5a1251ed28ada0551142885cc7a9934dea45e",
+  "prompts": {},
+  "sessions": {
+    "s_268238866b6f5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

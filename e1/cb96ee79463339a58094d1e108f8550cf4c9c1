@@ -1,0 +1,21 @@
+experiment/gpu356903216-bf16-alignment/README.md
+  s_268238866b6f5b::t_3e557d5318e7e2 28-33
+experiment/gpu356903216-bf16-alignment/alignment.yaml
+  s_268238866b6f5b::t_363265b19def9b 67-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e1cb96ee79463339a58094d1e108f8550cf4c9c1",
+  "prompts": {},
+  "sessions": {
+    "s_268238866b6f5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
