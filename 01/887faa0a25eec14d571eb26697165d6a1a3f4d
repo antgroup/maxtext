@@ -1,0 +1,26 @@
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_42461e25eee893 1907-1909
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_5d71e4a5e224e3::t_198830d11e31b9 243-245
+tests/unit/vl_global_batch_test.py
+  s_5d71e4a5e224e3::t_42461e25eee893 159-161
+tests/unit/vocabulary_tiling_weights_test.py
+  s_5d71e4a5e224e3::t_08d96e4ca57d5d 3,9
+  s_5d71e4a5e224e3::t_60b63825263394 78-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "01887faa0a25eec14d571eb26697165d6a1a3f4d",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
