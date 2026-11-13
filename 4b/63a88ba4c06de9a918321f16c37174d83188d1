@@ -1,0 +1,28 @@
+src/maxtext/input_pipeline/antvl/materialize.py
+  h_44a71ae2c427b5 5,398,415,573,599-601,614-616,653,655-661,669,713,731,922-938,959-961,1017-1018
+src/maxtext/input_pipeline/antvl/processors.py
+  h_44a71ae2c427b5 900-901,961-964
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 1223,1786-1790
+src/maxtext/input_pipeline/vl_global_batch.py
+  h_44a71ae2c427b5 699-718,784-787,830-832,914,939-953,957,974,981,1020-1027
+src/maxtext/input_pipeline/vl_post_processor.py
+  h_44a71ae2c427b5 459-464,514-517
+tests/unit/antvl/consumer_buffer_lifetime_test.py
+  h_44a71ae2c427b5 1-44
+tests/unit/antvl/native_processing_test.py
+  h_44a71ae2c427b5 958-1021
+tests/unit/vl_global_batch_test.py
+  h_44a71ae2c427b5 538-605
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4b63a88ba4c06de9a918321f16c37174d83188d1",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
