@@ -1,0 +1,59 @@
+tests/unit/antvl/global_placement_simulation_test.py
+  s_373ee26b3c9709::t_0b6f49fbf16fce 91-92,124-125,170-172
+tests/unit/multimodal_training_adapter_test.py
+  s_373ee26b3c9709::t_0b6f49fbf16fce 1-68
+tests/unit/token_exchange_multihop_test.py
+  s_373ee26b3c9709::t_0b6f49fbf16fce 1-309
+  h_44a71ae2c427b5 136-187,252-298
+src/maxtext/configs/base.yml
+  s_373ee26b3c9709::t_5601270f0e1977 1365-1368,1534
+  h_44a71ae2c427b5 1365,1367-1368
+src/maxtext/configs/types.py
+  s_373ee26b3c9709::t_3d064dfd11d3fa 3468-3469,3476-3477,3481-3491,4951-4958
+  h_44a71ae2c427b5 3468-3469,3481-3483,3487-3488,4955-4958
+src/maxtext/input_pipeline/token_exchange.py
+  s_373ee26b3c9709::t_f59077d14cc7f5 6,39-42,51,67-72,74,93,96-98,120-121,130-176,265,287-289,302,319-324,328,332,334-335,378-382,410-412,416-419,438-441,445-456,464
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_4b33c5f41b33b5 880,887,1130-1133,1316-1326,1346-1347,1413-1415
+  h_44a71ae2c427b5 1130-1133
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_542fe5122167cc 38-40,93-94,124-127,149-153,159-163,335,359,430,474-478,564-566,582-584,599-602,670-673,679
+  h_44a71ae2c427b5 670-673
+src/maxtext/layers/token_exchange.py
+  s_373ee26b3c9709::t_cdd3f2d29a512f 21,38-101,111-113,119-120,131-135,137,148-159,167,170,173-175,183-189
+  h_44a71ae2c427b5 38,44,46,50,52-53,57,61,67-70,75-76,78-99
+src/maxtext/models/ling3_vl.py
+  s_373ee26b3c9709::t_749050631b35ea 1102-1109,1138,1143-1149,1204-1205,1227,1235
+src/maxtext/multimodal/training.py
+  s_373ee26b3c9709::t_f157508db98d2a 1-147
+  h_44a71ae2c427b5 9-10,18-53
+src/maxtext/trainers/pre_train/train.py
+  s_373ee26b3c9709::t_aaf8d75afdad7a 79,292-293,325-327,761-762,1014,1205
+  h_44a71ae2c427b5 1205
+src/maxtext/trainers/pre_train/train_compile.py
+  s_373ee26b3c9709::t_489aac0caf5ee3 188-190,271-273
+  h_44a71ae2c427b5 188-190,271-273
+src/maxtext/utils/sharding.py
+  s_373ee26b3c9709::t_3406d56f035148 30,92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cd7feabbd17b963edfde4145a918cdcd9599d403",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
