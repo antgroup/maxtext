@@ -1,0 +1,26 @@
+src/maxtext/common/data_loader.py
+  s_373ee26b3c9709::t_34f9a6627970d9 19-20,92,100,102,104,115-122
+  s_373ee26b3c9709::t_0569dd62cca206 141,143-147
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_373ee26b3c9709::t_34f9a6627970d9 192,203-209
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_34f9a6627970d9 318-322,329,331,334,337-341,373-390,1948
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_28371e7a8231f9 17-18,293-294,1068-1082
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "30fcf9453c0b38a637d9359aca597c9ddf07f5dd",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
