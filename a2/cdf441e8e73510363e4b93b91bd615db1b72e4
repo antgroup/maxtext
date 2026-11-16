@@ -1,0 +1,27 @@
+src/maxtext/input_pipeline/antvl/processors.py
+  s_5d71e4a5e224e3::t_c545130fbe12a8 703-713
+tests/unit/antvl/native_processing_test.py
+  s_5d71e4a5e224e3::t_f0c5e147d8b864 284-287,289-297,299-313
+  s_5d71e4a5e224e3::t_b818b93532beee 288
+  s_5d71e4a5e224e3::t_d429c2a08e0d3a 298
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_5d71e4a5e224e3::t_c545130fbe12a8 248
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_c545130fbe12a8 1549
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a2cdf441e8e73510363e4b93b91bd615db1b72e4",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
