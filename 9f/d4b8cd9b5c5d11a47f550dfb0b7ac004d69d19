@@ -1,0 +1,39 @@
+scripts/datasets/ant_datasets_vl_cvss7x2x.yml
+  s_9884f58158fb21::t_044be44238c256 17,23
+scripts/datasets/ling3_tiny_vl_sft.yml
+  s_9884f58158fb21::t_044be44238c256 8
+tests/unit/vldata_config_test.py
+  s_9884f58158fb21::t_044be44238c256 43-72,339,377
+scripts/datasets/ant_datasets_vl_dev_32k_sliding_window.yml
+  s_9884f58158fb21::t_044be44238c256 15
+scripts/datasets/ant_datasets_vl_dev.yml
+  s_9884f58158fb21::t_044be44238c256 7,12
+tests/unit/antvl/sft_dataset_test.py
+  s_9884f58158fb21::t_044be44238c256 392-393,399,419
+tests/unit/antvl/submit_mdata_test.py
+  s_9884f58158fb21::t_044be44238c256 99,115,206,220
+scripts/datasets/ant_datasets_vl_dev_32k.yml
+  s_9884f58158fb21::t_044be44238c256 17,31
+scripts/alignment/vldata_schema.py
+  s_9884f58158fb21::t_044be44238c256 59,106
+scripts/datasets/ant_datasets_vl_tiny8k_353419728.yml
+  s_9884f58158fb21::t_044be44238c256 22
+scripts/datasets/ant_datasets_vl_dev_256k.yml
+  s_9884f58158fb21::t_044be44238c256 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9fd4b8cd9b5c5d11a47f550dfb0b7ac004d69d19",
+  "prompts": {},
+  "sessions": {
+    "s_9884f58158fb21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e459-07ab-7f73-bdcb-8519cec4355c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
