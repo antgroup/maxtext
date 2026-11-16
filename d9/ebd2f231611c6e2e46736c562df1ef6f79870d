@@ -1,0 +1,45 @@
+tools/antvl/DUMP_AND_PARITY.md
+  s_9884f58158fb21::t_d3de1a2303d395 693-736
+tests/unit/antvl/sft_dataset_test.py
+  s_9884f58158fb21::t_d3de1a2303d395 301-302,318,325-326,331-343
+  s_9884f58158fb21::t_c31deba280aba8 344-345
+tests/unit/antvl/record_cp_sft_test.py
+  s_9884f58158fb21::t_d3de1a2303d395 1-69
+tests/unit/antvl/vl_record_padding_test.py
+  s_9884f58158fb21::t_d3de1a2303d395 8,26-27,38-39,58-82
+tests/unit/antvl/vldata_config_test.py
+  s_9884f58158fb21::t_d3de1a2303d395 61-62,65-66,68,78-79,82-84,89-143,436-550
+  s_9884f58158fb21::t_ced31898941b79 551-552
+tests/unit/sft/antsft_distributed_test.py
+  s_9884f58158fb21::t_d3de1a2303d395 149-183
+tools/antvl/antmmf_config.py
+  s_9884f58158fb21::t_d3de1a2303d395 111,186-188
+src/maxtext/configs/types.py
+  s_9884f58158fb21::t_d2411a2fbe41c0 1573-1582,1869-1877
+src/maxtext/input_pipeline/antsft/distributed.py
+  s_9884f58158fb21::t_e64c41e521ffa7 56-57,62,65,71
+src/maxtext/input_pipeline/antvl/config.py
+  s_9884f58158fb21::t_eb006fe821b9b8 63-73,183,203
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_9884f58158fb21::t_aea35d777561ec 67,97-103
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_9884f58158fb21::t_53ff8d0fcd4dba 156,171-172
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_9884f58158fb21::t_8c197d721ec33a 57,70-73,97,102,117,129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d9ebd2f231611c6e2e46736c562df1ef6f79870d",
+  "prompts": {},
+  "sessions": {
+    "s_9884f58158fb21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e459-07ab-7f73-bdcb-8519cec4355c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
