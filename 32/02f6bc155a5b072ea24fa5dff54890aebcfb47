@@ -1,0 +1,16 @@
+src/MaxText/trainers/pre_train/aot_manifest.py
+  h_4eaa2209a71a46 1-14
+tests/unit/aot_manifest_test.py
+  h_4eaa2209a71a46 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3202f6bc155a5b072ea24fa5dff54890aebcfb47",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
