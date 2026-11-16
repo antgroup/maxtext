@@ -1,0 +1,23 @@
+src/maxtext/configs/types.py
+  s_221c9446aeb8fb::t_fc37fdd3288e10 1018-1023,4067-4068
+src/maxtext/layers/moe.py
+  s_221c9446aeb8fb::t_65dcf9deddc76d 3210,3216,3224-3225
+tests/unit/latent_moe_powlu_test.py
+  s_221c9446aeb8fb::t_9b7740b0bff366 268-304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cfc3624419d9348476dc3ff8d72b2bd1a5f69d70",
+  "prompts": {},
+  "sessions": {
+    "s_221c9446aeb8fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a655-3595-7dd2-8cbf-20de45ae6eda",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
