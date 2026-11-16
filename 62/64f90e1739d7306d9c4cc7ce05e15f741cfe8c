@@ -1,0 +1,18 @@
+src/maxtext/input_pipeline/antvl/materialize.py
+  h_44a71ae2c427b5 383-385,569,574-575,584-610,630-640,654-655,662-665,667-669,673-675,708-713
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  h_44a71ae2c427b5 19-26,75,82-92
+tests/unit/antvl/native_processing_test.py
+  h_44a71ae2c427b5 50-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6264f90e1739d7306d9c4cc7ce05e15f741cfe8c",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

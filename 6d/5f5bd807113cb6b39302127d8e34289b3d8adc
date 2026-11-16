@@ -1,0 +1,60 @@
+src/maxtext/input_pipeline/antvl/types.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 159,164-165,170,174-177,183,207
+src/maxtext/input_pipeline/antvl/processors.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 994-1000
+  s_373ee26b3c9709::t_505a766921ac74 978-979
+tests/unit/antvl/vldata_config_test.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 923-943
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_dbfe1c43b57681 53-57,59
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 19-26,75,82-92,385-388
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 1170-1176,1192,1488-1492,1580,2055-2059
+  s_373ee26b3c9709::t_505a766921ac74 1477-1478,1481,1483-1487
+src/maxtext/input_pipeline/antvl/chunk_reader.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 9,64-87,321
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 459-464,514-517
+src/maxtext/input_pipeline/vl_static_config.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 15,167
+src/maxtext/input_pipeline/antvl/builder.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 73,93,130-131,475
+tests/unit/antvl/consumer_buffer_lifetime_test.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 1-44
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_505a766921ac74 698-701,800
+  s_373ee26b3c9709::t_9b2eacebb0b397 697,703-724,801-803,849-851,933,961-975,979,996,1004,1043-1050
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 5,134,280-284,384-386,398,415,572-573,578-579,588-618,638-648,653,655-661,669,671-672,679-682,684-686,690-692,713,726-732,897-989,1004,1028,1035-1036,1039,1041-1043
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 7,63-82,244,259,289,293-295
+tests/unit/antvl/native_processing_test.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 50-149,766-787,950-953,977-1054
+  s_373ee26b3c9709::t_341d51e884fd0c 1055
+tests/unit/antvl/training_entry_test.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 51-84,269-272,323-326,599-601,605,660-662,665-666,838-844
+tests/unit/antvl/chunk_binary_test.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 32-65
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 146,149
+tests/unit/vl_global_batch_test.py
+  s_373ee26b3c9709::t_9b2eacebb0b397 243-258,554-624
+  s_373ee26b3c9709::t_bd522ce9c9f222 625-626
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6d5f5bd807113cb6b39302127d8e34289b3d8adc",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
