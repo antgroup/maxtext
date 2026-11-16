@@ -1,0 +1,51 @@
+docs/guides/ling3_max_vl_model.md
+  s_221c9446aeb8fb::t_d903af273baf03 1-65
+src/maxtext/checkpoint_conversion/utils/hf_shape.py
+  s_221c9446aeb8fb::t_301623e348802c 18,1060-1062,1064-1065,1236-1238,1240-1241,1354-1361,1364,1371,1473-1474
+src/maxtext/checkpoint_conversion/utils/param_mapping.py
+  s_221c9446aeb8fb::t_b763983d7c8f29 53-57,2727,2756-2758,2760-2761,2766,2856-2864,2979,3034-3036,3038-3039,3044,3096-3099,3162,3181-3183,3185-3186,3191,3277-3285,3374,3418-3420,3422-3423,3428,3478-3481
+src/maxtext/common/common_types.py
+  s_221c9446aeb8fb::t_1f876e46ad674a 74
+src/maxtext/common/inference_assets.py
+  s_221c9446aeb8fb::t_c1a2ce5460a3d2 32,105-106,164-177
+src/maxtext/configs/base.yml
+  s_221c9446aeb8fb::t_e033975dead050 351-354
+src/maxtext/configs/models/ling3-max-vl-14l.yml
+  s_221c9446aeb8fb::t_147326522e9a09 1-155
+src/maxtext/configs/models/ling3-max-vl.yml
+  s_221c9446aeb8fb::t_3456f6e2058fbe 1-152
+src/maxtext/configs/types.py
+  s_221c9446aeb8fb::t_35c8ff68482df1 47,296-297,1303-1311,1335-1351,4322-4325,4395-4407
+src/maxtext/layers/decoders.py
+  s_221c9446aeb8fb::t_1d21a326ddae61 45,1332-1351
+src/maxtext/layers/ling3_scan_layout.py
+  s_221c9446aeb8fb::t_651af356f777e4 53-105,156-159,229-248
+src/maxtext/layers/moe.py
+  s_221c9446aeb8fb::t_a26581c5990c07 83
+src/maxtext/models/ling3.py
+  s_221c9446aeb8fb::t_1b6e997e66aca6 39,115
+src/maxtext/utils/maxtext_utils.py
+  s_221c9446aeb8fb::t_fe0a1ceed85bc0 1174-1175
+src/maxtext/utils/qk_clip_utils.py
+  s_221c9446aeb8fb::t_dbfdadab3ff8d6 256-259
+tests/unit/inference_assets_test.py
+  s_221c9446aeb8fb::t_499a871895928e 648-678
+tests/unit/ling3_explicit_layout_test.py
+  s_221c9446aeb8fb::t_338a82a3ca7697 1-303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "085e9036880e7693a0aa1ec95471b6a862172552",
+  "prompts": {},
+  "sessions": {
+    "s_221c9446aeb8fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a655-3595-7dd2-8cbf-20de45ae6eda",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
