@@ -1,0 +1,32 @@
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_bad6112ed3289e::t_c93a055f1118ae 598-601,661-664,688-691,735-753,949-952
+tests/unit/vl_global_batch_test.py
+  s_bad6112ed3289e::t_0770e2ce359dbe 249,255
+  s_bad6112ed3289e::t_6d6fd91faec05a 940
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_bad6112ed3289e::t_3cd00ff9a8b29a 744-745
+  s_bad6112ed3289e::t_856de4a1b3429d 721,731-734,743,746
+tests/unit/antvl/training_entry_test.py
+  s_bad6112ed3289e::t_0770e2ce359dbe 53-54,56-57,66-71,87,89-90
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_bad6112ed3289e::t_856de4a1b3429d 1098-1099,1101-1103
+tests/unit/antvl/native_processing_test.py
+  s_bad6112ed3289e::t_2565451ff777bd 1057-1069,1071-1088
+  s_bad6112ed3289e::t_8824d36e6ce689 1070
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "176bc1f03d1272bb6c217965598d849c5bf45adc",
+  "prompts": {},
+  "sessions": {
+    "s_bad6112ed3289e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cea8-f547-7473-88a8-cbe70a27cadd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
