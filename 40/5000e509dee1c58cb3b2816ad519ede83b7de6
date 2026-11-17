@@ -1,0 +1,62 @@
+src/maxtext/tools/hlo/analysis/hlo_semantics.h
+  s_0e9fa4c8cce281::t_6b464e2380deac 245
+  s_0e9fa4c8cce281::t_ceb412c28d6471 246,303
+tests/unit/hlo/hlo_scheduling_catalog_test.py
+  s_0e9fa4c8cce281::t_6b5b0f7203294b 13,109-124,126-131
+  s_0e9fa4c8cce281::t_54a2adcfc3cd1b 125
+  s_0e9fa4c8cce281::t_b5158f4989c633 132-133
+src/maxtext/tools/hlo/analysis/dcn_batches.cc
+  s_0e9fa4c8cce281::t_ceb412c28d6471 16-17
+src/maxtext/tools/hlo/analysis/hlo_semantics.cc
+  s_0e9fa4c8cce281::t_ceb412c28d6471 8,171,397-398,400,402-403,406-431,722-723,725,729-730,732,737-738,751
+tests/unit/hlo/hlo_dcn_batches_test.py
+  s_0e9fa4c8cce281::t_f81b402e755784 9,161-162,164-211
+  s_0e9fa4c8cce281::t_a8a8739f973767 163
+  s_2481f479ce0cf9::t_b61326e9fc7760 212
+src/maxtext/tools/hlo/bindings/feature_codec.cc
+  s_0e9fa4c8cce281::t_15a54b7cb69133 788
+tests/unit/hlo/hlo_memory_optimization_test.py
+  s_0e9fa4c8cce281::t_6b5b0f7203294b 31-32,37,39-59
+  s_0e9fa4c8cce281::t_6b464e2380deac 18,38
+  s_0e9fa4c8cce281::t_282dd8574c1f40 60
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  s_0e9fa4c8cce281::t_15a54b7cb69133 384
+tests/unit/hlo/hlo_resource_cost_context_test.py
+  s_0e9fa4c8cce281::t_f81b402e755784 95-115
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  s_0e9fa4c8cce281::t_f81b402e755784 205-213,223,324-326
+tests/unit/hlo/hlo_collective_post_stage_test.py
+  s_0e9fa4c8cce281::t_fa836a3f4ee3ce 326
+src/maxtext/tools/hlo/analysis/schedule_projection.cc
+  s_0e9fa4c8cce281::t_ceb412c28d6471 295-298,303
+src/maxtext/tools/hlo/bindings/module_bridge.py
+  s_0e9fa4c8cce281::t_15a54b7cb69133 279,284,292
+tests/unit/hlo/hlo_collective_pre_stage_test.py
+  s_0e9fa4c8cce281::t_fa836a3f4ee3ce 1374
+src/maxtext/tools/hlo/bindings/runtime_api.cc
+  s_0e9fa4c8cce281::t_15a54b7cb69133 465,572
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "405000e509dee1c58cb3b2816ad519ede83b7de6",
+  "prompts": {},
+  "sessions": {
+    "s_0e9fa4c8cce281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e88f-3f38-74d3-b2c4-f899efef3c44",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_2481f479ce0cf9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e831-97fd-7b80-bd5d-5732f9cd0745",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
