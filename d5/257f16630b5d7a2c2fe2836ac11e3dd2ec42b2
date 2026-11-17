@@ -1,0 +1,29 @@
+src/dependencies/github_deps/post_train_deps.txt
+  s_373ee26b3c9709::t_54dbfbeac8c315 4
+pyproject.toml
+  s_373ee26b3c9709::t_54dbfbeac8c315 46
+src/maxtext/layers/segment_splash.py
+  s_373ee26b3c9709::t_54dbfbeac8c315 459,462-464,572,574-575
+src/dependencies/requirements/requirements.txt
+  s_373ee26b3c9709::t_54dbfbeac8c315 43
+src/dependencies/github_deps/pre_train_deps.txt
+  s_373ee26b3c9709::t_54dbfbeac8c315 3
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_373ee26b3c9709::t_54dbfbeac8c315 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d5257f16630b5d7a2c2fe2836ac11e3dd2ec42b2",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
