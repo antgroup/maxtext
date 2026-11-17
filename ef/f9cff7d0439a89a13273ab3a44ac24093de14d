@@ -1,0 +1,19 @@
+tests/unit/to_megatron_dcp_test.py
+  s_62055af00a1668::t_663f2990a86382 490
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eff9cff7d0439a89a13273ab3a44ac24093de14d",
+  "prompts": {},
+  "sessions": {
+    "s_62055af00a1668": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cdad-190f-7a73-93d7-bffb333271b7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
