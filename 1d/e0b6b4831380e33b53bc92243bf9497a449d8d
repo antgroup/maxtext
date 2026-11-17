@@ -1,0 +1,23 @@
+tests/unit/moe_test.py
+  s_7ac14496a0ba93::t_d87c304aa55939 1877,1941,1961,1965-1966,1983,2015
+src/maxtext/kernels/megablox/ops.py
+  s_7ac14496a0ba93::t_b6bfbd34b5ec10 472-475
+src/maxtext/layers/moe.py
+  s_7ac14496a0ba93::t_e9ab7d220feea5 190,192-196,209-215,1749
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1de0b6b4831380e33b53bc92243bf9497a449d8d",
+  "prompts": {},
+  "sessions": {
+    "s_7ac14496a0ba93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19c5f-4e4e-7f13-bca0-4d899e84cfa4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

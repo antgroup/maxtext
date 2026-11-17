@@ -1,0 +1,158 @@
+tests/unit/antvl/global_placement_simulation_test.py
+  s_373ee26b3c9709::t_0b6f49fbf16fce 91-92,124-125,171-173
+  s_373ee26b3c9709::t_07fa8f78dac27b 155-156
+tests/unit/multimodal_training_adapter_test.py
+  s_373ee26b3c9709::t_0b6f49fbf16fce 1-56,58-62,64-68
+  s_373ee26b3c9709::t_07fa8f78dac27b 57,63
+tests/unit/token_exchange_multihop_test.py
+  s_373ee26b3c9709::t_0b6f49fbf16fce 1-66,68-303,305-309
+  h_44a71ae2c427b5 136-187,252-298
+  s_373ee26b3c9709::t_facc91af7808ee 67,304
+  s_373ee26b3c9709::t_ad3980457d29ad 310-323,325-340,342-363,365-371
+  s_373ee26b3c9709::t_51f36eaf696172 324,341,364
+src/maxtext/configs/base.yml
+  s_373ee26b3c9709::t_5601270f0e1977 1365,1367-1368,1534
+  h_44a71ae2c427b5 1365,1367-1368
+  s_373ee26b3c9709::t_d1f59e916029a7 1366,1370
+src/maxtext/configs/types.py
+  s_373ee26b3c9709::t_3d064dfd11d3fa 3468-3469,3476,3482-3492,4955-4962
+  h_44a71ae2c427b5 3468-3469,3482-3484,3488-3489,4959-4962
+  s_373ee26b3c9709::t_701782f8230ab2 3473-3474,3477-3478,3504-3507
+src/maxtext/input_pipeline/token_exchange.py
+  s_373ee26b3c9709::t_f59077d14cc7f5 6,39-42,51,67-72,74,93,96-98,120-121,148-194,283,305-307,320,337-342,346,350,352-353,396-400,428-430,434-437,456-459,463-474,482
+  s_373ee26b3c9709::t_144f5bc60f5afe 50,123-140
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_4b33c5f41b33b5 923,930,1173-1176,1361-1370,1390-1391,1461-1463
+  h_44a71ae2c427b5 1173-1176
+  s_4522460500d7f9::t_5a063f75cf2124 32
+  s_373ee26b3c9709::t_1dfd819d035cdc 112,116-119
+  s_373ee26b3c9709::t_e0d2b343e300d8 31,33-35
+  s_373ee26b3c9709::t_ac95508495fc88 1358-1360,1448-1452,1454,1525-1526,1530-1534,1536-1541
+  s_373ee26b3c9709::t_4f03bc439f044c 319-323,330,376-408,1476-1477,1517,1528,1542-1546,1972-1975
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_542fe5122167cc 39-41,96-97,127-130,152-156,162-166,383,459,512-516,604,607,623-625,644-647,726-729,735
+  h_44a71ae2c427b5 21-23,54,330,333,337-351,387,636-640,702,726-729
+  s_373ee26b3c9709::t_1dfd819d035cdc 55,279,293-301,741
+  s_373ee26b3c9709::t_facc91af7808ee 485-488
+  s_373ee26b3c9709::t_07fa8f78dac27b 433,471,535,551-552
+  s_373ee26b3c9709::t_950adcdb4c1621 474,482-484,489-491
+  s_373ee26b3c9709::t_43431b179da9ad 367-376,388-391,605-606,703-713
+src/maxtext/layers/token_exchange.py
+  s_373ee26b3c9709::t_cdd3f2d29a512f 21,38-71,73-101,111-113,119-120,131-135,137,148-159,167,170,173-175,183-189
+  h_44a71ae2c427b5 38,44,46,50,52-53,57,61,67-70,75-76,78-99
+  s_373ee26b3c9709::t_07fa8f78dac27b 72
+src/maxtext/models/ling3_vl.py
+  s_373ee26b3c9709::t_749050631b35ea 1102-1109,1138,1143-1149,1204-1205,1227,1235
+src/maxtext/multimodal/training.py
+  s_373ee26b3c9709::t_f157508db98d2a 1-48,90-185
+  h_44a71ae2c427b5 9-10,18-48,90-91
+  s_373ee26b3c9709::t_e8f8ce59b3e50d 49-89
+src/maxtext/trainers/pre_train/train.py
+  s_373ee26b3c9709::t_aaf8d75afdad7a 79,293-294,326-328,762-763,1015,1206
+  h_44a71ae2c427b5 1206
+src/maxtext/trainers/pre_train/train_compile.py
+  s_373ee26b3c9709::t_489aac0caf5ee3 188-190,271-273
+  h_44a71ae2c427b5 188-190,271-273
+src/maxtext/utils/sharding.py
+  s_373ee26b3c9709::t_3406d56f035148 30,92
+src/maxtext/input_pipeline/vit_tile_balance.py
+  h_44a71ae2c427b5 1-7,9-14,16,18-21,23-25,27-35,37,39-45,47-48,50-52,54-62,64-69,90-92,94-96,101-102,107-108,110-117,119-131,133-139,141-143,145,147-153,156,158-161,163,165-170,172-176,178-180,185-208,217-226,228,230-235,237,239-256,258-263,266-268,329-334,337-345,349-353,361,362,363,366,368-372,374-395,397-405,406-407,429-436,440-447,449-457,461-468,470,472-482,490-491
+  s_373ee26b3c9709::t_1dfd819d035cdc 26,49
+  s_373ee26b3c9709::t_07fa8f78dac27b 53,109,144,177,229,367
+  s_373ee26b3c9709::t_facc91af7808ee 364-365
+  s_373ee26b3c9709::t_229ee51128fe0f 8,15,17,22,36,38,46,63,70-89,93,97-100,103-106,118,132,140,146,154-155,157,162,164,171,181-184,209-216,227,236,238,257,264-265,269-319,322-328,335-336,346-348,354-360,373,396,408-428,437-439,448,458-460,469,471,483-489
+tests/unit/vit_tile_balance_test.py
+  h_44a71ae2c427b5 1-2,6-17,34-72,75-87,89-127,129-191
+  s_373ee26b3c9709::t_cbf5aadf0a8799 192-246
+  s_373ee26b3c9709::t_07fa8f78dac27b 3-5,18,128
+  s_373ee26b3c9709::t_facc91af7808ee 19-33,88
+  s_373ee26b3c9709::t_266d78376d5302 73-74,247-367
+src/maxtext/input_pipeline/vit_tile_cost.py
+  s_373ee26b3c9709::t_1dfd819d035cdc 1-14,17-61,78-79,82-120,122-131
+  s_373ee26b3c9709::t_cbf5aadf0a8799 15-16
+  s_373ee26b3c9709::t_07fa8f78dac27b 121
+  s_373ee26b3c9709::t_245ec6ecc322d6 62-77,80-81
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_4522460500d7f9::t_5a063f75cf2124 26
+  s_373ee26b3c9709::t_1dfd819d035cdc 241-248
+  s_373ee26b3c9709::t_facc91af7808ee 728-730
+  s_373ee26b3c9709::t_c60cb88d70ae0e 27,30-32
+  s_373ee26b3c9709::t_0a945d5a803baa 908,936-950,954,979,1018-1025
+tests/unit/ling3_vl_failed_frames_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 19
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 259
+tests/unit/vl_global_placement_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 197
+  s_373ee26b3c9709::t_facc91af7808ee 149
+tests/unit/antvl/vl_packing_replay_test.py
+  s_373ee26b3c9709::t_facc91af7808ee 28
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 906,941,950-951,1101,1103-1104
+  s_373ee26b3c9709::t_facc91af7808ee 907-928
+  s_373ee26b3c9709::t_ad3980457d29ad 1127-1152
+  s_373ee26b3c9709::t_f9c50ee8743336 971
+  s_373ee26b3c9709::t_5762d6eeb78edd 57
+  s_373ee26b3c9709::t_9cd298fc9f23e6 56,58-61,63,943,955-970,972-992,1110-1126,1153-1169
+  s_373ee26b3c9709::t_a97110ed49a633 1245-1247
+  s_373ee26b3c9709::t_fb117781849708 1183-1188,1190-1229
+  s_373ee26b3c9709::t_8feb24fecd3c18 17-19,295-297
+  s_373ee26b3c9709::t_cb64413fb262a7 1170-1179,1181,1230-1235,1237-1242,1249-1250
+tests/unit/antvl/planner_placement_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 21
+  s_373ee26b3c9709::t_facc91af7808ee 44-46
+tests/unit/token_exchange_test.py
+  s_373ee26b3c9709::t_facc91af7808ee 22-24,182-184,206-209,261
+  s_373ee26b3c9709::t_07fa8f78dac27b 38
+tools/antvl/vl_packing_replay.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 172
+src/maxtext/input_pipeline/antvl/chunk_codec.py
+  s_373ee26b3c9709::t_facc91af7808ee 361
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 922
+tests/unit/vl_global_batch_test.py
+  s_373ee26b3c9709::t_152773a22c4a76 968-987
+tests/unit/antvl/worker_diagnostics_test.py
+  s_373ee26b3c9709::t_fb117781849708 3
+  s_373ee26b3c9709::t_62b67c578f47c5 1
+  s_373ee26b3c9709::t_3c2d68d7cfbe08 2,4-39
+src/maxtext/common/data_loader.py
+  s_373ee26b3c9709::t_3e0c8983befb2f 19,20,118,139-140,143-147,148,150-151,154-156,157-160,162-163,164-165,169-178,223,230,287
+src/maxtext/input_pipeline/antvl/chunk_reader.py
+  s_373ee26b3c9709::t_ca438783facaad 21,384,391,393-394,396-397,399-401,409
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_373ee26b3c9709::t_48605189c30126 349-350,357-366
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_373ee26b3c9709::t_e912de8d4ce5ae 8-10,95-114,132-135,138-141
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_373ee26b3c9709::t_350b67a23ada44 192,203-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5a38ba04c79436fc7a80697688d9b8eae18a38de",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

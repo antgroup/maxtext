@@ -1,0 +1,26 @@
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_373ee26b3c9709::t_230206a90d0974 483-485
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_373ee26b3c9709::t_230206a90d0974 447-451,641-646,650,652-655,658-663,665-674,677-689,691-693,696,699
+  s_373ee26b3c9709::t_bbe1686d667ae7 285,330,421,446,702-707,709,712-727,859-866
+.github/workflows/ling3-plus-vl-256k-validation.yml
+  s_373ee26b3c9709::t_230206a90d0974 94-105,143-145,173-175
+tests/unit/tiny_vl_ci_review_test.py
+  s_373ee26b3c9709::t_230206a90d0974 137,140-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c47ebd369713f7f0a06507efea1b393c4c7fd23f",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+tests/unit/vit_cost_balance_test.py
+  s_268238866b6f5b::t_1c56976f9b9c0a 168-187
+  s_268238866b6f5b::t_83cac9d3ce07b7 161-167,188-196
+src/maxtext/configs/types.py
+  s_268238866b6f5b::t_206b29c90b6be9 1880-1886,1949
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ff241bb326d8cfc03c52f03122ad2af34c59ebf4",
+  "prompts": {},
+  "sessions": {
+    "s_268238866b6f5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

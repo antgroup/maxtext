@@ -1,0 +1,26 @@
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_1e34323d7fa09b::t_0199e6297e2ba3 45-50
+scripts/ci/plus_vl_enhance_ci.py
+  s_1e34323d7fa09b::t_d9e348dcc1e9cc 495
+  s_1e34323d7fa09b::t_0199e6297e2ba3 501,567-576
+  s_1e34323d7fa09b::t_a89b75d2790418 474-494,496-500,502-537,542-544,546,548-566,577-602,624-625,628,631
+tests/unit/plus_vl_enhance_ci_test.py
+  s_1e34323d7fa09b::t_a89b75d2790418 208
+  s_1e34323d7fa09b::t_0199e6297e2ba3 605,685-795
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "630b8e4cbe3ce9a85f8b03d434532d013b184e22",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

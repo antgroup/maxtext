@@ -1,0 +1,26 @@
+src/maxtext/tools/hlo/README.md
+  h_44a71ae2c427b5 117-125
+src/maxtext/tools/hlo/ir/hlo_editor.cc
+  h_44a71ae2c427b5 1160-1168,1177,1181-1182,1210,1307,1311-1313,1403,1419-1420,1427,1548,1552
+src/maxtext/tools/hlo/ir/hlo_editor.h
+  h_44a71ae2c427b5 245,255-256,289,309,319-328,333
+src/maxtext/tools/hlo/runtime/stage_result.cc
+  h_44a71ae2c427b5 268
+src/maxtext/tools/hlo/serialization/patch.cc
+  h_44a71ae2c427b5 512-514
+tests/unit/hlo/hlo_patch_test.py
+  h_44a71ae2c427b5 176-186
+tests/unit/hlo/module_editor_probe.cc
+  h_44a71ae2c427b5 63-94,98-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "01546c4df17e1bf5eb0f634ce0ce6e020aa0ea83",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

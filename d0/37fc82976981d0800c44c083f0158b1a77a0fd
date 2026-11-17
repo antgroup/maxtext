@@ -1,0 +1,26 @@
+tests/unit/mtp_output_loss_test.py
+  s_dfe186bf7d67ef::t_078ed7967a9b5f 1-7,9-36,38-134,138-139,143
+  s_dfe186bf7d67ef::t_cf49c3e8f77c21 8,37,135-137,140-142,144-145
+docs/guides/vl_compact_input.md
+  s_dfe186bf7d67ef::t_c281fef3c41957 57-80
+src/maxtext/layers/mtp_output_loss.py
+  s_dfe186bf7d67ef::t_b49d40b40b5c40 1-60
+src/maxtext/layers/multi_token_prediction.py
+  s_dfe186bf7d67ef::t_01f4e6f301c1ad 24,33,529,544-561,600-605,607
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d037fc82976981d0800c44c083f0158b1a77a0fd",
+  "prompts": {},
+  "sessions": {
+    "s_dfe186bf7d67ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c35e-6f2d-7451-a5b0-33aeb5f32228",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

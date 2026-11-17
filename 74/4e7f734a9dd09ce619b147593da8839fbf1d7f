@@ -1,0 +1,45 @@
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_1dfd819d035cdc 55,279,293-301,706
+src/maxtext/input_pipeline/vit_tile_cost.py
+  s_373ee26b3c9709::t_1dfd819d035cdc 1-14,17-118
+  s_373ee26b3c9709::t_cbf5aadf0a8799 15-16
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_4522460500d7f9::t_5a063f75cf2124 30-31
+  s_373ee26b3c9709::t_1dfd819d035cdc 108,112-115
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_4522460500d7f9::t_5a063f75cf2124 26-27
+  s_373ee26b3c9709::t_1dfd819d035cdc 238-245
+src/maxtext/input_pipeline/vit_tile_balance.py
+  s_373ee26b3c9709::t_1dfd819d035cdc 20,24,47
+tests/unit/vit_tile_balance_test.py
+  s_373ee26b3c9709::t_cbf5aadf0a8799 190-244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "744e7f734a9dd09ce619b147593da8839fbf1d7f",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

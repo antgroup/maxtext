@@ -1,0 +1,22 @@
+tests/unit/plus_vl_256k_ci_test.py
+  s_7ac14496a0ba93::t_cef58e1445d6b2 628-629
+  s_7ac14496a0ba93::t_8adb2a5f33aacc 630
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_7ac14496a0ba93::t_2699464247102d 259,262-263,265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9900721c3a0e00c582fab98af40c84503127b9ef",
+  "prompts": {},
+  "sessions": {
+    "s_7ac14496a0ba93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19c5f-4e4e-7f13-bca0-4d899e84cfa4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

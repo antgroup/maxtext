@@ -1,0 +1,30 @@
+.github/workflows/ling3-plus-vl-bf16-validation.yml
+  h_44a71ae2c427b5 84,191
+.github/workflows/ling3-plus-vl-fp8-validation.yml
+  h_44a71ae2c427b5 84,188
+.github/workflows/ling3-plus-vl-validation.yml
+  h_44a71ae2c427b5 87
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  h_44a71ae2c427b5 56,153
+.github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
+  h_44a71ae2c427b5 10-14,119
+.github/workflows/ling3-tiny-vl-fp8-singlehost.yml
+  h_44a71ae2c427b5 11,43
+.github/workflows/ling3-tiny-vl-gbs1024.yml
+  h_44a71ae2c427b5 26,52
+.github/workflows/ling3-tiny-vl-singlehost.yml
+  h_44a71ae2c427b5 39,105,145,342,491
+tests/unit/tiny_vl_ci_review_test.py
+  h_44a71ae2c427b5 369
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "79acfb9ece1e54e65171baed668068a658f4f5fb",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
