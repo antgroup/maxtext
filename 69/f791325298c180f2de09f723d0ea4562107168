@@ -1,0 +1,18 @@
+src/maxtext/configs/experiments/ling3-flash-8k-xprof.yml
+  h_6cbb81fe5a07fe 1-9
+src/maxtext/kernels/mx_pallas.py
+  h_6cbb81fe5a07fe 1-159
+src/maxtext/layers/mx_qat.py
+  h_6cbb81fe5a07fe 1-236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "69f791325298c180f2de09f723d0ea4562107168",
+  "prompts": {},
+  "humans": {
+    "h_6cbb81fe5a07fe": {
+      "author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  }
+}
