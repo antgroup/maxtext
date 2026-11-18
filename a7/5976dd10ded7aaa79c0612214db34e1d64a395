@@ -4,6 +4,8 @@ docs/guides/ling3_vl_vision_attention.md
   s_5c7791adbb03bd::t_80bee794c8f58e 365-367
   s_5c7791adbb03bd::t_43ed653156a872 375-380
   s_5c7791adbb03bd::t_871b5a14a2f459 384-386
+  s_5c7791adbb03bd::t_0c02f287604172 207-364,387-399
+  s_5c7791adbb03bd::t_14189585de24b6 206
 src/maxtext/configs/base.yml
   s_5c7791adbb03bd::t_3fc04ac9130402 1333-1334
 src/maxtext/configs/types.py
@@ -26,6 +28,10 @@ tools/reproducers/vit_tile_bridge_hlo.py
   s_5c7791adbb03bd::t_c3358948218750 1-65
 tools/reproducers/vit_tile_bridge_model.py
   s_5c7791adbb03bd::t_92184ee8c23dc7 1-344
+tests/unit/vit_tile_bridge_test.py
+  s_5c7791adbb03bd::t_0c02f287604172 1-98
+tools/reproducers/vit_tile_bridge.py
+  s_5c7791adbb03bd::t_0c02f287604172 1-290
 ---
 {
   "schema_version": "authorship/3.0.0",
