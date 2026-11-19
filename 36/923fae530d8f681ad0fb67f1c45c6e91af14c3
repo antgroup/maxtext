@@ -1,0 +1,29 @@
+.github/workflows/aot_compile_ling3_suite.yml
+  s_0e9fa4c8cce281::t_301ddbcb726388 63,65,188,194
+docs/guides/ling3_aot_suite.md
+  s_0e9fa4c8cce281::t_f497744090cf19 101-102,112-116,119,143-146,150,153
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_0e9fa4c8cce281::t_b586f9b7a6cd58 50-52
+scripts/ci/ling3_aot_suite.py
+  s_0e9fa4c8cce281::t_de44d5cb99363e 48-52,84,86-88,119,132-133,135,191-192,265,772
+tests/unit/hlo_ci/ling3_aot_suite_test.py
+  s_0e9fa4c8cce281::t_52e799195ca049 773-776
+tests/unit/ling3_aot_suite_test.py
+  s_0e9fa4c8cce281::t_8ce613dbe747d3 54-57,111-113,137-142,162,168-169,178,198,222,241,432-434,581-585,594-595,769-772
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "36923fae530d8f681ad0fb67f1c45c6e91af14c3",
+  "prompts": {},
+  "sessions": {
+    "s_0e9fa4c8cce281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e88f-3f38-74d3-b2c4-f899efef3c44",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
