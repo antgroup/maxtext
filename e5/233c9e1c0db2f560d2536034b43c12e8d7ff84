@@ -1,0 +1,22 @@
+tests/unit/ling3_rope_invfreq_test.py
+  s_5d71e4a5e224e3::t_18669a2c89a9d0 1-52,55-87
+  s_5d71e4a5e224e3::t_37009580a221e9 53-54
+src/maxtext/layers/embeddings.py
+  s_5d71e4a5e224e3::t_8eade030714460 1610-1611
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e5233c9e1c0db2f560d2536034b43c12e8d7ff84",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
