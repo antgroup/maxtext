@@ -1,0 +1,63 @@
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 262
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
+  s_0e9fa4c8cce281::t_9d6d67c0918e41 63
+  s_0e9fa4c8cce281::t_67b22fccb29570 64
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
+  s_0e9fa4c8cce281::t_9d6d67c0918e41 59-86
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.h
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 19-20
+tests/unit/hlo/hlo_forward_dcn_hoist_test.py
+  s_0e9fa4c8cce281::t_6c5cde677df9e3 57-70,74-97
+  s_0e9fa4c8cce281::t_3d9a5635523720 16,41-56
+  s_0e9fa4c8cce281::t_67b22fccb29570 71-73
+  s_2481f479ce0cf9::t_ee3541ab3821e2 98
+tests/unit/hlo/fixtures/pipeline.py
+  s_0e9fa4c8cce281::t_7e5b2abb631f5f 1179
+  s_0e9fa4c8cce281::t_67b22fccb29570 1105-1107,1124-1126,1147-1149,1168-1170
+  s_0e9fa4c8cce281::t_2035fd4e104ad9 1077-1104,1108-1123,1127-1138
+  s_0e9fa4c8cce281::t_3d9a5635523720 1139-1146,1150-1167,1171-1178,1180-1202
+tests/unit/hlo/hlo_forward_statistics_analysis_test.py
+  s_0e9fa4c8cce281::t_6c5cde677df9e3 12,191-245
+  s_2481f479ce0cf9::t_6bc4c3d2b4a4c0 246-247
+src/maxtext/tools/hlo/passes/collective_placement/pre_scheduler/collective_placement_candidates.cc
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 255
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_partition.cc
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 168
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 132-135
+  s_0e9fa4c8cce281::t_d10f492abe78e4 136-144
+tests/unit/hlo/hlo_placement_partition_test.py
+  s_0e9fa4c8cce281::t_3d9a5635523720 21-22,96,104,112,120,125,188-196
+  s_0e9fa4c8cce281::t_b63e1d16b9cd25 197
+src/maxtext/tools/hlo/passes/README.md
+  s_0e9fa4c8cce281::t_25fc62ad711804 27-44,54-58
+  s_0e9fa4c8cce281::t_50d74cb9430422 6-15,45-53
+tests/unit/hlo/hlo_collective_candidate_discovery_test.py
+  s_0e9fa4c8cce281::t_3d9a5635523720 11,42-48
+  s_2481f479ce0cf9::t_f38c7609c91d8d 49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e12eb369c06416dc5bf785615cd30178ddbad74d",
+  "prompts": {},
+  "sessions": {
+    "s_0e9fa4c8cce281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e88f-3f38-74d3-b2c4-f899efef3c44",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_2481f479ce0cf9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e831-97fd-7b80-bd5d-5732f9cd0745",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
