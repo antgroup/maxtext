@@ -1,3 +1,44 @@
+src/maxtext/tools/hlo/serialization/patch.cc
+  h_44a71ae2c427b5 43-44,403-404
+  h_44a71ae2c427b5 405
+src/maxtext/tools/hlo/ir/hlo_editor.h
+  h_44a71ae2c427b5 31
+src/maxtext/tools/hlo/pipeline/construction.h
+  h_44a71ae2c427b5 11-18,102-103
+tests/unit/hlo/hlo_pipeline_construction_test.py
+  h_44a71ae2c427b5 135,138
+  h_44a71ae2c427b5 201-220
+src/maxtext/tools/hlo/bindings/patch_bridge.py
+  h_44a71ae2c427b5 64
+tests/unit/hlo/hlo_memory_optimization_test.py
+  h_44a71ae2c427b5 131,140-141,154-155
+src/maxtext/tools/hlo/runtime/loader.py
+  h_44a71ae2c427b5 48
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  h_44a71ae2c427b5 292-314
+  h_44a71ae2c427b5 315
+tests/unit/hlo/pipeline_construction_probe.cc
+  h_44a71ae2c427b5 203
+  h_44a71ae2c427b5 198-202
+src/maxtext/tools/hlo/ir/hlo_editor.cc
+  h_44a71ae2c427b5 418-419
+src/maxtext/tools/hlo/passes/execution/pre_stage.cc
+  h_44a71ae2c427b5 9,17-20,38-41
+  h_44a71ae2c427b5 227,236-238
+src/maxtext/tools/hlo/pipeline/compiler.cc
+  h_44a71ae2c427b5 776-790,793-794,796,798-799,802,807-810,814-815,821-837,839-876
+  h_44a71ae2c427b5 791-792,838
+src/maxtext/tools/hlo/serialization/patch.h
+  h_44a71ae2c427b5 7,41
+tests/unit/hlo/hlo_memory_region_constraints_test.py
+  h_44a71ae2c427b5 1-89,91,93-121,123-131
+src/maxtext/tools/hlo/analysis/control_frontier.h
+  h_44a71ae2c427b5 44-48
+src/maxtext/tools/hlo/pipeline/construction.cc
+  h_44a71ae2c427b5 15-38,487-498,797-798
+  h_44a71ae2c427b5 499,973-975
+tests/unit/hlo/hlo_pipeline_loop_test.py
+  h_44a71ae2c427b5 327-380
 ---
 {
   "schema_version": "authorship/3.0.0",
