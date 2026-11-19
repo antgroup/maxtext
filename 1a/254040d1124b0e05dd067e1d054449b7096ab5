@@ -1,0 +1,26 @@
+tests/unit/plus_vl_256k_ci_test.py
+  s_50d271453802b8::t_c1ff90b7d7650c 1110-1112,1138,1141
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_50d271453802b8::t_c1ff90b7d7650c 2,30,32,124,126,225,239,301,395,482
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_50d271453802b8::t_6b5bc1dcc95fad 169
+  s_50d271453802b8::t_eafc77e97a6d47 167-168,170-172,188-197
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_50d271453802b8::t_c1ff90b7d7650c 333,336,339-340
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1a254040d1124b0e05dd067e1d054449b7096ab5",
+  "prompts": {},
+  "sessions": {
+    "s_50d271453802b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ef-3796-7812-b85c-9f543119d35c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
