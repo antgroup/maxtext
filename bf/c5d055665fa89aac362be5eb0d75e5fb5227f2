@@ -1,0 +1,32 @@
+tests/unit/kda_input_gradient_reproduction_test.py
+  s_5d71e4a5e224e3::t_c8540d2e6ecc54 1-86,88-97
+  s_5d71e4a5e224e3::t_ab95fe27dc44b5 87
+  s_5d71e4a5e224e3::t_d86d1ab48d730f 98-99
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_a088cc39c8425e 826-829
+src/maxtext/configs/base.yml
+  s_5d71e4a5e224e3::t_1cd7ed59aa21d9 1284
+src/maxtext/trainers/pre_train/train.py
+  s_5d71e4a5e224e3::t_1cd7ed59aa21d9 952-954,1102-1104
+src/maxtext/utils/maxtext_utils.py
+  s_5d71e4a5e224e3::t_1cd7ed59aa21d9 1492-1528
+  s_5d71e4a5e224e3::t_1db20098e399a3 1529-1530
+src/maxtext/common/metric_logger.py
+  s_5d71e4a5e224e3::t_1cd7ed59aa21d9 333-337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bfc5d055665fa89aac362be5eb0d75e5fb5227f2",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
