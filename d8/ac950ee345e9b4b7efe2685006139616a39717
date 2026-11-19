@@ -1,0 +1,75 @@
+docs/guides/sft_pack_dataloader.md
+  s_5118e5af5655c2::t_2eca8d60d1f5d9 486-645
+src/maxtext/configs/base.yml
+  s_5118e5af5655c2::t_922d9f26c1b02a 460-461,465,492
+src/maxtext/configs/types.py
+  s_5118e5af5655c2::t_44d3e73a205279 944-949,963-966,1133-1141,1684-1689,1861,1969-1971,4906-4918
+src/maxtext/input_pipeline/antvl/builder.py
+  s_5118e5af5655c2::t_09f64eadd56f20 23-24,247-251,277-287
+src/maxtext/input_pipeline/antvl/config.py
+  s_5118e5af5655c2::t_3024369c9aeb9e 199-201,296-298
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_5118e5af5655c2::t_2aa984ed92bcfa 1-218
+src/maxtext/input_pipeline/antvl/offline_pack_prepare.py
+  s_5118e5af5655c2::t_938a6d85c6600f 1-370
+src/maxtext/input_pipeline/antvl/offline_pack_replay.py
+  s_5118e5af5655c2::t_d1be9edf91370a 1-275
+src/maxtext/input_pipeline/antvl/offline_pack_schedule.py
+  s_5118e5af5655c2::t_f413457235ad07 1-149
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_5118e5af5655c2::t_dc5990e65e0067 14,38,45-51,59,98,162,170,377,394-416
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_5118e5af5655c2::t_1f8a35f024241d 40-68,99-101,165-179,204-205,212-213,289
+src/maxtext/input_pipeline/routing_config.py
+  s_5118e5af5655c2::t_a1ed5d6bf56778 11-12,41,43-46,53-61
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_5118e5af5655c2::t_ffc303c4a09292 284-294,550-572,584,743-746
+src/maxtext/layers/attention_mla.py
+  s_5118e5af5655c2::t_bfbd9bc79c0c9b 130,183,202,375-376,1034-1036,1054
+src/maxtext/layers/dsa_production.py
+  s_5118e5af5655c2::t_92e9a762c66164 48,306,652-653,681,710-742,776-810
+src/maxtext/layers/multi_token_prediction.py
+  s_5118e5af5655c2::t_254d982f25c292 321,333,354-355,418,422-428,494-495,532-537
+src/maxtext/models/ling3.py
+  s_5118e5af5655c2::t_e721dcd0131122 410-413
+src/maxtext/models/models.py
+  s_5118e5af5655c2::t_4650d9d34d54a1 385,765
+src/maxtext/trainers/pre_train/train.py
+  s_5118e5af5655c2::t_f193f0bb2c59e5 390-391,407,496-504,506-508,532-533,575-576,587-603,682-683,686,690-691,701-703
+src/maxtext/utils/muon_utils.py
+  s_5118e5af5655c2::t_261e61dc854e91 171-178
+src/maxtext/utils/router_cp_loss.py
+  s_5118e5af5655c2::t_04a597654e55b4 72,75-77
+src/maxtext/utils/vocabulary_tiling.py
+  s_5118e5af5655c2::t_fc7489124e1552 40-41,58,60,128-129,168-169,172,175-176,187,190-191,265
+tests/unit/antvl/offline_pack_prepare_test.py
+  s_5118e5af5655c2::t_37be7b63631ed7 1-271
+tests/unit/antvl/offline_pack_test.py
+  s_5118e5af5655c2::t_54d84d5acbef61 1-267
+tests/unit/antvl/reference_cpu_test.py
+  s_5118e5af5655c2::t_f87654c08d35d1 1-30
+tests/unit/vocabulary_tiling_weights_test.py
+  s_5118e5af5655c2::t_1b73e8457f48c0 74,77-80,87-88
+tools/antvl/prepare_offline_pack.py
+  s_5118e5af5655c2::t_3b86d5a4bb622d 1-42
+tools/antvl/replay_offline_pack.py
+  s_5118e5af5655c2::t_7b6517f802a17e 1-42
+tools/antvl/run_reference_cpu.py
+  s_5118e5af5655c2::t_50bffac217c427 1-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d8ac950ee345e9b4b7efe2685006139616a39717",
+  "prompts": {},
+  "sessions": {
+    "s_5118e5af5655c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed24-61e7-7381-9697-d00cfa0b1cdc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
