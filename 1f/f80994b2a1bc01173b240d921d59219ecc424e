@@ -10,5 +10,15 @@ tests/unit/hlo/hlo_scheduling_graph_test.py
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
     }
+  },
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
   }
 }
