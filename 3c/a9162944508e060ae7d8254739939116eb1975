@@ -1,0 +1,26 @@
+src/maxtext/utils/train_utils.py
+  s_50d271453802b8::t_cdb7aa3595cf92 139-143,146
+src/maxtext/trainers/pre_train/train_compile.py
+  s_50d271453802b8::t_41ad781784a324 37,99
+src/maxtext/input_pipeline/load_sharding.py
+  s_50d271453802b8::t_41ad781784a324 129-131
+  s_50d271453802b8::t_38ec67c64cf204 127-128
+src/maxtext/experimental/rl/grpo_trainer.py
+  s_50d271453802b8::t_cdb7aa3595cf92 826
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3ca9162944508e060ae7d8254739939116eb1975",
+  "prompts": {},
+  "sessions": {
+    "s_50d271453802b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ef-3796-7812-b85c-9f543119d35c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
