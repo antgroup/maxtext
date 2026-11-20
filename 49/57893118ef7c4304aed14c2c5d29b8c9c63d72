@@ -1,0 +1,53 @@
+docs/guides.md
+  s_9648137d2fd6ee::t_0a467f92d50853 90
+docs/guides/vl_compact_input.md
+  s_9648137d2fd6ee::t_0a467f92d50853 1-83
+src/maxtext/common/data_loader.py
+  s_9648137d2fd6ee::t_ba2e1d0279b4f4 63-67,69-74,76
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_9648137d2fd6ee::t_55f7093c1616f3 108,124-128,189
+src/maxtext/input_pipeline/load_sharding.py
+  s_9648137d2fd6ee::t_4c07200463b96a 200-204,210-236
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_9648137d2fd6ee::t_fc25b4901fc565 128-133,198-199
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  s_9648137d2fd6ee::t_1bc9e13cb7c17f 115-119
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_9648137d2fd6ee::t_43b88f2793af42 174,315-321,336-337
+src/maxtext/input_pipeline/vl_input_placement.py
+  s_9648137d2fd6ee::t_d1bd296dca836f 1-117
+src/maxtext/layers/mtp_output_loss.py
+  s_9648137d2fd6ee::t_a4fed3f3992079 1-62
+src/maxtext/layers/multi_token_prediction.py
+  s_9648137d2fd6ee::t_9db5f669c19b5c 24,33,530,545-562,601-606,608
+src/maxtext/utils/max_utils.py
+  s_9648137d2fd6ee::t_8efa5304565573 37,1025-1029,1032
+src/maxtext/utils/maxtext_utils.py
+  s_9648137d2fd6ee::t_b5cec930b9c1d5 152-155
+src/maxtext/utils/sharding.py
+  s_9648137d2fd6ee::t_29b4f58e27b6a9 107,111-113
+src/maxtext/utils/train_utils.py
+  s_9648137d2fd6ee::t_f8812136cbd685 145-148
+tests/unit/input_pspec_aot_test.py
+  s_9648137d2fd6ee::t_df2a365b40c29b 1,61,100-101,117,120-121,127-129
+tests/unit/mtp_output_loss_test.py
+  s_9648137d2fd6ee::t_cd0d6f246f7105 1-149
+tests/unit/vl_input_placement_test.py
+  s_9648137d2fd6ee::t_2c92407917bf6e 1-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4957893118ef7c4304aed14c2c5d29b8c9c63d72",
+  "prompts": {},
+  "sessions": {
+    "s_9648137d2fd6ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef10-f407-7473-9e4f-71cc206c4b3e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}
