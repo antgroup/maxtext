@@ -1,0 +1,16 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  h_44a71ae2c427b5 194,287,306,327,434-435
+scripts/submit/k8s_templates.py
+  h_44a71ae2c427b5 622-624,626-627,1190-1192,1194-1195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "82d66ac10b6a5d3bcb6794b7fd6bc5a514e84d05",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
