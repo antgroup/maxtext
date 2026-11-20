@@ -1,0 +1,25 @@
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_0c2db4d6611dad 1428
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_a267e63352a9fa 11-12,103,122-123,428-539,547-553,654,673-674
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_bcb7c2d581e453 1-83
+tests/unit/vl_global_batch_test.py
+  s_373ee26b3c9709::t_f5e8ceac09e6e0 1115-1119,1122-1124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a62e7ccce99ff6d58085eec83e76f2e9996cc369",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
