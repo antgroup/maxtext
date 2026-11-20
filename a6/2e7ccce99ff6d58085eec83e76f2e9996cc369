@@ -2,10 +2,19 @@ src/maxtext/input_pipeline/vl_data_processing.py
   s_373ee26b3c9709::t_0c2db4d6611dad 1428
 src/maxtext/input_pipeline/vl_row_placement.py
   s_373ee26b3c9709::t_a267e63352a9fa 11-12,103,122-123,428-539,547-553,654,673-674
+  s_373ee26b3c9709::t_f168c653934492 492-510
+  s_373ee26b3c9709::t_dcc74e9b809809 654
+  s_373ee26b3c9709::t_5d387e9cc7b7fa 481-489,517-536
+  s_373ee26b3c9709::t_d36aeaeee23122 11-12
+  s_373ee26b3c9709::t_f0831176291d57 459,547-552,673-674
+  s_373ee26b3c9709::t_0c73defdd6c2e2 428-429,432-458,460-480,490,511-516,537,553
 tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_bcb7c2d581e453 1-83
+  s_373ee26b3c9709::t_8345a76ceaa0f3 59-83
 tests/unit/vl_global_batch_test.py
   s_373ee26b3c9709::t_f5e8ceac09e6e0 1115-1119,1122-1124
+  s_373ee26b3c9709::t_962da86e99bb72 1115-1119,1124
+  s_373ee26b3c9709::t_527bd87c4f48a7 1122-1123
 ---
 {
   "schema_version": "authorship/3.0.0",
