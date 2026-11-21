@@ -1,0 +1,22 @@
+docs/guides/dsa_prepared_training_bridge.md
+  s_83760685e78040::t_80710df47384df 977-998,1001-1017
+  s_83760685e78040::t_81c9526c8d5108 999-1000
+src/maxtext/configs/types.py
+  s_83760685e78040::t_831c1f6f57748a 975-977,1163-1167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "882c0d6312981ff32ba5761d74b6334ada0d3ce7",
+  "prompts": {},
+  "sessions": {
+    "s_83760685e78040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-5621-7582-b674-f5a2cc224c2f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
