@@ -1,0 +1,35 @@
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_4549feb8b8f67b 2266
+  s_0e509c30b922a5::t_daa19a45b2f8dc 2267,4607-4613
+  s_0e509c30b922a5::t_83fa522bdea309 2516,4595-4597
+  s_0e509c30b922a5::t_94283f0c8d6a48 3897,3902-3905
+src/maxtext/configs/models/ling3-flash-vl.yml
+  s_0e509c30b922a5::t_83fa522bdea309 221
+src/maxtext/configs/models/ling3-plus-vl.yml
+  s_0e509c30b922a5::t_83fa522bdea309 253
+src/maxtext/utils/maxtext_utils.py
+  s_0e509c30b922a5::t_94283f0c8d6a48 2055,2069-2071,2111,2113,2178-2179,2184,2186
+src/maxtext/optimizers/optimizers.py
+  s_0e509c30b922a5::t_6dbef726ba6906 282
+src/maxtext/configs/models/ling3-tiny-vl.yml
+  s_0e509c30b922a5::t_83fa522bdea309 185
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_daa19a45b2f8dc 1030
+  s_0e509c30b922a5::t_83fa522bdea309 1070
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cd9c0b5c066f47b251e42e0c8ea993de4d8a281c",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}
