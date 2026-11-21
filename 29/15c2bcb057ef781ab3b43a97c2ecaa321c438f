@@ -1,0 +1,35 @@
+docs/reference/core_concepts/attention_residual_fp8.md
+  s_05e2b0a0d6a604::t_e96803ccae3c38 393-443
+src/maxtext/configs/attention_residual.py
+  s_05e2b0a0d6a604::t_9bbe16e8b77046 143-145,151-152
+src/maxtext/layers/attention_residual.py
+  s_05e2b0a0d6a604::t_f9b7d709ecec0a 40,42,74-77,80
+src/maxtext/layers/attention_residual_fp8.py
+  s_05e2b0a0d6a604::t_6274bfe867984c 297-300
+src/maxtext/layers/ling3_scan_layout.py
+  s_05e2b0a0d6a604::t_7f4a221cdc3390 170,179-182,185,189
+tests/standalone/attention_residual_history_remat_check.py
+  s_05e2b0a0d6a604::t_5ed978e01913a2 108-116
+tests/unit/attention_residual_config_test.py
+  s_05e2b0a0d6a604::t_fc1953cb664e7b 145-157
+tests/unit/attention_residual_fp8_test.py
+  s_05e2b0a0d6a604::t_81b6b72a90c8ef 221,384-435
+tests/unit/attention_residual_fp8_wiring_test.py
+  s_05e2b0a0d6a604::t_6c95d9c9534b37 36,41,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2915c2bcb057ef781ab3b43a97c2ecaa321c438f",
+  "prompts": {},
+  "sessions": {
+    "s_05e2b0a0d6a604": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b425-0e08-7882-b523-64304af6b140",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  }
+}
