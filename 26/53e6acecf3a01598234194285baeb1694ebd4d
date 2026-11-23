@@ -1,0 +1,14 @@
+src/maxtext/trainers/pre_train/train_compile.py
+  h_4eaa2209a71a46 377-395,397
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2653e6acecf3a01598234194285baeb1694ebd4d",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
