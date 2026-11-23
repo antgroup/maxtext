@@ -1,0 +1,35 @@
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_5d71e4a5e224e3::t_83a78e16e60ec8 154,177,331-335,1132,1534
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  s_5d71e4a5e224e3::t_83a78e16e60ec8 97,113-115
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_5d71e4a5e224e3::t_83a78e16e60ec8 96-98,100,103-105
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_83a78e16e60ec8 2031-2032
+tests/unit/antvl/training_entry_test.py
+  s_5d71e4a5e224e3::t_da6df3f5e907a8 1108,1156-1176
+  s_5d71e4a5e224e3::t_9c06ccccce1106 47,80,84,104,1107
+  s_5d71e4a5e224e3::t_276990afad15cf 78
+  s_5d71e4a5e224e3::t_3ec96f06c4b0ad 1177-1178
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_5d71e4a5e224e3::t_83a78e16e60ec8 113-114,130,195-201
+tests/unit/load_sharding_test.py
+  s_5d71e4a5e224e3::t_255dcd6d6767c0 190,192-218
+  s_5d71e4a5e224e3::t_9c06ccccce1106 59,191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6ff079c34a44a61e79df1501352277fbfe598509",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

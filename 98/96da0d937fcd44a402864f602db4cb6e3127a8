@@ -1,0 +1,24 @@
+experiment/gpu356903216-bf16-alignment/README.md
+  s_5d71e4a5e224e3::t_1f8cf8dca646dd 5,12
+tests/unit/antvl/vldata_config_test.py
+  s_5d71e4a5e224e3::t_8974505b7b6f8a 360-361,365-372
+  s_5d71e4a5e224e3::t_6d73826a2f5261 333-338,346,353-359,362-364,373,376-377,379,390-391
+experiment/gpu356903216-bf16-alignment/alignment.yaml
+  s_5d71e4a5e224e3::t_737a354bc7e1c5 70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9896da0d937fcd44a402864f602db4cb6e3127a8",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

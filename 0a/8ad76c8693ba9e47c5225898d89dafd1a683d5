@@ -1,0 +1,32 @@
+tests/unit/vl_global_batch_test.py
+  s_5d71e4a5e224e3::t_441401d3d3e97d 141,148,156-165
+  s_5d71e4a5e224e3::t_207827c5ced56b 166-167
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_441401d3d3e97d 1925-1926
+  s_5d71e4a5e224e3::t_f245bbd629d41f 436-438
+src/maxtext/common/inference_assets.py
+  s_5d71e4a5e224e3::t_f245bbd629d41f 291-292,306-316
+tests/unit/inference_assets_test.py
+  s_5d71e4a5e224e3::t_ff25ef1cfbbb52 175-198,200
+  s_5d71e4a5e224e3::t_05356a4d166eeb 199
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_5d71e4a5e224e3::t_dbdd1e66837a36 931-932,944,949-952,1158-1159,1210,1230,1256,1266,1272-1278,1298,1446-1447
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_5d71e4a5e224e3::t_9fb63cd6241f42 454-455,457-463
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0a8ad76c8693ba9e47c5225898d89dafd1a683d5",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

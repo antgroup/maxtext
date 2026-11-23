@@ -1,0 +1,30 @@
+tests/unit/plus_vl_256k_ci_test.py
+  s_7ac14496a0ba93::t_39da2206965070 107,123-131,592-593,959
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_7ac14496a0ba93::t_5b1068859576cf 358,362,367-368,383
+tests/unit/plus_vl_central_nightly_test.py
+  s_7ac14496a0ba93::t_b8c97b9d7a6e9b 31-32,65
+scripts/submit/k8s_templates.py
+  s_7ac14496a0ba93::t_5b1068859576cf 17,72,78,86
+scripts/submit/storage.py
+  s_7ac14496a0ba93::t_5b1068859576cf 29-40
+tests/unit/shared_storage_test.py
+  s_7ac14496a0ba93::t_39da2206965070 14-15,21-41
+  s_7ac14496a0ba93::t_6b116479dfd8fa 42-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3dca14c215583f59cfdd914f8762878ece6e4aaf",
+  "prompts": {},
+  "sessions": {
+    "s_7ac14496a0ba93": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19c5f-4e4e-7f13-bca0-4d899e84cfa4",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+.github/workflows/hlo_ling3_plus_vl_256k_validation.yml
+  h_44a71ae2c427b5 29,32-43,64-66
+.github/workflows/hlo_loss_validation_ling3.yml
+  h_44a71ae2c427b5 51,54-65,112,115-126,356-358
+.github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
+  h_44a71ae2c427b5 31-42,72-74,104-106
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  h_44a71ae2c427b5 120,123-134,190-192,339-344,347,356-358,541-543,566
+scripts/submit/k8s_templates.py
+  h_44a71ae2c427b5 1003-1004
+scripts/submit/presets.py
+  h_44a71ae2c427b5 603
+tests/unit/hlo_ci/ling3_plus_vl_workflow_test.py
+  h_44a71ae2c427b5 272,280,285
+tests/unit/hlo_loss_validation_workflow_test.py
+  h_44a71ae2c427b5 51-54,114-116,127-128,148-150
+tests/unit/plus_vl_256k_ci_test.py
+  h_44a71ae2c427b5 1103-1128
+tests/unit/submit_dynamic_slicing_test.py
+  h_44a71ae2c427b5 129-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "30a80ceaac5d63bf319cd6ed36f8695d7fe63d21",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

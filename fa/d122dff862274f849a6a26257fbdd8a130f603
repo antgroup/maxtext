@@ -1,0 +1,19 @@
+tests/unit/tiny_vl_ci_review_test.py
+  s_50d271453802b8::t_957df6f4a16793 127-128,136,165-167,182-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fad122dff862274f849a6a26257fbdd8a130f603",
+  "prompts": {},
+  "sessions": {
+    "s_50d271453802b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ef-3796-7812-b85c-9f543119d35c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

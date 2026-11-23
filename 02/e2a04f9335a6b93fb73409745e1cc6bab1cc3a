@@ -1,0 +1,21 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_cb3a0bb649feda::t_82f46c784fb5e1 341
+tests/unit/tiny_vl_ci_review_test.py
+  s_cb3a0bb649feda::t_39d6a9a858faf4 49,73-79,84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "02e2a04f9335a6b93fb73409745e1cc6bab1cc3a",
+  "prompts": {},
+  "sessions": {
+    "s_cb3a0bb649feda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a99a-a8b5-7aa2-b7e9-ffcce8fa3438",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

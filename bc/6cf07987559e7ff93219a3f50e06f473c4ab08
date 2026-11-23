@@ -1,0 +1,14 @@
+.github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
+  h_44a71ae2c427b5 39,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bc6cf07987559e7ff93219a3f50e06f473c4ab08",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
