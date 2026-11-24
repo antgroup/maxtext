@@ -1,0 +1,31 @@
+scripts/submit/k8s_templates.py
+  s_373ee26b3c9709::t_19b78b8efd90ec 531-565,659,838-840,959,1219,1328,1330-1332,1378-1379
+  s_373ee26b3c9709::t_6a1a32899e7f90 1470
+scripts/ci/tiny_vl_aot_contract.py
+  s_373ee26b3c9709::t_437cdcefa0dc09 86-87
+scripts/submit/presets.py
+  s_373ee26b3c9709::t_437cdcefa0dc09 631
+scripts/submit/submit.py
+  s_373ee26b3c9709::t_19b78b8efd90ec 1542
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_373ee26b3c9709::t_437cdcefa0dc09 53-56,153-156,299,337-338,478-479
+tests/unit/tiny_vl_ci_review_test.py
+  s_373ee26b3c9709::t_6a1a32899e7f90 61,64,73-74,110,120-121,125,130-138
+  s_373ee26b3c9709::t_7102101f8bc2c1 62-63,126-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a082088c9db45c4edbf42b0f1ffe029528d0e01f",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
