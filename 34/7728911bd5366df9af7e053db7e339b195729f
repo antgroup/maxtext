@@ -1,0 +1,30 @@
+src/maxtext/trainers/pre_train/train_compile.py
+  s_373ee26b3c9709::t_8ce0ed63628c7f 217,300
+  s_373ee26b3c9709::t_3ca9bb8450916d 32,120
+src/maxtext/trainers/pre_train/train.py
+  s_373ee26b3c9709::t_8ce0ed63628c7f 1287-1291,1304,1388
+  s_373ee26b3c9709::t_3ca9bb8450916d 1292,1311
+src/maxtext/utils/train_utils.py
+  s_373ee26b3c9709::t_d1b99179cddfef 99-101
+  s_373ee26b3c9709::t_3ca9bb8450916d 151,160-161
+src/maxtext/utils/maxtext_utils.py
+  s_373ee26b3c9709::t_8ce0ed63628c7f 132,135
+  s_373ee26b3c9709::t_3ca9bb8450916d 130-131,133-134,136-140,323,333,337
+  s_373ee26b3c9709::t_d1b99179cddfef 334-336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "347728911bd5366df9af7e053db7e339b195729f",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

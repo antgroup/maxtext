@@ -1,0 +1,28 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_eec0cd42af5112::t_e3d67a9a1580b7 341-344
+scripts/pretrain_ling3_tiny_vl.sh
+  s_eec0cd42af5112::t_e3d67a9a1580b7 339-341
+scripts/alignment/preflight_vl_config.py
+  s_eec0cd42af5112::t_e3d67a9a1580b7 92-93
+tests/unit/tiny_vl_ci_review_test.py
+  s_eec0cd42af5112::t_2b7b1050350374 74
+  s_eec0cd42af5112::t_e3d67a9a1580b7 49,73,75-87,91-93
+tests/unit/ling3_vl_launch_test.py
+  s_eec0cd42af5112::t_c923c81e014f1f 160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b2526c7c07ca086b0eee6b7ba0e1d237c771d824",
+  "prompts": {},
+  "sessions": {
+    "s_eec0cd42af5112": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b06b-ab70-79b3-aa17-26f7a0921af7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

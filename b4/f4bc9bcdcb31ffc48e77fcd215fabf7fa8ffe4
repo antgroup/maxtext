@@ -1,0 +1,33 @@
+src/maxtext/configs/base.yml
+  s_373ee26b3c9709::t_446499e0ce1b05 1418
+tools/antvl/vl_packing_replay.py
+  s_373ee26b3c9709::t_4c0b7408ec4c22 14,138,140,156-158
+  s_373ee26b3c9709::t_446499e0ce1b05 9,13
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_446499e0ce1b05 456-457,462
+  s_373ee26b3c9709::t_694696abbb5c5f 425,427,432,437,444,453,464-466,471,473,476,482,485,487,525,532,535,541
+  s_373ee26b3c9709::t_02c8b95401b4e5 16-18,83,412,423,436,451-452,455,470,472,480,486,506,531,533,580,582,584-588,602-607,609-615,617-619
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_5f08d17121234e 86-89,118,121-168
+  s_373ee26b3c9709::t_875799c44234d0 1,5,81-85,90-117,119-120
+src/maxtext/configs/types.py
+  s_373ee26b3c9709::t_446499e0ce1b05 3739-3744
+tests/unit/vl_global_placement_test.py
+  s_373ee26b3c9709::t_875799c44234d0 92,101-102,104,107-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b4f4bc9bcdcb31ffc48e77fcd215fabf7fa8ffe4",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_facc91af7808ee 728-730
+  s_373ee26b3c9709::t_c60cb88d70ae0e 27,30-32
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_facc91af7808ee 472-475
+  s_373ee26b3c9709::t_07fa8f78dac27b 420,458,522,538-539
+  s_373ee26b3c9709::t_950adcdb4c1621 461,469-471,476-478
+tests/unit/ling3_vl_failed_frames_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 19
+tests/unit/multimodal_training_adapter_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 57,63
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 259
+src/maxtext/layers/token_exchange.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 72
+tests/unit/vl_global_placement_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 197
+  s_373ee26b3c9709::t_facc91af7808ee 149
+tests/unit/antvl/vl_packing_replay_test.py
+  s_373ee26b3c9709::t_facc91af7808ee 28
+tests/unit/antvl/global_placement_simulation_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 155-156
+src/maxtext/input_pipeline/vit_tile_balance.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 51,85,120,152,200,271
+  s_373ee26b3c9709::t_facc91af7808ee 183,268-269
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 893,928,930,937-938,1050,1052-1053
+  s_373ee26b3c9709::t_facc91af7808ee 894-915
+tests/unit/antvl/planner_placement_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 21
+  s_373ee26b3c9709::t_facc91af7808ee 44-46
+tests/unit/token_exchange_multihop_test.py
+  s_373ee26b3c9709::t_facc91af7808ee 67,304
+src/maxtext/input_pipeline/vit_tile_cost.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 108
+tests/unit/token_exchange_test.py
+  s_373ee26b3c9709::t_facc91af7808ee 22-24,182-184,206-209,261
+  s_373ee26b3c9709::t_07fa8f78dac27b 38
+tests/unit/vit_tile_balance_test.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 3-5,18,128
+  s_373ee26b3c9709::t_facc91af7808ee 19-33,88
+tools/antvl/vl_packing_replay.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 172
+src/maxtext/input_pipeline/antvl/chunk_codec.py
+  s_373ee26b3c9709::t_facc91af7808ee 361
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_373ee26b3c9709::t_07fa8f78dac27b 922
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_e0d2b343e300d8 30,32-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bbd3fcafb9a200335f1e53df023b0927d99a248e",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

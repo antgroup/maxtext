@@ -1,0 +1,21 @@
+tests/unit/mla_segment_splash_test.py
+  s_cb3a0bb649feda::t_62a03da059f0bb 7,9-11,16,18-20,22-23,216-217,250,430-431
+src/maxtext/configs/types.py
+  s_cb3a0bb649feda::t_a11b286a57edb5 748
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "df84cad15f4b4e3591ccb9c9f42d91bb26f0cb70",
+  "prompts": {},
+  "sessions": {
+    "s_cb3a0bb649feda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a99a-a8b5-7aa2-b7e9-ffcce8fa3438",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

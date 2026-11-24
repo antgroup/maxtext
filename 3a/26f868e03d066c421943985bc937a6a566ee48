@@ -1,0 +1,34 @@
+tests/unit/hlo/hlo_collective_planning_test.py
+  s_0e9fa4c8cce281::t_49681af050fa65 71,75-79
+  s_0e9fa4c8cce281::t_cd184f7e38c4f5 83-87
+  s_0e9fa4c8cce281::t_3065d27a0adcb6 60-70,72-74,80-82,88-91
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.cc
+  s_0e9fa4c8cce281::t_29497f566e0731 398
+  s_0e9fa4c8cce281::t_3065d27a0adcb6 351-352
+tests/unit/hlo/collective_planning_probe.cc
+  s_0e9fa4c8cce281::t_cd184f7e38c4f5 176
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_discovery.cc
+  s_0e9fa4c8cce281::t_29497f566e0731 169,195-222,249
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_candidates.cc
+  s_0e9fa4c8cce281::t_29497f566e0731 197-198
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.h
+  s_0e9fa4c8cce281::t_29497f566e0731 54
+src/maxtext/tools/hlo/passes/collective_pipeline/hlo_pass.py
+  s_0e9fa4c8cce281::t_c52d41f7ae5c64 206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3a26f868e03d066c421943985bc937a6a566ee48",
+  "prompts": {},
+  "sessions": {
+    "s_0e9fa4c8cce281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e88f-3f38-74d3-b2c4-f899efef3c44",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

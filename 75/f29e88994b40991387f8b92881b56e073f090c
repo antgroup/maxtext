@@ -1,0 +1,25 @@
+.github/ci/ling3-plus-vl-256chips-256k.yml
+  s_c1f7a0e85bcb92::t_0d69d90c087d17 65
+.github/workflows/ling3-plus-vl-256k-fp8.yml
+  s_c1f7a0e85bcb92::t_dd048ea6aa25e7 2
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_c1f7a0e85bcb92::t_38746a223383da 264,267
+tests/unit/plus_vl_256k_ci_test.py
+  s_c1f7a0e85bcb92::t_fa330fe3fa5430 643-645,1083-1085,1133-1134,1145-1146,1159-1160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "75f29e88994b40991387f8b92881b56e073f090c",
+  "prompts": {},
+  "sessions": {
+    "s_c1f7a0e85bcb92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19fec-6f0b-74d3-83f8-afc4cfc0eee6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

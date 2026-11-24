@@ -1,0 +1,32 @@
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_9628aeb0253023 1548-1550
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_5d71e4a5e224e3::t_9628aeb0253023 67,74
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_5d71e4a5e224e3::t_9628aeb0253023 364
+tests/unit/antvl/jsonl_reader_test.py
+  s_5d71e4a5e224e3::t_9628aeb0253023 305
+src/maxtext/input_pipeline/antvl/processors.py
+  s_5d71e4a5e224e3::t_9628aeb0253023 85,113-119,121,138-151
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_5d71e4a5e224e3::t_9628aeb0253023 145-153,162-169,180-181,191-194
+  s_5d71e4a5e224e3::t_0b0dd8e9ca1540 195-199
+tests/unit/antvl/native_processing_test.py
+  s_5d71e4a5e224e3::t_511132d3804e89 246-283
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "69c5b20bf4137af49b1c7ec3aee4211aa8e61c90",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

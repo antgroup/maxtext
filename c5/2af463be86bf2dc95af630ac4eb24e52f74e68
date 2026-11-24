@@ -1,0 +1,35 @@
+tests/unit/plus_vl_enhance_ci_test.py
+  s_cb3a0bb649feda::t_31810980b790ad 408-438
+  s_cb3a0bb649feda::t_b4a9454d6e06e6 439-452
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_cb3a0bb649feda::t_94635bf65e80a7 70-74,86-91,100,198-214,305,314-315
+scripts/ci/plus_vl_enhance_ci.py
+  s_cb3a0bb649feda::t_31810980b790ad 323-324,358-367
+  s_cb3a0bb649feda::t_cb1a7fce4b7e53 12
+  s_1e34323d7fa09b::t_4d8b867345e0f9 322
+  s_cb3a0bb649feda::t_3d70e4d45a04f6 307-321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c52af463be86bf2dc95af630ac4eb24e52f74e68",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    },
+    "s_cb3a0bb649feda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a99a-a8b5-7aa2-b7e9-ffcce8fa3438",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    }
+  }
+}

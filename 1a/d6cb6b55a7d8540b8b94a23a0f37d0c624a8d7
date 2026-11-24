@@ -1,0 +1,43 @@
+tests/unit/input_pspec_aot_test.py
+  s_46328e3cb19eda::t_afe19c13d295e5 1,61,100-101,117,120-121,127-129
+docs/guides.md
+  s_46328e3cb19eda::t_e78c42c52ce6dc 90
+docs/guides/vl_compact_input.md
+  s_46328e3cb19eda::t_2997b0139fbd18 1-56
+src/maxtext/common/data_loader.py
+  s_46328e3cb19eda::t_0a9ff5e434c2f9 63-67,69-74,76
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_46328e3cb19eda::t_09685ddc1cb5ff 108,124-128,189
+src/maxtext/input_pipeline/load_sharding.py
+  s_46328e3cb19eda::t_9afadcec64b565 200-204,210-236
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_46328e3cb19eda::t_b991875c42cbf9 128-133,198-199
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  s_46328e3cb19eda::t_c9f55d8477bc6d 115-119
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_46328e3cb19eda::t_9bca0321838289 182,334-340,355-356
+src/maxtext/input_pipeline/vl_input_placement.py
+  s_46328e3cb19eda::t_9103bace7ae593 1-117
+src/maxtext/utils/maxtext_utils.py
+  s_46328e3cb19eda::t_51c6c920f30d81 152-155
+src/maxtext/utils/sharding.py
+  s_46328e3cb19eda::t_e957ad404d14c2 109,113-115
+tests/unit/vl_input_placement_test.py
+  s_46328e3cb19eda::t_e6ff0cdaea2a8b 1-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1ad6cb6b55a7d8540b8b94a23a0f37d0c624a8d7",
+  "prompts": {},
+  "sessions": {
+    "s_46328e3cb19eda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c013-ca88-7221-ba6e-fdcf595ea599",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

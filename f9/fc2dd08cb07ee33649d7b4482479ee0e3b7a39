@@ -1,0 +1,37 @@
+docs/guides/optimization/two_stage_reduce_scatter.md
+  s_9128c46ba57206::t_165cfa53bca1f1 50-59
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  s_9128c46ba57206::t_616431ea95c5c0 668-673,703-704
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
+  s_9128c46ba57206::t_1dbbeabb4e988e 70
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
+  s_9128c46ba57206::t_b494f467b796cb 325-331
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
+  s_9128c46ba57206::t_8b8f5e9516bc95 181-201,459,469,488-491,508-512,530
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.h
+  s_9128c46ba57206::t_c830132749c01e 27
+tests/unit/hlo/hlo_runtime_template_compile_test.py
+  s_9128c46ba57206::t_26425fd6171ea3 533-577
+tests/unit/hlo/hlo_two_stage_plan_test.py
+  s_9128c46ba57206::t_c4cf30a4c1c639 18,35-90
+tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
+  s_9128c46ba57206::t_80899511099907 31,53-84
+tests/unit/hlo/oracles/collectives.py
+  s_9128c46ba57206::t_5ff64cc498ac46 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f9fc2dd08cb07ee33649d7b4482479ee0e3b7a39",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

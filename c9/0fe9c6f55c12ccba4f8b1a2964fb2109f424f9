@@ -1,0 +1,35 @@
+tests/unit/configs_value_test.py
+  s_e12f4bf7a14331::t_0d1def191c03ee 212-217
+  s_e12f4bf7a14331::t_662e843f5de39d 18-19,199-211,218-255
+  s_e12f4bf7a14331::t_4a8943132f5e9c 256
+src/maxtext/configs/base.yml
+  s_c3b7367b74cab6::t_66e686b3b784ce 292
+src/maxtext/configs/pyconfig.py
+  s_c3b7367b74cab6::t_5c73ca95c74ad7 388
+src/maxtext/configs/types.py
+  s_c3b7367b74cab6::t_fe6ffaef3c1ea2 1275-1279,4258-4261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c90fe9c6f55c12ccba4f8b1a2964fb2109f424f9",
+  "prompts": {},
+  "sessions": {
+    "s_c3b7367b74cab6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206ff-274f-77e1-8c38-6753a20eb2b3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    },
+    "s_e12f4bf7a14331": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e368-b8d4-7673-a24d-e7279b491b3e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
