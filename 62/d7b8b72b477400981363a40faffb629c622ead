@@ -1,0 +1,91 @@
+docs/guides/sft_pack_dataloader.md
+  s_5118e5af5655c2::t_ba709cf978e1b8 486-772
+src/maxtext/configs/types.py
+  s_5118e5af5655c2::t_b685b199f880c0 763-777,1524-1549,1877,1985-1987,3585,4613-4615,4623-4650
+src/maxtext/input_pipeline/antvl/builder.py
+  s_5118e5af5655c2::t_5b04d0edb18c55 23-24,76,96,133-134,276-286,490,497
+src/maxtext/input_pipeline/antvl/chunk_reader.py
+  s_5118e5af5655c2::t_431fd1e15cf7e9 9,64-87,321
+src/maxtext/input_pipeline/antvl/config.py
+  s_5118e5af5655c2::t_9e19632f08c0b8 199-201,296-298
+src/maxtext/input_pipeline/antvl/external_state.py
+  s_5118e5af5655c2::t_ddab7b42a975fb 358-361,419-422
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_5118e5af5655c2::t_12752ab9b2a501 5,134,280-284,384-386,398,415,572-573,578-579,588-621,641-651,656,658-667,675,677-678,685-691,693-695,699-701,722,735-753,918-1013,1027,1042,1049-1050,1053,1055-1057
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_5118e5af5655c2::t_cc2ca884495f20 23-33,165-167
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_5118e5af5655c2::t_98445ff265fbd5 7,63-82,244,258,276,280-282
+src/maxtext/input_pipeline/antvl/offline_pack_build.py
+  s_5118e5af5655c2::t_87251a49107d91 1-135
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_5118e5af5655c2::t_68510b6c3f9b40 1-219
+src/maxtext/input_pipeline/antvl/offline_pack_gcs_prepare.py
+  s_5118e5af5655c2::t_4760cabbf7012e 1-531
+src/maxtext/input_pipeline/antvl/offline_pack_objects.py
+  s_5118e5af5655c2::t_1669b19d30cd84 1-140
+src/maxtext/input_pipeline/antvl/offline_pack_prepare.py
+  s_5118e5af5655c2::t_46cb0f242f2b2d 1-497
+src/maxtext/input_pipeline/antvl/offline_pack_replay.py
+  s_5118e5af5655c2::t_5bfa4f7ccbe523 1-314
+src/maxtext/input_pipeline/antvl/offline_pack_schedule.py
+  s_5118e5af5655c2::t_deff3b83464c76 1-149
+src/maxtext/input_pipeline/antvl/offline_pack_state.py
+  s_5118e5af5655c2::t_821ced143bb45c 1-83
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_5118e5af5655c2::t_a7f27a0c49b52d 19-26,75,82-92,385-388
+src/maxtext/input_pipeline/antvl/processors.py
+  s_5118e5af5655c2::t_5fb6616a56f74a 112-118,138-150,918-919,979-985
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_5118e5af5655c2::t_8f9a573f59471c 14,38,45-51,59,98,162,170,377
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_5118e5af5655c2::t_c9e8e76b2fd0de 40-68,99-101,165-182,201,207-208,215-216,292
+src/maxtext/input_pipeline/antvl/types.py
+  s_5118e5af5655c2::t_c8e4e812c2ab90 159,164-165,170,174-177,183,207
+src/maxtext/input_pipeline/load_sharding.py
+  s_5118e5af5655c2::t_cd90a39d2e128c 127-131
+src/maxtext/input_pipeline/routing_config.py
+  s_5118e5af5655c2::t_4745f944239640 11-12,41,43-46,53-61
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_5118e5af5655c2::t_d09166b8ecfeb4 279-289,729-732,1149-1157,1173,1452,1454-1459,1547,2027-2031
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_5118e5af5655c2::t_5d141c9dbc55a4 732-761,827-830,873-875,957,982-996,1000,1017,1024,1063-1070
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_5118e5af5655c2::t_71f52399c12df2 459-464,514-517
+src/maxtext/input_pipeline/vl_static_config.py
+  s_5118e5af5655c2::t_a6deb4caa2102f 15,169
+tests/unit/antvl/offline_pack_build_test.py
+  s_5118e5af5655c2::t_6bb0cd148ca98b 1-128
+tests/unit/antvl/offline_pack_image_test.py
+  s_5118e5af5655c2::t_2746b7e2465cf3 1-59
+tests/unit/antvl/offline_pack_objects_test.py
+  s_5118e5af5655c2::t_06bbb821a36726 1-172
+tests/unit/antvl/offline_pack_prepare_test.py
+  s_5118e5af5655c2::t_13bda3bbb41c0b 1-508
+tests/unit/antvl/offline_pack_test.py
+  s_5118e5af5655c2::t_1ad17050c7d3c8 1-456
+tests/unit/antvl/reference_cpu_test.py
+  s_5118e5af5655c2::t_a98f6fce72ea42 1-65
+tools/antvl/prepare_offline_pack.py
+  s_5118e5af5655c2::t_8def10e2e1d201 1-80
+tools/antvl/replay_offline_pack.py
+  s_5118e5af5655c2::t_6ab85c4e4616b8 1-44
+tools/antvl/run_reference_cpu.py
+  s_5118e5af5655c2::t_b90579661c6293 1-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "62d7b8b72b477400981363a40faffb629c622ead",
+  "prompts": {},
+  "sessions": {
+    "s_5118e5af5655c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed24-61e7-7381-9697-d00cfa0b1cdc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

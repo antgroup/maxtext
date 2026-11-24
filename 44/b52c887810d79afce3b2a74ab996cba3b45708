@@ -1,0 +1,14 @@
+tests/unit/antvl/training_entry_test.py
+  h_4eaa2209a71a46 1075-1080
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "44b52c887810d79afce3b2a74ab996cba3b45708",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

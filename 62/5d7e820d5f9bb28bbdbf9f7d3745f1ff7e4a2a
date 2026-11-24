@@ -1,0 +1,21 @@
+tests/unit/hlo_ci/ling3_plus_vl_workflow_test.py
+  s_9128c46ba57206::t_4437c351ce77ca 61,89-94,344-346,352,457-460,479-482,490,513-515
+tests/unit/hlo_ci/shared_workflows_test.py
+  s_9128c46ba57206::t_74ffcae8afa806 31-33,36-38,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "625d7e820d5f9bb28bbdbf9f7d3745f1ff7e4a2a",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

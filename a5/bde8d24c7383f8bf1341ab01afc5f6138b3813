@@ -1,0 +1,43 @@
+src/maxtext/layers/linears.py
+  s_5d71e4a5e224e3::t_1a7a86cab0b139 140-184,205,224-225,240-246,321-322,333-337
+src/maxtext/layers/normalizations.py
+  s_5d71e4a5e224e3::t_1a7a86cab0b139 49,60,70-72,83-87
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_1a7a86cab0b139 676-679,897-900
+tests/unit/rmsnorm_kda_output_precision_test.py
+  s_5d71e4a5e224e3::t_aedfc721f9aa61 27-29
+  s_5d71e4a5e224e3::t_5826ca1439834c 1-26,30-45,47-79,81-126,136-138
+  s_5d71e4a5e224e3::t_b8993b0c5159f1 127-135
+  s_5d71e4a5e224e3::t_549602a1e76af9 46
+  s_5d71e4a5e224e3::t_83d99218208bbc 80
+src/maxtext/layers/attention_kda.py
+  s_5d71e4a5e224e3::t_1a7a86cab0b139 328
+src/maxtext/configs/base.yml
+  s_5d71e4a5e224e3::t_1a7a86cab0b139 30-31,1533
+src/maxtext/layers/attention_mla.py
+  s_5d71e4a5e224e3::t_1fd42f2b684c77 722,761
+src/maxtext/layers/decoders.py
+  s_5d71e4a5e224e3::t_675e204ad5bae0 494
+src/maxtext/layers/multi_token_prediction.py
+  s_5d71e4a5e224e3::t_caa693e05e0f9f 204,213,223
+src/maxtext/layers/nnx_decoders.py
+  s_5d71e4a5e224e3::t_d69aa2d0d14162 578
+src/maxtext/models/ling3.py
+  s_5d71e4a5e224e3::t_22d76337ac86c6 103,112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a5bde8d24c7383f8bf1341ab01afc5f6138b3813",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

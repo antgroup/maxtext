@@ -1,0 +1,19 @@
+src/maxtext/input_pipeline/antvl/worker_diagnostics.py
+  s_373ee26b3c9709::t_7faf762fd25a7b 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "84f3417489d76587b70734c9f76270c6ca9659eb",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

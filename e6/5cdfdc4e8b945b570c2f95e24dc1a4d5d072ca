@@ -1,0 +1,25 @@
+tests/unit/to_megatron_dcp_test.py
+  s_62055af00a1668::t_16d1bd7c9cba90 18,479-519
+  s_62055af00a1668::t_d4711e11370da1 520
+.github/workflows/convert_maxtext_to_dcp.yml
+  s_62055af00a1668::t_8ed9cffd608b93 64-68,157,174-175,340,351
+  s_62055af00a1668::t_a814d4f594864b 379,403
+.github/ci/maxtext-to-dcp-job.yaml
+  s_62055af00a1668::t_8ed9cffd608b93 4,92,137-140,162-165,215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e65cdfdc4e8b945b570c2f95e24dc1a4d5d072ca",
+  "prompts": {},
+  "sessions": {
+    "s_62055af00a1668": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cdad-190f-7a73-93d7-bffb333271b7",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

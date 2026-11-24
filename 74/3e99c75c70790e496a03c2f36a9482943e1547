@@ -1,0 +1,16 @@
+src/maxtext/configs/types.py
+  h_44a71ae2c427b5 3124-3127
+tests/unit/pyconfig_test.py
+  h_44a71ae2c427b5 34-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "743e99c75c70790e496a03c2f36a9482943e1547",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

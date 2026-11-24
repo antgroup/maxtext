@@ -1,0 +1,19 @@
+.github/workflows/ling3-plus-vl-256k-fp8.yml
+  s_1902a5d2fa0267::t_da6d4edb5616c6 33-40,109-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c56ea6d0ca92b41f37e8d6aa1ecd099c8dfca528",
+  "prompts": {},
+  "sessions": {
+    "s_1902a5d2fa0267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186ee-4cc2-7b23-a7b7-9c65987f62a9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

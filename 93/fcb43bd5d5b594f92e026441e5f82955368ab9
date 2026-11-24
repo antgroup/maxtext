@@ -1,0 +1,29 @@
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_c7f4dfc4a98788::t_ccc41362c5ce5c 130-134,137,152-159,164,166,499-500,503-504,511,517-519
+tests/unit/dsa_standalone/fixed_selection_reference.py
+  s_c7f4dfc4a98788::t_ccc41362c5ce5c 30-32,36-45,51-58,65-71
+src/maxtext/configs/base.yml
+  s_c7f4dfc4a98788::t_f761563bf27f06 459
+src/maxtext/configs/types.py
+  s_c7f4dfc4a98788::t_46e12460c90409 943-949,4877-4878
+src/maxtext/layers/attention_mla.py
+  s_c7f4dfc4a98788::t_1a29b301281758 266,300,1012,1014-1021,1028,1070
+src/maxtext/layers/dsa_production.py
+  s_c7f4dfc4a98788::t_341deb586e234b 88,93-96,284-331,333,477,490,493-495,507-512,521-527,549-550,553,558-559,561-565,575,590,597,651,667-671,685-693,723-730,756,759,777-779,793,824,859,882,907-909,926,944
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "93fcb43bd5d5b594f92e026441e5f82955368ab9",
+  "prompts": {},
+  "sessions": {
+    "s_c7f4dfc4a98788": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e381-545f-7e01-8177-3bd7e020ae01",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

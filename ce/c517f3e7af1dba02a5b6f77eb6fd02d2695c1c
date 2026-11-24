@@ -1,0 +1,36 @@
+scripts/ci/ling3_plus_vl_256k_validation.py
+  s_1902a5d2fa0267::t_8c3c845d7cee88 258-259
+  s_1902a5d2fa0267::t_23d435d3b8ceb5 256-257
+tests/unit/plus_vl_256k_ci_test.py
+  s_1902a5d2fa0267::t_8c3c845d7cee88 971,1003-1005,1028-1031,1044-1049
+  s_1902a5d2fa0267::t_cc772dc15169ba 1002
+.github/ci/ling3-plus-vl-256k-all-gather-tuning.yml
+  s_1902a5d2fa0267::t_8c3c845d7cee88 5-7,9-10
+tests/unit/kda_attention_test.py
+  s_1902a5d2fa0267::t_8c3c845d7cee88 286-305
+  s_1902a5d2fa0267::t_a911f8c43e4515 285
+src/maxtext/configs/base.yml
+  s_1902a5d2fa0267::t_0b9c96d77107dc 1241
+src/maxtext/configs/models/ling3-plus-vl.yml
+  s_1902a5d2fa0267::t_171908673cbaac 138-140
+src/maxtext/configs/types.py
+  s_1902a5d2fa0267::t_fb3d209cc5cd0f 816-817,1998
+src/maxtext/layers/attention_kda.py
+  s_1902a5d2fa0267::t_856d1a8ab4aac0 65-79,883-886,908,911
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cec517f3e7af1dba02a5b6f77eb6fd02d2695c1c",
+  "prompts": {},
+  "sessions": {
+    "s_1902a5d2fa0267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186ee-4cc2-7b23-a7b7-9c65987f62a9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

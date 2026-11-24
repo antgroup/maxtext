@@ -1,0 +1,26 @@
+tools/antsft/VALIDATION.md
+  s_18a3fe0cec2f3a::t_2ad33899055bbb 1,20-41
+  s_18a3fe0cec2f3a::t_8934fdf722abab 43-46
+  s_18a3fe0cec2f3a::t_ac3e70072af58c 42
+tests/unit/sft/antsft_validation_policy_test.py
+  s_18a3fe0cec2f3a::t_8934fdf722abab 211-221
+  s_18a3fe0cec2f3a::t_b46a0adcf51ae2 4,7,18,22,159-210
+src/maxtext/input_pipeline/antsft/index_compat.py
+  s_18a3fe0cec2f3a::t_ed84d0f506d67b 4,77-100,106-123,132-137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "16c931fe4c7f79a8eb3bac688a06ad1630d78744",
+  "prompts": {},
+  "sessions": {
+    "s_18a3fe0cec2f3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a208c8-c3a8-77d2-996e-f41aed4d4b71",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

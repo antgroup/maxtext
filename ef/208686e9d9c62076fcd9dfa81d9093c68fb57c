@@ -1,0 +1,19 @@
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_e924deef07c6e9::t_606257094b8a50 476-505
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ef208686e9d9c62076fcd9dfa81d9093c68fb57c",
+  "prompts": {},
+  "sessions": {
+    "s_e924deef07c6e9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a9db-0679-7132-a43a-afd7b2b9ae66",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

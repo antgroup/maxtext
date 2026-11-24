@@ -1,0 +1,30 @@
+src/maxtext/configs/base.yml
+  h_44a71ae2c427b5 1353,1355-1356
+src/maxtext/configs/types.py
+  h_44a71ae2c427b5 3453-3454,3466-3468,3472-3473,4940-4943
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 1130-1133
+src/maxtext/input_pipeline/vl_row_placement.py
+  h_44a71ae2c427b5 670-673
+src/maxtext/layers/token_exchange.py
+  h_44a71ae2c427b5 38,44,46,50,52-53,57,61,67-70,75-76,78-99
+src/maxtext/multimodal/training.py
+  h_44a71ae2c427b5 9-10,18-53
+src/maxtext/trainers/pre_train/train.py
+  h_44a71ae2c427b5 1205
+src/maxtext/trainers/pre_train/train_compile.py
+  h_44a71ae2c427b5 195-197,278-280
+tests/unit/token_exchange_multihop_test.py
+  h_44a71ae2c427b5 136-187,252-298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "af7e8acef9d81050a23bb45313e83652c0ee4a43",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+tests/unit/antvl/offline_pack_test.py
+  s_83760685e78040::t_c940debb7b1d41 525-528
+src/maxtext/common/common_types.py
+  s_83760685e78040::t_a5b127e20ee6ef 88-93
+src/maxtext/input_pipeline/antvl/offline_pack_schedule.py
+  s_83760685e78040::t_b38dc573c265a6 180-181
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_83760685e78040::t_33239bc3f16336 176-177,179,233,414
+src/maxtext/trainers/pre_train/train.py
+  s_83760685e78040::t_0c860f213c85e6 991-992
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "29b5955f9247f7c28af6f682fa95ef414b23fc68",
+  "prompts": {},
+  "sessions": {
+    "s_83760685e78040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-5621-7582-b674-f5a2cc224c2f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

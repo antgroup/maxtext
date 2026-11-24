@@ -1,0 +1,16 @@
+src/maxtext/checkpoint_conversion/megatron/dcp_restore.py
+  h_e95c01fb1609aa 278-304,318-321,394-396,413,728,734,757,770-774,785,791-792,797-798
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  h_e95c01fb1609aa 489-491,494,496,607-615,743,793
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "70ba19d74cd0f759687b65e7885cc5b4b39bb34e",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

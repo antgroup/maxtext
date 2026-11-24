@@ -1,0 +1,23 @@
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_963e13e0091544::t_344df5d9c862e3 136-141,157-160,162
+src/maxtext/layers/attention_mla.py
+  s_963e13e0091544::t_b4b113a1c7f12b 354,363-365,367-369,377-378
+src/maxtext/layers/dsa_production.py
+  s_963e13e0091544::t_8eda9053137d81 281-309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "91b57e56b739b1f0a5667aefaee50da318a69eb2",
+  "prompts": {},
+  "sessions": {
+    "s_963e13e0091544": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e87c-355c-7d00-8adb-1b7e3ca4fe10",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

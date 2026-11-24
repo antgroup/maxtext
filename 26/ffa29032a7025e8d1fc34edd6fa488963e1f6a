@@ -1,0 +1,41 @@
+.github/workflows/flash-vl-256k-kda-compact-vit.yml
+  s_1fe2f1e1b8c4eb::t_6befaa7bb6496d 1,5-6,8-20,22-25,32-35,42
+  s_1fe2f1e1b8c4eb::t_02d3fe8fc0b4d6 21
+  s_1fe2f1e1b8c4eb::t_5c948d65238765 7
+  s_1fe2f1e1b8c4eb::t_12196fec10d294 36-41
+.github/ci/flash-vl-256k-kda-compact-vit/tiny-recipe.json
+  s_1fe2f1e1b8c4eb::t_c7a02cc6ef7aba 1-2489,2491-2655
+  s_1fe2f1e1b8c4eb::t_8e8d3aefebb18b 2490
+.github/ci/flash-vl-256k-kda-compact-vit/recipe.json
+  s_1fe2f1e1b8c4eb::t_5c948d65238765 4
+  s_1fe2f1e1b8c4eb::t_c7a02cc6ef7aba 19-189,2618-2619,2621,2627,2632,2664-2672
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_1fe2f1e1b8c4eb::t_eb4624aea7405b 28-31,40-44,48,184
+  s_1fe2f1e1b8c4eb::t_6befaa7bb6496d 1-27,32-39,45-47,49-162,169,171-183,185
+  s_1fe2f1e1b8c4eb::t_02d3fe8fc0b4d6 163-168,170
+.github/ci/flash-vl-256k-kda-compact-vit/compare.py
+  s_1fe2f1e1b8c4eb::t_6befaa7bb6496d 1-73
+.github/workflows/ling3-tiny-vl-256k-sft-central.yml
+  s_1fe2f1e1b8c4eb::t_6befaa7bb6496d 1-6,8-20,22-35,42
+  s_1fe2f1e1b8c4eb::t_5c948d65238765 7
+  s_1fe2f1e1b8c4eb::t_02d3fe8fc0b4d6 21
+  s_1fe2f1e1b8c4eb::t_12196fec10d294 36-41
+.github/ci/flash-vl-256k-kda-compact-vit/render.py
+  s_1fe2f1e1b8c4eb::t_c7a02cc6ef7aba 1,9-11,39-68,70,72-74,76-83,89-95,97-99,104,106,108-110,112-145,153-156,158-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "26ffa29032a7025e8d1fc34edd6fa488963e1f6a",
+  "prompts": {},
+  "sessions": {
+    "s_1fe2f1e1b8c4eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20969-9ec8-7dd1-89c6-c29587fbfd97",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
