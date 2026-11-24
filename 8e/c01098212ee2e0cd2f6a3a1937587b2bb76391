@@ -1,0 +1,111 @@
+src/maxtext/checkpoint_conversion/to_maxtext.py
+  s_b3d90eaf9516af::t_597480be8c6499 765-772
+src/maxtext/checkpoint_conversion/to_maxtext_ling3_muon_full_state.py
+  s_b3d90eaf9516af::t_b48779179cc1db 816-817
+src/maxtext/common/train_state_nnx.py
+  s_b3d90eaf9516af::t_456fdd2610f2c7 1-204
+src/maxtext/configs/base.yml
+  s_b3d90eaf9516af::t_5849fa7196da06 146-150,248-252,262-271,537-542,857-882,1110-1111
+src/maxtext/configs/models/ling-v3-flash.yml
+  s_b3d90eaf9516af::t_7d51b6d75e14f2 1-57
+src/maxtext/integration/tunix/ling_v3_adapter.py
+  s_b3d90eaf9516af::t_c9c0d2fa4996a2 1-427
+src/maxtext/integration/tunix/tunix_adapter.py
+  s_b3d90eaf9516af::t_03cb9a3f0c04be 24-28,31-32,34-36,38-39,41-45,47-762,768-769,778-785,787-798,811,816-1605,1607-1615,1618,1624,1630,1636
+src/maxtext/integration/tunix/tunix_adapter_test.py
+  s_b3d90eaf9516af::t_154d27b5269f87 1-242
+src/maxtext/kernels/kda/pallas.py
+  s_b3d90eaf9516af::t_8fec0658369496 42-43,70-73,79-88,111
+src/maxtext/layers/attention_kda.py
+  s_b3d90eaf9516af::t_470cac2ef1a734 30,40,55-68,111-114,121,125-137,139,142-143,145-147,262-270,277,281-283,287,317,394-402,412-436,439-444,448-451,461-498,512-515,522,530-542,572-584,594-605,611-612,617,622-624,628-657,660,666-670,692-699,709-716,766-776,792-793,801-807,811-814,823,834-835,840,843-844,846-847,859-867,878-880,882,886-912,914-916,918
+src/maxtext/layers/attention_mla.py
+  s_b3d90eaf9516af::t_79482f16fd8146 17,19,23-24,69,84-177,879-888,894,921-936,1011,1028-1046,1052-1053,1172-1234,1324-1327,1344-1360,1364-1366,1368-1473,1490-1510,1614-1648,1668-1702,1708-1733,1735-1736
+src/maxtext/layers/attentions.py
+  s_b3d90eaf9516af::t_62528e3ee29ed4 706,720-731
+src/maxtext/layers/decoders.py
+  s_b3d90eaf9516af::t_5f3f8fafed63f0 39,638-639,641-651,654-655,664,671-697,930-936,942-981,1165-1182,1341-1342,1351-1361,1449-1452,1464-1479,1482-1487,1489,1497-1511,1513-1543,1545-1639,1641-1653,1664-1682,1694-1749,1763,1774,1776,1779,1790,1792,1795,1806-1808,1810,1830,1841,1843,1846,1857-1891,1894-1897
+src/maxtext/layers/linears.py
+  s_b3d90eaf9516af::t_7d3627ee618122 104-108
+src/maxtext/layers/ling3_scan_layout.py
+  s_b3d90eaf9516af::t_b641d9b2f7a263 21,29-30,86-196
+src/maxtext/layers/nnx_decoders.py
+  s_b3d90eaf9516af::t_2cf42f557b1463 940,1093-1095
+src/maxtext/layers/nnx_wrappers.py
+  s_b3d90eaf9516af::t_7c4ff161bcffb8 37-39,48-294,328-333,335-338,351-368,379,516-522,542-548,552-575,588-634,642-648,695,723-731,733-741,744-746,748-768,771,773-774,776-777,880-884,906-907
+src/maxtext/layers/slot1_windowed_gather.py
+  s_b3d90eaf9516af::t_43928cf009ad59 1-218
+src/maxtext/layers/snapshot_mr_contract.py
+  s_b3d90eaf9516af::t_5af90cd8a6ec39 1-317
+src/maxtext/models/ling3.py
+  s_b3d90eaf9516af::t_4fc2d1e3f99429 212,214-222,246,257-262,270-288,292-312,321-336,338-341,344-346,349-385,387-395,402-405,409-412,415-417,422-424,445-448,451-453,459-467,585-587,589-598,601-604,606-607,610-640,644
+src/maxtext/models/models.py
+  s_b3d90eaf9516af::t_2002acefc71eb0 141-146,155-167,462-468,491-507,510-515,517-537,587,590-659,710-713
+src/maxtext/optimizers/optimizers.py
+  s_b3d90eaf9516af::t_cca04f36678558 18-19,21-22,27,96-199,211,221,223,225-243,254,272,283,288-332
+src/maxtext/training_engine/abstract_engine.py
+  s_b3d90eaf9516af::t_c277358bd66475 1-242
+src/maxtext/training_engine/abstract_engine_test.py
+  s_b3d90eaf9516af::t_73519ea457c51c 1-107
+src/maxtext/training_engine/checkpointing.py
+  s_b3d90eaf9516af::t_2dc3cc7a2de456 1-196
+src/maxtext/training_engine/checkpointing_test.py
+  s_b3d90eaf9516af::t_25a3fbce30fb36 1-195
+src/maxtext/training_engine/compilation_manager.py
+  s_b3d90eaf9516af::t_a05c5d155ab6e2 1-282
+src/maxtext/training_engine/grpo.py
+  s_b3d90eaf9516af::t_c6791e728149dd 1-4040
+src/maxtext/training_engine/grpo_sampler_is.py
+  s_b3d90eaf9516af::t_9c2aee8e74da29 1-467
+src/maxtext/training_engine/grpo_test.py
+  s_b3d90eaf9516af::t_182cec9271665d 1-667
+src/maxtext/training_engine/grpo_validity.py
+  s_b3d90eaf9516af::t_28d4a7f61e6e32 1-252
+src/maxtext/training_engine/grpo_validity_test.py
+  s_b3d90eaf9516af::t_e66ed91da8b418 1-761
+src/maxtext/training_engine/inflight_throttler.py
+  s_b3d90eaf9516af::t_2a54b14cfbca08 1-64
+src/maxtext/training_engine/maxtext_engine.py
+  s_b3d90eaf9516af::t_0b0b5358d6f230 1-3963
+src/maxtext/training_engine/maxtext_engine_e2e_test.py
+  s_b3d90eaf9516af::t_50edc744b754bd 1-190
+src/maxtext/training_engine/maxtext_engine_test.py
+  s_b3d90eaf9516af::t_8acb32deb5d385 1-1313
+src/maxtext/training_engine/metrics.py
+  s_b3d90eaf9516af::t_45359cf14a3efd 1-571
+src/maxtext/utils/maxtext_utils.py
+  s_b3d90eaf9516af::t_4e76dc557a610c 208-218,1433-1434,1497-1498,1683
+src/maxtext/utils/model_creation_utils.py
+  s_b3d90eaf9516af::t_29cf0b4b7a53ff 20-21,24,29,41-297,417-516,518-520,522-526,528-538,541-575,578-584,587-631,634-645,647-660,662-668,671-686,689-719
+src/maxtext/utils/muon_utils.py
+  s_b3d90eaf9516af::t_519e878933a5b1 30,79-110,209-221,223-233,235-246,249-273,275,277
+tests/unit/kda_attention_test.py
+  s_b3d90eaf9516af::t_61435f2224ccbe 174-288,295,298,305,317,325-326,339,353,365-366,389-390,403-635,968,982,996,1002,1037,1148
+tests/unit/kda_pallas_tops_kwargs_test.py
+  s_b3d90eaf9516af::t_8f0c345105a72e 1-266
+tests/unit/kda_seq_seg_engine_test.py
+  s_b3d90eaf9516af::t_3a3110c23d06f2 1-784
+tests/unit/ling3_decoder_test.py
+  s_b3d90eaf9516af::t_9b642d93f22a62 175
+tests/unit/ling3_kda_carry_test.py
+  s_b3d90eaf9516af::t_ef13195120beb0 1-315
+tests/unit/optimizers_test.py
+  s_b3d90eaf9516af::t_49f8895ef149c4 20,24,485-618
+third_party/optax_muon/_muon.py
+  s_b3d90eaf9516af::t_69083431394b1c 85-89,128-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8ec01098212ee2e0cd2f6a3a1937587b2bb76391",
+  "prompts": {},
+  "sessions": {
+    "s_b3d90eaf9516af": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "3b743e79-f9f5-47c8-8926-fe89a749b5bc",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "wenqiao.hys <wenqiao.hys@antgroup.com>"
+    }
+  }
+}
