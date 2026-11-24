@@ -1,0 +1,19 @@
+src/maxtext/input_pipeline/antvl/builder.py
+  s_5118e5af5655c2::t_26f41db464c55c 497
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d0be0cd27f7a4da971777ed305ca41733daf264e",
+  "prompts": {},
+  "sessions": {
+    "s_5118e5af5655c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed24-61e7-7381-9697-d00cfa0b1cdc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

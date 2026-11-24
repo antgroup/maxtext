@@ -1,0 +1,18 @@
+src/maxtext/configs/base.yml
+  h_e95c01fb1609aa 465
+src/maxtext/configs/types.py
+  h_e95c01fb1609aa 948
+src/maxtext/layers/dsa_production.py
+  h_e95c01fb1609aa 107,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c2ee3c5a6422329a1e31ad529e852bf6d046c82e",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

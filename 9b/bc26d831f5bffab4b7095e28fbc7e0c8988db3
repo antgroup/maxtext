@@ -1,0 +1,102 @@
+tools/antvl/provenance.py
+  s_256a3628ac275f::t_2c06ec04ca2578 65
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 152,155,178-205
+  s_256a3628ac275f::t_dbe466635b8bf9 206-207
+tests/unit/antvl/nlp_attention_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 1-115
+tests/unit/antvl/training_entry_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 51-84,269-272,323-326,599-601,605,660-662,665-666,838-844
+docs/guides/nlp_pregen_indices.md
+  s_256a3628ac275f::t_2c06ec04ca2578 1-105
+tests/unit/antvl/vldata_config_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 340-341,888-891,910-912,914-916,924,934-952
+  s_256a3628ac275f::t_1cd080cf553e05 953-954
+tests/unit/antvl/consumer_buffer_lifetime_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 1-44
+tests/unit/pregen_blending_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 1-233
+scripts/alignment/vldata_schema.py
+  s_256a3628ac275f::t_2c06ec04ca2578 144,149
+docs/guides.md
+  s_256a3628ac275f::t_2c06ec04ca2578 81
+tests/unit/lazy_alignment_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 1743,1815-1817
+  s_256a3628ac275f::t_e6e15b02da539a 1818
+tools/antvl/antmmf_config.py
+  s_256a3628ac275f::t_2c06ec04ca2578 7,10,125,127,222-223,250-255
+tools/antvl/package_experiment.py
+  s_256a3628ac275f::t_2c06ec04ca2578 29
+.github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
+  s_256a3628ac275f::t_2c06ec04ca2578 39,67
+.github/workflows/hlo_loss_validation_ling3.yml
+  s_256a3628ac275f::t_2c06ec04ca2578 5,39,43,80,84,309,311
+tests/unit/antvl/chunk_binary_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 32-65
+tests/unit/antvl/pregen_index_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 1-197
+tests/unit/antvl/logging_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 25,32-33
+tests/unit/vl_global_batch_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 243-258,554-624
+  s_256a3628ac275f::t_e0784930ca2910 625-626
+tools/antvl/README.md
+  s_256a3628ac275f::t_2c06ec04ca2578 87-109
+tests/unit/antvl/native_processing_test.py
+  s_256a3628ac275f::t_2c06ec04ca2578 50-149,766-787,950-953,977-1054
+  s_256a3628ac275f::t_b55f670c04e89d 1055
+scripts/datasets/ant_datasets_vl_dev.yml
+  s_256a3628ac275f::t_2c06ec04ca2578 44-46
+src/maxtext/configs/types.py
+  s_256a3628ac275f::t_bc7e35af08d67f 1632-1635,1671-1673,1676-1699
+src/maxtext/input_pipeline/_lazy_blending.py
+  s_256a3628ac275f::t_3dc785df436e7c 21,162,180-206,307-309,333,345-350
+src/maxtext/input_pipeline/_pregen_blending.py
+  s_256a3628ac275f::t_dd7bebdff92665 1-113
+src/maxtext/input_pipeline/antvl/builder.py
+  s_256a3628ac275f::t_621918e8eb8d7b 74,94,131-132,477
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_256a3628ac275f::t_122f7ef013cab0 35-67
+src/maxtext/input_pipeline/antvl/chunk_reader.py
+  s_256a3628ac275f::t_aa3b1a9eb542cf 9,64-87,321
+src/maxtext/input_pipeline/antvl/config.py
+  s_256a3628ac275f::t_4ef132fa13cf22 199-207,299-308
+src/maxtext/input_pipeline/antvl/logging_utils.py
+  s_256a3628ac275f::t_99d5cdcd8f1047 63-67
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_256a3628ac275f::t_377a878ed5e847 5,134,280-284,384-386,398,415,572-573,578-579,588-618,638-648,653,655-661,669,671-672,679-682,684-686,690-692,713,726-732,897-989,1003,1018,1025-1026,1029,1031-1033
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_256a3628ac275f::t_b723f03f346975 7,63-82,244,258,276,280-282
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_256a3628ac275f::t_8ca010368bd285 9,16-23,163,171-172,174,190,192,203-216,287-288,298-306,373-376
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_256a3628ac275f::t_03efc21d8cec2c 19-26,75,82-92,385-388
+src/maxtext/input_pipeline/antvl/processors.py
+  s_256a3628ac275f::t_a0b9ce689f5289 900-901,961-967
+src/maxtext/input_pipeline/antvl/types.py
+  s_256a3628ac275f::t_f8ef4e712e8e32 159,164-165,170,174-177,183,207
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_256a3628ac275f::t_6baa973308ebdb 25,148,156,483,522,1135-1141,1157,1436,1438-1443,1531,2011-2015
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_256a3628ac275f::t_4862ab288574c6 717-739,805-808,851-853,935,960-974,978,995,1002,1041-1048
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_256a3628ac275f::t_33adeb02d1ef62 459-464,514-517
+src/maxtext/input_pipeline/vl_static_config.py
+  s_256a3628ac275f::t_3bdfabd327493c 15,167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9bbc26d831f5bffab4b7095e28fbc7e0c8988db3",
+  "prompts": {},
+  "sessions": {
+    "s_256a3628ac275f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a619-42a1-70c1-abd4-a573573744c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

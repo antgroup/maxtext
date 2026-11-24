@@ -1,0 +1,19 @@
+tests/unit/antvl/pregen_index_test.py
+  s_36669435a546d2::t_415154a9063659 16,31-33,43-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b698bc4c657b4d274ed16fce03632956fa17b805",
+  "prompts": {},
+  "sessions": {
+    "s_36669435a546d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8ba-b074-7e01-a10c-4481ee5c6fb8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+pyproject.toml
+  s_c7f4dfc4a98788::t_8ac2e5c2d5942c 45
+src/maxtext/input_pipeline/antsft/runtime.py
+  s_c7f4dfc4a98788::t_931a78bb4f3d38 166-174,182-183,188,236-238,247,290-291
+src/maxtext/input_pipeline/antsft/thinking.py
+  s_c7f4dfc4a98788::t_a466b3919669e6 4,8,75-86,110
+src/maxtext/layers/dsa_production.py
+  s_c7f4dfc4a98788::t_82ff089f6968bd 90,95,114-115
+tests/unit/sft/thinking_policy_test.py
+  s_c7f4dfc4a98788::t_c4005960095e55 4,17-18,114-221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6823a1298122468d81cc84bb93924b0cb090051a",
+  "prompts": {},
+  "sessions": {
+    "s_c7f4dfc4a98788": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e381-545f-7e01-8177-3bd7e020ae01",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

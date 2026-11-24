@@ -1,0 +1,19 @@
+.github/workflows/loss_validation_ling3_flash_64chips_manual.yml
+  s_2e514483d1d65b::t_1da6c121acd3ca 53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bc6fcc5ccf740da09ed8d1e70fab706e78785ddf",
+  "prompts": {},
+  "sessions": {
+    "s_2e514483d1d65b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017f-4642-7c62-9cb7-99601a2b89c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
