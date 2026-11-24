@@ -1,0 +1,37 @@
+LOCAL_VENDOR_PROVENANCE.md
+  s_83b442072dfab7::t_f73a9d2f3ea7d3 1-2359
+maxtext_software_architecture.html
+  s_83b442072dfab7::t_3ea69651142f87 1-709
+maxtext_software_architecture.md
+  s_83b442072dfab7::t_9b089a3e72f6da 1-474
+primatrix_maxtext_vs_megatron_pretrain_report.html
+  s_83b442072dfab7::t_b5c7cb72003af8 1-621
+primatrix_maxtext_vs_megatron_report.html
+  s_83b442072dfab7::t_b55837b2274b48 1-782
+pyproject.toml
+  s_83b442072dfab7::t_4cc7e2099c1d8e 32
+src/maxtext/common/checkpointing.py
+  s_83b442072dfab7::t_f36c347686571d 1013-1028
+src/maxtext/common/goodput.py
+  s_83b442072dfab7::t_e027fc2c157a8b 88-115,162-174
+src/maxtext/configs/models/ling3-flash.yml
+  s_83b442072dfab7::t_df26acca77f4b3 140,166
+src/maxtext/configs/models/ling3-plus.yml
+  s_83b442072dfab7::t_a67387a35893e7 62-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "de883e2e49dbd0ac269157b18ff1b3f524c2f25d",
+  "prompts": {},
+  "sessions": {
+    "s_83b442072dfab7": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "5ba8d1c8-e244-4cb5-a458-db4919604ed8",
+        "model": "glink/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "wenqiao.hys <wenqiao.hys@antgroup.com>"
+    }
+  }
+}
