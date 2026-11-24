@@ -1,0 +1,21 @@
+src/maxtext/layers/remat_utils.py
+  s_55eeb8380e22dc::t_1fe022e4464497 139-148
+tests/unit/remat_utils_test.py
+  s_55eeb8380e22dc::t_53658af7474f50 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bbc528189c5d2d01596a9a3bc77bb396c1b7c0ee",
+  "prompts": {},
+  "sessions": {
+    "s_55eeb8380e22dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20c29-9c29-7d01-bcc1-864ea51faa8b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

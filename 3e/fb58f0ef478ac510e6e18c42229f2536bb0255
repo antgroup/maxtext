@@ -1,0 +1,65 @@
+src/maxtext/input_pipeline/antvl/builder.py
+  s_5118e5af5655c2::t_8fec53acec777e 76,96,133-134,490
+src/maxtext/input_pipeline/antvl/external_state.py
+  s_5118e5af5655c2::t_e8f7cd7605af31 358-361,419-422
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_5118e5af5655c2::t_08050219b24176 5,134,280-284,384-386,398,415,572-573,578-579,588-621,641-651,656,658-667,675,677-678,685-691,693-695,699-701,722,735-753,918-1013,1027,1042,1049-1050,1053,1055-1057
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_5118e5af5655c2::t_2d8cc0125f53ee 23-33,165-167
+src/maxtext/input_pipeline/antvl/offline_pack_build.py
+  s_5118e5af5655c2::t_5d97d3a204106b 1-135
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_efc0fd56022dbf::t_b017d289104dda 9,108,179
+src/maxtext/input_pipeline/antvl/offline_pack_gcs_prepare.py
+  s_5118e5af5655c2::t_8126cf714f84fd 1-531
+src/maxtext/input_pipeline/antvl/offline_pack_objects.py
+  s_5118e5af5655c2::t_697af73652b94a 1-140
+src/maxtext/input_pipeline/antvl/offline_pack_prepare.py
+  s_efc0fd56022dbf::t_66e08f1f8cb91f 10,19-27,41-45,63-66,77-112,153-154,191,217-218,244-283,290,301,356-368,389,393,405-417,419-421,423-425,429-432,439,443,453-454,456-457,472-490,492-495
+src/maxtext/input_pipeline/antvl/offline_pack_replay.py
+  s_efc0fd56022dbf::t_5e1afdca0281e1 12-13,55-61,107-112,173-174,186,258-272,277-278,281-283,302,306-309
+src/maxtext/input_pipeline/antvl/offline_pack_state.py
+  s_5118e5af5655c2::t_0850f5b423ea47 1-83
+src/maxtext/input_pipeline/antvl/processors.py
+  s_5118e5af5655c2::t_33f234bfbd81da 112-118,138-150,918-919,979-985
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_efc0fd56022dbf::t_91e7793fb399a6 180-182,201
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_5118e5af5655c2::t_3a4cd18d58d178 279-289,297,551-558,570,1149-1157,1173,1452,1454-1459,1547,2027-2031
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_5118e5af5655c2::t_d1da9c1b57aa5a 732-761,827-830,873-875,957,982-996,1000,1017,1024,1063-1070
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_5118e5af5655c2::t_13e24a5816f927 459-464,514-517
+src/maxtext/input_pipeline/vl_static_config.py
+  s_5118e5af5655c2::t_dbb4d625fd22a4 15,151,169
+tools/antvl/prepare_offline_pack.py
+  s_efc0fd56022dbf::t_7207acfb599399 20-24,29-33,35-36,41-75
+tools/antvl/replay_offline_pack.py
+  s_efc0fd56022dbf::t_5e175bd9f2e1e7 23,34
+tools/antvl/run_reference_cpu.py
+  s_efc0fd56022dbf::t_d9b15adf892778 7-8,56-75,134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3efb58f0ef478ac510e6e18c42229f2536bb0255",
+  "prompts": {},
+  "sessions": {
+    "s_5118e5af5655c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed24-61e7-7381-9697-d00cfa0b1cdc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    },
+    "s_efc0fd56022dbf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f78e-71eb-7592-978e-02a807b56296",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

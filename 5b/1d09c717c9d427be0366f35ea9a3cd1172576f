@@ -1,0 +1,19 @@
+tests/unit/train_compile_test.py
+  s_c7f4dfc4a98788::t_3bdb968acb8244 105-112,115,171-174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5b1d09c717c9d427be0366f35ea9a3cd1172576f",
+  "prompts": {},
+  "sessions": {
+    "s_c7f4dfc4a98788": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e381-545f-7e01-8177-3bd7e020ae01",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

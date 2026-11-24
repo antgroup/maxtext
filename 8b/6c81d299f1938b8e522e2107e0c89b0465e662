@@ -1,0 +1,19 @@
+tests/unit/mx_qat_test.py
+  s_c4fd29b93d6774::t_b6715c03013a74 1-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8b6c81d299f1938b8e522e2107e0c89b0465e662",
+  "prompts": {},
+  "sessions": {
+    "s_c4fd29b93d6774": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2066c-a79b-75d3-b3aa-5104ff122734",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

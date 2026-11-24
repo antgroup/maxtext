@@ -1,0 +1,25 @@
+src/maxtext/configs/types.py
+  s_5118e5af5655c2::t_be1e896688411d 5112-5113
+src/maxtext/trainers/pre_train/train.py
+  s_5118e5af5655c2::t_661aa428201a56 555,559
+src/maxtext/utils/per_dataset_loss.py
+  s_5118e5af5655c2::t_284ff6bba3f0b8 144-149,153
+src/maxtext/utils/vocabulary_tiling.py
+  s_5118e5af5655c2::t_2cb8f4b9d3f704 29,41,58,60,141-153,157,181-197,200-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3b0ce76b0ef5add1f632d48c2c1ec00f4443e05a",
+  "prompts": {},
+  "sessions": {
+    "s_5118e5af5655c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed24-61e7-7381-9697-d00cfa0b1cdc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

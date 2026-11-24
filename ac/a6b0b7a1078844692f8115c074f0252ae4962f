@@ -1,0 +1,21 @@
+tests/unit/mx_qat_test.py
+  s_c4fd29b93d6774::t_b1b3fba5965e1a 93,135,151,244-245,259-260,262-263,265-268,272,277-280,282,302
+tests/unit/moe_test.py
+  s_c4fd29b93d6774::t_b1b3fba5965e1a 647-648
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "aca6b0b7a1078844692f8115c074f0252ae4962f",
+  "prompts": {},
+  "sessions": {
+    "s_c4fd29b93d6774": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2066c-a79b-75d3-b3aa-5104ff122734",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

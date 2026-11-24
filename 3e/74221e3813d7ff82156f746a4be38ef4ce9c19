@@ -1,0 +1,21 @@
+tests/unit/latent_moe_powlu_test.py
+  s_221c9446aeb8fb::t_7b1eda3fbb8f4b 269-281
+src/maxtext/configs/types.py
+  s_221c9446aeb8fb::t_c6e0175239aac6 1019-1022
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3e74221e3813d7ff82156f746a4be38ef4ce9c19",
+  "prompts": {},
+  "sessions": {
+    "s_221c9446aeb8fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a655-3595-7dd2-8cbf-20de45ae6eda",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
