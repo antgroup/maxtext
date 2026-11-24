@@ -1,0 +1,21 @@
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  s_1aef64069ab372::t_e4b6084d64460b 432-433,904,908,910-913,930-933,942-943
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  s_1aef64069ab372::t_fa3cb98fc6e550 1440-1442
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4fa8bb3106028a4b6a421a30a19b44d36cfc7422",
+  "prompts": {},
+  "sessions": {
+    "s_1aef64069ab372": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f72d-f97f-7082-a456-b89dfdc0d212",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+src/maxtext/tools/hlo/runtime/template_compile.py
+  s_49894517e32ba5::t_e833abe6ca252e 93-119
+src/maxtext/trainers/pre_train/train.py
+  s_49894517e32ba5::t_d846b27b70e439 1479-1482,1520,1525-1526,1531-1534
+src/maxtext/trainers/pre_train/train_compile.py
+  s_49894517e32ba5::t_fb7924c631dded 161,179
+src/maxtext/utils/maxtext_utils.py
+  s_49894517e32ba5::t_25b835983ff56d 130-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "56bcc3f5a72550e04f88dd17b9b4f5f9fbe5338c",
+  "prompts": {},
+  "sessions": {
+    "s_49894517e32ba5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207cf-86df-7751-bdd5-bba40993db4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

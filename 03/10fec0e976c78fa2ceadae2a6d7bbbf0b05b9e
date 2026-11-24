@@ -1,0 +1,35 @@
+src/maxtext/configs/types.py
+  s_5118e5af5655c2::t_8e29855315e338 5063-5074,5077
+src/maxtext/layers/attention_mla.py
+  s_5118e5af5655c2::t_f21f0b7327ba9f 1079
+src/maxtext/layers/dsa_production.py
+  s_5118e5af5655c2::t_ee7284418036ef 612,655,745,812-813,858,898,916
+src/maxtext/layers/multi_token_prediction.py
+  s_5118e5af5655c2::t_36a114e6679632 322,335,358-362,426,553
+src/maxtext/models/models.py
+  s_5118e5af5655c2::t_2689264bef6040 386-390
+src/maxtext/trainers/pre_train/train.py
+  s_5118e5af5655c2::t_fe2ce4b818a05f 94-97,293-329,400-411,443-444,474,476,746-750,966-977,988
+src/maxtext/utils/gradient_accumulation.py
+  s_5118e5af5655c2::t_dc51851722f25a 116,243-244,250,270
+tests/unit/loss_weighting_test.py
+  s_5118e5af5655c2::t_39e2f0ea57dabb 193-264
+tools/antvl/probe_encrypted_jsonl.py
+  s_5118e5af5655c2::t_45e0d2a18688e4 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0310fec0e976c78fa2ceadae2a6d7bbbf0b05b9e",
+  "prompts": {},
+  "sessions": {
+    "s_5118e5af5655c2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed24-61e7-7381-9697-d00cfa0b1cdc",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
