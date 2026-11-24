@@ -1,0 +1,19 @@
+src/maxtext/configs/models/ling3-tiny-vl.yml
+  s_d6fb1a587abe75::t_dd10e5f3f8dd00 169-170,173,176,178-180,182,184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f163992fe511def9c5f754416e8f31b01f50c8d3",
+  "prompts": {},
+  "sessions": {
+    "s_d6fb1a587abe75": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a63d-c7f9-7273-8951-3c7f342f67f7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

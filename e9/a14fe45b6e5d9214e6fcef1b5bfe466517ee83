@@ -1,0 +1,27 @@
+tests/unit/kernel_block_size_sweep_test.py
+  s_d6fb1a587abe75::t_d013c2200a259e 31,52-53
+benchmarks/kernel_block_size_sweep.py
+  s_d6fb1a587abe75::t_cd0e961e78b046 18,26,96-97,1176
+docs/guides/optimization/benchmark_and_performance.md
+  s_d6fb1a587abe75::t_4563a0235e2fb7 136-139,149-161
+src/maxtext/configs/models/ling3-tiny-vl.yml
+  s_d6fb1a587abe75::t_f12a8d9060ae93 169-170,172-175,178,180,182,184-185,188
+src/maxtext/configs/models/ling3-tiny.yml
+  s_d6fb1a587abe75::t_b02251f7a4d557 111-112,114-117,120,122,124,126-127,130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e9a14fe45b6e5d9214e6fcef1b5bfe466517ee83",
+  "prompts": {},
+  "sessions": {
+    "s_d6fb1a587abe75": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a63d-c7f9-7273-8951-3c7f342f67f7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

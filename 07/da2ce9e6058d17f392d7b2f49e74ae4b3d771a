@@ -1,0 +1,49 @@
+src/maxtext/configs/base.yml
+  s_9128c46ba57206::t_ae8cb28518266d 995
+src/maxtext/configs/types.py
+  s_9128c46ba57206::t_cd433fb9dad72b 3137-3140
+src/maxtext/tools/hlo/README.md
+  s_9128c46ba57206::t_aa376b47fcf822 388-392
+src/maxtext/tools/hlo/analysis/fusion.cc
+  s_9128c46ba57206::t_a3f6ac2cd285b6 826-845
+src/maxtext/tools/hlo/bindings/pass_bridge.py
+  s_9128c46ba57206::t_16b0eb98f8643c 676
+src/maxtext/tools/hlo/bindings/pass_codec.cc
+  s_9128c46ba57206::t_2c7016fd87bc93 20-21
+src/maxtext/tools/hlo/hook.py
+  s_9128c46ba57206::t_32182e9ec5de8b 130,209,658,733,799,852,904,964,1019,1136,1247,1324,1474-1476
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_planning.h
+  s_9128c46ba57206::t_7fd3750744d6cf 18
+src/maxtext/tools/hlo/passes/collective_pipeline/hlo_pass.py
+  s_9128c46ba57206::t_48c6444d8c2ab8 205,212,227,269,289-290
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_candidates.cc
+  s_9128c46ba57206::t_d4e55be153afd3 77
+tests/unit/hlo/collective_planning_probe.cc
+  s_9128c46ba57206::t_8647e4e3e6ec43 500-501,1338-1339
+tests/unit/hlo/hlo_collective_pre_planning_test.py
+  s_9128c46ba57206::t_ebee2fcd9d99c7 689-704
+tests/unit/hlo/hlo_fusion_slicing_test.py
+  s_9128c46ba57206::t_9ee7e440452296 14,372-391,503-513
+tests/unit/hlo/support/placement.py
+  s_9128c46ba57206::t_a655e45745a267 246
+tests/unit/pyconfig_test.py
+  s_9128c46ba57206::t_d9ebda854ab32f 34-40
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_9128c46ba57206::t_9537714a1b17dd 62,91-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "07da2ce9e6058d17f392d7b2f49e74ae4b3d771a",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

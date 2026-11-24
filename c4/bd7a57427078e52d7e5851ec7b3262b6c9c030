@@ -1,0 +1,26 @@
+docs/guides/mla_segment_tile_skip.md
+  s_cb3a0bb649feda::t_17ac555fef03de 42-52
+tests/unit/mla_segment_splash_test.py
+  s_cb3a0bb649feda::t_005e0d2414a0f8 408-410
+  s_cb3a0bb649feda::t_17ac555fef03de 462-463,469,477
+  s_cb3a0bb649feda::t_3715937e5b8aa4 243,283,291,293,316-317
+  s_cb3a0bb649feda::t_e0ad5c9637de75 347-407,411-416
+src/maxtext/layers/attention_op.py
+  s_cb3a0bb649feda::t_ec2319c5fba72d 1524-1525
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c4bd7a57427078e52d7e5851ec7b3262b6c9c030",
+  "prompts": {},
+  "sessions": {
+    "s_cb3a0bb649feda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a99a-a8b5-7aa2-b7e9-ffcce8fa3438",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

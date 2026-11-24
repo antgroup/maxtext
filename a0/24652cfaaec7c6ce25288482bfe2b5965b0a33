@@ -1,0 +1,22 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  h_44a71ae2c427b5 14,17-28,76,108,111-122,222-224,234,303-305,394,446,507-508,514,968,970
+.github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
+  h_44a71ae2c427b5 5-6,60-75,77,79,129-132,161-169,244,420-425
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  h_44a71ae2c427b5 146-148,159-161,164-174,265,268,280,285-287,297,427-429,439-441
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  h_44a71ae2c427b5 52-65
+tests/unit/tiny_vl_ci_review_test.py
+  h_44a71ae2c427b5 33-60,63,107-110,114,132-136,140-141,179,189,195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a024652cfaaec7c6ce25288482bfe2b5965b0a33",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+tests/unit/deploy/hf_conversion/watcher_test.py
+  h_4eaa2209a71a46 1047-1048
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f7494a2f37439df2720a17502df9cefc25a3a486",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

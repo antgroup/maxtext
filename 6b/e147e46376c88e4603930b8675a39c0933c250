@@ -1,0 +1,51 @@
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_373ee26b3c9709::t_f9fc50adf7b86b 339,373,622,645
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_5fbce7e39eca1d 1558-1560,2238-2244
+  s_373ee26b3c9709::t_d72ec30fbc6e23 1561-1563,1565,2237,2245
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_373ee26b3c9709::t_f9fc50adf7b86b 213,234
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_373ee26b3c9709::t_d72ec30fbc6e23 7,13-15,152,210,328,331,337-339,341,343-355,362-369,373-374
+src/maxtext/input_pipeline/antvl/builder.py
+  s_373ee26b3c9709::t_f9fc50adf7b86b 328,388
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_373ee26b3c9709::t_f9fc50adf7b86b 262,274
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_373ee26b3c9709::t_08a048acbd32bf 4,27-38,43-44,71-76,116-122,124-134,213
+  s_373ee26b3c9709::t_6b0bc9a88b3653 135
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_a33b46bb3db6da 1111
+  s_373ee26b3c9709::t_75a638e6e94d87 1178-1179,1187-1188
+tests/unit/antvl/offline_pack_test.py
+  s_373ee26b3c9709::t_a33b46bb3db6da 344-347
+tests/unit/antvl/media_read_reuse_test.py
+  s_373ee26b3c9709::t_6b0bc9a88b3653 445,455-457
+  s_373ee26b3c9709::t_a33b46bb3db6da 402
+  s_373ee26b3c9709::t_8cfda3ca0179db 13,403,411-444,446-454
+tests/unit/antvl/consumer_buffer_lifetime_test.py
+  s_373ee26b3c9709::t_8cfda3ca0179db 4,6,8,12-14,50-52,55-100
+  s_373ee26b3c9709::t_5fbce7e39eca1d 54
+  s_373ee26b3c9709::t_6b0bc9a88b3653 53
+tests/unit/antvl/global_placement_simulation_test.py
+  s_373ee26b3c9709::t_24fd2a902b7b2f 97,122-128,148
+  s_373ee26b3c9709::t_a33b46bb3db6da 24,32-42,90-93,98,108-111,116
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_373ee26b3c9709::t_f9fc50adf7b86b 1152,1212-1216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6be147e46376c88e4603930b8675a39c0933c250",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

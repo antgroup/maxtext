@@ -1,0 +1,27 @@
+src/maxtext/tools/hlo/cost/cost_model.cc
+  s_9128c46ba57206::t_569e155326908c 23-38,770,1139,1151-1152,1176,1185,1402-1405,1889-1891,1900-1905,1912,1914-1916,1922-1925,1927-1936,1939-1943,1946,1949-1981,2001-2005,2035,2037-2043,2065-2066
+src/maxtext/tools/hlo/cost/cost_model.h
+  s_9128c46ba57206::t_90234f82e14af9 146
+src/maxtext/tools/hlo/cost/scheduling_costs.h
+  s_9128c46ba57206::t_60c271e9b96601 83-86,184-192,198,252
+tests/unit/hlo/hlo_placement_analysis_test.py
+  s_9128c46ba57206::t_77f40af193bffa 240-309
+tests/unit/hlo/program_checkpoint_probe.cc
+  s_9128c46ba57206::t_e7413073305722 223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "77ebb9f1642489e97fce26f933ea7a3d101dc48b",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
