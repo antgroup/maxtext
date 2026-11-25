@@ -1,0 +1,19 @@
+.github/workflows/ling3-tiny-vl-csa-1m-fp8-reference.yml
+  s_3acc833b37012b::t_cac74217e4a6d3 6-7,17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "de812a47250a24a64dbeb531e51036b73d311cb9",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
