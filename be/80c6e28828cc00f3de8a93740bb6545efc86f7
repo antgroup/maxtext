@@ -1,0 +1,39 @@
+src/maxtext/tools/hlo/passes/collective_pipeline/dcn_pipeline.cc
+  s_9128c46ba57206::t_a035a2f5bbcb1c 50-69,72-84,92-94,98,121-124,126-127,131,143-144
+  s_9128c46ba57206::t_c0ae6cfe9bc2aa 70-71,85-91,128,134-138
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
+  s_9128c46ba57206::t_a035a2f5bbcb1c 1744-1746,1755-1757
+  s_9128c46ba57206::t_c0ae6cfe9bc2aa 1741-1742
+  s_9128c46ba57206::t_c2c7b9cc9b4624 1743,1747-1754,1762
+  s_9128c46ba57206::t_baf54d5e50c5e7 1758-1761
+  s_9128c46ba57206::t_5a58954480a369 1737-1740
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.h
+  s_9128c46ba57206::t_a035a2f5bbcb1c 376
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.cc
+  s_9128c46ba57206::t_a035a2f5bbcb1c 101-104,300-301
+  s_9128c46ba57206::t_4d464134695c2f 186,221
+  s_9128c46ba57206::t_41eca538c8d11c 157
+tests/unit/hlo/fixtures/pipeline.py
+  s_9128c46ba57206::t_4c889ea4076794 1077,1084-1088
+  s_9128c46ba57206::t_264b87ed755126 1141-1187
+src/maxtext/tools/hlo/README.md
+  s_9128c46ba57206::t_f37c317980daf7 131-137
+tests/unit/hlo/hlo_forward_dcn_hoist_test.py
+  s_9128c46ba57206::t_670989eb7ca30c 20,436-497
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "be80c6e28828cc00f3de8a93740bb6545efc86f7",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

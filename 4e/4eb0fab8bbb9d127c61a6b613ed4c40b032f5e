@@ -1,0 +1,25 @@
+src/maxtext/tools/hlo/cost/cost_model.cc
+  s_9128c46ba57206::t_620f04e7d08e06 1968-1971
+src/maxtext/tools/hlo/cost/scheduling_costs.h
+  s_9128c46ba57206::t_620f04e7d08e06 189-191
+tests/unit/hlo/hlo_placement_analysis_test.py
+  s_9128c46ba57206::t_bf0163e8817160 284-321
+src/maxtext/tools/hlo/passes/collective_pipeline/ici_pipeline.cc
+  s_9128c46ba57206::t_620f04e7d08e06 69-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4e4eb0fab8bbb9d127c61a6b613ed4c40b032f5e",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

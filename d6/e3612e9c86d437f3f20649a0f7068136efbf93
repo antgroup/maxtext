@@ -1,0 +1,19 @@
+tests/unit/antvl/pregen_index_test.py
+  s_f616f0a82a2045::t_b123358bc6f3a2 16,23,36-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d6e3612e9c86d437f3f20649a0f7068136efbf93",
+  "prompts": {},
+  "sessions": {
+    "s_f616f0a82a2045": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f964-4b6b-78c0-a19e-9ea838578e8c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

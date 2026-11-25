@@ -1,0 +1,23 @@
+pyproject.toml
+  s_c7f4dfc4a98788::t_e86e71e5ad49ac 45-46
+src/maxtext/configs/types.py
+  s_c7f4dfc4a98788::t_2b2a4825a0b244 947,4877-4881
+src/maxtext/layers/dsa_production.py
+  s_c7f4dfc4a98788::t_79bf348b5110c2 95,114-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9313eafe3880fb779a0ff3de18f4a025fdaaac3e",
+  "prompts": {},
+  "sessions": {
+    "s_c7f4dfc4a98788": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e381-545f-7e01-8177-3bd7e020ae01",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

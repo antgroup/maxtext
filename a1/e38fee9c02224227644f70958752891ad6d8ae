@@ -1,0 +1,23 @@
+src/maxtext/trainers/pre_train/train.py
+  s_373ee26b3c9709::t_d64ea2fc7c6bb4 1368
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_d64ea2fc7c6bb4 1179,1181,1188,1235,1242-1243,1247
+src/maxtext/common/data_loader.py
+  s_373ee26b3c9709::t_d64ea2fc7c6bb4 143,146-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a1e38fee9c02224227644f70958752891ad6d8ae",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

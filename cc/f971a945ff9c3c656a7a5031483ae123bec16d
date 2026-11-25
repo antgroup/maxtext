@@ -1,0 +1,30 @@
+tests/unit/antvl/offline_pack_test.py
+  s_83760685e78040::t_490bf0a11c644a 305,310,321,328,334,344-348
+  s_83760685e78040::t_e807867e3ea4fa 302-304,331-333
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_83760685e78040::t_2cdcc41e947259 4,6,82,85,119,128-149,223-227
+src/maxtext/input_pipeline/antvl/offline_pack_prepare.py
+  s_83760685e78040::t_6e1d8908857171 18,38,46-47,49,137-138
+src/maxtext/input_pipeline/antvl/offline_pack_schedule.py
+  s_83760685e78040::t_c933fff4b9a8a5 30-43,99,101,133-134,138,141,148-172
+src/maxtext/input_pipeline/antvl/offline_pack_state.py
+  s_83760685e78040::t_e83d273ebb11d4 6,15-16,46-48
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_83760685e78040::t_f90a0ed0816eee 48-50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ccf971a945ff9c3c656a7a5031483ae123bec16d",
+  "prompts": {},
+  "sessions": {
+    "s_83760685e78040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-5621-7582-b674-f5a2cc224c2f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

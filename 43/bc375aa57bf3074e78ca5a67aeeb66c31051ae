@@ -1,0 +1,25 @@
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_1e34323d7fa09b::t_ec563a652e97d6 2,14-18,34,54-71,106,108-116
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_1e34323d7fa09b::t_ec563a652e97d6 9-14
+tests/unit/plus_vl_enhance_ci_test.py
+  s_1e34323d7fa09b::t_d70b863bbab609 210-243
+scripts/ci/plus_vl_enhance_ci.py
+  s_1e34323d7fa09b::t_ec563a652e97d6 38-58,305,315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "43bc375aa57bf3074e78ca5a67aeeb66c31051ae",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

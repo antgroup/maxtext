@@ -1,0 +1,36 @@
+src/maxtext/configs/base.yml
+  h_44a71ae2c427b5 995
+src/maxtext/tools/hlo/README.md
+  h_44a71ae2c427b5 388-392
+src/maxtext/tools/hlo/bindings/pass_bridge.py
+  h_44a71ae2c427b5 676
+src/maxtext/tools/hlo/bindings/pass_codec.cc
+  h_44a71ae2c427b5 20-21
+src/maxtext/tools/hlo/hook.py
+  h_44a71ae2c427b5 130,209,658,733,799,852,904,964,1019,1136,1247,1324,1474-1476
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_planning.h
+  h_44a71ae2c427b5 18
+src/maxtext/tools/hlo/passes/collective_pipeline/hlo_pass.py
+  h_44a71ae2c427b5 205,212,227,269,289-290
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_candidates.cc
+  h_44a71ae2c427b5 77
+tests/unit/hlo/collective_planning_probe.cc
+  h_44a71ae2c427b5 500-501,1338-1339
+tests/unit/hlo/hlo_collective_pre_planning_test.py
+  h_44a71ae2c427b5 689-704
+tests/unit/hlo/hlo_fusion_slicing_test.py
+  h_44a71ae2c427b5 14,503-513
+tests/unit/hlo/support/placement.py
+  h_44a71ae2c427b5 246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e673a754b75a29ee109d86afa7a56a9384ffc8d4",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

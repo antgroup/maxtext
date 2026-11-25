@@ -1,0 +1,19 @@
+src/maxtext/trainers/pre_train/train_compile.py
+  s_c7f4dfc4a98788::t_51caa4a4ef8045 34,53-75,202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1626de60ec13fc5c8a25acb21e7746a029f238df",
+  "prompts": {},
+  "sessions": {
+    "s_c7f4dfc4a98788": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e381-545f-7e01-8177-3bd7e020ae01",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/maxtext/utils/plus_vl_cp.py
+  s_2e514483d1d65b::t_ea4962fae75d25 8-10,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "00337b34c40d67e016529a51834883ceda809712",
+  "prompts": {},
+  "sessions": {
+    "s_2e514483d1d65b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017f-4642-7c62-9cb7-99601a2b89c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

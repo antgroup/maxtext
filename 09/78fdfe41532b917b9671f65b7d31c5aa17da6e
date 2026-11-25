@@ -1,0 +1,19 @@
+tests/unit/plus_vl_256k_ci_test.py
+  s_0aa1f29e47e462::t_028de84c238284 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0978fdfe41532b917b9671f65b7d31c5aa17da6e",
+  "prompts": {},
+  "sessions": {
+    "s_0aa1f29e47e462": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19b08-06a7-72f1-bd23-d6ec81964d51",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

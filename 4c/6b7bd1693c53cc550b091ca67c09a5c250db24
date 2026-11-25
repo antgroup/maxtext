@@ -1,0 +1,16 @@
+src/maxtext/tools/hlo/cost/cost_model.cc
+  h_44a71ae2c427b5 1531-1532,1536
+tests/unit/hlo/scheduling_graph_probe.cc
+  h_44a71ae2c427b5 157-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4c6b7bd1693c53cc550b091ca67c09a5c250db24",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

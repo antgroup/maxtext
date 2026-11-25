@@ -1,0 +1,63 @@
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_373ee26b3c9709::t_54c913bddeb1a5 337,363-368
+src/maxtext/trainers/pre_train/train.py
+  s_373ee26b3c9709::t_69855888ea047d 409
+tests/unit/vl_global_placement_test.py
+  s_373ee26b3c9709::t_b54086ac5f8ec0 529-530,545
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_373ee26b3c9709::t_54c913bddeb1a5 54,57,310-315,327
+  s_373ee26b3c9709::t_5760c854a5786d 320-323
+  s_373ee26b3c9709::t_8d4d079dbbf637 316-319,324-326
+src/maxtext/layers/dsa_production.py
+  s_373ee26b3c9709::t_5760c854a5786d 858-880
+  s_373ee26b3c9709::t_69855888ea047d 633,672-673,683-684,686,731,804-808,822,848,899,918
+src/maxtext/configs/types.py
+  s_373ee26b3c9709::t_f0158b527b3e68 5288-5306,5308-5309,5311-5313,5320
+src/maxtext/multimodal/training.py
+  s_373ee26b3c9709::t_eae47165352c95 190,192-193,195,202-203
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_69855888ea047d 1231-1232
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_373ee26b3c9709::t_54c913bddeb1a5 65-67
+src/maxtext/utils/sharding.py
+  s_373ee26b3c9709::t_6754779f6b610e 85-88
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_373ee26b3c9709::t_5760c854a5786d 563
+  s_373ee26b3c9709::t_adcefb28da68ba 572
+  s_373ee26b3c9709::t_846b55542a961e 557-562,564-571,573-587
+tests/unit/antvl/offline_pack_test.py
+  s_373ee26b3c9709::t_56fb66fc51136f 202-203,306-328
+  s_373ee26b3c9709::t_a7f364208ca09e 329
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_69855888ea047d 1633-1637,1639-1640
+  s_373ee26b3c9709::t_7cecaca8bd98e5 1332-1333,1638
+src/maxtext/layers/attention_mla.py
+  s_373ee26b3c9709::t_69855888ea047d 1109
+tests/unit/multimodal_training_adapter_test.py
+  s_373ee26b3c9709::t_b54086ac5f8ec0 34,42
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_846b55542a961e 1062,1131
+  s_373ee26b3c9709::t_fa5fd0d64999bf 1048,1063-1065,1119-1120,1128-1129
+  s_373ee26b3c9709::t_53dd58d8b2535c 1130
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_373ee26b3c9709::t_601e8a27582359 176
+  s_373ee26b3c9709::t_54c913bddeb1a5 155-156,162-175,178,189,193-194,199-210,213-229
+  s_373ee26b3c9709::t_8d4d079dbbf637 195-198
+  s_373ee26b3c9709::t_938e11d9b0b87e 230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b4f65a676bde065edb31e69883bf2e64545245e1",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

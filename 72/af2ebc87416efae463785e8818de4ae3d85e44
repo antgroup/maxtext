@@ -1,0 +1,83 @@
+scripts/comm/xla_flags_common.sh
+  s_9648137d2fd6ee::t_59d8997d277135 64-65,70
+experiment/gpu356903216-bf16-alignment/README.md
+  s_9648137d2fd6ee::t_59d8997d277135 1-34
+tests/unit/ling3_vl_frame_alignment_test.py
+  s_9648137d2fd6ee::t_def818842c314f 8,182-224
+docs/guides/ling3_vl_vision_attention.md
+  s_9648137d2fd6ee::t_59d8997d277135 202-227
+experiment/gpu356903216-bf16-alignment/alignment.yaml
+  s_9648137d2fd6ee::t_59d8997d277135 1-85
+src/maxtext/common/checkpointing.py
+  s_9648137d2fd6ee::t_d9d9a8eef2eaf0 2705-2716
+src/maxtext/configs/base.yml
+  s_9648137d2fd6ee::t_829b0085045c56 1491-1492,1542-1543
+src/maxtext/configs/models/ling3-tiny-vl.yml
+  s_9648137d2fd6ee::t_666aa63565dc16 169-193
+src/maxtext/configs/types.py
+  s_9648137d2fd6ee::t_8c155f036ef57d 763-771,5081
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_9648137d2fd6ee::t_a0a3b04f9bf8db 456-466,1072-1073,1075
+src/maxtext/layers/attention_op.py
+  s_9648137d2fd6ee::t_95deafe5d4bd6c 1703-1713
+src/maxtext/layers/decoders.py
+  s_9648137d2fd6ee::t_10a245cf85bf04 1167-1171
+src/maxtext/layers/segment_splash.py
+  s_9648137d2fd6ee::t_c1bab247698300 273-293,310-313
+src/maxtext/models/ling3_vl.py
+  s_9648137d2fd6ee::t_3349a8c9745dd3 526-535,543-550,837,1021-1022,1024-1027,1033-1037
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  s_9648137d2fd6ee::t_4703088c636461 18-21,206,292-293,1192-1196,1214-1217,1260,2722,2727-2732,2749
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.h
+  s_9648137d2fd6ee::t_80a902c07637f2 462
+src/maxtext/trainers/pre_train/train.py
+  s_9648137d2fd6ee::t_8b464e76ea2d3a 482-491,493-517,868
+src/maxtext/trainers/pre_train/train_compile.py
+  s_9648137d2fd6ee::t_1c855a4342741b 35,107-109,111-113,115-121,123-124
+src/maxtext/utils/aot_init.py
+  s_9648137d2fd6ee::t_94ac6ced79430c 1-77
+src/maxtext/utils/gradient_barrier.py
+  s_9648137d2fd6ee::t_2273b4568e45b4 1-51
+src/maxtext/utils/maxtext_utils.py
+  s_9648137d2fd6ee::t_1471d614354726 1611-1614,1636-1637,1642-1644
+src/maxtext/utils/train_utils.py
+  s_9648137d2fd6ee::t_c3fe34d6ee4dcd 110-112
+src/maxtext/utils/vit_ulysses_layout.py
+  s_9648137d2fd6ee::t_a5983693578cd9 1-70
+src/maxtext/utils/vocabulary_tiling.py
+  s_9648137d2fd6ee::t_9107db70e98f63 30,41-43,60-61,63-65,67,122,135-136,175,178,181-182,193,198-199,266-267,274,281-282,331-336
+tests/unit/aot_init_test.py
+  s_9648137d2fd6ee::t_55e382e81fc211 1-137
+tests/unit/constant_learning_rate_test.py
+  s_9648137d2fd6ee::t_04aecc668739f3 141-163
+tests/unit/external_trainer_state_test.py
+  s_9648137d2fd6ee::t_a5331e81516092 1-59
+tests/unit/hlo/hlo_collective_post_stage_test.py
+  s_9648137d2fd6ee::t_711555c8817af8 21,163-191
+tests/unit/jit_train_compiler_options_test.py
+  s_9648137d2fd6ee::t_e1580c210397ab 1-69
+tests/unit/per_dataset_config_test.py
+  s_9648137d2fd6ee::t_837b9ddc615389 55-68
+tests/unit/vit_ulysses_layout_test.py
+  s_9648137d2fd6ee::t_345500d6aea756 1-66
+tests/unit/vl_global_batch_test.py
+  s_9648137d2fd6ee::t_260a4cf7729eaa 28,133-179
+tests/unit/vocabulary_tiling_gradient_barrier_test.py
+  s_9648137d2fd6ee::t_5e2dcc7f8f2c92 1-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "72af2ebc87416efae463785e8818de4ae3d85e44",
+  "prompts": {},
+  "sessions": {
+    "s_9648137d2fd6ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef10-f407-7473-9e4f-71cc206c4b3e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

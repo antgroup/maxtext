@@ -1,0 +1,22 @@
+src/maxtext/input_pipeline/antvl/chunk_reader.py
+  h_44a71ae2c427b5 9,64-87,321
+src/maxtext/input_pipeline/antvl/materialize.py
+  h_44a71ae2c427b5 133,279-283,832-898,926,936,938-940
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  h_44a71ae2c427b5 366-369
+tests/unit/antvl/chunk_binary_test.py
+  h_44a71ae2c427b5 32-65
+tests/unit/antvl/native_processing_test.py
+  h_44a71ae2c427b5 666-687
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fcdd7475344f66b4327105d4434d342da5620a11",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

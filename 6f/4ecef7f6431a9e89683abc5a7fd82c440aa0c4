@@ -1,0 +1,22 @@
+src/maxtext/tools/hlo/cost/cost_model.cc
+  h_44a71ae2c427b5 752-753,1121,1132,1144,1162-1163,1860-1861,1866-1870,1973-1974,1991-1992,2008
+src/maxtext/tools/hlo/cost/cost_model.h
+  h_44a71ae2c427b5 144-145
+src/maxtext/tools/hlo/cost/scheduling_costs.h
+  h_44a71ae2c427b5 230-231,235-239
+tests/unit/hlo/hlo_program_checkpoint_test.py
+  h_44a71ae2c427b5 7,14-50
+tests/unit/hlo/program_checkpoint_probe.cc
+  h_44a71ae2c427b5 118-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6f4ecef7f6431a9e89683abc5a7fd82c440aa0c4",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

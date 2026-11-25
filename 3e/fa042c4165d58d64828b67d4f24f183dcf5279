@@ -1,0 +1,21 @@
+src/maxtext/checkpoint_conversion/fullstate/ling3_hf_source.py
+  s_bcba157c7163ca::t_d3889c0221b034 1-207
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  s_bcba157c7163ca::t_58256f95a80f4a 1063-1080,1406-1411,1513-1522,1548,1550,1555,1621-1625,1630-1632,1634-1635,1645
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3efa042c4165d58d64828b67d4f24f183dcf5279",
+  "prompts": {},
+  "sessions": {
+    "s_bcba157c7163ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d406-8d72-73d0-9cd0-19bf6eedaeae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

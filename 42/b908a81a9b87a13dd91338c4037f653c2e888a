@@ -1,0 +1,25 @@
+tests/unit/fp8_per_expert_group_quant_test.py
+  s_e12f4bf7a14331::t_7a3aa2f832e4f2 27,452-460,470-494
+tests/unit/configs_value_test.py
+  s_e12f4bf7a14331::t_7a3aa2f832e4f2 197-213
+src/maxtext/configs/base.yml
+  s_e12f4bf7a14331::t_7d6c74bbe35261 170-171,174-175
+src/maxtext/configs/types.py
+  s_e12f4bf7a14331::t_569f3994041690 565,570,574,577,612-617,619
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "42b908a81a9b87a13dd91338c4037f653c2e888a",
+  "prompts": {},
+  "sessions": {
+    "s_e12f4bf7a14331": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e368-b8d4-7673-a24d-e7279b491b3e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

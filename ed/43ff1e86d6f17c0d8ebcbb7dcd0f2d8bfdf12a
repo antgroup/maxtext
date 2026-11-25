@@ -1,0 +1,58 @@
+src/maxtext/tools/hlo/README.md
+  h_44a71ae2c427b5 134-152
+src/maxtext/tools/hlo/ir/hlo_computation.cc
+  h_44a71ae2c427b5 10-14
+src/maxtext/tools/hlo/ir/hlo_computation.h
+  h_44a71ae2c427b5 44-45
+src/maxtext/tools/hlo/ir/hlo_instruction.cc
+  h_44a71ae2c427b5 111-115
+src/maxtext/tools/hlo/ir/hlo_instruction.h
+  h_44a71ae2c427b5 68-70
+src/maxtext/tools/hlo/ir/hlo_module.cc
+  h_44a71ae2c427b5 323,328,341,468-472
+src/maxtext/tools/hlo/ir/hlo_module.h
+  h_44a71ae2c427b5 185,202
+src/maxtext/tools/hlo/ir/hlo_storage.h
+  h_44a71ae2c427b5 51-53
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
+  h_44a71ae2c427b5 14,505-511
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/combine_dcn_all_reduce.cc
+  h_44a71ae2c427b5 10-11,226-229,231,244,250,256,265-275,579-580
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_conflicts.cc
+  h_44a71ae2c427b5 1-176
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_conflicts.h
+  h_44a71ae2c427b5 1-43
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_context.cc
+  h_44a71ae2c427b5 8,37-38
+src/maxtext/tools/hlo/runtime/loader.py
+  h_44a71ae2c427b5 160
+tests/unit/hlo/dcn_conflicts_probe.cc
+  h_44a71ae2c427b5 1-91
+tests/unit/hlo/hlo_ab_pipeline_policy_test.py
+  h_44a71ae2c427b5 20,302-307
+tests/unit/hlo/hlo_collective_pre_stage_test.py
+  h_44a71ae2c427b5 240
+tests/unit/hlo/hlo_dcn_apply_test.py
+  h_44a71ae2c427b5 23,83-84
+tests/unit/hlo/hlo_dcn_combine_plan_test.py
+  h_44a71ae2c427b5 13,23,30-33,88,96-146
+tests/unit/hlo/hlo_dcn_conflicts_test.py
+  h_44a71ae2c427b5 1-190
+tests/unit/hlo/hlo_dcn_module_test.py
+  h_44a71ae2c427b5 20,52
+tests/unit/hlo/hlo_dcn_writeback_test.py
+  h_44a71ae2c427b5 95,97-100,355-357
+tests/unit/hlo/support/pipeline.py
+  h_44a71ae2c427b5 20-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ed43ff1e86d6f17c0d8ebcbb7dcd0f2d8bfdf12a",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

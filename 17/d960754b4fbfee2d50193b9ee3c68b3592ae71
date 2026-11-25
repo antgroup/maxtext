@@ -1,0 +1,19 @@
+.github/ci/flash-vl-256k-kda-compact-vit/recipe.json
+  s_2e514483d1d65b::t_5568b1c13b9da6 2557
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "17d960754b4fbfee2d50193b9ee3c68b3592ae71",
+  "prompts": {},
+  "sessions": {
+    "s_2e514483d1d65b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017f-4642-7c62-9cb7-99601a2b89c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

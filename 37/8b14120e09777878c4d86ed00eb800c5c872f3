@@ -1,0 +1,19 @@
+.github/workflows/aot_compile_ling3.yml
+  s_39ba9ba1bc5f63::t_3b8a8cbf410668 1,6-7,10,17-18,20-29,31,33,35-36,39-40,43,48,50,52,55-62,64,67-73,76-81,83-101,103-109,112-186,188-211,213-219,221-248,251,253-259,261-269,271-274,277-278,280-285,287-301
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "378b14120e09777878c4d86ed00eb800c5c872f3",
+  "prompts": {},
+  "sessions": {
+    "s_39ba9ba1bc5f63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f19a-aa62-7ef1-990e-b34623437288",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

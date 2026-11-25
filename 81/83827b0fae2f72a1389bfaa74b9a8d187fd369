@@ -1,0 +1,27 @@
+.github/workflows/ling3-tiny-vl-csa.yml
+  s_1fe2f1e1b8c4eb::t_1cdf07b0cbe775 1-42
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_1fe2f1e1b8c4eb::t_1cdf07b0cbe775 75,165-166,175
+.github/ci/central-vl-256k-sft/compare.py
+  s_1fe2f1e1b8c4eb::t_1cdf07b0cbe775 1-73
+.github/workflows/ling3-air-vl-csa.yml
+  s_1fe2f1e1b8c4eb::t_1cdf07b0cbe775 1-42
+.github/ci/central-vl-256k-sft/render.py
+  s_1fe2f1e1b8c4eb::t_1cdf07b0cbe775 1-165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8183827b0fae2f72a1389bfaa74b9a8d187fd369",
+  "prompts": {},
+  "sessions": {
+    "s_1fe2f1e1b8c4eb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20969-9ec8-7dd1-89c6-c29587fbfd97",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

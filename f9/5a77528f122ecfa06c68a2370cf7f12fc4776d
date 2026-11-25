@@ -1,0 +1,23 @@
+src/maxtext/configs/pyconfig.py
+  s_05e2b0a0d6a604::t_3024ccd9f5e1c8 155-158
+tests/unit/attention_residual_config_test.py
+  s_05e2b0a0d6a604::t_dc698ef81daf04 130-144
+tests/unit/pyconfig_test.py
+  s_05e2b0a0d6a604::t_19211dbbde9af1 34-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f95a77528f122ecfa06c68a2370cf7f12fc4776d",
+  "prompts": {},
+  "sessions": {
+    "s_05e2b0a0d6a604": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b425-0e08-7882-b523-64304af6b140",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  }
+}

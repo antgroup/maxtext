@@ -1,0 +1,19 @@
+tests/unit/vl_global_batch_test.py
+  s_9648137d2fd6ee::t_be202aaf913b4d 899
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "07bd2485a3fc24ac420f60a4bcd07dad1951b83c",
+  "prompts": {},
+  "sessions": {
+    "s_9648137d2fd6ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef10-f407-7473-9e4f-71cc206c4b3e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}
