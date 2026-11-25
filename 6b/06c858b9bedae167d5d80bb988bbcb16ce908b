@@ -1,0 +1,21 @@
+tests/unit/pyconfig_test.py
+  s_36234cb741fedc::t_1a6b36f90c3030 66-75
+src/maxtext/configs/pyconfig.py
+  s_36234cb741fedc::t_98ada4de10792b 150-154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6b06c858b9bedae167d5d80bb988bbcb16ce908b",
+  "prompts": {},
+  "sessions": {
+    "s_36234cb741fedc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20726-00b5-7fb0-97da-d4a6dbd9c624",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+src/maxtext/input_pipeline/antsft/converter.py
+  s_61c74eb50e9e20::t_3538686b40abf3 10-32,34-37,52-54,60,66-67
+src/maxtext/input_pipeline/antsft/index_builder.py
+  s_61c74eb50e9e20::t_a873bab5841bc9 26-33,312-324
+src/maxtext/input_pipeline/antsft/index_compat.py
+  s_61c74eb50e9e20::t_37e9308c7f0a2a 7,109-127,177,185-187,189-190
+src/maxtext/input_pipeline/antsft/indexed.py
+  s_61c74eb50e9e20::t_17bf4aa4905a24 143-148
+src/maxtext/input_pipeline/antsft/streaming.py
+  s_61c74eb50e9e20::t_6086468bd65fb9 26,251-255
+tests/unit/sft/antsft_conversion_test.py
+  s_61c74eb50e9e20::t_47445a89051237 197-241
+tests/unit/sft/antsft_validation_policy_test.py
+  s_61c74eb50e9e20::t_9e496f84d01ef2 23-24,310-354
+tools/antsft/README.md
+  s_61c74eb50e9e20::t_db3695b002eb7b 44-47,128-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0a741ab8cb3124396a92bbd406f7453f19a433c7",
+  "prompts": {},
+  "sessions": {
+    "s_61c74eb50e9e20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211cf-6eb7-7f92-a5e3-68cc37ade7b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
