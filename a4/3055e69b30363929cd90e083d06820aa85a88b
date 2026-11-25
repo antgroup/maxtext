@@ -1,0 +1,25 @@
+docs/guides/ling3_vit_frame_cp.md
+  s_268238866b6f5b::t_5727a5dce6ae80 17-20
+src/maxtext/models/ling3_vl.py
+  s_268238866b6f5b::t_7ebb3b5126d7d6 902-904
+  s_268238866b6f5b::t_e1944814552a86 44,899-901,905
+tests/unit/vision_frame_cp_test.py
+  s_268238866b6f5b::t_9336d0d8f2b73e 196,213-214
+  s_268238866b6f5b::t_0ee95ebedfe90c 207,212,215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a43055e69b30363929cd90e083d06820aa85a88b",
+  "prompts": {},
+  "sessions": {
+    "s_268238866b6f5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
