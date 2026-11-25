@@ -1,0 +1,19 @@
+DELIVERY_RL_4X_CONCURRENCY_20261126.md
+  s_f8848b835ec888::t_325d8bc7d55094 12-13,16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c3cda4868991a5456980540e2c59305f6e8d6b3c",
+  "prompts": {},
+  "sessions": {
+    "s_f8848b835ec888": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eb591f1a-e56e-4add-bb7a-6b534e4721dc",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "wenqiao.hys <wenqiao.hys@antgroup.com>"
+    }
+  }
+}
