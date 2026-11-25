@@ -1,0 +1,19 @@
+.github/ci/tpu-loss-validation-ling3-flash-64chips-jobset.yaml
+  s_87d4af120bfeba::t_f5e4c3f5bd6dce 112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3ce3af546923cd72ff6fc054b759a34f92e0b96f",
+  "prompts": {},
+  "sessions": {
+    "s_87d4af120bfeba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210ff-0a8e-70e0-b71b-fa43e398e3ad",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
