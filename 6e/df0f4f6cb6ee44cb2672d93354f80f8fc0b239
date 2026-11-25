@@ -1,0 +1,19 @@
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_998c661df1587d::t_880c41f91876d2 572
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6edf0f4f6cb6ee44cb2672d93354f80f8fc0b239",
+  "prompts": {},
+  "sessions": {
+    "s_998c661df1587d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211cc-526f-7833-b975-846ed8ac3b65",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}
