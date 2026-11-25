@@ -1,0 +1,23 @@
+docs/guides/ling3_periodic_data_routing.md
+  s_256a3628ac275f::t_285e6681443f1d 94-98
+tests/unit/antvl/periodic_schedule_test.py
+  s_256a3628ac275f::t_946d48e781808d 349-350,382-387,389,404-420,423,426,435,440,442,444-462,466-467,473-479,698-699,701,703-704,707,721-725,727-731,734
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_256a3628ac275f::t_2dac87aa599ab5 421,426-427
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8b1023c944d6f838816ca4a3d5edb7d6babc3878",
+  "prompts": {},
+  "sessions": {
+    "s_256a3628ac275f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a619-42a1-70c1-abd4-a573573744c8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

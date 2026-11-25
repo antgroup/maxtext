@@ -1,0 +1,46 @@
+docs/guides/hlo_pipeline_builder.md
+  h_44a71ae2c427b5 139-164
+src/maxtext/tools/hlo/passes/collective_pipeline/ab_planning.h
+  h_44a71ae2c427b5 394-395
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_discovery.cc
+  h_44a71ae2c427b5 6,48-259
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
+  h_44a71ae2c427b5 911,941-943
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.cc
+  h_44a71ae2c427b5 350-353,394-400,556
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.h
+  h_44a71ae2c427b5 52-58,73,140-142,202,231
+src/maxtext/tools/hlo/passes/collective_pipeline/hlo_pass.py
+  h_44a71ae2c427b5 206
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_candidates.cc
+  h_44a71ae2c427b5 180-209
+src/maxtext/tools/hlo/passes/collective_placement/hlo_pass.py
+  h_44a71ae2c427b5 321
+tests/unit/hlo/ab_planning_probe.cc
+  h_44a71ae2c427b5 81-82
+tests/unit/hlo/collective_planning_probe.cc
+  h_44a71ae2c427b5 169-179,206,379-386,394
+tests/unit/hlo/fixtures/pipeline.py
+  h_44a71ae2c427b5 1629-1767
+tests/unit/hlo/hlo_ab_pipeline_policy_test.py
+  h_44a71ae2c427b5 30-78
+tests/unit/hlo/hlo_ab_planning_test.py
+  h_44a71ae2c427b5 224-259
+tests/unit/hlo/hlo_collective_planning_test.py
+  h_44a71ae2c427b5 42-155
+tests/unit/hlo/hlo_collective_pre_planning_test.py
+  h_44a71ae2c427b5 56
+tests/unit/hlo/oracles/collectives.py
+  h_44a71ae2c427b5 193,304-305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3c7bc93783691c09d628d02b874f4ddec7f34716",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

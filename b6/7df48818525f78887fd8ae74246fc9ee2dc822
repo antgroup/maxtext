@@ -1,0 +1,14 @@
+src/maxtext/trainers/pre_train/train.py
+  h_b573521424b178 1406-1407,1409-1415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b67df48818525f78887fd8ae74246fc9ee2dc822",
+  "prompts": {},
+  "humans": {
+    "h_b573521424b178": {
+      "author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+docs/reference/core_concepts/attention_residual_fp8.md
+  s_05e2b0a0d6a604::t_d90789889a7396 274-392
+src/MaxText/configs/experiments/attn-res-fp8-history-remat.yml
+  s_05e2b0a0d6a604::t_0aa0b271c684fe 1-19
+src/MaxText/configs/experiments/attn-res-fp8-no-decoder-remat.yml
+  s_05e2b0a0d6a604::t_31f416f436b5e9 1-19
+src/maxtext/configs/attention_residual.py
+  s_05e2b0a0d6a604::t_aee8b267f2b1a7 139-144
+src/maxtext/configs/base.yml
+  s_05e2b0a0d6a604::t_ecff38dce85dc8 1483-1484
+src/maxtext/configs/types.py
+  s_05e2b0a0d6a604::t_66aca254b9686d 2219
+src/maxtext/layers/attention_residual_fp8.py
+  s_05e2b0a0d6a604::t_ce3b25154526a1 225-230,284-331
+src/maxtext/layers/decoders.py
+  s_05e2b0a0d6a604::t_80661a60be1ea2 440-441,460-465,564,1040-1048,1338,1369-1371,1384-1389,1508
+src/maxtext/layers/ling3_scan_layout.py
+  s_05e2b0a0d6a604::t_c263cbce95313b 168-191
+tests/standalone/attention_residual_history_remat_check.py
+  s_05e2b0a0d6a604::t_df9496fd2ea945 1-147
+tests/unit/attention_residual_config_test.py
+  s_05e2b0a0d6a604::t_2666202f9121ee 119-129
+tests/unit/attention_residual_fp8_wiring_test.py
+  s_05e2b0a0d6a604::t_c7422f66f73b59 18,36-40,98,112-114,135,138,146-147,157,161-183
+tools/audit_attention_residual_history.py
+  s_05e2b0a0d6a604::t_7176891ea87893 1-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "76f94f78b4b08295fa2ce3bd1d537105c4cbbf40",
+  "prompts": {},
+  "sessions": {
+    "s_05e2b0a0d6a604": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b425-0e08-7882-b523-64304af6b140",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "无师 <zengzihang.zzh@antgroup.com>"
+    }
+  }
+}

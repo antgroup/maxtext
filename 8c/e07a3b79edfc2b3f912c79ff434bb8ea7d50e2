@@ -1,0 +1,36 @@
+docs/guides/pack_segment_diagnostics.md
+  s_c9c6653401c4bf::t_b44d06434c0b37 1-49,52-99
+  s_c9c6653401c4bf::t_2b192ddb5dc8e2 50-51
+scripts/diagnostics/summarize_pack_segments.py
+  s_c9c6653401c4bf::t_361b1e9e936933 1-47
+tests/unit/pack_segment_stats_test.py
+  s_c9c6653401c4bf::t_f486e3112e74ee 7,22-24,26-34
+  s_c9c6653401c4bf::t_c4abdd1d933ca2 346-396
+  s_c9c6653401c4bf::t_3904cd51adae87 334-345
+  s_c9c6653401c4bf::t_b44d06434c0b37 21,37-54,57-67,115-121,132,195-197,203-204,248-266,276-333
+  s_c9c6653401c4bf::t_65088599b0d657 1-6,8-20,25,35-36,55-56,68-114,122-131,133-194,198-202,205-247,267-275
+src/maxtext/configs/base.yml
+  s_c9c6653401c4bf::t_6483786c5ad9f1 956-962
+src/maxtext/configs/types.py
+  s_c9c6653401c4bf::t_490639f72d037f 2933-2938
+src/maxtext/input_pipeline/pack_segment_stats.py
+  s_c9c6653401c4bf::t_ee71b7b149fe32 1-443
+src/maxtext/trainers/pre_train/train.py
+  s_c9c6653401c4bf::t_0f54b2e5a559c3 96,1277-1278,1370
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8ce07a3b79edfc2b3f912c79ff434bb8ea7d50e2",
+  "prompts": {},
+  "sessions": {
+    "s_c9c6653401c4bf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1be9e-fa2f-7563-8935-d8d4862721f8",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

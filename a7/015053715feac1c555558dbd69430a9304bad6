@@ -1,0 +1,286 @@
+tests/unit/ling3_vl_launch_test.py
+  s_aa407d68f67271::t_80375193c39d92 408,423
+pyproject.toml
+  s_aa407d68f67271::t_80375193c39d92 46-48
+tests/unit/antvl/pregen_index_test.py
+  s_aa407d68f67271::t_80375193c39d92 22,30-35
+docs/guides/sft_pack_dataloader.md
+  s_aa407d68f67271::t_80375193c39d92 207,215-218,230-231,244,246-248,271,277-278,489-588
+  s_aa407d68f67271::t_af382d41d616c3 589
+.github/ci/maxtext-to-dcp-job.yaml
+  s_aa407d68f67271::t_e7548ffe7e1953 4,92,137-140,162-165,215
+.github/workflows/aot_compile_ling3_suite.yml
+  s_aa407d68f67271::t_5780b5d907771b 63,65,188,194
+.github/workflows/convert_maxtext_to_dcp.yml
+  s_aa407d68f67271::t_93a2903f50b7b8 64-68,157,174-175,340,351,379,403
+.github/workflows/hlo_loss_validation_ling3.yml
+  s_aa407d68f67271::t_eb6a965bfdee80 5,39,43,80,84,309,311
+.github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
+  s_aa407d68f67271::t_cff3c4279012f9 39,67
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_aa407d68f67271::t_7c08a1098508ce 359-364
+benchmarks/segment_splash_overflow_benchmark.py
+  s_aa407d68f67271::t_c5ef50c9979c62 1-199
+docs/guides/hlo_pipeline_builder.md
+  s_aa407d68f67271::t_2e06d9c183f2b9 139-164
+docs/guides/ling3_aot_suite.md
+  s_aa407d68f67271::t_d24dcb7b14434d 101-102,112-116,119,143-146,150,153
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_aa407d68f67271::t_b019b9beacea83 50-52
+scripts/ci/ling3_aot_suite.py
+  s_aa407d68f67271::t_6462f5fc264198 48-52,84,86-88,119,132-133,135,191-192,265,772
+scripts/pretrain_ling3_tiny_vl.sh
+  s_aa407d68f67271::t_b035e9e2dc8438 745-754
+src/dependencies/github_deps/post_train_deps.txt
+  s_aa407d68f67271::t_771412f0c7a0cb 4
+src/dependencies/github_deps/pre_train_deps.txt
+  s_aa407d68f67271::t_eb8907f24e65d7 3
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_aa407d68f67271::t_e7d71d65ce048f 45
+src/dependencies/requirements/requirements.txt
+  s_aa407d68f67271::t_d3725d39270cef 43
+src/maxtext/checkpoint_conversion/megatron/dcp_io.py
+  s_aa407d68f67271::t_dad33c375cef0d 462,488-509,513-514,517,521-528,534
+src/maxtext/checkpoint_conversion/to_megatron_dcp.py
+  s_aa407d68f67271::t_e9ccf20f5a7635 208,213,249-257,575-582,608-609,674
+src/maxtext/configs/base.yml
+  s_aa407d68f67271::t_a609d6c2252315 410-415,891,896,909,914,1387-1389,1516-1517,1568-1570
+src/maxtext/configs/types.py
+  s_aa407d68f67271::t_3273bc9250eefe 767-781,1557-1582,2034,2693-2697,2720-2725,3635,3637,4326-4329,4352,4367-4369,4669-4671,4679-4706,4870-4872,4874-4892,5201-5202,5237
+src/maxtext/input_pipeline/antvl/builder.py
+  s_aa407d68f67271::t_afdd74166a6351 76,96,133-134,490
+src/maxtext/input_pipeline/antvl/chunk_reader.py
+  s_aa407d68f67271::t_bca43c86695973 9,64-87,321
+src/maxtext/input_pipeline/antvl/config.py
+  s_aa407d68f67271::t_4a61ae28abe440 71-86
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_aa407d68f67271::t_29c088e9aa7ba0 5,134,280-284,384-386,398,415,572-573,578-579,588-621,641-651,656,658-667,675,677-678,685-691,693-695,699-701,722,735-753,918-1013,1027,1042,1049-1050,1053,1055-1057
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_aa407d68f67271::t_30c5b7f55174e3 7,63-82,244,258,276,280-282
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_aa407d68f67271::t_6d4e2c75f44fab 19-26,75,82-92,385-388
+src/maxtext/input_pipeline/antvl/processors.py
+  s_aa407d68f67271::t_32b3dfa0560c0d 918-919,979-985
+src/maxtext/input_pipeline/antvl/types.py
+  s_aa407d68f67271::t_09d3414dca8309 159,164-165,170,174-177,183,207
+src/maxtext/input_pipeline/load_sharding.py
+  s_aa407d68f67271::t_0407a73c114c63 127-131
+src/maxtext/input_pipeline/sft_auto_ratio.py
+  s_aa407d68f67271::t_6bdf147bf5f908 1-186
+src/maxtext/input_pipeline/sft_epoch.py
+  s_aa407d68f67271::t_f213bdd3502391 4-5,11-12,40-44,54,115-119,188-190,193-201,211,214,217,225,243,253-254,258-278,296-303,313-336,347-354,357-358,361-365,370
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_aa407d68f67271::t_2d0bfc57c6b35c 22-30,1147-1156,1169,1448,1450-1455,1543,2023-2027
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_aa407d68f67271::t_683ee7120b51e0 734-763,829-832,875-877,959,984-998,1002,1019,1026,1065-1072
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_aa407d68f67271::t_300c2b834961f3 459-464,514-517
+src/maxtext/input_pipeline/vl_static_config.py
+  s_aa407d68f67271::t_f5ec438946e7a3 15,169
+src/maxtext/layers/attention_mla.py
+  s_aa407d68f67271::t_c90091410ed3f4 667,759,1627-1630,1640,1646-1674,1707,1717-1718
+src/maxtext/layers/attention_op.py
+  s_aa407d68f67271::t_7f1d0df1d2f1f0 82,86,116-180,620,661-662,727-729,1468-1501,1581-1582,1587-1588,1590-1594,1609-1610,1657-1658,1736-1739,1807-1815,1824-1843,1916-1919,2096,2112-2122
+src/maxtext/layers/attentions.py
+  s_aa407d68f67271::t_0692de25bc7259 341,481
+src/maxtext/layers/segment_splash.py
+  s_aa407d68f67271::t_ef7d14168d1ea3 27-29,365,386,660-731,757-758,764,767-769,781,793,795,814,840
+src/maxtext/models/ling3.py
+  s_aa407d68f67271::t_b794d7aa0916b1 120-122,159
+src/maxtext/models/ling3_vl.py
+  s_aa407d68f67271::t_90c589035a547f 526-540,548-558
+src/maxtext/tools/hlo/analysis/dcn_batches.cc
+  s_aa407d68f67271::t_ec0ccedebf9c0d 16-17
+src/maxtext/tools/hlo/analysis/hlo_semantics.cc
+  s_aa407d68f67271::t_00ed6ce945fd48 8,171,397-398,400,402-403,406-431,722-723,725,729-730,732,737-738,751
+src/maxtext/tools/hlo/analysis/hlo_semantics.h
+  s_aa407d68f67271::t_cbe46b03d7fc19 245-246,303
+src/maxtext/tools/hlo/analysis/schedule_projection.cc
+  s_aa407d68f67271::t_a8e5845db14631 295-298,303
+src/maxtext/tools/hlo/bindings/feature_codec.cc
+  s_aa407d68f67271::t_cd18db758041a5 788
+src/maxtext/tools/hlo/bindings/module_bridge.py
+  s_aa407d68f67271::t_b6d9c1bbcf82ab 87,170,201,279,284,292,343,363,423
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  s_aa407d68f67271::t_63b885ab87b4f8 384
+src/maxtext/tools/hlo/bindings/runtime_api.cc
+  s_aa407d68f67271::t_9491e34cb58a14 465,572
+src/maxtext/tools/hlo/passes/README.md
+  s_aa407d68f67271::t_32ee174b919c25 6-15,27-59
+src/maxtext/tools/hlo/passes/collective_pipeline/ab_planning.h
+  s_aa407d68f67271::t_4240e704706ab1 394-395
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_discovery.cc
+  s_aa407d68f67271::t_c906b74a4b6f93 6,48-259,869,871
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
+  s_aa407d68f67271::t_d888c637f2716f 911,941-943
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.cc
+  s_aa407d68f67271::t_2b5735dee467f9 350-353,394-400,556
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.h
+  s_aa407d68f67271::t_874423629e793d 52-58,73,140-142,202,231
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
+  s_aa407d68f67271::t_ffb43f746cc5db 59-86
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
+  s_aa407d68f67271::t_35bdfd65324066 63-64
+src/maxtext/tools/hlo/passes/collective_pipeline/hlo_pass.py
+  s_aa407d68f67271::t_9be4f8fa122a8a 128,206
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_candidates.cc
+  s_aa407d68f67271::t_91126b17b3016f 180-209
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
+  s_aa407d68f67271::t_9cb1cbff4d028b 132-140,159-163,169,179-232
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.h
+  s_aa407d68f67271::t_4d3acb94bd72f4 3-4,21-37
+src/maxtext/tools/hlo/passes/collective_placement/hlo_pass.py
+  s_aa407d68f67271::t_899f67425089a8 321
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_partition.cc
+  s_aa407d68f67271::t_24ec3de9f3ebae 136-142,145,246-247,253,267
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_partition.h
+  s_aa407d68f67271::t_19309dfadf46a1 72-73
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  s_aa407d68f67271::t_11b66857cc864a 91-95,207,293-297,583-584,586,588-594,1217-1218,1261,1274-1275,1285-1286,2762-2763,2766-2771,2821
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
+  s_aa407d68f67271::t_6c49600d0eec89 269-271,274-279
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/schedule.cc
+  s_aa407d68f67271::t_8fced73ad694f3 16-65
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/schedule.h
+  s_aa407d68f67271::t_ac32114cf88bdc 16-39
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/search.cc
+  s_aa407d68f67271::t_340d4b2f01a265 1370-1382,1386-1387,1389,1392,1409-1411,1414,2630-2631,2649
+src/maxtext/tools/hlo/passes/collective_placement/pre_scheduler/collective_placement_candidates.cc
+  s_aa407d68f67271::t_98d975cda8a5d0 251-253,257
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/__init__.py
+  s_aa407d68f67271::t_c8481ab236c869 15
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/combine_dcn_all_reduce.cc
+  s_aa407d68f67271::t_03751f96d22036 116-117,187-188,202-203,236-237,242-253,352-353,360-362,368-375,378,391-394,401,403-410,413,417,419-432
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/combine_dcn_all_reduce.h
+  s_aa407d68f67271::t_90f417cd507426 7
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_context.cc
+  s_aa407d68f67271::t_c6885ad103be3b 541-549
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_gather_chain.cc
+  s_aa407d68f67271::t_0c6daed0b71af3 8-11,16,38-42,107,109,128-130
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_gather_chain.h
+  s_aa407d68f67271::t_fa715902aeac7d 16-21
+src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
+  s_aa407d68f67271::t_8e7bbb3923402a 78,84,109
+src/maxtext/trainers/pre_train/train.py
+  s_aa407d68f67271::t_4b9a6213296d91 560,569,572-584,930,1461-1462,1480,1556
+src/maxtext/trainers/pre_train/train_compile.py
+  s_aa407d68f67271::t_4fa4d68a117915 32,37,99,122,216,296
+src/maxtext/utils/maxtext_utils.py
+  s_aa407d68f67271::t_5b3e4dbb555726 130-140,325,335-339,2126-2129,2158,2160-2166
+src/maxtext/utils/train_utils.py
+  s_aa407d68f67271::t_dc9e783a62ee4e 99-101,138-151,173
+src/maxtext/utils/vit_ulysses_layout.py
+  s_aa407d68f67271::t_8968973726d173 1-98
+src/maxtext/utils/vocabulary_tiling.py
+  s_aa407d68f67271::t_e6d1bdca2501c5 41,58-59,61-63,131-132,171,174,177-178,189,192-195,269,276-279
+tests/unit/antvl/chunk_binary_test.py
+  s_aa407d68f67271::t_f9e0edd6a69f3a 32-65
+tests/unit/antvl/consumer_buffer_lifetime_test.py
+  s_aa407d68f67271::t_479b3499110937 1-44
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_aa407d68f67271::t_1d4b21132c3c24 152,155
+tests/unit/antvl/native_processing_test.py
+  s_aa407d68f67271::t_bc20f620275fab 50-149,766-787,950-953,977-1087
+tests/unit/antvl/training_entry_test.py
+  s_aa407d68f67271::t_0a7d8d12b70b24 51-94,279-282,333-336,609-611,615,670-672,675-676,848-854
+tests/unit/antvl/vldata_config_test.py
+  s_aa407d68f67271::t_fd26f86a04063c 934-954
+tests/unit/attention_test.py
+  s_aa407d68f67271::t_43b69bb871ee2e 18,20,22,30,49-50,81-268
+tests/unit/configs_test.py
+  s_aa407d68f67271::t_d97ee9b47bd0a9 146-204
+tests/unit/hlo/ab_planning_probe.cc
+  s_aa407d68f67271::t_035f5f3153459a 81-82
+tests/unit/hlo/collective_planning_probe.cc
+  s_aa407d68f67271::t_988867df600e33 169-179,206,379-386,394
+tests/unit/hlo/fixtures/pipeline.py
+  s_aa407d68f67271::t_d62ff4a618d2c5 1077-1202,1629-1767
+tests/unit/hlo/hlo_ab_pipeline_policy_test.py
+  s_aa407d68f67271::t_a2f33846be7ce4 30-78,595
+tests/unit/hlo/hlo_ab_planning_test.py
+  s_aa407d68f67271::t_640a1f62d4bfb4 109,224-259
+tests/unit/hlo/hlo_collective_candidate_discovery_test.py
+  s_aa407d68f67271::t_c895d570946969 11,42-49
+tests/unit/hlo/hlo_collective_dcn_extension_test.py
+  s_aa407d68f67271::t_7ab4e1e1f89245 42,112
+tests/unit/hlo/hlo_collective_planning_test.py
+  s_aa407d68f67271::t_33580a5ab2e498 42-155
+tests/unit/hlo/hlo_collective_post_stage_test.py
+  s_aa407d68f67271::t_5ab79394bfa2c1 21,61-96,326,957
+tests/unit/hlo/hlo_collective_pre_planning_test.py
+  s_aa407d68f67271::t_0722d94f1ea30c 56,299,415
+tests/unit/hlo/hlo_collective_pre_stage_test.py
+  s_aa407d68f67271::t_5a223ec7674c22 276,419,619,1051,1109,1374
+tests/unit/hlo/hlo_dcn_batches_test.py
+  s_aa407d68f67271::t_e4db871892c6e6 9,161-212
+tests/unit/hlo/hlo_dcn_combine_plan_test.py
+  s_aa407d68f67271::t_2637a9cdc78c43 359-429
+tests/unit/hlo/hlo_forward_dcn_hoist_test.py
+  s_aa407d68f67271::t_e9052102b1085d 16,41-98
+tests/unit/hlo/hlo_forward_statistics_analysis_test.py
+  s_aa407d68f67271::t_5b4d83a820b423 12,191-247
+tests/unit/hlo/hlo_memory_optimization_test.py
+  s_aa407d68f67271::t_7ec3cc88814c15 18,31-32,37-60,495
+tests/unit/hlo/hlo_placement_analysis_test.py
+  s_aa407d68f67271::t_b070e61fd696e3 800-801,2328-2357
+tests/unit/hlo/hlo_placement_partition_test.py
+  s_aa407d68f67271::t_95cc379ca71813 21-22,96,104,112,120,125,188-197
+tests/unit/hlo/hlo_placement_rebinding_test.py
+  s_aa407d68f67271::t_fbb0867aaadf56 16,20,75-99,136,206,280,690-693,708-711,713,721-723,728-732,744-745
+tests/unit/hlo/hlo_resource_cost_context_test.py
+  s_aa407d68f67271::t_98b4b294eccf15 95-115
+tests/unit/hlo/hlo_scheduling_catalog_test.py
+  s_aa407d68f67271::t_a6901ed8fb24f6 13,109-133
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  s_aa407d68f67271::t_cf94f941245238 205-213,223,324-326
+tests/unit/hlo/oracles/collectives.py
+  s_aa407d68f67271::t_34e444d2f36b57 193,304-305
+tests/unit/hlo/placement_rebinding_probe.cc
+  s_aa407d68f67271::t_7c821899fb3419 797-809,2403-2404,2836-2849
+tests/unit/hlo_ci/ling3_aot_suite_test.py
+  s_aa407d68f67271::t_b9e0dde6bd40f6 773-776
+tests/unit/learning_rate_warmup_test.py
+  s_aa407d68f67271::t_aa16488b1099cf 1-57
+tests/unit/ling3_aot_suite_test.py
+  s_aa407d68f67271::t_b7c7fe855e0faa 54-57,111-113,137-142,162,168-169,178,198,222,241,432-434,581-585,594-595,769-772
+tests/unit/per_dataset_config_test.py
+  s_aa407d68f67271::t_6d49c0d5420f58 55-68
+tests/unit/segment_splash_overflow_vjp_test.py
+  s_aa407d68f67271::t_efdaccfad7dff8 1-177
+tests/unit/segment_splash_test.py
+  s_aa407d68f67271::t_b960e079e3d3ed 908-909,1028-1029,1168-1169
+tests/unit/sft/sft_auto_ratio_test.py
+  s_aa407d68f67271::t_e3a57463d289a3 1-388
+tests/unit/sft/sft_epoch_plan_test.py
+  s_aa407d68f67271::t_4e1d636b6de6a5 176-205
+tests/unit/tiny_vl_ci_review_test.py
+  s_aa407d68f67271::t_51ce1b44d3b640 78-84
+tests/unit/to_megatron_dcp_test.py
+  s_aa407d68f67271::t_423b8c6b2e40dc 18,479-520
+tests/unit/train_compile_test.py
+  s_aa407d68f67271::t_813f4c00d9c6bb 41,80-82
+tests/unit/vit_ulysses_layout_test.py
+  s_aa407d68f67271::t_6226e7f162cd28 1-140
+tests/unit/vl_global_batch_test.py
+  s_aa407d68f67271::t_af1bd858310271 243-258,554-626,940
+tests/unit/vocabulary_tiling_mtp_e2e_test.py
+  s_aa407d68f67271::t_a60f929d59e221 32,116-140,142,144-147,182-194,199-216
+tests/unit/vocabulary_tiling_weights_test.py
+  s_aa407d68f67271::t_5afc259581fe88 4,9,48-51,81-82,95-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a7015053715feac1c555558dbd69430a9304bad6",
+  "prompts": {},
+  "sessions": {
+    "s_aa407d68f67271": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edd5-3a70-7b00-a1d1-5d9b6eaaf110",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+docs/guides/ling3_max_vl_model.md
+  s_221c9446aeb8fb::t_e8fe1e31961846 10-19
+src/maxtext/configs/models/ling3-max-vl-14l.yml
+  s_221c9446aeb8fb::t_c8811d904365a7 4
+src/maxtext/configs/models/ling3-max-vl.yml
+  s_221c9446aeb8fb::t_850c475d338265 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4eed8803b5a222e58d4bf4182f73ebf9ae504924",
+  "prompts": {},
+  "sessions": {
+    "s_221c9446aeb8fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a655-3595-7dd2-8cbf-20de45ae6eda",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

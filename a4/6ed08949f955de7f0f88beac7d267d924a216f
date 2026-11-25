@@ -1,0 +1,14 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  h_44a71ae2c427b5 194,287,434-435
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a46ed08949f955de7f0f88beac7d267d924a216f",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

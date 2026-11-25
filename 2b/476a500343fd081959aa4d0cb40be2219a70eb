@@ -1,0 +1,22 @@
+tests/unit/tiny_vl_ci_review_test.py
+  s_bf05fc6325b9a0::t_3846045dcd89de 33-35,37-38,40-41,53-61
+  s_bf05fc6325b9a0::t_9c133dfd5f5c66 36,39,42-52
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_bf05fc6325b9a0::t_20dea46a236e81 9-12,80-83,243,270-273,344-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2b476a500343fd081959aa4d0cb40be2219a70eb",
+  "prompts": {},
+  "sessions": {
+    "s_bf05fc6325b9a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa2-fd8a-7c52-a2e3-c79e7baf0997",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

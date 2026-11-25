@@ -1,0 +1,23 @@
+.github/ci/flash-vl-256k-hybrid-fp8-central-r2-train-config.yaml
+  s_2e514483d1d65b::t_f128b19f3d58fd 2,2153,2158,2163
+.github/ci/flash-vl-256k-hybrid-fp8-central-r2-jobset.yaml
+  s_2e514483d1d65b::t_f128b19f3d58fd 1,5,8,13-14,27,49,71,109
+.github/ci/flash-vl-256k-hybrid-fp8-central-r2-aot-job.yaml
+  s_2e514483d1d65b::t_f128b19f3d58fd 1,5,8,15,77,79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ac557f991d1b14cc4afa184066a787e3d9853c95",
+  "prompts": {},
+  "sessions": {
+    "s_2e514483d1d65b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017f-4642-7c62-9cb7-99601a2b89c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

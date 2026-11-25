@@ -1,0 +1,36 @@
+tests/unit/vit_tile_balance_test.py
+  s_993e07f3de1ed2::t_ec6c96344b14d5 263-276,279-293
+  s_373ee26b3c9709::t_b3b9b5bc8eafd0 277-278
+  s_373ee26b3c9709::t_d884ff11a66960 294-323
+  s_373ee26b3c9709::t_2ba87d7db2b5b1 73-74
+src/maxtext/input_pipeline/vit_tile_balance.py
+  s_373ee26b3c9709::t_b3b9b5bc8eafd0 79-80
+  s_373ee26b3c9709::t_3c831d34d9a1f3 15,22,36,38,46,63,70-78,81-89,93,97-100,103-106,118,132,140,146,154-155,157,162,164,171,181-184,209-216,227,236,238,257,284-286,294,296,310,333,343-344,347,349,363-364,383-385
+  s_373ee26b3c9709::t_3a31dd8eaa4511 292-293,295,345-346,348
+src/maxtext/input_pipeline/vit_tile_cost.py
+  s_373ee26b3c9709::t_22d8f23471b5eb 62-77,80-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "13cc1ecabb86e7a714a4ab9261d345a767b35d2d",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_993e07f3de1ed2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4de-0c76-7101-9e86-51a0a3666180",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

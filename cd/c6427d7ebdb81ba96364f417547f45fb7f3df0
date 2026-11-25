@@ -1,0 +1,19 @@
+tests/unit/train_compile_test.py
+  s_50d271453802b8::t_82357af5b1b2bb 80-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cdc6427d7ebdb81ba96364f417547f45fb7f3df0",
+  "prompts": {},
+  "sessions": {
+    "s_50d271453802b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ef-3796-7812-b85c-9f543119d35c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

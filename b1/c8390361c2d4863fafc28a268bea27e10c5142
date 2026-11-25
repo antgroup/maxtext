@@ -1,0 +1,47 @@
+tests/unit/hlo/hlo_fusion_slicing_test.py
+  h_44a71ae2c427b5 68-91,236-485
+  h_44a71ae2c427b5 486
+src/maxtext/tools/hlo/pipeline/construction.h
+  h_44a71ae2c427b5 158-159
+src/maxtext/tools/hlo/pipeline/loops.h
+  h_44a71ae2c427b5 149-150
+src/maxtext/tools/hlo/pipeline/loops.cc
+  h_44a71ae2c427b5 305-306,308
+  h_44a71ae2c427b5 307,616,644
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
+  h_44a71ae2c427b5 22,141-150,219-220,393-395,415-433,901-904
+  h_44a71ae2c427b5 151-153,434,899
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_discovery.cc
+  h_44a71ae2c427b5 895-898,904-906,908-912,914-915
+  h_44a71ae2c427b5 899-903,907,913,916-934,1016
+tests/unit/hlo/hlo_collective_dcn_extension_test.py
+  h_44a71ae2c427b5 146-147
+tests/unit/hlo/oracles/collectives.py
+  h_44a71ae2c427b5 199,224-226
+tests/unit/hlo/hlo_collective_pre_materialization_test.py
+  h_44a71ae2c427b5 95-173
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
+  h_44a71ae2c427b5 55-57
+src/maxtext/tools/hlo/passes/collective_pipeline/dcn_pipeline.cc
+  h_44a71ae2c427b5 15
+tests/unit/hlo/pipeline_loop_probe.cc
+  h_44a71ae2c427b5 354
+src/maxtext/tools/hlo/analysis/fusion.cc
+  h_44a71ae2c427b5 847,853-919,922-931,934-962
+  h_44a71ae2c427b5 819-846,848-852,920-921,963-974,1138,1260,1285-1296,1337,1454
+tests/unit/hlo/hlo_forward_dcn_hoist_test.py
+  h_44a71ae2c427b5 253-286
+src/maxtext/tools/hlo/pipeline/construction.cc
+  h_44a71ae2c427b5 1738-1739,1796-1799,1818,1824-1825,1827
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b1c8390361c2d4863fafc28a268bea27e10c5142",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

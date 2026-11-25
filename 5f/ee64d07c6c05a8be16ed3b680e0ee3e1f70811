@@ -1,0 +1,16 @@
+.github/workflows/loss_validation_ling3_reusable.yml
+  h_e95c01fb1609aa 627
+scripts/ci/loss_validation_cluster.py
+  h_e95c01fb1609aa 52,203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5fee64d07c6c05a8be16ed3b680e0ee3e1f70811",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

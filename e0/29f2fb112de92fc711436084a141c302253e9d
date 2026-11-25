@@ -1,0 +1,29 @@
+tests/unit/tiny_vl_ci_review_test.py
+  s_bf05fc6325b9a0::t_7c521d029fc5f3 165-172,180-186
+  s_bf05fc6325b9a0::t_dd37a87b89484f 173-179
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_bf05fc6325b9a0::t_beb68d595ac923 332
+  s_bf05fc6325b9a0::t_7d2dc9851181a8 421-428
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_bf05fc6325b9a0::t_8cff86ec324b12 273-288
+  s_bf05fc6325b9a0::t_beb68d595ac923 272,289-290,311-312
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  s_bf05fc6325b9a0::t_7d2dc9851181a8 376-377
+  s_bf05fc6325b9a0::t_beb68d595ac923 372-373
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e029f2fb112de92fc711436084a141c302253e9d",
+  "prompts": {},
+  "sessions": {
+    "s_bf05fc6325b9a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa2-fd8a-7c52-a2e3-c79e7baf0997",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

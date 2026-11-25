@@ -1,0 +1,43 @@
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_268238866b6f5b::t_49ba1174d20b9f 636
+  s_268238866b6f5b::t_5e490cf0470e69 270-336,382,695,700,849
+  s_268238866b6f5b::t_46541c76a5d743 20,349
+  s_268238866b6f5b::t_51925a6e71d7ff 261-266
+  s_268238866b6f5b::t_1af4cdbc8eacea 203-260,267-269,337-348,350-359
+tests/unit/vit_cost_balance_test.py
+  s_268238866b6f5b::t_ab44b00ad4ebbe 2-39,41-52,58-70,77-78,89,93,95,97,101,106,108-109,113,115,125,128
+  s_268238866b6f5b::t_1826f08941b594 71-73,75-76,92,96,98-100,102-105,110-112,114,126-127
+  s_268238866b6f5b::t_5e490cf0470e69 40,57,79-88,94,107,116-124
+  s_268238866b6f5b::t_568a23652255f8 74,90-91
+  s_268238866b6f5b::t_51925a6e71d7ff 129-160
+  s_268238866b6f5b::t_aaa0015ba16526 1,53-56
+src/maxtext/input_pipeline/antvl/config.py
+  s_268238866b6f5b::t_49ba1174d20b9f 178,182
+  s_268238866b6f5b::t_5e490cf0470e69 179-181
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_268238866b6f5b::t_5e490cf0470e69 21-24,81-88,784,810,844,866,1073-1074,1106,1147,1171-1173,1182-1186
+  s_268238866b6f5b::t_2d0aa337b94380 1134-1135
+  s_268238866b6f5b::t_51925a6e71d7ff 47-69,1164-1165
+  s_268238866b6f5b::t_49ba1174d20b9f 20,25,1170,1174,1563
+  s_268238866b6f5b::t_bd2dc50327af24 70-80,1117-1118,1126-1127,1145-1146,1148-1152,1166-1169,1180-1181,1187-1188
+tools/antvl/antmmf_config.py
+  s_268238866b6f5b::t_5e490cf0470e69 110
+src/maxtext/input_pipeline/antvl/periodic_schedule.py
+  s_268238866b6f5b::t_1d43c3a3bc3e9e 140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "17f1cb708a46810627765c85afeac31c0ce46ac4",
+  "prompts": {},
+  "sessions": {
+    "s_268238866b6f5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

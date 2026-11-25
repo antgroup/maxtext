@@ -1,0 +1,24 @@
+tests/unit/megatron_dcp_source_test.py
+  s_bcba157c7163ca::t_f5d2b5d17c45f6 985-986,995-999
+  s_bcba157c7163ca::t_e6139aca884e44 1000
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  s_bcba157c7163ca::t_924b90d39375a9 425,433-434,543,545,917,921,923-926,943-946,955-956
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  s_bcba157c7163ca::t_5503367bd4eb70 1440-1441,1489,1491-1492,1494-1497,1520-1524,1576-1577,1585,1638-1639
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "602e7e0840ac2232bb310e70c4dafacfb2f045fe",
+  "prompts": {},
+  "sessions": {
+    "s_bcba157c7163ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d406-8d72-73d0-9cd0-19bf6eedaeae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

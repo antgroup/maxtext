@@ -1,0 +1,21 @@
+tests/unit/dsa_standalone/indexer_projection_test.py
+  s_83760685e78040::t_5db277a59f9c5c 38
+tests/unit/moe_z_loss_reporting_test.py
+  s_83760685e78040::t_5db277a59f9c5c 132
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2adc5091949a56c23c2b9fb4b8e6f8a973316071",
+  "prompts": {},
+  "sessions": {
+    "s_83760685e78040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-5621-7582-b674-f5a2cc224c2f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

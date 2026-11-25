@@ -1,0 +1,24 @@
+.github/workflows/ling3-flash-vl-256k-dsa-xprof.yml
+  s_39ba9ba1bc5f63::t_e71dfd8e3e3e8c 177
+  s_39ba9ba1bc5f63::t_d2fdae00c902cd 5-10,18,20,22,35-42,58-60,64,69,86-104,106,109,113-118,120-176,178-191,198,201-213,217-218,221-243,278,282,287-288,290-301
+.github/ci/tpu-flash-vl-256k-dsa-xprof-aot-job.yaml
+  s_39ba9ba1bc5f63::t_d2fdae00c902cd 1-90
+.github/ci/tpu-flash-vl-256k-dsa-xprof-jobset.yaml
+  s_39ba9ba1bc5f63::t_d2fdae00c902cd 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b84f8d7e30d66cec7f2033b50267af7e53abd3fc",
+  "prompts": {},
+  "sessions": {
+    "s_39ba9ba1bc5f63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f19a-aa62-7ef1-990e-b34623437288",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

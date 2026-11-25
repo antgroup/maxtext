@@ -1,0 +1,29 @@
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_c273b6647c8202::t_3dd90c4d061018 18,90,96-98,106
+.github/ci/tiny-vl-csa-1m/gpu-loss-358874281.csv
+  s_c273b6647c8202::t_d6f4dccf776926 1-1432
+tests/unit/tiny_vl_csa_1m_loss_test.py
+  s_c273b6647c8202::t_6abba5172e0907 1-17,19-60
+  s_c273b6647c8202::t_b094da7656726f 18
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_c273b6647c8202::t_fdd3534ac6cefe 8-9,104-105
+  s_c273b6647c8202::t_3dd90c4d061018 1-7,10-103,106-123
+.github/ci/tiny-vl-csa-1m/gpu-loss-358501096.csv
+  s_c273b6647c8202::t_d6f4dccf776926 1-7294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3029844a1acb3a05d572af0e606de03abcc724e7",
+  "prompts": {},
+  "sessions": {
+    "s_c273b6647c8202": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20db1-7057-7550-9fc0-11bb6d242b5a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

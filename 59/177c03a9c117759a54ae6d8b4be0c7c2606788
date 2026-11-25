@@ -1,0 +1,27 @@
+pyproject.toml
+  s_268238866b6f5b::t_a0bf2e05f68e94 46-48
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_268238866b6f5b::t_a0bf2e05f68e94 45
+src/dependencies/github_deps/pre_train_deps.txt
+  s_268238866b6f5b::t_a0bf2e05f68e94 3
+src/dependencies/requirements/requirements.txt
+  s_268238866b6f5b::t_a0bf2e05f68e94 43
+src/dependencies/github_deps/post_train_deps.txt
+  s_268238866b6f5b::t_a0bf2e05f68e94 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "59177c03a9c117759a54ae6d8b4be0c7c2606788",
+  "prompts": {},
+  "sessions": {
+    "s_268238866b6f5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
