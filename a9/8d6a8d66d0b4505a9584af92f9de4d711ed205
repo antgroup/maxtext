@@ -1,0 +1,25 @@
+tests/unit/loss_weighting_test.py
+  s_36234cb741fedc::t_a60ed61690aadb 310-313,319
+tests/unit/vl_cost_balanced_placement_test.py
+  s_36234cb741fedc::t_042d3abde9d854 419,433-435
+  s_36234cb741fedc::t_a60ed61690aadb 10,415-418,420-432,436
+  s_36234cb741fedc::t_a80504c9e049b7 437-438
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_36234cb741fedc::t_b62974ba7a015c 103-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a98d6a8d66d0b4505a9584af92f9de4d711ed205",
+  "prompts": {},
+  "sessions": {
+    "s_36234cb741fedc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20726-00b5-7fb0-97da-d4a6dbd9c624",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

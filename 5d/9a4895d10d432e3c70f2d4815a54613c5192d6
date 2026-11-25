@@ -1,0 +1,21 @@
+.github/ci/central-vl-256k-sft/compare.py
+  s_2e514483d1d65b::t_bcdda55a379ef8 39-46
+.github/ci/central-vl-256k-sft/render.py
+  s_2e514483d1d65b::t_2fb5308eb03c04 43-46,56-69,139-145,154-160,177-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5d9a4895d10d432e3c70f2d4815a54613c5192d6",
+  "prompts": {},
+  "sessions": {
+    "s_2e514483d1d65b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017f-4642-7c62-9cb7-99601a2b89c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

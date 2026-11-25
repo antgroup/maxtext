@@ -1,0 +1,150 @@
+tests/unit/antvl/pregen_index_test.py
+  s_36669435a546d2::t_3ee92ffb0c9ad2 45-50
+  s_36669435a546d2::t_1bec1955029076 22,33-35
+tools/antvl/package_experiment.py
+  s_36669435a546d2::t_1bec1955029076 36
+tests/unit/segment_splash_test.py
+  s_36669435a546d2::t_1bec1955029076 908-909,1028-1029,1168-1169
+tests/unit/ling3_vl_synthetic_test.py
+  s_36669435a546d2::t_1bec1955029076 639-656
+tests/unit/configs_test.py
+  s_36669435a546d2::t_1bec1955029076 146-204
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_36669435a546d2::t_1bec1955029076 72-79,88
+tools/antvl/README.md
+  s_36669435a546d2::t_1bec1955029076 59-60,62-63,73-76
+  s_36669435a546d2::t_fcc28bdef00930 77
+src/dependencies/requirements/requirements.txt
+  s_36669435a546d2::t_1bec1955029076 43
+tests/unit/vldata_aot_recipe_parity_test.py
+  s_36669435a546d2::t_1bec1955029076 157-159
+tests/unit/antvl/preprocessing_pool_test.py
+  s_36669435a546d2::t_1bec1955029076 158-159,170-179,181-185,187-189
+tests/unit/segment_splash_overflow_vjp_test.py
+  s_36669435a546d2::t_1bec1955029076 1-177
+tests/unit/antvl/distributed_chunk_cache_test.py
+  s_36669435a546d2::t_1bec1955029076 558-559,570-577,611-629
+tools/antvl/dump_dataloaders.py
+  s_36669435a546d2::t_1bec1955029076 28,218
+src/dependencies/github_deps/post_train_deps.txt
+  s_36669435a546d2::t_1bec1955029076 4
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_36669435a546d2::t_1bec1955029076 359-364
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_36669435a546d2::t_1bec1955029076 40-45
+scripts/pretrain_ling3_tiny_vl.sh
+  s_36669435a546d2::t_1bec1955029076 745-754
+tests/unit/vl_launcher_revision_test.py
+  s_36669435a546d2::t_1bec1955029076 8,17-26,30,32-45,48-50,76-80,84-92,125-135
+benchmarks/segment_splash_overflow_benchmark.py
+  s_36669435a546d2::t_1bec1955029076 1-199
+tests/unit/k8s_templates_test.py
+  s_36669435a546d2::t_1bec1955029076 745
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_36669435a546d2::t_1bec1955029076 45
+tests/unit/train_compile_test.py
+  s_36669435a546d2::t_1bec1955029076 41,80-82
+.github/workflows/vldata_validation.yml
+  s_36669435a546d2::t_1bec1955029076 85
+tools/antvl/convert_antmmf_dataset_state.py
+  s_36669435a546d2::t_1bec1955029076 18,24,47,58-60
+tests/unit/antvl/sft_dataset_test.py
+  s_36669435a546d2::t_1bec1955029076 103-104,137-141,155-157
+scripts/alignment/preflight_vl_config.py
+  s_36669435a546d2::t_1bec1955029076 365-374
+scripts/submit/k8s_templates.py
+  s_36669435a546d2::t_1bec1955029076 677-688
+tests/unit/antvl/native_processing_test.py
+  s_36669435a546d2::t_1bec1955029076 1057-1088
+tests/unit/antvl/training_entry_test.py
+  s_36669435a546d2::t_1bec1955029076 53-54,56-57,66-71,87,89-90
+tests/unit/antvl/submit_mdata_test.py
+  s_36669435a546d2::t_1bec1955029076 204-209,221-226
+tests/unit/attention_test.py
+  s_36669435a546d2::t_1bec1955029076 18,20,22,30,49-50,81-266
+  s_36669435a546d2::t_5e2bfab9b7d6d5 267-268
+scripts/alignment/vldata_schema.py
+  s_36669435a546d2::t_1bec1955029076 13,17-30,84,508-514
+src/dependencies/github_deps/pre_train_deps.txt
+  s_36669435a546d2::t_1bec1955029076 3
+scripts/submit/submit.py
+  s_36669435a546d2::t_1bec1955029076 240-241,243,248-253,261,267-278,281,373-378,380,385-394,409,411-414,417,433-434,439-448,460,719,745-747,826,987-997,1058-1060,1103,1105-1107,1323-1324,1418,1421
+tests/unit/antvl/periodic_schedule_test.py
+  s_36669435a546d2::t_1bec1955029076 1-828
+pyproject.toml
+  s_36669435a546d2::t_1bec1955029076 46
+docs/guides/ling3_periodic_data_routing.md
+  s_36669435a546d2::t_1bec1955029076 1-170
+tests/unit/tiny_vl_ci_review_test.py
+  s_36669435a546d2::t_1bec1955029076 78-84
+tests/unit/vl_global_batch_test.py
+  s_36669435a546d2::t_1bec1955029076 249,255,940
+src/maxtext/configs/base.yml
+  s_36669435a546d2::t_c66d216dc8049a 409-414,1361-1363,1489-1490
+src/maxtext/configs/types.py
+  s_36669435a546d2::t_b520e1f5bd8801 763-777,1477-1502,1937-1948,2011-2016,2027-2028,2036-2043,3535,4563-4565,4573-4600,4740-4747
+src/maxtext/input_pipeline/antvl/builder.py
+  s_36669435a546d2::t_ac749e48e54ddc 14,373
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_36669435a546d2::t_e820844aa5b54c 42,46-48
+src/maxtext/input_pipeline/antvl/chunk_cache.py
+  s_36669435a546d2::t_4a19d36c5e4b5e 863-864,870-873
+src/maxtext/input_pipeline/antvl/config.py
+  s_36669435a546d2::t_fc7ba48e268200 10,23-32,226-231
+src/maxtext/input_pipeline/antvl/external_state.py
+  s_36669435a546d2::t_2a65142992d1d7 22-26,40,49,284-291,343-350,353,356,362-365,369-373,403,406,411-412,415,422-426,428-429,451-466,497-614
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_36669435a546d2::t_8aa4eb61914c49 12,42,55-56,79-80,286-288
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_36669435a546d2::t_25cc19612e7b22 598-601,661-664,688-691,735-753,949-952
+src/maxtext/input_pipeline/antvl/periodic_schedule.py
+  s_36669435a546d2::t_584f91fcd67ccc 1-203
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_36669435a546d2::t_f9bf20257c7f5a 14,37-38,47,51-55,88-96,124,154-161,163-168,366-374
+src/maxtext/input_pipeline/load_sharding.py
+  s_36669435a546d2::t_e5f354f894940a 127-131
+src/maxtext/input_pipeline/routing_config.py
+  s_36669435a546d2::t_1dc80eafe0704a 1-107
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_36669435a546d2::t_341badfa904e6e 22,30,157-160,393,409-430,501-503,539-546,1137-1138,1140-1142,1540-1544
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_36669435a546d2::t_a0c0487196d1b6 721,731-734,743-746
+src/maxtext/input_pipeline/vl_synthetic_data_processing.py
+  s_36669435a546d2::t_7720d42bcafb8d 16,350-351
+src/maxtext/layers/attention_mla.py
+  s_36669435a546d2::t_8757df6c5559e3 556,648,1344-1347,1357,1363-1391,1424,1434-1435
+src/maxtext/layers/attention_op.py
+  s_36669435a546d2::t_a09f35439881e8 82,86,116-180,620,661-662,727-729,1468-1501,1581-1582,1587-1588,1590-1594,1609-1610,1657-1658,1736-1739,1807-1815,1824-1843,1916-1919,2096,2112-2122
+src/maxtext/layers/attentions.py
+  s_36669435a546d2::t_eedf5ac7353c5a 341,481
+src/maxtext/layers/segment_splash.py
+  s_36669435a546d2::t_23194c42a8522c 27-29,365,386,660-731,757-758,764,767-769,781,793,795,814,840
+src/maxtext/models/ling3.py
+  s_36669435a546d2::t_f0dd65aece51e3 118-120,157
+src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
+  s_36669435a546d2::t_ad4c180f073602 78,84,109
+src/maxtext/trainers/pre_train/train.py
+  s_36669435a546d2::t_7dbfd237e4cbe0 1339-1340,1358,1434
+src/maxtext/trainers/pre_train/train_compile.py
+  s_36669435a546d2::t_42c416fec84140 32,37,99,122,216,296
+src/maxtext/utils/maxtext_utils.py
+  s_36669435a546d2::t_671add7fa63a0e 130-140,323,333-337
+src/maxtext/utils/train_utils.py
+  s_36669435a546d2::t_f25d9109be322a 99-101,138-151,173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4beb760d376a99c6d3a9ee8a0dcd12e628231b2b",
+  "prompts": {},
+  "sessions": {
+    "s_36669435a546d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e8ba-b074-7e01-a10c-4481ee5c6fb8",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

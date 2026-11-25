@@ -1,0 +1,43 @@
+src/maxtext/configs/base.yml
+  s_aa407d68f67271::t_c6c0720bbb4ff6 460-461,465,492
+src/maxtext/configs/types.py
+  s_aa407d68f67271::t_cc19c0d0f056e5 944-949,963-966,1133-1141,1684-1689,4903-4915
+src/maxtext/input_pipeline/antvl/builder.py
+  s_aa407d68f67271::t_7b0d9b3b85f449 245-249
+src/maxtext/layers/attention_mla.py
+  s_aa407d68f67271::t_0b7b8cdbb72191 130,183,202,375-376,1034-1036,1054
+src/maxtext/layers/dsa_production.py
+  s_aa407d68f67271::t_f1c3722a8a9fae 48,652-653,681,710-742,776-810
+src/maxtext/layers/multi_token_prediction.py
+  s_aa407d68f67271::t_d5f4ef0766b1fe 321,333,354-355,418,422-428,494-495,532-537
+src/maxtext/models/ling3.py
+  s_aa407d68f67271::t_9ed02b7436382a 410-413
+src/maxtext/models/models.py
+  s_aa407d68f67271::t_f92b7e50b67d3a 385,765
+src/maxtext/trainers/pre_train/train.py
+  s_aa407d68f67271::t_cd20ba0c0db436 390-391,407,496-504,506-508,532-533,575-576,587-603,682-683,686,690-691,701-703
+src/maxtext/utils/muon_utils.py
+  s_aa407d68f67271::t_a5dbcac27c8eba 171-178
+src/maxtext/utils/router_cp_loss.py
+  s_aa407d68f67271::t_b75b3cdf279d59 72,75-77
+src/maxtext/utils/vocabulary_tiling.py
+  s_aa407d68f67271::t_8c25d03fda9e0c 40-41,58,60,128-129,168-169,172,175-176,187,190-191,265
+tests/unit/vocabulary_tiling_weights_test.py
+  s_aa407d68f67271::t_d48393df8fe610 74,77-80,87-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "47ed2be13284bd0b7db3d956da1a99f780812a64",
+  "prompts": {},
+  "sessions": {
+    "s_aa407d68f67271": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edd5-3a70-7b00-a1d1-5d9b6eaaf110",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

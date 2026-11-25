@@ -1,0 +1,26 @@
+src/maxtext/configs/base.yml
+  h_e95c01fb1609aa 458
+src/maxtext/configs/types.py
+  h_e95c01fb1609aa 939-942,4870-4877
+src/maxtext/input_pipeline/vl_global_batch.py
+  h_e95c01fb1609aa 60,717,721-730
+src/maxtext/input_pipeline/vl_static_config.py
+  h_e95c01fb1609aa 149
+src/maxtext/layers/attention_mla.py
+  h_e95c01fb1609aa 251,285,345-351,353,989-997,1004,1012-1014,1044-1045
+src/maxtext/layers/dsa_production.py
+  h_e95c01fb1609aa 15,231-289,315,330-336,486-488,500,579,608-610,646,671-672,674,677,679,682-683,686,693,767,786-794,804-817,832,843-851
+tests/unit/dsa_standalone/production_adapter_test.py
+  h_e95c01fb1609aa 129-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7df8dd13c5bf4a8acc2bfbca1429285477cb99bd",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
