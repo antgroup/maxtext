@@ -1,0 +1,27 @@
+tests/unit/vl_cost_balanced_placement_test.py
+  s_373ee26b3c9709::t_4b3156a8bf985c 101
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_4b3156a8bf985c 1355
+  s_373ee26b3c9709::t_f241825497e105 362-363
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_373ee26b3c9709::t_30e7ed5010b826 444
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_4b3156a8bf985c 3-4,11-50
+  s_373ee26b3c9709::t_f3588c30c1e553 51-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6736435aa9a323eed5f9050c51f4e4e20c284081",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
