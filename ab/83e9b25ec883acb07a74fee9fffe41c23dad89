@@ -1,0 +1,23 @@
+.github/ci/unit-tests-cpu-jobset.yaml
+  s_36234cb741fedc::t_148c169066f072 115,125,127,131
+.github/workflows/unit_tests.yml
+  s_36234cb741fedc::t_90d2864163f4a2 61
+tests/unit/dsa_mla_tops_test.py
+  s_36234cb741fedc::t_2bd95d9785a026 285,302,308-313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ab83e9b25ec883acb07a74fee9fffe41c23dad89",
+  "prompts": {},
+  "sessions": {
+    "s_36234cb741fedc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20726-00b5-7fb0-97da-d4a6dbd9c624",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
