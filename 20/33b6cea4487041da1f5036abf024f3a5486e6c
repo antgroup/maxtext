@@ -1,0 +1,22 @@
+tests/unit/hlo/hlo_ab_planning_test.py
+  s_9f6e18bc7f5b70::t_0ea33760ac5c6e 20-28,205-222
+  s_9f6e18bc7f5b70::t_1a53f1b40f8f9f 223
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
+  s_9f6e18bc7f5b70::t_3eb617b29e95e2 1090,1093-1094,1098-1099
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2033b6cea4487041da1f5036abf024f3a5486e6c",
+  "prompts": {},
+  "sessions": {
+    "s_9f6e18bc7f5b70": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20cbb-8669-7a42-ab6a-52c94a8d1428",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
