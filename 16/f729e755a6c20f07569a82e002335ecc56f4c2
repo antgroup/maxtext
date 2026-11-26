@@ -1,0 +1,21 @@
+.github/ci/ling3-plus-vl-256k-enhance-256chips-fp8-a2a-aot.yaml
+  s_1e34323d7fa09b::t_74c1df26ef0560 111-112
+.github/ci/ling3-plus-vl-256k-enhance-256chips-fp8-ag-aot.yaml
+  s_1e34323d7fa09b::t_74c1df26ef0560 110-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "16f729e755a6c20f07569a82e002335ecc56f4c2",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
