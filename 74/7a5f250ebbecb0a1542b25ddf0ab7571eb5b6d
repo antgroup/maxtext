@@ -1,0 +1,31 @@
+src/maxtext/configs/base.yml
+  s_3acc833b37012b::t_6d9b5fb778e00b 1097
+src/maxtext/configs/types.py
+  s_3acc833b37012b::t_464796c0c03d6d 2766,5313
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_3acc833b37012b::t_680fcfb8bce530 185-190,356-357,383
+src/maxtext/optimizers/optimizers.py
+  s_3acc833b37012b::t_321e90250985d3 318-333,344-345,347-350,365-368
+src/maxtext/trainers/pre_train/train.py
+  s_3acc833b37012b::t_08395744043d0b 1406-1407,1409-1415
+tests/unit/antvl/nlp_attention_test.py
+  s_3acc833b37012b::t_473f181195a00c 37,39,65-66,79-82
+tests/unit/optimizers_test.py
+  s_3acc833b37012b::t_fd8d6bcc017a85 1216-1236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "747a5f250ebbecb0a1542b25ddf0ab7571eb5b6d",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
