@@ -1,0 +1,25 @@
+src/maxtext/layers/attention_mla.py
+  s_3acc833b37012b::t_215e6e8e1464b0 1105
+src/maxtext/layers/dsa_production.py
+  s_3acc833b37012b::t_5ae86a190a391d 12,25-27,637,793-803,805-837,897
+src/maxtext/trainers/pre_train/csa_pack_probe.py
+  s_3acc833b37012b::t_37e1400f7b1687 1-119
+src/maxtext/trainers/pre_train/train.py
+  s_3acc833b37012b::t_81838f98725834 46,378,502-511,1432-1448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "16c3d2c528609021458f5ddb958965362f895e2c",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
