@@ -1,0 +1,16 @@
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  h_44a71ae2c427b5 391-395,400
+tests/unit/antvl/lazy_segment_cache_test.py
+  h_44a71ae2c427b5 192,196,202,213-214,217-218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5963df629a967e8bf6d4c32d76960f6373a70865",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
