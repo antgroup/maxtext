@@ -1,0 +1,71 @@
+.github/ci/unit-tests-cpu-jobset.yaml
+  s_36234cb741fedc::t_0dfe605033a06d 129
+src/maxtext/configs/base.yml
+  s_36234cb741fedc::t_e598a60c7d13f0 1411,1533-1536
+src/maxtext/configs/types.py
+  s_36234cb741fedc::t_244514f99b118d 767-774,3686,5281-5286
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_36234cb741fedc::t_ad2b7250a0fd47 4,55,79-85,88-89,317-322,330-340,345,354-357,361-371
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_36234cb741fedc::t_a78dccc89ad417 326-341
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_36234cb741fedc::t_2b96872885d52d 216
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_36234cb741fedc::t_8eaff1d1cfb7ab 65
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_36234cb741fedc::t_be83d7e019baa2 1234-1283,1452-1454,1456-1493,1517-1519,1564-1664,1702-1705,1790-1791,1809-1811,2081
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_36234cb741fedc::t_be66ee46074083 1231-1247
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_36234cb741fedc::t_0e2b05587cbb07 153-163
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_36234cb741fedc::t_dd996096110b88 106-109,242,253-254,697-699,708-713,726
+src/maxtext/layers/attention_mla.py
+  s_36234cb741fedc::t_4d81af1fa6af58 1723-1725
+src/maxtext/layers/attention_op.py
+  s_36234cb741fedc::t_e7e71acba285b2 1128,1203,1416,1972-1973,1995-1996,2078-2114,2291-2294,2312-2313,2836,2858
+src/maxtext/layers/encoders.py
+  s_36234cb741fedc::t_25680f7c327c54 140-153
+src/maxtext/layers/multi_token_prediction.py
+  s_36234cb741fedc::t_94ce9cc4140814 291-295,352,387-388,459,558-559
+src/maxtext/layers/segment_splash.py
+  s_36234cb741fedc::t_aca039efb29ba5 291-293,309-312
+src/maxtext/models/ling3_vl.py
+  s_36234cb741fedc::t_e6f4fdbcd1afea 1155-1254
+src/maxtext/models/models.py
+  s_36234cb741fedc::t_abadd95473fc31 394,778
+src/maxtext/multimodal/training.py
+  s_36234cb741fedc::t_09351cb4d6a047 26,123-124
+src/maxtext/trainers/pre_train/train.py
+  s_36234cb741fedc::t_c5fd2ac91a80d7 402,413,476-477,492,578,916-919
+src/maxtext/utils/maxtext_utils.py
+  s_36234cb741fedc::t_1e352b5b783424 256,259-261
+src/maxtext/utils/sharding.py
+  s_36234cb741fedc::t_52a5270a7c6a1d 87-100
+tests/unit/antvl/offline_pack_test.py
+  s_36234cb741fedc::t_9220cc3875e68b 425
+tests/unit/antvl/planner_placement_test.py
+  s_36234cb741fedc::t_fd7cc93e5f7bd1 6,113-121
+tests/unit/antvl/training_entry_test.py
+  s_36234cb741fedc::t_70fda343ad6875 1270-1286
+tests/unit/host_cpu_sharding_test.py
+  s_36234cb741fedc::t_62a2db9e6dd83c 26-27,89-105
+tests/unit/vl_global_placement_test.py
+  s_36234cb741fedc::t_9bcd29626108d9 517-535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "552a190d6daabaa49dce807b2c0c360ee4d874bb",
+  "prompts": {},
+  "sessions": {
+    "s_36234cb741fedc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20726-00b5-7fb0-97da-d4a6dbd9c624",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
