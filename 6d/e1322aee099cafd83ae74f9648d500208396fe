@@ -1,0 +1,31 @@
+scripts/pretrain_ling32_tiny_vl.sh
+  s_21b7ac1d6df6f2::t_9eaa5f440458a4 6-13
+scripts/submit/k8s_templates.py
+  s_21b7ac1d6df6f2::t_9eaa5f440458a4 605,623,677,798,803-804,811
+scripts/ci/ling32_tiny_vl_resume.py
+  s_21b7ac1d6df6f2::t_9eaa5f440458a4 4-5,9,31-50,53,56,58-65,67-70,84-85,99-101,140,146,197,206-210
+src/maxtext/layers/embeddings.py
+  s_21b7ac1d6df6f2::t_89d605720ac6bd 155-158
+src/maxtext/layers/linears.py
+  s_21b7ac1d6df6f2::t_10f4fa91d2d2e1 267,278
+src/maxtext/trainers/pre_train/train.py
+  s_21b7ac1d6df6f2::t_02ce6d926ec121 651,978,1077,1083
+tests/unit/ling32_e768_resume_test.py
+  s_21b7ac1d6df6f2::t_c7a3ae4f68ec31 47-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6de1322aee099cafd83ae74f9648d500208396fe",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}
