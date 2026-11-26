@@ -1,0 +1,41 @@
+.github/ci/ling32-tiny-vl-e768-loss-validation.yml
+  s_21b7ac1d6df6f2::t_c4eee581acbe7b 1-34
+scripts/submit/submit.py
+  s_21b7ac1d6df6f2::t_920e8b310c82a5 29,274-278
+  s_21b7ac1d6df6f2::t_533d322362aa2f 1305,1311-1312,1319-1320,1535-1537
+scripts/compare_loss.py
+  s_21b7ac1d6df6f2::t_5f063552416169 332-333
+  s_21b7ac1d6df6f2::t_533d322362aa2f 32,45,57,65,86-87,97-111,168-173,175,288,292-295,297,320-323,354,361,375,392-393,395-402,404-405,425-426,460-461,480-492,504-509,545-548
+  s_21b7ac1d6df6f2::t_4102476e09a04c 174,296,324
+tests/unit/ling32_tiny_vl_e768_loss_validation_test.py
+  s_21b7ac1d6df6f2::t_5f063552416169 111-112,132-151,153,155,158-164
+  s_21b7ac1d6df6f2::t_a386033a64d163 3,5-6,66,70-77,82-92,94,100-101,105-110,166,168
+scripts/submit/k8s_templates.py
+  s_21b7ac1d6df6f2::t_c4eee581acbe7b 930-934,1033-1037,1161-1162
+scripts/datasets/ling32_e768_inputs.py
+  s_21b7ac1d6df6f2::t_c4eee581acbe7b 1-136
+scripts/pretrain_ling32_tiny_vl.sh
+  s_21b7ac1d6df6f2::t_c4eee581acbe7b 11
+scripts/submit/presets.py
+  s_21b7ac1d6df6f2::t_c4eee581acbe7b 524-526
+.github/workflows/loss_validation_ling32_tiny_vl_e768_64chips_manual.yml
+  s_21b7ac1d6df6f2::t_533d322362aa2f 91
+  s_21b7ac1d6df6f2::t_5f063552416169 140
+  s_21b7ac1d6df6f2::t_c4eee581acbe7b 81,84,93,115-118,151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "458a58a3f9244eaf999d1ed5df153069aa43a081",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}
