@@ -1,0 +1,32 @@
+src/maxtext/input_pipeline/antvl/dataset.py
+  h_44a71ae2c427b5 337-338,342-343,365-370,379,398-399
+src/maxtext/input_pipeline/antvl/global_planner.py
+  h_44a71ae2c427b5 60,326-343
+src/maxtext/input_pipeline/antvl/materialize.py
+  h_44a71ae2c427b5 1095,1131-1133,1137,1150-1151,1201,1211
+src/maxtext/input_pipeline/antvl/media_processor.py
+  h_44a71ae2c427b5 265,267-274
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  h_44a71ae2c427b5 155-156,162-176,178,189,193-210,213-238
+src/maxtext/input_pipeline/antvl/processors.py
+  h_44a71ae2c427b5 32,1055-1056,1075-1081
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  h_44a71ae2c427b5 66-68
+src/maxtext/input_pipeline/vl_row_placement.py
+  h_44a71ae2c427b5 309
+tests/unit/antvl/offline_pack_test.py
+  h_44a71ae2c427b5 4,223-224,234-239,248,308,318-326,332-334,349-395
+tests/unit/vl_cost_balanced_placement_test.py
+  h_44a71ae2c427b5 11,46-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "676a4acbfaee02aef147bd8ec691bd6f45f8d0fa",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

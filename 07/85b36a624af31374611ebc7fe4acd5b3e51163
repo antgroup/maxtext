@@ -1,0 +1,34 @@
+src/maxtext/input_pipeline/_sft_pack_datasource.py
+  h_44a71ae2c427b5 164-167,181-182,288,295-304
+src/maxtext/input_pipeline/antsft/indexed.py
+  h_44a71ae2c427b5 214,217-234
+src/maxtext/input_pipeline/antvl/global_planner.py
+  h_44a71ae2c427b5 13,56,304-323,330,344,350,354-355
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  h_44a71ae2c427b5 84
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  h_44a71ae2c427b5 252-267,278
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 1516-1524,1542-1545,1565,1573,2110
+src/maxtext/input_pipeline/vl_row_placement.py
+  h_44a71ae2c427b5 6-8,75-76,97,99-100,113,321-344,1062-1084
+tests/unit/antvl/planner_placement_test.py
+  h_44a71ae2c427b5 1,4,7,22,57,115-116,126-183
+tests/unit/sft/antsft_indexed_test.py
+  h_44a71ae2c427b5 10,137-139,332-334
+tests/unit/sft/sft_pack_datasource_test.py
+  h_44a71ae2c427b5 112-128
+tests/unit/vl_cost_balanced_placement_test.py
+  h_44a71ae2c427b5 11,54-106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0785b36a624af31374611ebc7fe4acd5b3e51163",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
