@@ -1,0 +1,30 @@
+.github/workflows/ling3-tiny-vl-csa-1m-case3-central.yml
+  h_4eaa2209a71a46 24,53,82,91,93,100
+scripts/ci/compile_vl_buckets.py
+  h_4eaa2209a71a46 1-45
+scripts/ci/tiny_vl_csa_1m.py
+  h_4eaa2209a71a46 212-217,251-257,260-262,284
+src/maxtext/common/data_loader.py
+  h_4eaa2209a71a46 81-82,91-93,115-120,123-128,137,188
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1589-1591
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1533-1535
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_4eaa2209a71a46 349,353-355,360-361,364-367,370-374,1579,1626
+src/maxtext/utils/train_utils.py
+  h_4eaa2209a71a46 73-97
+tests/unit/vl_capacity_buckets_test.py
+  h_4eaa2209a71a46 1-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3438fae31f3c843a17288b950950424c5be9c28a",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
