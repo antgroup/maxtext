@@ -1,0 +1,26 @@
+.github/workflows/ling32-tiny-vl-resume.yml
+  s_21b7ac1d6df6f2::t_37e01f452b666e 1,6-9,11,14-21,28-29,34-35,40-60,86,109-110,116-142,150-151
+scripts/reference_losses_ling32_e768_gpu_356823161.json
+  s_21b7ac1d6df6f2::t_7463bb0e4c7760 1-1010
+scripts/ci/ling32_tiny_vl_resume.py
+  s_21b7ac1d6df6f2::t_37e01f452b666e 4,17,23-26,164,169-174,195-196,198-204,206-226,228-229,231-238,259-260,262-265
+  s_21b7ac1d6df6f2::t_b4971831e14d14 197,205
+tests/unit/ling32_e768_resume_test.py
+  s_21b7ac1d6df6f2::t_69ec1f52e567a1 79-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0395725e779e01c054e2fcafa609be57fb13af60",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

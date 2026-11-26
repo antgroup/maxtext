@@ -1,0 +1,25 @@
+.github/workflows/loss_validation_ling32_tiny_vl_e768_64chips_manual.yml
+  s_21b7ac1d6df6f2::t_fdbc07942a603c 81,84,115
+scripts/ci/ling32_tiny_vl_e768_loss_validation.py
+  s_21b7ac1d6df6f2::t_fdbc07942a603c 1-276
+scripts/pretrain_ling32_tiny_vl.sh
+  s_21b7ac1d6df6f2::t_fdbc07942a603c 11
+tests/unit/ling32_tiny_vl_e768_loss_validation_test.py
+  s_21b7ac1d6df6f2::t_fdbc07942a603c 1-119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ff707062bfa5a833d9fd0b8487c681942d236048",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}
