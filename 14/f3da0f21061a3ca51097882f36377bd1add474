@@ -1,0 +1,19 @@
+src/maxtext/trainers/pre_train/train.py
+  s_df456cb43e0d36::t_091764fb070116 1752-1784
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "14f3da0f21061a3ca51097882f36377bd1add474",
+  "prompts": {},
+  "sessions": {
+    "s_df456cb43e0d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21297-c813-7850-9f3e-e425bd84ee0a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "CengTao <cengtao@U-Y2X2PWJC-0001.local>"
+    }
+  }
+}
