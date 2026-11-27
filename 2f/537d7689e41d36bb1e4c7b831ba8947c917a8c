@@ -1,0 +1,39 @@
+src/maxtext/layers/dsa_cost_model.py
+  s_9c62c53e492162::t_396ef4fe8e02c0 11,13-110,112,114-117,128-140
+  s_9c62c53e492162::t_f55814fb38939f 118-127,141-143
+  s_9c62c53e492162::t_1d0d66bc8c08db 111,113
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_9c62c53e492162::t_1d0d66bc8c08db 1582-1585
+  s_9c62c53e492162::t_396ef4fe8e02c0 1551
+  s_9c62c53e492162::t_13abb1e0b382dd 1573,1615,1641,1650
+tests/unit/vl_cost_balanced_placement_test.py
+  s_9c62c53e492162::t_396ef4fe8e02c0 23,149
+  s_9c62c53e492162::t_40503841f2c9de 5,12,109-135,137-140,143,145-148,150-167
+  s_9c62c53e492162::t_1d0d66bc8c08db 136,141-142,144
+  s_9c62c53e492162::t_4e29acc0b4d00f 168-170
+  s_9c62c53e492162::t_54b2dc79d7c7c1 171-172
+docs/guides/dsa_prepared_training_bridge.md
+  s_9c62c53e492162::t_e07fab806f8a66 205-207
+tests/unit/antvl/planner_placement_test.py
+  s_9c62c53e492162::t_e07fab806f8a66 12,23,57,59,144-160
+  s_9c62c53e492162::t_877747e29c2bdc 161-164
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_9c62c53e492162::t_13abb1e0b382dd 224-225,227,371-372,1377
+  s_9c62c53e492162::t_396ef4fe8e02c0 69,125,226,1376
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2f537d7689e41d36bb1e4c7b831ba8947c917a8c",
+  "prompts": {},
+  "sessions": {
+    "s_9c62c53e492162": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21581-9f54-7fc3-8b4c-d557915bc9f2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

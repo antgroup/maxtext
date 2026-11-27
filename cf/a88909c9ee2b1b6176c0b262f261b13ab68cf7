@@ -1,0 +1,25 @@
+tools/antvl/vl_packing_replay.py
+  s_373ee26b3c9709::t_445ac1fadd8651 9,139-149,153-157,164
+  s_373ee26b3c9709::t_2ab2480aeeb2dc 5,11,150-152
+  s_373ee26b3c9709::t_1d4d0902e56a01 10
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_373ee26b3c9709::t_445ac1fadd8651 33,54-56,435
+tests/unit/antvl/vl_packing_replay_test.py
+  s_373ee26b3c9709::t_445ac1fadd8651 3-4,6,8-11,82-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cfa88909c9ee2b1b6176c0b262f261b13ab68cf7",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
