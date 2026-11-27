@@ -1,0 +1,27 @@
+.github/workflows/loss_validation_ling32_tiny_vl_e768_8chips_manual.yml
+  s_21b7ac1d6df6f2::t_727c81e6ee1d5a 20
+.github/workflows/loss_validation_ling32_tiny_vl_e768_reusable.yml
+  s_21b7ac1d6df6f2::t_870a222d878e29 110
+scripts/submit/submit.py
+  s_21b7ac1d6df6f2::t_b3b8b63365dcfc 442-445
+.github/ci/ling32-tiny-vl-e768-loss-validation-8chips.yml
+  s_21b7ac1d6df6f2::t_13d07b6ebb2cff 10-11
+tests/unit/antvl/reference_loader_scatter_test.py
+  s_21b7ac1d6df6f2::t_07371e01f23573 29-30,36,40,43,51,72,82,93-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8615c4d7188a26bb7478e7270a3b9340bb0ef3e6",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}
