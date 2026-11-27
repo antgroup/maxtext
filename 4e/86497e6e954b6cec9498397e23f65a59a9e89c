@@ -2,6 +2,7 @@ src/maxtext/input_pipeline/antvl/offline_pack_indexed_record.py
   s_373ee26b3c9709::t_a7f9eff43e85a4 13,138-140,144-154,194-206,209-224,262,264-280,282-283,287-288,291,366-376,379-382,396-406,693-699
   s_373ee26b3c9709::t_ce0049cf5f79e4 207-208,263,407-411
   s_373ee26b3c9709::t_e114e5017a7d99 412-413
+  s_373ee26b3c9709::t_3c06de4007d85f 364-365,691-692
 tests/unit/antvl/media_read_reuse_test.py
   s_373ee26b3c9709::t_a7f9eff43e85a4 449
 tools/antvl/vl_packing_replay.py
@@ -14,6 +15,7 @@ tests/unit/antvl/vl_packing_replay_test.py
   s_373ee26b3c9709::t_684900036f255a 27-29,31,35,37-38,40-67,70-74
 src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
   s_373ee26b3c9709::t_a7f9eff43e85a4 122-123,148,157,161,168-169
+  s_373ee26b3c9709::t_3c06de4007d85f 158,166-167
 tests/unit/antvl/offline_pack_test.py
   s_373ee26b3c9709::t_684900036f255a 213-234,236-240,257-298
   s_373ee26b3c9709::t_ce0049cf5f79e4 241-255
