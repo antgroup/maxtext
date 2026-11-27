@@ -1,0 +1,25 @@
+src/maxtext/common/microbatch_layout.py
+  s_373ee26b3c9709::t_36ea4287f803b9 1-27
+src/maxtext/utils/gradient_accumulation.py
+  s_373ee26b3c9709::t_5965c71568a6ea 22,34
+tests/unit/vl_exchange_table_build_test.py
+  s_373ee26b3c9709::t_389a1dd453bbc5 1-58
+tests/unit/vl_grouped_ga_packing_test.py
+  s_373ee26b3c9709::t_f48ccef8af184d 1-88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6589dc2b26403dc222ddf7fab170e0ff09e2f6f7",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
