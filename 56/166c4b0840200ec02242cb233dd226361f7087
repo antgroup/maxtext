@@ -1,57 +1,84 @@
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
   h_44a71ae2c427b5 1103-1104,1184-1190,1300-1302
+  s_328d9f0c74549c::t_16d6e6844bb4d4 1103-1104,1184-1190,1300-1302
 tests/unit/hlo/hlo_fusion_planning_test.py
   h_44a71ae2c427b5 122-131,340,384,391-392
+  s_9128c46ba57206::t_0e32e82778a513 122-131,340,384,391-392
 src/maxtext/tools/hlo/bindings/patch_bridge.py
   h_44a71ae2c427b5 65
+  s_9128c46ba57206::t_b53b66f23580ba 65
 src/maxtext/tools/hlo/ir/fusion_slicing.h
   h_44a71ae2c427b5 7,17-32,37-38,99-106
+  s_9128c46ba57206::t_0f07902cc87282 7,17-32,37-38,99-106
 tests/unit/hlo/hlo_dcn_writeback_test.py
   h_44a71ae2c427b5 656-668
+  s_9128c46ba57206::t_bc29b9c9ac4693 656-668
 tests/unit/hlo/hlo_collective_pre_planning_test.py
   h_44a71ae2c427b5 689-711,755
+  s_328d9f0c74549c::t_92432f567d3928 689-711,755
 src/maxtext/tools/hlo/passes/collective_pipeline/fusion_planning.cc
   h_44a71ae2c427b5 63-64,80-86,130-138,286-290,369,413,416-422
+  s_9128c46ba57206::t_403d69b0c280dd 63-64,80-86,130-138,286-290,369,413,416-422
 tests/unit/hlo/hlo_dcn_module_test.py
   h_44a71ae2c427b5 230,236-249
+  s_9128c46ba57206::t_6e35a7ad1575e7 230,236-249
 src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.cc
   h_44a71ae2c427b5 255-275
+  s_9128c46ba57206::t_3c53ed4522336b 255-275
 src/maxtext/tools/hlo/passes/collective_pipeline/ab_planning.h
   h_44a71ae2c427b5 123,316-317,362-364,373
+  s_328d9f0c74549c::t_fafbb81c06feb3 123,316-317,362-364,373
 src/maxtext/tools/hlo/ir/hlo_editor.cc
   h_44a71ae2c427b5 392-393
+  s_9128c46ba57206::t_f169c740a49ef1 392-393
 tests/unit/hlo/collective_planning_probe.cc
   h_44a71ae2c427b5 460-463
+  s_328d9f0c74549c::t_89cfc12d016375 460-463
 src/maxtext/tools/hlo/passes/collective_pipeline/ab_planning.cc
   h_44a71ae2c427b5 70,290-291,295-296
+  s_9128c46ba57206::t_f7b48b49606142 70,290-291,295-296
 src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.h
   h_44a71ae2c427b5 43,59
+  s_9128c46ba57206::t_ba51c79cf71de2 43,59
 src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_candidates.cc
   h_44a71ae2c427b5 1-235
+  s_328d9f0c74549c::t_d4702d2091a62e 1-235
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_planning.cc
   h_44a71ae2c427b5 496
+  s_9128c46ba57206::t_9621ba9a5834dd 496
 tests/unit/hlo/hlo_fusion_slicing_test.py
   h_44a71ae2c427b5 21,34,167-186,195,199,201-202,239-240,243-315,396-399
+  s_9128c46ba57206::t_d62635bd87ec56 21,34,167-186,195,199,201-202,239-240,243-315,396-399
 src/maxtext/tools/hlo/analysis/fusion.cc
   h_44a71ae2c427b5 13,17,988-1136,1147-1149,1236-1237,1383-1387,1415,1441,1490,1498-1503,1532-1536,1621
+  s_9128c46ba57206::t_dd2600269fdbcb 13,17,988-1136,1147-1149,1236-1237,1383-1387,1415,1441,1490,1498-1503,1532-1536,1621
 src/maxtext/tools/hlo/passes/collective_pipeline/fusion_planning.h
   h_44a71ae2c427b5 13,23
+  s_9128c46ba57206::t_6e88f692cd97d9 13,23
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_writeback.cc
   h_44a71ae2c427b5 357-367,380,409,427,447,452-453
+  s_9128c46ba57206::t_ec21c817001219 357-367,380,409,427,447,452-453
 src/maxtext/tools/hlo/serialization/patch.cc
   h_44a71ae2c427b5 35-36,379-381
+  s_9128c46ba57206::t_ada7cae682524d 35-36,379-381
 src/maxtext/tools/hlo/ir/hlo_editor.h
   h_44a71ae2c427b5 27-28
+  s_9128c46ba57206::t_8b463b683d0c3d 27-28
 src/maxtext/tools/hlo/runtime/loader.py
   h_44a71ae2c427b5 130
+  s_9128c46ba57206::t_a5462fc14c06f2 130
 src/maxtext/tools/hlo/serialization/patch.h
   h_44a71ae2c427b5 42-43
+  s_9128c46ba57206::t_712589a816ad4e 42-43
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.cc
   h_44a71ae2c427b5 720-723,797-798,926-928,954-956
+  s_9128c46ba57206::t_e1e2b38063d2fc 720-723,797-798,926-928,954-956
 tests/unit/hlo/hlo_scheduling_graph_test.py
   h_44a71ae2c427b5 1187-1212
+  s_328d9f0c74549c::t_2736ae1443d57d 1187-1212
 tests/unit/hlo/placement_rebinding_probe.cc
   h_44a71ae2c427b5 4365-4415
+  s_328d9f0c74549c::t_752c39055f7de5 4365-4415
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -64,6 +91,14 @@ tests/unit/hlo/placement_rebinding_probe.cc
     }
   },
   "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_4522460500d7f9": {
       "agent_id": {
         "tool": "codex",
