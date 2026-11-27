@@ -1,171 +1,171 @@
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.cc
-  h_44a71ae2c427b5 25-27,30-32,93-94,100-102,107-108,220,224,248,258
-src/maxtext/tools/hlo/analysis/memory_preparation.cc
-  h_44a71ae2c427b5 944-952,957-958,964-968
-  s_9128c46ba57206::t_d48c50a1c5a916 953,959,969
-src/maxtext/tools/hlo/passes/execution/pre_stage.h
-  h_44a71ae2c427b5 74-75
-src/maxtext/tools/hlo/cost/feature_scope.h
-  h_44a71ae2c427b5 3,10-33,43-71,81-87,101-102
-  s_9128c46ba57206::t_33bfe4c50f8f96 72-73
-src/maxtext/tools/hlo/analysis/hlo_semantics.cc
-  h_44a71ae2c427b5 1265,1279-1281,1294
-  s_328d9f0c74549c::t_da883d14eace76 920-921,923,933,975-978,980,1270-1278,1295-1305,1309
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.h
-  h_44a71ae2c427b5 9,312,321,344
-  s_9128c46ba57206::t_cbc39949ae3262 289,332-338,345,348-350,360-361,367,391
-tests/unit/hlo/hlo_node_cost_cache_test.py
-  h_44a71ae2c427b5 1-26
-src/maxtext/tools/hlo/bindings/pass_bridge.py
-  h_44a71ae2c427b5 908-911,931
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_post_stage.cc
-  h_44a71ae2c427b5 72-73,91-93
-  s_9128c46ba57206::t_12b2210f8950a4 322,326
-src/maxtext/tools/hlo/ir/hlo_instruction.cc
-  h_44a71ae2c427b5 54-56
-src/maxtext/tools/hlo/ir/hlo_computation.h
-  h_44a71ae2c427b5 18
-src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.cc
-  h_44a71ae2c427b5 14,123-144,168,177,230-232,251,253-256,265,268-269,276-288,291-292,297,307-308,372,374-405,407-408,410-412,414,416,423,465-472,547-550,556,605-610,776-777,931-936,938,1033-1034,1037-1038,1043-1044,1055,1061-1070
-  s_9128c46ba57206::t_1d1abfe47b5961 208,313-315,474
-tests/unit/hlo/node_cost_cache_probe.cc
-  h_44a71ae2c427b5 1-168
-src/maxtext/tools/hlo/cost/cost_model.h
-  h_44a71ae2c427b5 21-23,28-37,44-47,56-68,71-72,147
-  s_9128c46ba57206::t_c9dd7e2ebf2857 148
-src/maxtext/tools/hlo/passes/execution/pre_stage.cc
-  h_44a71ae2c427b5 126-127,181-182,228,237
-  s_9128c46ba57206::t_b2f359720ca538 128-129,132,140-142,154,159-161,172,183-192,213-214,238,246-249
-src/maxtext/tools/hlo/passes/annotate_fusion_behavior/annotate_fusion_behavior.h
-  h_44a71ae2c427b5 12-15
-src/maxtext/tools/hlo/passes/annotate_fusion_behavior/annotate_fusion_behavior.cc
-  h_44a71ae2c427b5 25-29,31,55,58-67
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_stage.cc
-  h_44a71ae2c427b5 17-19,23-24,27-32,70,79,110,120-122
-  s_9128c46ba57206::t_335d1d7efff19c 25-26,37-38,57-58,67-69,76,96,105,107,109,117-119,123-127
-src/maxtext/tools/hlo/ir/hlo_storage.h
-  h_44a71ae2c427b5 10-26,46-47,73
-src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.h
-  h_44a71ae2c427b5 27,52
-  s_9128c46ba57206::t_70b4473b7f8432 12,24-25,34-35,41
-src/maxtext/tools/hlo/passes/execution/program_checkpoint.h
-  h_44a71ae2c427b5 1-83
-src/maxtext/tools/hlo/cost/scheduling_costs.h
-  h_44a71ae2c427b5 12-14,21-23,226-228
-  s_4522460500d7f9::t_9e99eb6c5eda35 229-230
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.h
-  h_44a71ae2c427b5 160
-  s_328d9f0c74549c::t_ba594e7637bea3 125-126,161
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_analysis.cc
-  h_44a71ae2c427b5 8,29,34,36,42-51,56,59-61,63,76-79,87,96,104-105,120,216-217,253-257,259-265,271-273,276,350,359
-src/maxtext/tools/hlo/passes/execution/post_stage.cc
-  h_44a71ae2c427b5 16-26,28,32,36,38,42-45,54,57-60,81-83,87,124-126,128
-  s_9128c46ba57206::t_3d73cc19b32d6d 53,61-65,84-86,88,92,100-101,129-133,151-152
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_analysis.h
-  h_44a71ae2c427b5 15,79,86,125,130-131
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_stage.h
-  h_44a71ae2c427b5 30,41-43
-src/maxtext/tools/hlo/ir/hlo_computation.cc
-  h_44a71ae2c427b5 118-119
-  s_9128c46ba57206::t_032958c5730bed 120
-src/maxtext/tools/hlo/passes/memory_optimization/README.md
-  h_44a71ae2c427b5 41-47,63-72
-  s_9128c46ba57206::t_c2826cd3e02ac7 73-75
-tests/unit/hlo/memory_preparation_probe.cc
-  h_44a71ae2c427b5 313,327,839-840,842-845,869,906-926,934-936,945-960,962,991-994,1023-1029,1086
-src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_builder.h
-  h_44a71ae2c427b5 119-121
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_planning.cc
-  h_44a71ae2c427b5 160-167,177,289
-  s_9128c46ba57206::t_9d46114410c43b 172-176,266,294-296,298,306-307,493
-src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
-  h_44a71ae2c427b5 727-733,740,864-869,886-908,913-916,930-931
-  s_9128c46ba57206::t_4f7a4397f18a43 917,932
-tests/unit/hlo/hlo_program_checkpoint_test.py
-  h_44a71ae2c427b5 1-25
-  s_9128c46ba57206::t_f525f290d0a357 26
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session_region.cc
-  h_44a71ae2c427b5 13,571-574,583-584,587-588,606,655-656
-src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.cc
-  h_44a71ae2c427b5 48,77-79
-  s_9128c46ba57206::t_5808c2c729d22b 8-10,13-20,23-31,34-42,44,46,50,52-53,62-64,70,80-82,94-95,101-109,122,159,162,176,187-188,193-195,198-199,203,207-212,217,219,241,243,245,247,249,282,284
-src/maxtext/tools/hlo/analysis/fusion_analysis.h
-  h_44a71ae2c427b5 37-40,75-78,109-113,149
-  s_9128c46ba57206::t_9dbd2ffb7658d6 148
-src/maxtext/tools/hlo/analysis/memory_preparation.h
-  h_44a71ae2c427b5 168-171,182-183
-tests/unit/hlo/hlo_native_memory_search_test.py
-  h_44a71ae2c427b5 45,48-111,183-199
-  s_9128c46ba57206::t_02f3c0ed3bf75c 200
-src/maxtext/tools/hlo/analysis/fusion.cc
-  h_44a71ae2c427b5 463-492
-  s_9128c46ba57206::t_13ac915718b433 493-494
-tests/unit/hlo/program_checkpoint_probe.cc
-  h_44a71ae2c427b5 1-184
-src/maxtext/tools/hlo/cost/profile_cost.h
-  h_44a71ae2c427b5 33-35,58-62,75-79
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_planning.h
-  h_44a71ae2c427b5 85-87,113
-src/maxtext/tools/hlo/passes/execution/program_checkpoint.cc
-  h_44a71ae2c427b5 1-314
-src/maxtext/tools/hlo/memory/module_memory.cc
-  h_44a71ae2c427b5 1364-1376,1876-1903
-  s_9128c46ba57206::t_2106f115dc18d3 2323
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_post_stage.h
-  h_44a71ae2c427b5 64
-tests/unit/hlo/hlo_post_program_test.py
-  h_44a71ae2c427b5 40-66
-  s_9128c46ba57206::t_1f81cd0e3cef2d 67
-src/maxtext/tools/hlo/passes/memory_optimization/motion.h
-  h_44a71ae2c427b5 130,147-149,191-197
-src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine.cc
-  h_44a71ae2c427b5 286-288,293-296
-src/maxtext/tools/hlo/memory/module_memory.h
-  h_44a71ae2c427b5 271
-  s_9128c46ba57206::t_3ae1602331c470 276-281
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/engine.py
-  h_44a71ae2c427b5 20,54-63,80
-tests/unit/hlo/hlo_collective_post_stage_test.py
-  h_44a71ae2c427b5 149-163
 src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.h
   h_44a71ae2c427b5 14-16,71,150-153,186,222-233,333-336,351
-  s_9128c46ba57206::t_68d4e5c61e62e4 352
+  s_9128c46ba57206::t_9c48ffce28c3f6 352
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.h
+  h_44a71ae2c427b5 160
+  s_328d9f0c74549c::t_eb534d25d9f205 125-126,161
+src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
+  h_44a71ae2c427b5 727-733,740,864-869,886-908,913-916,930-931
+  s_9128c46ba57206::t_ce8e63d462c36f 917,932
 tests/unit/hlo/pipeline_construction_probe.cc
   h_44a71ae2c427b5 418,470
-  s_9128c46ba57206::t_45f7290544b854 409,412-417,426,428,441,445-447,450,455,464,475-479,482,486-488,490-491,498
+  s_9128c46ba57206::t_0f7a9286b2ca99 409,412-417,426,428,441,445-447,450,455,464,475-479,482,486-488,490-491,498
 src/maxtext/tools/hlo/passes/execution/post_stage.h
   h_44a71ae2c427b5 50,73
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.h
-  h_44a71ae2c427b5 81-83,114,130,193
-  s_328d9f0c74549c::t_70f5e750755b51 113
-src/maxtext/tools/hlo/ir/hlo_instruction.h
-  h_44a71ae2c427b5 30,40-42
-tests/unit/hlo/hlo_pre_memory_test.py
-  h_44a71ae2c427b5 168,179,182-212
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
-  h_44a71ae2c427b5 96-101,382-389
-  s_328d9f0c74549c::t_d65cd7218a182c 102,390-397
+src/maxtext/tools/hlo/passes/execution/program_checkpoint.cc
+  h_44a71ae2c427b5 1-314
+tests/unit/hlo/node_cost_cache_probe.cc
+  h_44a71ae2c427b5 1-168
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_planning.h
+  h_44a71ae2c427b5 85-87,113
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.h
+  h_44a71ae2c427b5 9,312,321,344
+  s_9128c46ba57206::t_e8b01f1a01749c 289,332-338,345,348-350,360-361,367,391
 src/maxtext/tools/hlo/cost/feature_scope.cc
   h_44a71ae2c427b5 7-8,10-89,102-103,106,154-155
-  s_9128c46ba57206::t_de0a2249267258 90-95,105,107-110,112,121,142-144,160-161
+  s_9128c46ba57206::t_25f3a3b3fe21e0 90-95,105,107-110,112,121,142-144,160-161
+src/maxtext/tools/hlo/analysis/fusion.cc
+  h_44a71ae2c427b5 463-492
+  s_9128c46ba57206::t_4f94ace18fe3b1 493-494
+src/maxtext/tools/hlo/passes/execution/post_stage.cc
+  h_44a71ae2c427b5 16-26,28,32,36,38,42-45,54,57-60,81-83,87,124-126,128
+  s_9128c46ba57206::t_18adac8534da36 53,61-65,84-86,88,92,100-101,129-133,151-152
+tests/unit/hlo/hlo_pre_memory_test.py
+  h_44a71ae2c427b5 168,179,182-212
+src/maxtext/tools/hlo/analysis/hlo_semantics.cc
+  h_44a71ae2c427b5 1265,1279-1281,1294
+  s_328d9f0c74549c::t_167970333f5021 920-921,923,933,975-978,980,1270-1278,1295-1305,1309
+tests/unit/hlo/hlo_program_checkpoint_test.py
+  h_44a71ae2c427b5 1-25
+  s_9128c46ba57206::t_3a038c2c875198 26
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.cc
+  h_44a71ae2c427b5 48,77-79
+  s_9128c46ba57206::t_d46979276517b5 8-10,13-20,23-31,34-42,44,46,50,52-53,62-64,70,80-82,94-95,101-109,122,159,162,176,187-188,193-195,198-199,203,207-212,217,219,241,243,245,247,249,282,284
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
+  h_44a71ae2c427b5 96-101,382-389
+  s_328d9f0c74549c::t_55f38d65b8407e 102,390-397
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_stage.cc
+  h_44a71ae2c427b5 17-19,23-24,27-32,70,79,110,120-122
+  s_9128c46ba57206::t_6a1be5738805e6 25-26,37-38,57-58,67-69,76,96,105,107,109,117-119,123-127
+src/maxtext/tools/hlo/passes/annotate_fusion_behavior/annotate_fusion_behavior.cc
+  h_44a71ae2c427b5 25-29,31,55,58-67
+src/maxtext/tools/hlo/cost/profile_cost.h
+  h_44a71ae2c427b5 33-35,58-62,75-79
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_analysis.h
+  h_44a71ae2c427b5 15,79,86,125,130-131
+src/maxtext/tools/hlo/passes/annotate_fusion_behavior/annotate_fusion_behavior.h
+  h_44a71ae2c427b5 12-15
+src/maxtext/tools/hlo/ir/hlo_computation.cc
+  h_44a71ae2c427b5 118-119
+  s_9128c46ba57206::t_b6b9c794d7b02f 120
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.cc
+  h_44a71ae2c427b5 25-27,30-32,93-94,100-102,107-108,220,224,248,258
+src/maxtext/tools/hlo/memory/module_memory.h
+  h_44a71ae2c427b5 271
+  s_9128c46ba57206::t_42ceac680eddd7 276-281
+src/maxtext/tools/hlo/cost/scheduling_costs.h
+  h_44a71ae2c427b5 12-14,21-23,226-228
+  s_4522460500d7f9::t_fa1376b0e8c765 229-230
+tests/unit/hlo/program_checkpoint_probe.cc
+  h_44a71ae2c427b5 1-184
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_planning.cc
+  h_44a71ae2c427b5 160-167,177,289
+  s_9128c46ba57206::t_76fe4b950e9e69 172-176,266,294-296,298,306-307,493
+tests/unit/hlo/hlo_native_memory_search_test.py
+  h_44a71ae2c427b5 45,48-111,183-199
+  s_9128c46ba57206::t_b81f21f908f3b1 200
+src/maxtext/tools/hlo/ir/hlo_storage.h
+  h_44a71ae2c427b5 10-26,46-47,73
+tests/unit/hlo/memory_preparation_probe.cc
+  h_44a71ae2c427b5 313,327,839-840,842-845,869,906-926,934-936,945-960,962,991-994,1023-1029,1086
+src/maxtext/tools/hlo/ir/hlo_instruction.cc
+  h_44a71ae2c427b5 54-56
+src/maxtext/tools/hlo/analysis/memory_preparation.h
+  h_44a71ae2c427b5 168-171,182-183
+src/maxtext/tools/hlo/cost/cost_model.h
+  h_44a71ae2c427b5 21-23,28-37,44-47,56-68,71-72,147
+  s_9128c46ba57206::t_18350bda1661d7 148
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.h
+  h_44a71ae2c427b5 27,52
+  s_9128c46ba57206::t_abe80263098a0c 12,24-25,34-35,41
+tests/unit/hlo/hlo_post_program_test.py
+  h_44a71ae2c427b5 40-66
+  s_9128c46ba57206::t_0510eea018789e 67
+src/maxtext/tools/hlo/passes/memory_optimization/README.md
+  h_44a71ae2c427b5 41-47,63-72
+  s_9128c46ba57206::t_7a2380ca407598 73-75
+src/maxtext/tools/hlo/analysis/fusion_analysis.h
+  h_44a71ae2c427b5 37-40,75-78,109-113,149
+  s_9128c46ba57206::t_fecbc94c9b73b5 148
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_builder.h
+  h_44a71ae2c427b5 119-121
+src/maxtext/tools/hlo/passes/execution/pre_stage.h
+  h_44a71ae2c427b5 74-75
+src/maxtext/tools/hlo/analysis/memory_preparation.cc
+  h_44a71ae2c427b5 944-952,957-958,964-968
+  s_9128c46ba57206::t_fae7bb36d01ab9 953,959,969
+tests/unit/hlo/hlo_node_cost_cache_test.py
+  h_44a71ae2c427b5 1-26
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/engine.py
+  h_44a71ae2c427b5 20,54-63,80
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.cc
+  h_44a71ae2c427b5 14,123-144,168,177,230-232,251,253-256,265,268-269,276-288,291-292,297,307-308,372,374-405,407-408,410-412,414,416,423,465-472,547-550,556,605-610,776-777,931-936,938,1033-1034,1037-1038,1043-1044,1055,1061-1070
+  s_9128c46ba57206::t_8f824e145f0d11 208,313-315,474
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_analysis.cc
+  h_44a71ae2c427b5 8,29,34,36,42-51,56,59-61,63,76-79,87,96,104-105,120,216-217,253-257,259-265,271-273,276,350,359
+src/maxtext/tools/hlo/ir/hlo_computation.h
+  h_44a71ae2c427b5 18
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session_region.cc
+  h_44a71ae2c427b5 13,571-574,583-584,587-588,606,655-656
+src/maxtext/tools/hlo/ir/hlo_instruction.h
+  h_44a71ae2c427b5 30,40-42
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_post_stage.h
+  h_44a71ae2c427b5 64
+src/maxtext/tools/hlo/cost/feature_scope.h
+  h_44a71ae2c427b5 3,10-33,43-71,81-87,101-102
+  s_9128c46ba57206::t_de8473d6bb7f93 72-73
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.h
+  h_44a71ae2c427b5 81-83,114,130,193
+  s_328d9f0c74549c::t_f8c40c84a31aed 113
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pre_stage.h
+  h_44a71ae2c427b5 30,41-43
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_post_stage.cc
+  h_44a71ae2c427b5 72-73,91-93
+  s_9128c46ba57206::t_b0b4d9bec9b319 322,326
+src/maxtext/tools/hlo/memory/module_memory.cc
+  h_44a71ae2c427b5 1364-1376,1876-1903
+  s_9128c46ba57206::t_34021a7242ea27 2323
+src/maxtext/tools/hlo/passes/execution/pre_stage.cc
+  h_44a71ae2c427b5 126-127,181-182,228,237
+  s_9128c46ba57206::t_3d4617d205bb71 128-129,132,140-142,154,159-161,172,183-192,213-214,238,246-249
+src/maxtext/tools/hlo/passes/memory_optimization/motion.h
+  h_44a71ae2c427b5 130,147-149,191-197
+src/maxtext/tools/hlo/bindings/pass_bridge.py
+  h_44a71ae2c427b5 908-911,931
+src/maxtext/tools/hlo/passes/execution/program_checkpoint.h
+  h_44a71ae2c427b5 1-83
+tests/unit/hlo/hlo_collective_post_stage_test.py
+  h_44a71ae2c427b5 149-163
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine.cc
+  h_44a71ae2c427b5 286-288,293-296
 src/maxtext/tools/hlo/analysis/hlo_semantics.h
-  s_328d9f0c74549c::t_c7306c34c26320 330,343-346,355-356
+  s_328d9f0c74549c::t_d7a71100062d01 330,343-346,355-356
 src/maxtext/tools/hlo/cost/cost_model.cc
-  s_4522460500d7f9::t_9caee74765e91b 662-664,667-668,709-720,722-735,1402-1416
+  s_4522460500d7f9::t_be39955c488ece 662-664,667-668,709-720,722-735,1402-1416
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
-  s_328d9f0c74549c::t_3737d04e085bda 1290,1332,1414,1419,1429
+  s_328d9f0c74549c::t_464e973c431162 1290,1332,1414,1419,1429
 src/maxtext/tools/hlo/passes/collective_pipeline/dcn_pipeline.cc
-  s_9128c46ba57206::t_343919c9258602 12-13,38-40,86,101
+  s_9128c46ba57206::t_b7b116b5abfcd8 12-13,38-40,86,101
 src/maxtext/tools/hlo/passes/collective_pipeline/fusion_planning.cc
-  s_9128c46ba57206::t_c8ab145e3246eb 410
+  s_9128c46ba57206::t_3bbc9f49a19135 410
 src/maxtext/tools/hlo/passes/collective_pipeline/ici_pipeline.cc
-  s_4522460500d7f9::t_c135e8fa166504 55-56,114-115,167
+  s_4522460500d7f9::t_cf6a5832c06ead 55-56,114-115,167
 src/maxtext/tools/hlo/runtime/loader.py
-  s_9128c46ba57206::t_7aafafe04230b7 143
+  s_9128c46ba57206::t_1c016641cc7740 143
 tests/unit/hlo/collective_planning_probe.cc
-  s_328d9f0c74549c::t_5e99c9958c761e 642
+  s_328d9f0c74549c::t_386d2646e0a16c 642
 tests/unit/hlo/pipeline_loop_probe.cc
-  s_9128c46ba57206::t_16a5842f4e547a 888-889,897-899,911-927
+  s_9128c46ba57206::t_7235517ee825a6 888-889,897-899,911-927
 ---
 {
   "schema_version": "authorship/3.0.0",
