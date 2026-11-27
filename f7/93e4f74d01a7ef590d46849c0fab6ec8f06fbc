@@ -2,9 +2,9 @@ tests/unit/hlo/hlo_cost_model_test.py
   h_44a71ae2c427b5 114-146
 src/maxtext/tools/hlo/cost/cost_features.cc
   h_44a71ae2c427b5 824-838,920-927
-  s_9128c46ba57206::t_b6afc052528df2 818-819,839-843
+  s_9128c46ba57206::t_3c7b40bab43bbb 818-819,839-843
 src/maxtext/tools/hlo/cost/cost_model.cc
-  s_4522460500d7f9::t_3f1fd60bc3cc5f 1093-1096
+  s_4522460500d7f9::t_940ff05a22e339 1093-1096
 ---
 {
   "schema_version": "authorship/3.0.0",
