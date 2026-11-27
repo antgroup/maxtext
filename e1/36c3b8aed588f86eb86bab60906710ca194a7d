@@ -1,0 +1,37 @@
+src/maxtext/trainers/pre_train/train.py
+  s_373ee26b3c9709::t_f6a13cb47200e3 53,934
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_373ee26b3c9709::t_f6a13cb47200e3 225-233
+src/maxtext/common/common_types.py
+  s_373ee26b3c9709::t_f6a13cb47200e3 108-112
+tests/unit/antvl/offline_pack_test.py
+  s_373ee26b3c9709::t_00e2ce9405ca6d 233,364-365,367-368
+  s_373ee26b3c9709::t_87c640cce53bd5 339,350-354,356,366,369
+  s_373ee26b3c9709::t_1df4649818c914 370
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_f6a13cb47200e3 83,101-102,105-112
+  s_373ee26b3c9709::t_891704f28b7570 1398
+tests/unit/loss_weighting_test.py
+  s_373ee26b3c9709::t_00e2ce9405ca6d 280,283,373-376
+tests/unit/vl_cost_balanced_placement_test.py
+  s_373ee26b3c9709::t_00e2ce9405ca6d 10,364-367,401-428
+  s_373ee26b3c9709::t_a154c8d231769c 429-430
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_373ee26b3c9709::t_f6a13cb47200e3 338,342-343,379,398-399
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e136c3b8aed588f86eb86bab60906710ca194a7d",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
