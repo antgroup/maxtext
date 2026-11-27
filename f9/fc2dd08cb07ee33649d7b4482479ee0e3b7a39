@@ -1,29 +1,37 @@
-docs/guides/optimization/two_stage_reduce_scatter.md
-  s_9128c46ba57206::t_1dc37923dadc69 50-59
-src/maxtext/tools/hlo/bindings/pass_api.cc
-  s_328d9f0c74549c::t_c45214a9a440f2 668-673,703-704
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
-  s_9128c46ba57206::t_d32607f3159232 70
+  h_44a71ae2c427b5 70
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
-  s_9128c46ba57206::t_58cfd698a96fe4 325-331
-src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
-  s_9128c46ba57206::t_884a7e1756577a 181-201,459,469,488-491,508-512,530
+  h_44a71ae2c427b5 325-331
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.h
-  s_9128c46ba57206::t_e7d9fea68c0634 27
+  h_44a71ae2c427b5 27
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
+  h_44a71ae2c427b5 181-201,459,469,488-491,508-512,530
 tests/unit/hlo/hlo_runtime_template_compile_test.py
-  s_9128c46ba57206::t_7cfbaf7f942695 533-577
-tests/unit/hlo/hlo_two_stage_plan_test.py
-  s_9128c46ba57206::t_6cd94548801e95 18,35-90
+  h_44a71ae2c427b5 533-576
+  s_9128c46ba57206::t_fb92de9600c642 577
 tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
-  s_9128c46ba57206::t_34217d0e8b00ac 31,53-84
+  h_44a71ae2c427b5 31,53-83
+  s_9128c46ba57206::t_291a4f5c297677 84
+tests/unit/hlo/hlo_two_stage_plan_test.py
+  h_44a71ae2c427b5 18,35-89
+  s_9128c46ba57206::t_ce721ac3a5b860 90
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  h_44a71ae2c427b5 668-673,703-704
+docs/guides/optimization/two_stage_reduce_scatter.md
+  h_44a71ae2c427b5 50-59
 tests/unit/hlo/oracles/collectives.py
-  s_328d9f0c74549c::t_b4864216f1a2cb 16
+  s_328d9f0c74549c::t_35d3af121e0ed3 16
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "f9fc2dd08cb07ee33649d7b4482479ee0e3b7a39",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_328d9f0c74549c": {
       "agent_id": {
