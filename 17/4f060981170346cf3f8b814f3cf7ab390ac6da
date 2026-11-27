@@ -35,6 +35,14 @@ src/maxtext/common/data_loader.py
     }
   },
   "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_a5290762b8bc3d": {
       "agent_id": {
         "tool": "codex",
