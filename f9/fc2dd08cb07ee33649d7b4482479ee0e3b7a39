@@ -1,23 +1,23 @@
 docs/guides/optimization/two_stage_reduce_scatter.md
-  s_9128c46ba57206::t_165cfa53bca1f1 50-59
+  s_9128c46ba57206::t_1dc37923dadc69 50-59
 src/maxtext/tools/hlo/bindings/pass_api.cc
-  s_9128c46ba57206::t_616431ea95c5c0 668-673,703-704
+  s_328d9f0c74549c::t_c45214a9a440f2 668-673,703-704
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
-  s_9128c46ba57206::t_1dbbeabb4e988e 70
+  s_9128c46ba57206::t_d32607f3159232 70
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
-  s_9128c46ba57206::t_b494f467b796cb 325-331
+  s_9128c46ba57206::t_58cfd698a96fe4 325-331
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
-  s_9128c46ba57206::t_8b8f5e9516bc95 181-201,459,469,488-491,508-512,530
+  s_9128c46ba57206::t_884a7e1756577a 181-201,459,469,488-491,508-512,530
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.h
-  s_9128c46ba57206::t_c830132749c01e 27
+  s_9128c46ba57206::t_e7d9fea68c0634 27
 tests/unit/hlo/hlo_runtime_template_compile_test.py
-  s_9128c46ba57206::t_26425fd6171ea3 533-577
+  s_9128c46ba57206::t_7cfbaf7f942695 533-577
 tests/unit/hlo/hlo_two_stage_plan_test.py
-  s_9128c46ba57206::t_c4cf30a4c1c639 18,35-90
+  s_9128c46ba57206::t_6cd94548801e95 18,35-90
 tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
-  s_9128c46ba57206::t_80899511099907 31,53-84
+  s_9128c46ba57206::t_34217d0e8b00ac 31,53-84
 tests/unit/hlo/oracles/collectives.py
-  s_9128c46ba57206::t_5ff64cc498ac46 16
+  s_328d9f0c74549c::t_b4864216f1a2cb 16
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -25,6 +25,14 @@ tests/unit/hlo/oracles/collectives.py
   "base_commit_sha": "f9fc2dd08cb07ee33649d7b4482479ee0e3b7a39",
   "prompts": {},
   "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_9128c46ba57206": {
       "agent_id": {
         "tool": "codex",
