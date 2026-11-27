@@ -12,5 +12,15 @@ tests/unit/hlo/hlo_collective_post_stage_test.py
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
     }
+  },
+  "sessions": {
+    "s_993e07f3de1ed2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4de-0c76-7101-9e86-51a0a3666180",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
   }
 }
