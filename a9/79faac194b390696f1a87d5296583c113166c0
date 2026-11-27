@@ -1,18 +1,18 @@
-src/maxtext/tools/hlo/analysis/control_frontier.h
-  h_44a71ae2c427b5 30-34
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
-  h_44a71ae2c427b5 1848-1854
-  s_328d9f0c74549c::t_410d91c2bf28e2 1855-1857
 tests/unit/hlo/hlo_closed_dcn_parallel_test.py
   h_44a71ae2c427b5 161-202
-src/maxtext/tools/hlo/analysis/hlo_ordering.cc
-  h_44a71ae2c427b5 99-128
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  h_44a71ae2c427b5 1848-1854
+  s_328d9f0c74549c::t_84e77fb29dbf28 1855-1857
+src/maxtext/tools/hlo/analysis/control_frontier.h
+  h_44a71ae2c427b5 30-34
 src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
   h_44a71ae2c427b5 24-25,428-437,502,513-575,601,664-675
-  s_328d9f0c74549c::t_faef2454a6df17 438,503,576,602,676
+  s_328d9f0c74549c::t_6b2bb8761d2831 438,503,576,602,676
 tests/unit/hlo/hlo_collective_handoff_test.py
   h_44a71ae2c427b5 5,10-11,92-222
-  s_9128c46ba57206::t_7a71ac28b6d32b 223
+  s_9128c46ba57206::t_8d05e3ccb008be 223
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  h_44a71ae2c427b5 99-128
 ---
 {
   "schema_version": "authorship/3.0.0",
