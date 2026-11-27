@@ -8,9 +8,11 @@ src/maxtext/trainers/pre_train/train.py
   s_373ee26b3c9709::t_3ca9bb8450916d 1340,1358
   s_373ee26b3c9709::t_b3875268207338 1339-1340,1358,1434
   s_373ee26b3c9709::t_2426b0d863b212 1339-1340,1358,1434
+  s_373ee26b3c9709::t_accd037ead769b 1339
 src/maxtext/utils/train_utils.py
   s_373ee26b3c9709::t_d1b99179cddfef 99-101
   s_373ee26b3c9709::t_2426b0d863b212 99-101,138,144-145,147-151,173
+  s_373ee26b3c9709::t_accd037ead769b 138,144-145,147-151,173
 src/maxtext/utils/maxtext_utils.py
   s_373ee26b3c9709::t_8ce0ed63628c7f 132,135
   s_373ee26b3c9709::t_3ca9bb8450916d 130-131,133-134,136-140,323,333,337
@@ -20,6 +22,7 @@ src/maxtext/utils/maxtext_utils.py
 src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
   s_373ee26b3c9709::t_cdd86dddbaa75c 78,84,109
   s_373ee26b3c9709::t_2426b0d863b212 78,84,109
+  s_373ee26b3c9709::t_accd037ead769b 78,84,109
 ---
 {
   "schema_version": "authorship/3.0.0",
