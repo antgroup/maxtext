@@ -1,0 +1,25 @@
+tests/unit/ling32_e768_resume_test.py
+  s_21b7ac1d6df6f2::t_31eec73022c93a 39-45,47-58
+src/maxtext/configs/models/ling3.2-tiny-vl.yml
+  s_21b7ac1d6df6f2::t_f1906270e5202d 28
+src/maxtext/layers/decoders.py
+  s_21b7ac1d6df6f2::t_9b38dfe8145b3b 45
+src/maxtext/layers/ling3_scan_layout.py
+  s_21b7ac1d6df6f2::t_710bf76c11d944 136-141,143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3d4f240a9fc1f0374ff9f00c529630e999dd9f2f",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

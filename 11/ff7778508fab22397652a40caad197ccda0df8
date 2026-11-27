@@ -1,0 +1,21 @@
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_3acc833b37012b::t_95abfcdf6b97a5 185-188,191-192
+tests/unit/vl_post_processor_test.py
+  s_3acc833b37012b::t_7f3257b6c0dcd2 82-107
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "11ff7778508fab22397652a40caad197ccda0df8",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
