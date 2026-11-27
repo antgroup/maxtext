@@ -1,0 +1,20 @@
+.github/workflows/central-vl-256k-sft-reusable.yml
+  h_e95c01fb1609aa 17-19,67,74,124,138,144,168-175,177
+.github/workflows/ling3-air-vl-csa.yml
+  h_e95c01fb1609aa 20-23,46
+scripts/ci/baselines/central-vl-256k-sft/ling3-air-vl-csa.yaml
+  h_e95c01fb1609aa 83-108
+scripts/ci/central_vl_sft/render.py
+  h_e95c01fb1609aa 33-35,45-48,52-55,57,62,69-70,91,137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ec5f513dcb6364b1763a49213e4e6c4328ca4ac8",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
