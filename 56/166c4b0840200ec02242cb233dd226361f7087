@@ -46,6 +46,12 @@ src/maxtext/tools/hlo/runtime/loader.py
   h_44a71ae2c427b5 130
 src/maxtext/tools/hlo/serialization/patch.h
   h_44a71ae2c427b5 42-43
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.cc
+  h_44a71ae2c427b5 720-723,797-798,926-928,954-956
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  h_44a71ae2c427b5 1187-1212
+tests/unit/hlo/placement_rebinding_probe.cc
+  h_44a71ae2c427b5 4365-4415
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -55,6 +61,24 @@ src/maxtext/tools/hlo/serialization/patch.h
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }
