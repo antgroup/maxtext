@@ -1,0 +1,19 @@
+scripts/pretrain_ling32_tiny_vl.sh
+  s_21b7ac1d6df6f2::t_a8464381272727 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ae706227e36920e17f3b032dafcc60fa8669091b",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}
