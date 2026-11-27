@@ -1,0 +1,16 @@
+.github/workflows/ling3-tiny-vl-csa-1m-case3-central.yml
+  h_4eaa2209a71a46 24,91,93,100
+scripts/ci/tiny_vl_csa_1m.py
+  h_4eaa2209a71a46 38,118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d973169475e23fea162e51cdfe372b8be41ac13d",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
