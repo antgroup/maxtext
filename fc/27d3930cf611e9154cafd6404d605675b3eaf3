@@ -1,0 +1,25 @@
+tests/unit/antvl/vldata_config_test.py
+  s_373ee26b3c9709::t_c56f455db88428 684-686
+tests/unit/antvl/offline_pack_test.py
+  s_373ee26b3c9709::t_3bd53fd896400d 523,533-538,548,583
+tests/unit/token_exchange_multihop_test.py
+  s_373ee26b3c9709::t_dbf2914438850e 227,268
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_373ee26b3c9709::t_dbf2914438850e 106,108-109,116-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fc27d3930cf611e9154cafd6404d605675b3eaf3",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}
