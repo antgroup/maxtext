@@ -1,14 +1,9 @@
 tests/unit/hlo/hlo_collective_candidate_discovery_test.py
-  s_9128c46ba57206::t_2c46caff5c5e5a 13,321
+  s_328d9f0c74549c::t_df590e057a8713 13,321
 tests/unit/hlo/hlo_collective_handoff_test.py
-  s_9128c46ba57206::t_2c46caff5c5e5a 10,196
-tests/unit/hlo/support/xla.py
-  s_9128c46ba57206::t_556ff57fc1e1d7 3-4
-  s_9128c46ba57206::t_2c46caff5c5e5a 1-2,5-10
-tests/unit/hlo/memory_preparation_probe.cc
-  s_9128c46ba57206::t_16039adbd91b00 1245-1252
+  s_9128c46ba57206::t_9981b5eed8f548 10,196
 tests/unit/hlo/hlo_memory_region_constraints_test.py
-  s_9128c46ba57206::t_2c46caff5c5e5a 90,92,122
+  s_9128c46ba57206::t_c696688bd95f3f 90,92,122
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -16,6 +11,14 @@ tests/unit/hlo/hlo_memory_region_constraints_test.py
   "base_commit_sha": "2358fc70a135f017923219a38bc16e8645b7b883",
   "prompts": {},
   "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_9128c46ba57206": {
       "agent_id": {
         "tool": "codex",
