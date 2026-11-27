@@ -1,0 +1,22 @@
+.github/workflows/ling3-tiny-vl-csa-1m-case3-central.yml
+  h_4eaa2209a71a46 53,91
+scripts/ci/compile_vl_buckets.py
+  h_4eaa2209a71a46 80-84
+scripts/ci/tiny_vl_csa_1m.py
+  h_4eaa2209a71a46 212-216,236-237,259,271-273,296
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 379-386,390-391,394,1049,1051
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 94,114,305-306,311,348,356-357,370,731,860-873,875-876
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d66595ad1f14ebb47fe691baf2c6f0a95c142daf",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
