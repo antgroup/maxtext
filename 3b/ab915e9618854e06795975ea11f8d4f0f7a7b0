@@ -1,25 +1,25 @@
-tests/unit/hlo/hlo_runtime_template_compile_test.py
-  h_44a71ae2c427b5 533-577
-src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
-  h_44a71ae2c427b5 70
-src/maxtext/tools/hlo/bindings/pass_api.cc
-  h_44a71ae2c427b5 668-673,703-704
 docs/guides/optimization/two_stage_reduce_scatter.md
   h_44a71ae2c427b5 50-59
+tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
+  h_44a71ae2c427b5 31,53-83
+  s_9128c46ba57206::t_2286e106080dc2 84
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
+  h_44a71ae2c427b5 70
+tests/unit/hlo/hlo_runtime_template_compile_test.py
+  h_44a71ae2c427b5 533-577
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
+  h_44a71ae2c427b5 181-201,459,469,488-491,508-512,530
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  h_44a71ae2c427b5 668-673,703-704
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
   h_44a71ae2c427b5 325-331
 tests/unit/hlo/hlo_two_stage_plan_test.py
   h_44a71ae2c427b5 18,35-89
-  s_9128c46ba57206::t_88753e02d03abe 90
-tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
-  h_44a71ae2c427b5 31,53-83
-  s_9128c46ba57206::t_6cae61d90116b5 84
+  s_9128c46ba57206::t_74e82d31064794 90
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.h
   h_44a71ae2c427b5 27
-src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
-  h_44a71ae2c427b5 181-201,459,469,488-491,508-512,530
 tests/unit/hlo/oracles/collectives.py
-  s_328d9f0c74549c::t_f41e359ad09bc6 16
+  s_328d9f0c74549c::t_2777e1df40f6cc 16
 ---
 {
   "schema_version": "authorship/3.0.0",
