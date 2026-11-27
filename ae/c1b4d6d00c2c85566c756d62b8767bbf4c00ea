@@ -12,6 +12,7 @@ src/maxtext/input_pipeline/vl_row_placement.py
   h_44a71ae2c427b5 309
 tests/unit/antvl/offline_pack_test.py
   h_44a71ae2c427b5 4,223-224,234-239,248,308,318-326,332-334,349-388,450-456
+  s_373ee26b3c9709::t_a8f3ed79b6f68a 389-407,409-427,430-449
 tests/unit/vl_cost_balanced_placement_test.py
   h_44a71ae2c427b5 11,46-53
 ---
