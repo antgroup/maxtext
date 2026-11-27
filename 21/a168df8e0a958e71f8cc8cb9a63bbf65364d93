@@ -1,0 +1,38 @@
+src/maxtext/common/microbatch_layout.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 1-27
+src/maxtext/utils/gradient_accumulation.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 22,34
+src/maxtext/input_pipeline/token_exchange.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 51,382-400,405-411,483
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 1437-1438,1493
+tests/unit/vl_global_placement_test.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 170-177
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 11-12,40-41,52,56,102-103,113-114,122-123,167-175,177-179,183,248-249,255,259,428-542,550-556,562,588,635-637,649,651,657,667,676-677,734,753,801-827,831-832
+tests/unit/vl_grouped_ga_packing_test.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 1-88
+tests/unit/loss_normalizer_groups_test.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 18
+  s_373ee26b3c9709::t_3e1b47eed31844 45
+tests/unit/vl_exchange_table_build_test.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 1-58
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_4bf1e8ddff0c5e 1-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "21a168df8e0a958e71f8cc8cb9a63bbf65364d93",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
