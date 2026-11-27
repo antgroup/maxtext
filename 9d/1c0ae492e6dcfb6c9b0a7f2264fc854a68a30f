@@ -1,0 +1,29 @@
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 2342
+src/maxtext/input_pipeline/vl_row_placement.py
+  h_44a71ae2c427b5 9,238
+tests/unit/vl_collation_group_placement_test.py
+  h_44a71ae2c427b5 6-7
+  s_373ee26b3c9709::t_e401a06167200c 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9d1c0ae492e6dcfb6c9b0a7f2264fc854a68a30f",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
