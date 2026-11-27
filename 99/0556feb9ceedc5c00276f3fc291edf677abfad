@@ -1,0 +1,30 @@
+scripts/pretrain_ling32_tiny_vl.sh
+  s_21b7ac1d6df6f2::t_ea3e50a1ccc161 6
+tests/unit/ling3_vl_launch_test.py
+  s_21b7ac1d6df6f2::t_ea3e50a1ccc161 14,40,55-67
+  s_21b7ac1d6df6f2::t_d3ca38ceb223b0 68-69
+tests/unit/vldata_aot_config_test.py
+  s_21b7ac1d6df6f2::t_ea3e50a1ccc161 62-73,80-83
+scripts/alignment/validate_vldata_aot_config.py
+  s_21b7ac1d6df6f2::t_ea3e50a1ccc161 47-49
+src/maxtext/configs/experiments/ling3.2-tiny-vl-from-scratch.yml
+  s_21b7ac1d6df6f2::t_a688db9682be32 1,6
+src/maxtext/configs/models/ling3.2-tiny-vl.yml
+  s_21b7ac1d6df6f2::t_53c534935897f5 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "990556feb9ceedc5c00276f3fc291edf677abfad",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}
