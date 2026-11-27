@@ -1,0 +1,24 @@
+src/maxtext/configs/base.yml
+  h_44a71ae2c427b5 1421
+src/maxtext/configs/types.py
+  h_44a71ae2c427b5 3752-3757
+src/maxtext/input_pipeline/vl_row_placement.py
+  h_44a71ae2c427b5 16-18,21,55,73-74,87,362-366,368,386-390,431,442,444,446,451,455-456,463,470-472,474-476,481,483-485,489-492,495,499,501,504-506,525,544,550-552,554,559-566,569-571,574-602,629,631,633-637,651-656,658-664,666-668,675-676,679-687,689,691-692,697-699,705,707-711,715,719-801,824,831,846-851,997-1001
+tests/unit/vl_collation_group_placement_test.py
+  h_44a71ae2c427b5 1,5-6,82-256
+tests/unit/vl_global_placement_test.py
+  h_44a71ae2c427b5 92,101-102,104,107-114,159-160,163-166
+tools/antvl/vl_packing_replay.py
+  h_44a71ae2c427b5 9,13-14,138,140,156-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d358faee1ded2ed44be7030c6a4e43427768e446",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

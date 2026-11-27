@@ -1,0 +1,14 @@
+src/maxtext/input_pipeline/vl_capacity_buckets.py
+  h_4eaa2209a71a46 1-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "123118f54446f1283e4a9e765406a9fd2bae9fbf",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

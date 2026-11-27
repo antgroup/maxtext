@@ -1,0 +1,20 @@
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 749-750,758-759,1611
+src/maxtext/input_pipeline/vl_row_placement.py
+  h_44a71ae2c427b5 105,362-364,1364-1371,1385
+tests/unit/host_cpu_sharding_test.py
+  h_44a71ae2c427b5 58-62,70-71
+tests/unit/vl_collation_group_placement_test.py
+  h_44a71ae2c427b5 11-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f46b2778e4522e81534413ba59f10a6c12102889",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
