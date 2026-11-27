@@ -57,6 +57,18 @@ tests/unit/hlo/hlo_dcn_apply_test.py
   h_44a71ae2c427b5 23,83-84
 src/maxtext/tools/hlo/runtime/loader.py
   h_44a71ae2c427b5 163
+src/maxtext/tools/hlo/analysis/control_frontier.h
+  s_9128c46ba57206::t_e97a65c18df964 30-34
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  s_9128c46ba57206::t_418f502af70f86 99-128
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
+  s_328d9f0c74549c::t_a94f72b37a6214 24-25,435-445,509-510,520-583,608-609,671-683
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  s_328d9f0c74549c::t_51c74293861773 1876-1885
+tests/unit/hlo/hlo_closed_dcn_parallel_test.py
+  s_9128c46ba57206::t_1a095d6f96e617 161-202
+tests/unit/hlo/hlo_collective_handoff_test.py
+  s_9128c46ba57206::t_ea0a404edf7098 5,11,92-195,197-223
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -66,6 +78,24 @@ src/maxtext/tools/hlo/runtime/loader.py
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }
