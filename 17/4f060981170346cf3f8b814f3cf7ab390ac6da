@@ -2,6 +2,8 @@ src/maxtext/input_pipeline/antvl/ratio_dataset.py
   h_44a71ae2c427b5 290-292
 src/maxtext/input_pipeline/host_cpu_sharding.py
   h_44a71ae2c427b5 32-34,67-71,73,249-252,277-282,295-318,320
+  s_a5290762b8bc3d::t_88656a14fd4eac 33-34,79,81,90-92,121,327
+  s_a5290762b8bc3d::t_98d111c75854f0 331
 src/maxtext/input_pipeline/synthetic_data_processing.py
   h_44a71ae2c427b5 124
 src/maxtext/input_pipeline/vl_data_processing.py
@@ -10,10 +12,17 @@ src/maxtext/input_pipeline/vl_row_placement.py
   h_44a71ae2c427b5 268-272
 tests/unit/host_cpu_sharding_test.py
   h_44a71ae2c427b5 77-90,152-153,155-156,167,169-171
+  s_a5290762b8bc3d::t_6878771d653862 26,122-123,142-143,147-150,151,154,176-177
+  s_a5290762b8bc3d::t_596cff33025deb 144,185-186
+  s_a5290762b8bc3d::t_1f244107dfd78d 184
 tests/unit/vl_collation_group_placement_test.py
   h_44a71ae2c427b5 31
 tests/unit/vl_ratio_dataset_test.py
   h_44a71ae2c427b5 120,146,151-153
+src/maxtext/common/data_loader.py
+  s_a5290762b8bc3d::t_30c4717d477acf 111
+  s_a5290762b8bc3d::t_de25eba2ebd9f1 115,117-120
+  s_a5290762b8bc3d::t_7a8853ec955080 113
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -23,6 +32,16 @@ tests/unit/vl_ratio_dataset_test.py
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_a5290762b8bc3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e4d-24a7-7270-9bfc-59551c81c596",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }

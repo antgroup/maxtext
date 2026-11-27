@@ -1,27 +1,43 @@
 src/maxtext/input_pipeline/_sft_pack_datasource.py
   h_44a71ae2c427b5 164-167,181-182,288,295-304
+  s_373ee26b3c9709::t_c9e96f914dabe1 164-167,181-182,288,295-304
 src/maxtext/input_pipeline/antsft/indexed.py
   h_44a71ae2c427b5 214,217-234
+  s_373ee26b3c9709::t_aca6d8654a999e 214,217-234
 src/maxtext/input_pipeline/antvl/global_planner.py
   h_44a71ae2c427b5 13,56,304-323,330,344,350,354-355
   s_373ee26b3c9709::t_69e16c44e447af 59,82,85,345-349,385-386
   s_373ee26b3c9709::t_9ca83d75675920 343,351-353,356-359,361
   s_373ee26b3c9709::t_ed673e5aafd582 148,171,363-375
+  s_373ee26b3c9709::t_62ba68dc418c82 315
+  s_373ee26b3c9709::t_b316220f81a813 13,56,304-314,316-323,344,350,354-355
 src/maxtext/input_pipeline/antvl/sample_prefetch.py
   h_44a71ae2c427b5 84
+  s_373ee26b3c9709::t_bdfeba378a830e 84
 src/maxtext/input_pipeline/antvl/sft_dataset.py
   h_44a71ae2c427b5 252-267,278
+  s_373ee26b3c9709::t_d55ac58e0c3aa9 252-267,278
 src/maxtext/input_pipeline/vl_data_processing.py
   h_44a71ae2c427b5 1519-1527,1545-1548,1568,1576,2108
+  s_373ee26b3c9709::t_0a09e2e7d6d6eb 1546-1547
+  s_a5290762b8bc3d::t_d90bc9be0b5d97 1548,2108
 src/maxtext/input_pipeline/vl_row_placement.py
   h_44a71ae2c427b5 6-8,75-76,97,99-100,113,321-344,1062-1084
+  s_373ee26b3c9709::t_a03718f60f1eae 6-8,113
 tests/unit/antvl/planner_placement_test.py
   h_44a71ae2c427b5 1,4,7,22,57,115-116,126-183
   s_373ee26b3c9709::t_69e16c44e447af 123-125
+  s_373ee26b3c9709::t_fa542b183aa25d 153
+  s_373ee26b3c9709::t_b3c979c60b35e2 174,183
+  s_373ee26b3c9709::t_266246ff6fb791 1,4,7,140-152,154-173,175-182
 tests/unit/sft/antsft_indexed_test.py
   h_44a71ae2c427b5 10,137-139,332-334
+  s_373ee26b3c9709::t_a2ff2c81f28fb0 138-139
+  s_373ee26b3c9709::t_b71196443b1e80 332-334
+  s_373ee26b3c9709::t_eceb62da32dec7 10,137
 tests/unit/sft/sft_pack_datasource_test.py
   h_44a71ae2c427b5 112-128
+  s_373ee26b3c9709::t_c501062432945a 112-128
 tests/unit/vl_cost_balanced_placement_test.py
   h_44a71ae2c427b5 11,54-106
 src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
@@ -44,6 +60,14 @@ tests/unit/antvl/offline_pack_test.py
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_a5290762b8bc3d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e4d-24a7-7270-9bfc-59551c81c596",
         "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"

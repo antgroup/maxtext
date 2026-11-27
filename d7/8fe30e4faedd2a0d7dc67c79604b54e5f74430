@@ -11,10 +11,13 @@ tests/unit/antvl/lazy_segment_cache_test.py
   s_373ee26b3c9709::t_2ba2821b8ccb14 3,5-7,11,15-16,25-50,67-89,96-98,104,106,108-121,128-132,134,138,142,146,149-183
 .github/workflows/ling3-tiny-vl-256k-gbs32.yml
   s_373ee26b3c9709::t_40478bd79e47bf 444,453-454
+  s_deace58525de14::t_b530cf761c886c 453-454
 scripts/ci/ling3_tiny_vl_256k_accuracy.py
   s_373ee26b3c9709::t_a2104a9dbca1cd 147-150
+  s_deace58525de14::t_b530cf761c886c 147-150
 tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_0ae651eb1def4f 71-72
+  s_deace58525de14::t_b530cf761c886c 71-72
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -26,6 +29,14 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_deace58525de14": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21259-8ca9-7953-9e8a-03c85cfd1ee4",
         "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"

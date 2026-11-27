@@ -1,9 +1,14 @@
 src/maxtext/input_pipeline/vl_row_placement.py
   s_373ee26b3c9709::t_add5be3e733aeb 370-371,1370
+  s_373ee26b3c9709::t_4b3156a8bf985c 1370
+  s_373ee26b3c9709::t_f241825497e105 370-371
 tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_e401a06167200c 3-4,11-52
+  s_373ee26b3c9709::t_4b3156a8bf985c 3-4,11-50
+  s_373ee26b3c9709::t_f3588c30c1e553 51-52
 tests/unit/vl_cost_balanced_placement_test.py
   s_373ee26b3c9709::t_699115601a1472 101
+  s_373ee26b3c9709::t_4b3156a8bf985c 101
 ---
 {
   "schema_version": "authorship/3.0.0",
