@@ -1,13 +1,20 @@
 src/maxtext/experimental/rl/grpo_trainer.py
   s_373ee26b3c9709::t_f9cb4a88c907e7 692-694,830
+  s_373ee26b3c9709::t_2426b0d863b212 692-694,830
 src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
   s_373ee26b3c9709::t_cdd86dddbaa75c 78,84,109
+  s_373ee26b3c9709::t_2426b0d863b212 78,84,109
 src/maxtext/trainers/pre_train/train.py
   s_373ee26b3c9709::t_b3875268207338 1287-1288,1306,1383
+  s_373ee26b3c9709::t_2426b0d863b212 1287-1288,1306,1383
 src/maxtext/trainers/pre_train/train_compile.py
   s_373ee26b3c9709::t_e955109795ec15 32,120,217,300
+  s_373ee26b3c9709::t_2426b0d863b212 32,120,217,300
 src/maxtext/utils/maxtext_utils.py
   s_373ee26b3c9709::t_73b9158dde309c 130-140,323,333-337
+  s_373ee26b3c9709::t_2426b0d863b212 130-140,323,333-337
+src/maxtext/utils/train_utils.py
+  s_373ee26b3c9709::t_2426b0d863b212 99-101,138-148,170
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -20,6 +27,14 @@ src/maxtext/utils/maxtext_utils.py
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_50d271453802b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ef-3796-7812-b85c-9f543119d35c",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
