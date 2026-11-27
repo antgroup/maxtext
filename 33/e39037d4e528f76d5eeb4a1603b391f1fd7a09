@@ -1,0 +1,21 @@
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_140fd050a9402f 1-77,79-80
+tests/unit/vl_global_batch_test.py
+  s_373ee26b3c9709::t_a3efcb15c6fece 1115-1119,1122-1124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "33e39037d4e528f76d5eeb4a1603b391f1fd7a09",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
