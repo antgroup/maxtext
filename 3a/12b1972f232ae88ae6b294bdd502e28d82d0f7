@@ -1,0 +1,39 @@
+src/maxtext/common/data_loader.py
+  s_373ee26b3c9709::t_5847bba6b1ea45 19-20,39,87,93-122,139-178,181-182,223,230,285-287
+src/maxtext/input_pipeline/antvl/chunk_reader.py
+  s_373ee26b3c9709::t_cc77724c3e96a7 22,409,416,418-419,421-422,424-426,434
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_373ee26b3c9709::t_c2d58306b3ec7f 349-350,357-366
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_373ee26b3c9709::t_c267ad101bd49b 8-10,95-114,132-135,138-141
+src/maxtext/input_pipeline/antvl/worker_diagnostics.py
+  s_373ee26b3c9709::t_d732518e0c7db2 1-15
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_373ee26b3c9709::t_4ae847c339a525 192,203-206
+src/maxtext/trainers/pre_train/train.py
+  s_373ee26b3c9709::t_55ec1a14ffe55b 93,1403-1404
+src/maxtext/utils/timing.py
+  s_373ee26b3c9709::t_65a806b48d98b5 1-99
+tests/unit/antvl/worker_diagnostics_test.py
+  s_373ee26b3c9709::t_edaedab686007d 1-39
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_d7a41f88184772 17-19,39,295-298,674,1170-1263
+tests/unit/timing_test.py
+  s_373ee26b3c9709::t_5a34ee7de6adbc 1-51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3a12b1972f232ae88ae6b294bdd502e28d82d0f7",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
