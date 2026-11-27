@@ -8,6 +8,7 @@ src/maxtext/input_pipeline/antvl/media_processor.py
   h_44a71ae2c427b5 262,274
 src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
   h_44a71ae2c427b5 228
+  s_373ee26b3c9709::t_43f814e5c74f2b 206
 src/maxtext/input_pipeline/antvl/ratio_dataset.py
   h_44a71ae2c427b5 7,13-15,152,210,332,335,341-343,345,347-359,366-373,377-378
 src/maxtext/input_pipeline/antvl/sample_prefetch.py
@@ -33,6 +34,16 @@ tests/unit/ling3_vl_cpu_validation_test.py
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }
