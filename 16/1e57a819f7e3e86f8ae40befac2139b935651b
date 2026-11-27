@@ -1,0 +1,14 @@
+src/maxtext/utils/maxtext_utils.py
+  h_e95c01fb1609aa 261-263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "161e57a819f7e3e86f8ae40befac2139b935651b",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

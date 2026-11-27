@@ -1,0 +1,28 @@
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  h_44a71ae2c427b5 286-288
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  h_44a71ae2c427b5 32-34,67-71,73,249-252,277-282,295-318,320
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  h_44a71ae2c427b5 124
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 384
+src/maxtext/input_pipeline/vl_row_placement.py
+  h_44a71ae2c427b5 264-268
+tests/unit/host_cpu_sharding_test.py
+  h_44a71ae2c427b5 76-89,134-135,137-138,149,151-153
+tests/unit/vl_collation_group_placement_test.py
+  h_44a71ae2c427b5 31
+tests/unit/vl_ratio_dataset_test.py
+  h_44a71ae2c427b5 120,146,151-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9231d2a313ab56dbceec154e076adc9951369fcc",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
