@@ -1,31 +1,18 @@
-.github/ci/hlo/ling3-plus-vl-256k-tuning.yml
-  s_9128c46ba57206::t_afd9ee71f22a34 9-12
 .github/workflows/ling3-plus-vl-validation.yml
-  s_373ee26b3c9709::t_f8781fba711424 342-344
+  h_44a71ae2c427b5 342-344
+.github/ci/hlo/ling3-plus-vl-256k-tuning.yml
+  h_44a71ae2c427b5 9-12
 src/maxtext/tools/hlo/analysis/fusion.cc
-  s_9128c46ba57206::t_b235811d30f4a5 842-843
+  h_44a71ae2c427b5 842-843
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "3912cd2f46995d7f5cf6082ee243803d3fc276f8",
   "prompts": {},
-  "sessions": {
-    "s_373ee26b3c9709": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_9128c46ba57206": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
-        "model": "gpt-6-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }
