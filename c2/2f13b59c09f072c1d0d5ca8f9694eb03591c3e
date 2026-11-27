@@ -1,71 +1,102 @@
 src/maxtext/configs/types.py
-  s_6684784ea9efbc::t_09599a31c76314 3091-3097,3132-3135,3144-3146
-src/maxtext/tools/hlo/analysis/fusion.cc
-  s_9128c46ba57206::t_d7af8a14ea42d4 337,468-471
-src/maxtext/tools/hlo/analysis/fusion_analysis.h
-  s_9128c46ba57206::t_10efa0064ebe18 110-111
-src/maxtext/tools/hlo/bindings/pass_codec.cc
-  s_9128c46ba57206::t_a0757edb899563 36-41
-src/maxtext/tools/hlo/bindings/runtime_api.cc
-  s_328d9f0c74549c::t_fb560b3e266f83 22,655-704
-src/maxtext/tools/hlo/bindings/runtime_api.h
-  s_9128c46ba57206::t_0abc1e3cb5c7b5 110-118
-src/maxtext/tools/hlo/cost/cost_model.cc
-  s_4522460500d7f9::t_7910038ca662f8 4,7,16-17,23-27,158,166-169,344-351,603-606,621-622,643-693,700-1006,1010-1016,1022-1031,1033-1060,1062-1116,1118-1121,1124-1148,1151-1165,1167-1182,1184-1213,1477,1751-1752,1754-1755,1758-1759,1764-1774,1814,1816-1819,1863,1865-1893,1915
-src/maxtext/tools/hlo/cost/cost_model.h
-  s_9128c46ba57206::t_984ada3f46fbeb 81-85,98,154-156,164-170,180-183,226-227
-src/maxtext/tools/hlo/cost/feature_scope.cc
-  s_9128c46ba57206::t_adfbbaf76b024c 52-54,61-87,98-108,125-131
+  h_44a71ae2c427b5 3091-3096,3132-3135,3144-3146
+  s_6684784ea9efbc::t_dc43fa9c7699c5 3097
 src/maxtext/tools/hlo/cost/feature_scope.h
-  s_9128c46ba57206::t_0354620c2d8597 46-54,65-70,81,104-107,110-111
-src/maxtext/tools/hlo/cost/profile_cost.cc
-  s_9128c46ba57206::t_517bea98eab4b9 11,303-307,309-311,313-314,316-318,322-324,327,331-334,339-399,407-409,415
-src/maxtext/tools/hlo/cost/profile_cost.h
-  s_9128c46ba57206::t_35228ab50b06ff 110-130
-src/maxtext/tools/hlo/cost/scheduling_costs.h
-  s_4522460500d7f9::t_916dcfa1a643de 21-22,194,253
-src/maxtext/tools/hlo/hook.py
-  s_9128c46ba57206::t_07e6be1b76cbf4 164,188,222-223,386,412-414,522,525-526,540,542-544,917,971,1069-1071,1083,1342,1813-1816,1853,1859-1864,1929-1932
-src/maxtext/tools/hlo/memory/module_memory.cc
-  s_9128c46ba57206::t_5589106dd3352a 20,2006,2008,2011
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_post_stage.cc
-  s_9128c46ba57206::t_68e1896015b763 130-131,133,139
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/coordinator.cc
-  s_9128c46ba57206::t_5973b6d882d359 18-28,434-439,562-566,568-578,580-612,629,843-860
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/coordinator.h
-  s_9128c46ba57206::t_5b6cf02ca925f6 270,299-300,309
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/program.h
-  s_9128c46ba57206::t_461fa99c2bb241 12,308
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session.h
-  s_9128c46ba57206::t_8cde2dc13e9a6c 12,19
-src/maxtext/tools/hlo/runtime/executor.py
-  s_9128c46ba57206::t_33e2a3806f7f7b 1-129
-src/maxtext/tools/hlo/runtime/loader.py
-  s_9128c46ba57206::t_a45faef4bf3ac6 111,549-554
-src/maxtext/tools/hlo/runtime/template_compile.py
-  s_373ee26b3c9709::t_af6b67e9c52c78 70
-src/maxtext/tools/hlo/utils/executor.cc
-  s_9128c46ba57206::t_5f38db7d1d8067 1-146
-src/maxtext/tools/hlo/utils/executor.h
-  s_9128c46ba57206::t_b3476999395851 1-64
-tests/unit/hlo/hlo_hook_executor_test.py
-  s_9128c46ba57206::t_4659cdf9cb0804 1-164
+  h_44a71ae2c427b5 46-54,65-69,104-107,110-111
+  s_9128c46ba57206::t_bc09cc86e5befc 70,81
 tests/unit/hlo/hlo_native_executor_test.py
-  s_9128c46ba57206::t_9a47227900003f 170-173,177-179
+  h_44a71ae2c427b5 170-173,177-179
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/coordinator.h
+  h_44a71ae2c427b5 270,299-300,309
+src/maxtext/tools/hlo/runtime/loader.py
+  h_44a71ae2c427b5 549-552
+  s_9128c46ba57206::t_dfef74bf56454e 553
+  s_9128c46ba57206::t_486dbd35b373e0 111,554
+src/maxtext/tools/hlo/bindings/pass_codec.cc
+  h_44a71ae2c427b5 36-41
+src/maxtext/tools/hlo/cost/scheduling_costs.h
+  h_44a71ae2c427b5 21-22,194
+  s_4522460500d7f9::t_8d088acd21bd40 253
+src/maxtext/tools/hlo/cost/feature_scope.cc
+  h_44a71ae2c427b5 64-87,98-108,125-131
+  s_9128c46ba57206::t_7d2a8d06191378 52-54,61-63
+src/maxtext/tools/hlo/cost/profile_cost.h
+  s_9128c46ba57206::t_31992be237cde1 129-130
+  h_44a71ae2c427b5 110-128
+src/maxtext/tools/hlo/analysis/fusion.cc
+  h_44a71ae2c427b5 337
+  s_9128c46ba57206::t_cf1022603e8edd 468-471
+src/maxtext/tools/hlo/hook.py
+  h_44a71ae2c427b5 164,188,222-223,386,412-414,522,525-526,540,542-544,917,971,1069-1071,1083,1813-1815,1859-1863,1929-1931
+  s_9128c46ba57206::t_3089af2a95e93c 1342,1816,1853,1864,1932
+src/maxtext/tools/hlo/cost/profile_cost.cc
+  h_44a71ae2c427b5 11,303-307,309-311,313-314,316-318,322-324,327,331-334,339-398,407-409,415
+  s_9128c46ba57206::t_d20f6a75ef9f97 399
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/coordinator.cc
+  h_44a71ae2c427b5 25-28,434-439,562-566,568-578,580-612,629,843-860
+  s_9128c46ba57206::t_83014ab4711f74 18-24
 tests/unit/hlo/hlo_node_cost_cache_test.py
-  s_9128c46ba57206::t_2f94eb76c63c89 8,19-27
+  h_44a71ae2c427b5 8,27
+  s_9128c46ba57206::t_5f617a5de46e3b 19-26
+src/maxtext/tools/hlo/cost/cost_model.h
+  s_9128c46ba57206::t_477c1dd9a4bb21 156
+  h_44a71ae2c427b5 81-85,98,154-155,164-170,180-183,226-227
 tests/unit/hlo/hlo_placement_analysis_test.py
-  s_328d9f0c74549c::t_53b8c354b42f85 69,72,278-319
+  h_44a71ae2c427b5 69,72,278-319
+src/maxtext/tools/hlo/memory/module_memory.cc
+  h_44a71ae2c427b5 20,2006,2008,2011
+src/maxtext/tools/hlo/utils/executor.h
+  h_44a71ae2c427b5 1-64
+src/maxtext/tools/hlo/utils/executor.cc
+  h_44a71ae2c427b5 1-146
+src/maxtext/tools/hlo/bindings/runtime_api.h
+  h_44a71ae2c427b5 110-118
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session.h
+  h_44a71ae2c427b5 12,19
 tests/unit/hlo/node_cost_cache_probe.cc
-  s_9128c46ba57206::t_5ed982cf1bc6e8 6,142-260
+  h_44a71ae2c427b5 6,142-260
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_post_stage.cc
+  h_44a71ae2c427b5 130-131,133,139
+tests/unit/hlo/hlo_hook_executor_test.py
+  s_9128c46ba57206::t_5f2dcb1188b62e 146
+  s_9128c46ba57206::t_e43c85726ae763 92,96-98
+  h_44a71ae2c427b5 1-5,7-91,93-95,99-145,147-164
+  s_9128c46ba57206::t_be1886b6067aea 6
+src/maxtext/tools/hlo/runtime/executor.py
+  h_44a71ae2c427b5 1-70,73-87,98,100-112,121-129
+  s_4522460500d7f9::t_51ae5d55d30fe0 71-72,88-97,99,113-120
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/program.h
+  h_44a71ae2c427b5 12,308
+src/maxtext/tools/hlo/cost/cost_model.cc
+  s_4522460500d7f9::t_aa0609c197aeab 1137
+  s_9128c46ba57206::t_9a6b4ea5adf8c9 921-922
+  s_4522460500d7f9::t_6132fd52dcbfa4 1030-1031,1033-1038
+  h_44a71ae2c427b5 4,7,16-17,23-27,158,166-169,344-351,603-606,621-622,643-693,700-920,923-1002,1010-1013,1022-1028,1039-1060,1063-1065,1067-1089,1094-1116,1118-1120,1124-1125,1129-1132,1135-1136,1138-1148,1151-1152,1155-1159,1163-1165,1167-1169,1171-1176,1178-1182,1184-1186,1188-1193,1195-1213,1759,1769-1774,1819,1866-1867
+  s_4522460500d7f9::t_940ff05a22e339 1090-1093
+  s_4522460500d7f9::t_7937f074973bdc 1066,1128,1133-1134,1160-1162,1177,1194,1752,1754-1755,1765-1768,1817-1818,1863,1865,1874,1877,1887
+  s_4522460500d7f9::t_84cf432298b016 1003-1006,1014-1016,1029,1062,1121,1126-1127,1153-1154,1170,1187,1477,1751,1758,1764,1814,1816,1868-1873,1875-1876,1878-1886,1888-1893,1915
+src/maxtext/configs/base.yml
+  h_44a71ae2c427b5 987
+src/maxtext/tools/hlo/bindings/runtime_api.cc
+  h_44a71ae2c427b5 22,655-703
+  s_328d9f0c74549c::t_f15c1710346a8c 704
+src/maxtext/tools/hlo/analysis/fusion_analysis.h
+  s_9128c46ba57206::t_ec1f2ac4c15246 110-111
+src/maxtext/tools/hlo/runtime/template_compile.py
+  s_373ee26b3c9709::t_79846d5a76bf08 70
 tests/unit/hlo/placement_rebinding_probe.cc
-  s_328d9f0c74549c::t_70485a06008e46 578-579,1737,1739,1812-1814
+  s_328d9f0c74549c::t_d7715b6f50f1b4 578-579,1737,1739,1812-1814
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "c22f13b59c09f072c1d0d5ca8f9694eb03591c3e",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_328d9f0c74549c": {
       "agent_id": {
