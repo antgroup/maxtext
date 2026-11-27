@@ -1,61 +1,86 @@
-.github/actionlint.yaml
-  s_9128c46ba57206::t_1fe5a2844873e1 48-52
-.github/ci/hlo/ling3-plus-vl-256chips-256k.yml
-  s_9884f58158fb21::t_5d120ffab20391 1-59
-.github/ci/hlo/ling3-plus-vl-256k-tuning.yml
-  s_9128c46ba57206::t_c130ba03df53c8 1-22
-.github/ci/tpu-loss-validation-ling3-plus-256chips-jobset.yaml
-  s_9128c46ba57206::t_306ad8d69c349c 192-194,248-249
-.github/ci/tpu-loss-validation-ling3-plus-pdb3-256chips-jobset.yaml
-  s_9128c46ba57206::t_05393205886858 158-160,214-215
-.github/workflows/hlo_ling3_plus_vl_256k_validation.yml
-  s_373ee26b3c9709::t_d169c77dff2bc5 1-42
-.github/workflows/hlo_ling3_plus_vl_validation.yml
-  s_373ee26b3c9709::t_dc1ec342a3f043 6-9,163
-.github/workflows/hlo_loss_validation_ling3.yml
-  s_373ee26b3c9709::t_09abfc100a0a03 5,13-16,38-45,51,56-59,79-86,140,155,185,225,264,293-315,318,330,338
-.github/workflows/hlo_loss_validation_ling3_plus_256chips_reusable.yml
-  s_373ee26b3c9709::t_03cc84d7ae3b49 6-9,131,157
-.github/workflows/hlo_loss_validation_ling3_reusable.yml
-  s_373ee26b3c9709::t_249d75b7ebebbf 6-9,250
-.github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
-  s_373ee26b3c9709::t_912ea02f952bd2 1-79
-.github/workflows/ling3-plus-vl-256k-reusable.yml
-  s_373ee26b3c9709::t_6b1aea87ead702 6-23,139-142,150,175-178,254,470-476,494,507-508,534,542-550,577,736-738,741-743,746,834-838,842
-.github/workflows/loss_validation_ling3_plus_256chips_reusable.yml
-  s_373ee26b3c9709::t_3bfcfe0849518d 60-63,453
-.github/workflows/loss_validation_ling3_reusable.yml
-  s_373ee26b3c9709::t_2212371e177f59 49-52,559,623
-docs/guides/ling3_aot_suite.md
-  s_328d9f0c74549c::t_cff09d0a992fcd 223-225
-docs/guides/plus_vl_256k_loss_guard.md
-  s_9128c46ba57206::t_aeefe2179e6c66 25-35
-scripts/ci/ling3_aot_suite.py
-  s_328d9f0c74549c::t_6f841ae58349f0 121,348
-src/maxtext/configs/types.py
-  s_6684784ea9efbc::t_49f3142b7759ec 3038-3044
-src/maxtext/tools/hlo/hook.py
-  s_9128c46ba57206::t_b3d416fbfbbdc1 143,191,218,220-222,623,701,762,814,863,923,976,1096,1202,1237,1246,1250,1380
-src/maxtext/tools/hlo/passes/memory_optimization/README.md
-  s_9128c46ba57206::t_f43868e506d33a 57-62
-src/maxtext/tools/hlo/passes/memory_optimization/model.py
-  s_9128c46ba57206::t_219830cd24f8ca 3,9-19
-tests/unit/hlo/hlo_memory_optimization_test.py
-  s_328d9f0c74549c::t_7c7bd6c178a952 239-278
+scripts/ci/ling3_plus_vl_256k_validation.py
+  h_44a71ae2c427b5 16,23,25,41,70-78,82-89,91-121,195-196,234-247,254-255,298-310,323-324,326-338,382,399-406
+  s_4522460500d7f9::t_f467b6c2d0e2ed 79-81,90,283-285
+  h_44a71ae2c427b5 125-126,148,153,194,295-297,319-321,325,379-381,396-398
 tests/unit/hlo_loss_validation_workflow_test.py
-  s_373ee26b3c9709::t_1fa488e59a17e7 35,47-48,51,53,58,72,95-132,138,162,294-295,432,442,456
+  h_44a71ae2c427b5 35,47-48,51,53,58,72,95-109,111-131,138,162,294-295,432,442,456
+  s_373ee26b3c9709::t_e62e6ab004127d 110,132
+.github/actionlint.yaml
+  h_44a71ae2c427b5 48-52
+.github/ci/tpu-loss-validation-ling3-plus-pdb3-256chips-jobset.yaml
+  h_44a71ae2c427b5 158-160,214-215
+.github/workflows/hlo_loss_validation_ling3.yml
+  h_44a71ae2c427b5 5,13-16,38-43,51,56-59,79-84,140,155,185,225,264,293-314,318,330,338
+  s_373ee26b3c9709::t_3d1a908b07a98f 44-45,85-86,315
+.github/ci/tpu-loss-validation-ling3-plus-256chips-jobset.yaml
+  h_44a71ae2c427b5 192-194,248-249
+.github/workflows/loss_validation_ling3_reusable.yml
+  h_44a71ae2c427b5 49-52,559,623
 tests/unit/ling3_aot_suite_test.py
-  s_373ee26b3c9709::t_cab1946f1bdc72 50,136,140-141,143,844
-tests/unit/plus_vl_256k_ci_test.py
-  s_373ee26b3c9709::t_ac371e36f63b83 91-92,218-306,634-635,654,665-667,707-712,771,839-852
+  h_44a71ae2c427b5 50,136,143,844
+  s_373ee26b3c9709::t_6877eb50c4e9a9 140-141
+scripts/ci/ling3_aot_suite.py
+  h_44a71ae2c427b5 348
+  s_328d9f0c74549c::t_9e5b9ffe3e9577 121
 tests/unit/pyconfig_test.py
-  s_373ee26b3c9709::t_660c60600e5703 97-120
+  h_44a71ae2c427b5 97-119
+  s_373ee26b3c9709::t_dbce3396a2069b 120
+.github/workflows/loss_validation_ling3_plus_256chips_reusable.yml
+  h_44a71ae2c427b5 60-63,453
+src/maxtext/tools/hlo/passes/memory_optimization/README.md
+  h_44a71ae2c427b5 57-61
+  s_9128c46ba57206::t_1cbac835b756fb 62
+tests/unit/hlo/hlo_memory_optimization_test.py
+  h_44a71ae2c427b5 239-277
+  s_328d9f0c74549c::t_9039a0419fb062 278
+.github/ci/hlo/ling3-plus-vl-256k-tuning.yml
+  h_44a71ae2c427b5 1-22
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  h_44a71ae2c427b5 6-23,139-142,150,175-178,254,470-476,494,507-508,542-549,736-737,741-742,834-837
+  s_373ee26b3c9709::t_35888508d2ebfa 534,550,577,738,743,746,838,842
+.github/workflows/hlo_loss_validation_ling3_reusable.yml
+  h_44a71ae2c427b5 6-9,250
+.github/ci/hlo/ling3-plus-vl-256chips-256k.yml
+  h_44a71ae2c427b5 1-59
+src/maxtext/tools/hlo/hook.py
+  h_44a71ae2c427b5 143,191,218,221-222,623,701,762,814,863,923,976
+  s_9128c46ba57206::t_9b96ea2391d708 220,1096,1202,1237,1246,1250,1380
+.github/workflows/hlo_ling3_plus_vl_256k_validation.yml
+  h_44a71ae2c427b5 1-42
+.github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
+  h_44a71ae2c427b5 1-79
+.github/workflows/hlo_loss_validation_ling3_plus_256chips_reusable.yml
+  h_44a71ae2c427b5 6-9,131,157
+src/maxtext/configs/base.yml
+  h_44a71ae2c427b5 976
+tests/unit/vl_256k_nightly_workflow_test.py
+  h_44a71ae2c427b5 68-71,80-83
+docs/guides/plus_vl_256k_loss_guard.md
+  h_44a71ae2c427b5 25-35
+src/maxtext/tools/hlo/passes/memory_optimization/model.py
+  s_9128c46ba57206::t_a524f6b133c917 18-19
+  h_44a71ae2c427b5 3,9-17
+tests/unit/plus_vl_256k_ci_test.py
+  s_9128c46ba57206::t_2605d6d0911564 227
+  h_44a71ae2c427b5 91-92,218-226,228-306,634-635,654,665-667,707-712,771,839-850
+  s_373ee26b3c9709::t_4aa8dde25d6ada 851-852
+src/maxtext/configs/types.py
+  h_44a71ae2c427b5 3038-3044
+.github/workflows/hlo_ling3_plus_vl_validation.yml
+  h_44a71ae2c427b5 6-9,163
+docs/guides/ling3_aot_suite.md
+  s_328d9f0c74549c::t_4ee164e94748a8 223-225
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "e999185035720ae080ca12c21208138104b2020f",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_328d9f0c74549c": {
       "agent_id": {
@@ -73,11 +98,11 @@ tests/unit/pyconfig_test.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
-    "s_6684784ea9efbc": {
+    "s_4522460500d7f9": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a2167e-5df1-7562-b41f-7d458d28e974",
-        "model": "gpt-6.2-sol"
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
@@ -86,14 +111,6 @@ tests/unit/pyconfig_test.py
         "tool": "codex",
         "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
         "model": "gpt-6-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_9884f58158fb21": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1e459-07ab-7f73-bdcb-8519cec4355c",
-        "model": "gpt-6.1-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
