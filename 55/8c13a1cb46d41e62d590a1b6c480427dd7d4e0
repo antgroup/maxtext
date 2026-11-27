@@ -4,12 +4,14 @@ src/maxtext/configs/types.py
   h_44a71ae2c427b5 5297-5315,5317-5318,5320-5322,5329
 src/maxtext/input_pipeline/vl_data_processing.py
   h_44a71ae2c427b5 83,101-102,105-110,115,1391-1392,1451,1821-1828
+  s_373ee26b3c9709::t_8ca010edfed932 111-114
 src/maxtext/input_pipeline/vl_global_batch.py
   h_44a71ae2c427b5 1231-1232
 src/maxtext/layers/attention_mla.py
   h_44a71ae2c427b5 1132
 src/maxtext/layers/dsa_production.py
   h_44a71ae2c427b5 850,891-892,902-903,905,1032-1036,1050,1077,1087-1109,1133,1153
+  s_373ee26b3c9709::t_8ca010edfed932 954
 src/maxtext/multimodal/training.py
   h_44a71ae2c427b5 192,194-195,197,204-205
 src/maxtext/trainers/pre_train/train.py
@@ -26,6 +28,7 @@ tests/unit/multimodal_training_adapter_test.py
   h_44a71ae2c427b5 34,42
 tests/unit/vl_cost_balanced_placement_test.py
   h_44a71ae2c427b5 10,364-367,425-440,442-455
+  s_373ee26b3c9709::t_8ca010edfed932 441
 tests/unit/vl_global_placement_test.py
   h_44a71ae2c427b5 548-549,564
 ---
@@ -37,6 +40,16 @@ tests/unit/vl_global_placement_test.py
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }
