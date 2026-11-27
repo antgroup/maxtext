@@ -1,0 +1,23 @@
+tests/unit/data_loader_retention_test.py
+  s_373ee26b3c9709::t_3a99de28e9e222 19-20,29
+tests/unit/loss_normalizer_groups_test.py
+  s_373ee26b3c9709::t_53d09519ceb7b6 18,45
+tests/unit/token_exchange_multihop_test.py
+  s_373ee26b3c9709::t_c78af98bb72339 47-49,51,65,68,75,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "16631dd8cd9e01f2b0c23481699ed9ec90df6f44",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
