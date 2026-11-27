@@ -1,20 +1,32 @@
 src/maxtext/experimental/rl/grpo_trainer.py
   s_373ee26b3c9709::t_f9cb4a88c907e7 692-694,830
   s_373ee26b3c9709::t_2426b0d863b212 692-694,830
+  s_373ee26b3c9709::t_efe7985fd75499 692-694,830
 src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
   s_373ee26b3c9709::t_cdd86dddbaa75c 78,84,109
   s_373ee26b3c9709::t_2426b0d863b212 78,84,109
+  s_373ee26b3c9709::t_accd037ead769b 78,84,109
 src/maxtext/trainers/pre_train/train.py
   s_373ee26b3c9709::t_b3875268207338 1287-1288,1306,1383
   s_373ee26b3c9709::t_2426b0d863b212 1287-1288,1306,1383
+  s_373ee26b3c9709::t_3ca9bb8450916d 1288,1306
+  s_373ee26b3c9709::t_accd037ead769b 1287
+  s_373ee26b3c9709::t_8ce0ed63628c7f 1383
 src/maxtext/trainers/pre_train/train_compile.py
   s_373ee26b3c9709::t_e955109795ec15 32,120,217,300
   s_373ee26b3c9709::t_2426b0d863b212 32,120,217,300
+  s_373ee26b3c9709::t_3ca9bb8450916d 32,120
+  s_373ee26b3c9709::t_8ce0ed63628c7f 217,300
 src/maxtext/utils/maxtext_utils.py
   s_373ee26b3c9709::t_73b9158dde309c 130-140,323,333-337
   s_373ee26b3c9709::t_2426b0d863b212 130-140,323,333-337
+  s_373ee26b3c9709::t_8ce0ed63628c7f 132,135
+  s_373ee26b3c9709::t_d1b99179cddfef 334-336
+  s_373ee26b3c9709::t_3ca9bb8450916d 130-131,133-134,136-140,323,333,337
 src/maxtext/utils/train_utils.py
   s_373ee26b3c9709::t_2426b0d863b212 99-101,138-148,170
+  s_373ee26b3c9709::t_d1b99179cddfef 99-101
+  s_373ee26b3c9709::t_accd037ead769b 138-148,170
 ---
 {
   "schema_version": "authorship/3.0.0",
