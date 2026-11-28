@@ -1,0 +1,18 @@
+src/maxtext/configs/types.py
+  h_44a71ae2c427b5 3032
+src/maxtext/tools/hlo/cost/cost_model.cc
+  h_44a71ae2c427b5 693
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/coordinator.cc
+  h_44a71ae2c427b5 542
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4b51be27a0bf712997b056d864b353d0d67c946c",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

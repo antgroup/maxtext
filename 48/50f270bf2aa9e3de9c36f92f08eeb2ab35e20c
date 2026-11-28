@@ -2,6 +2,7 @@ tests/unit/antvl/worker_diagnostics_test.py
   s_373ee26b3c9709::t_fb117781849708 3
   s_373ee26b3c9709::t_62b67c578f47c5 1
   s_373ee26b3c9709::t_3c2d68d7cfbe08 2,4-39
+  s_373ee26b3c9709::t_228a1f163931c3 2,4-39
 tests/unit/ling3_vl_cpu_validation_test.py
   s_373ee26b3c9709::t_a97110ed49a633 1244-1246
   s_373ee26b3c9709::t_fb117781849708 1182-1228
@@ -11,14 +12,18 @@ src/maxtext/common/data_loader.py
   s_373ee26b3c9709::t_3e0c8983befb2f 19-21,93,101,103,105,116-127,143-181,184,186,227,234,289-292
 src/maxtext/input_pipeline/antvl/chunk_reader.py
   s_373ee26b3c9709::t_ca438783facaad 21,384,391,393-394,396-397,399-401,409
+  s_373ee26b3c9709::t_a4caf361a9a74a 21,384,391,393-394,396-397,399-401,409
 src/maxtext/input_pipeline/antvl/dataset.py
   s_373ee26b3c9709::t_48605189c30126 349-350,357-366
+  s_373ee26b3c9709::t_a4caf361a9a74a 349-350,357-366
 src/maxtext/input_pipeline/antvl/sample_prefetch.py
   s_373ee26b3c9709::t_e912de8d4ce5ae 8-10,95-114,132-135,138-141
+  s_373ee26b3c9709::t_a4caf361a9a74a 8-10,95-113,132-135,138-141
 src/maxtext/input_pipeline/multihost_dataloading.py
   s_373ee26b3c9709::t_350b67a23ada44 192,203-206
 src/maxtext/input_pipeline/vl_data_processing.py
   s_373ee26b3c9709::t_4f03bc439f044c 318-322,329-330,332,335,338-345,377-409,1477-1478,1518,1529,1543-1547,1973-1976
+  s_373ee26b3c9709::t_a4caf361a9a74a 381,386-394,1973-1975
 src/maxtext/trainers/pre_train/train.py
   s_373ee26b3c9709::t_4824040169f76b 1368
 ---

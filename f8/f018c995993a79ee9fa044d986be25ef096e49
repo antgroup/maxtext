@@ -1,12 +1,15 @@
 tests/unit/plus_vl_256k_ci_test.py
   h_44a71ae2c427b5 91-92,218-306,634-635,654,665-667,707-712,771,839-850
   h_44a71ae2c427b5 851-852
+  s_373ee26b3c9709::t_05fa9c829532e7 851-852
 scripts/ci/ling3_aot_suite.py
   h_44a71ae2c427b5 348
   h_44a71ae2c427b5 121
+  s_328d9f0c74549c::t_2059f35bacc7af 121
 src/maxtext/tools/hlo/hook.py
   h_44a71ae2c427b5 143,191,218,221-222,623,701,762,814,863,923,976
   h_44a71ae2c427b5 220,1096,1202,1237,1246,1250,1380
+  s_9128c46ba57206::t_521ac27a0a465f 220,1096,1202,1237,1246,1250,1380
 .github/workflows/hlo_ling3_plus_vl_256k_validation.yml
   h_44a71ae2c427b5 1-42
 .github/workflows/loss_validation_ling3_reusable.yml
@@ -20,6 +23,7 @@ tests/unit/pyconfig_test.py
 src/maxtext/tools/hlo/passes/memory_optimization/model.py
   h_44a71ae2c427b5 3,9-17
   h_44a71ae2c427b5 18-19
+  s_9128c46ba57206::t_a524f6b133c917 18-19
 .github/actionlint.yaml
   h_44a71ae2c427b5 48-52
 src/maxtext/configs/base.yml
@@ -29,6 +33,7 @@ src/maxtext/configs/base.yml
 tests/unit/hlo_loss_validation_workflow_test.py
   h_44a71ae2c427b5 35,47-48,51,53,58,72,95-109,111-131,138,162,294-295,432,442,456
   h_44a71ae2c427b5 110,132
+  s_373ee26b3c9709::t_c871ba28c978f0 110,132
 src/maxtext/configs/types.py
   h_44a71ae2c427b5 3025-3031
 tests/unit/vl_256k_nightly_workflow_test.py
@@ -54,15 +59,18 @@ docs/guides/plus_vl_256k_loss_guard.md
 tests/unit/ling3_aot_suite_test.py
   h_44a71ae2c427b5 50,136,143,844
   h_44a71ae2c427b5 140-141
+  s_373ee26b3c9709::t_11fddd15a5b564 140-141
 .github/workflows/hlo_loss_validation_ling3.yml
   h_44a71ae2c427b5 5,13-16,38-43,51,56-59,79-84,140,155,185,225,264,293-314,318,330,338
   h_44a71ae2c427b5 44-45,85-86,315
+  s_373ee26b3c9709::t_ffdc069bb190fd 44-45,85-86,315
 .github/workflows/hlo_ling3_plus_vl_validation.yml
   h_44a71ae2c427b5 6-9,163
 .github/workflows/loss_validation_ling3_plus_256chips_reusable.yml
   h_44a71ae2c427b5 60-63,453
 docs/guides/ling3_aot_suite.md
   h_44a71ae2c427b5 223-225
+  s_328d9f0c74549c::t_8f4b38bcd42807 223-225
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -72,6 +80,32 @@ docs/guides/ling3_aot_suite.md
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }

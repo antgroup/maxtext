@@ -1,11 +1,11 @@
 src/maxtext/tools/hlo/cost/cost_model.cc
-  s_9128c46ba57206::t_620f04e7d08e06 1968-1971
+  s_4522460500d7f9::t_24b1b355db55eb 1968-1971
 src/maxtext/tools/hlo/cost/scheduling_costs.h
-  s_9128c46ba57206::t_620f04e7d08e06 189-191
-tests/unit/hlo/hlo_placement_analysis_test.py
-  s_9128c46ba57206::t_bf0163e8817160 284-321
+  s_4522460500d7f9::t_de630ee2ff74be 189-191
 src/maxtext/tools/hlo/passes/collective_pipeline/ici_pipeline.cc
-  s_9128c46ba57206::t_620f04e7d08e06 69-80
+  s_4522460500d7f9::t_bbf0d895cf0ef4 69-80
+tests/unit/hlo/hlo_placement_analysis_test.py
+  s_328d9f0c74549c::t_200d2a3148c867 284-321
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -13,11 +13,19 @@ src/maxtext/tools/hlo/passes/collective_pipeline/ici_pipeline.cc
   "base_commit_sha": "4e4eb0fab8bbb9d127c61a6b613ed4c40b032f5e",
   "prompts": {},
   "sessions": {
-    "s_9128c46ba57206": {
+    "s_328d9f0c74549c": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
-        "model": "gpt-6-astra"
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

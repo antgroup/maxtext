@@ -1,0 +1,25 @@
+tests/unit/hlo/hlo_placement_rebinding_test.py
+  s_0e9fa4c8cce281::t_043ef1d14588f9 136,206,280
+tests/unit/hlo/hlo_ab_planning_test.py
+  s_0e9fa4c8cce281::t_043ef1d14588f9 109
+tests/unit/hlo/hlo_ab_pipeline_policy_test.py
+  s_0e9fa4c8cce281::t_043ef1d14588f9 595
+tests/unit/hlo/hlo_collective_pre_planning_test.py
+  s_0e9fa4c8cce281::t_043ef1d14588f9 299,415
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "40cbec50ff1f60da05ae1a45a8c95dcfb4c172b1",
+  "prompts": {},
+  "sessions": {
+    "s_0e9fa4c8cce281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e88f-3f38-74d3-b2c4-f899efef3c44",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
