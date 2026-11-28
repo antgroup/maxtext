@@ -1,0 +1,14 @@
+src/maxtext/input_pipeline/_lazy_datasource.py
+  h_4eaa2209a71a46 730,750-757
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e2c8da80642a8566547e852e2d026c3819048aed",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

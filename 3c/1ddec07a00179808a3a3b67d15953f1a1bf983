@@ -1,0 +1,85 @@
+tests/unit/vl_global_placement_test.py
+  s_36234cb741fedc::t_3d94cfd4289c78 517-535
+tests/unit/antvl/planner_placement_test.py
+  s_36234cb741fedc::t_3d94cfd4289c78 6,113-121
+tests/unit/host_cpu_sharding_test.py
+  s_36234cb741fedc::t_3d94cfd4289c78 26-27,89-105
+tests/unit/mla_rematch_tiles_test.py
+  s_36234cb741fedc::t_3d94cfd4289c78 1-49
+tests/unit/antvl/offline_pack_test.py
+  s_36234cb741fedc::t_7e29a7af369d8c 425
+tests/unit/antvl/training_entry_test.py
+  s_36234cb741fedc::t_3d94cfd4289c78 1270-1286
+src/maxtext/common/mla_pair_tiles.py
+  s_36234cb741fedc::t_a2f82f7cf821ec 1-31
+src/maxtext/configs/base.yml
+  s_36234cb741fedc::t_0441aa08ca1ca9 1411,1533-1536
+src/maxtext/configs/types.py
+  s_36234cb741fedc::t_ad25f8eedff363 767-774,3686,5281-5286
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_36234cb741fedc::t_7102abbb8480a6 4,55,79-85,88-89,317-322,330-340,345,354-357,361-371
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_36234cb741fedc::t_05cefcb00362ed 326-341
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_36234cb741fedc::t_05b0bf5dfe7e9f 65
+src/maxtext/input_pipeline/legacy_mla_row_plan.py
+  s_36234cb741fedc::t_55160b05e9e282 1-175
+src/maxtext/input_pipeline/mla_row_plan.py
+  s_36234cb741fedc::t_6e1f2a98a94039 1-237
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_36234cb741fedc::t_a2eca5f0c0dded 1234-1283,1452-1454,1456-1493,1517-1519,1564-1664,1702-1705,1790-1791,1809-1811,2081
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_36234cb741fedc::t_8515ca28ddb929 1231-1247
+src/maxtext/input_pipeline/vl_legacy_row_placement.py
+  s_36234cb741fedc::t_4624df77f5e20d 1-437
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_36234cb741fedc::t_93935622ac5b1d 153-163
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_36234cb741fedc::t_6a398838b807d9 106-109,242,253-254,697-699,708-713,726
+src/maxtext/layers/attention_mla.py
+  s_36234cb741fedc::t_a7af0c69257e85 1723-1725
+src/maxtext/layers/attention_op.py
+  s_36234cb741fedc::t_00c25eec9de354 1128,1203,1416,1972-1973,1995-1996,2078-2114,2291-2294,2312-2313,2836,2858
+src/maxtext/layers/encoders.py
+  s_36234cb741fedc::t_cca9d11a4b8649 140-153
+src/maxtext/layers/legacy_mla_pair_assist.py
+  s_36234cb741fedc::t_5200aadcb4927f 1-378
+src/maxtext/layers/legacy_segment_splash.py
+  s_36234cb741fedc::t_342b8295203644 1-907
+src/maxtext/layers/mla_pair_assist.py
+  s_36234cb741fedc::t_801231d9643069 1-396
+src/maxtext/layers/multi_token_prediction.py
+  s_36234cb741fedc::t_968c6e18f257b7 291-295,352,387-388,459,558-559
+src/maxtext/layers/segment_splash.py
+  s_36234cb741fedc::t_5ff5944e795680 291-293,309-312
+src/maxtext/layers/vl_ragged_move.py
+  s_36234cb741fedc::t_7becf741f2110e 1-316
+src/maxtext/models/ling3_vl.py
+  s_36234cb741fedc::t_4d40045879c08e 1155-1254
+src/maxtext/models/models.py
+  s_36234cb741fedc::t_3683c4597e74d7 394,778
+src/maxtext/multimodal/training.py
+  s_36234cb741fedc::t_77be6e6442230c 26,123-124
+src/maxtext/trainers/pre_train/train.py
+  s_36234cb741fedc::t_ee96aee2ffb1ff 402,413,476-477,492,578,916-919
+src/maxtext/utils/maxtext_utils.py
+  s_36234cb741fedc::t_e7c65693b0c213 256,259-261
+src/maxtext/utils/sharding.py
+  s_36234cb741fedc::t_68e1c619b70afd 87-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3c1ddec07a00179808a3a3b67d15953f1a1bf983",
+  "prompts": {},
+  "sessions": {
+    "s_36234cb741fedc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20726-00b5-7fb0-97da-d4a6dbd9c624",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

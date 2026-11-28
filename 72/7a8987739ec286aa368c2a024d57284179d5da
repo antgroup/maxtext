@@ -1,0 +1,14 @@
+tests/unit/tiny_vl_ci_review_test.py
+  h_4eaa2209a71a46 572,581-582
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "727a8987739ec286aa368c2a024d57284179d5da",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

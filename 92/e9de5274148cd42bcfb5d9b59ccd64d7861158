@@ -1,0 +1,14 @@
+scripts/ci/tiny_vl_csa_1m.py
+  h_4eaa2209a71a46 66-70,162-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "92e9de5274148cd42bcfb5d9b59ccd64d7861158",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

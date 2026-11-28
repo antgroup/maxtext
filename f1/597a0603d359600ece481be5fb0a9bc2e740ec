@@ -1,0 +1,27 @@
+src/maxtext/checkpoint_conversion/to_huggingface.py
+  s_3acc833b37012b::t_5fcb25f5ed8805 120,243-251,258-262,729-738,785-788
+tests/unit/ling3_csa_export_test.py
+  s_3acc833b37012b::t_9040e0b55de8ad 1-67
+src/maxtext/checkpoint_conversion/fullstate/ling3_source.py
+  s_3acc833b37012b::t_723768a8586b25 49,318
+src/maxtext/common/inference_assets.py
+  s_3acc833b37012b::t_312a51434b6102 281,304-336,395-404
+src/maxtext/checkpoint_conversion/utils/ling3_csa.py
+  s_3acc833b37012b::t_f2ae0f947b19b5 1-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f1597a0603d359600ece481be5fb0a9bc2e740ec",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

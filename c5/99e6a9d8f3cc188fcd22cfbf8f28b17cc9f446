@@ -1,0 +1,40 @@
+tests/unit/ling32_tiny_vl_e768_loss_validation_test.py
+  s_21b7ac1d6df6f2::t_bda99d306911b4 28-61,63-82,84-101,103-105,107-109,111-131,133-139,143-146
+  s_21b7ac1d6df6f2::t_42321dc8292ffb 10,26,147-151
+  s_21b7ac1d6df6f2::t_68d5a63bf6a473 9,18-22,27
+  s_21b7ac1d6df6f2::t_f0f403eeb26993 62,106,140-142,209-211
+scripts/alignment/validate_vldata_aot_config.py
+  s_21b7ac1d6df6f2::t_bbf7f48ac9a8a3 32,46
+scripts/submit/submit.py
+  s_21b7ac1d6df6f2::t_bbf7f48ac9a8a3 1055
+src/maxtext/configs/types.py
+  s_21b7ac1d6df6f2::t_5a4f9f825cd09f 1302
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_21b7ac1d6df6f2::t_050a6183b5c162 1163
+src/maxtext/layers/moe.py
+  s_21b7ac1d6df6f2::t_9ef21d106f4165 474-481,1510,1674-1676,1766-1768,1789,2276-2277,2984,3009-3013,3112,3131-3134,3281,3318
+src/maxtext/models/ling3.py
+  s_21b7ac1d6df6f2::t_f5b92d0f9ea825 277-282,421-422
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_21b7ac1d6df6f2::t_70729e96570f58 44,48,460-488
+src/maxtext/trainers/pre_train/train.py
+  s_21b7ac1d6df6f2::t_bbe668ce48a26b 377,416-417,866-870,967-971
+src/maxtext/utils/gradient_accumulation.py
+  s_21b7ac1d6df6f2::t_08d72ae1c2239f 23,103,130-131,187,190-196,224-226
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c599e6a9d8f3cc188fcd22cfbf8f28b17cc9f446",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

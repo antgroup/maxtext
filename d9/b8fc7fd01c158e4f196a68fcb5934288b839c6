@@ -1,0 +1,34 @@
+src/maxtext/configs/base.yml
+  s_3acc833b37012b::t_aabfecacfb537f 478
+src/maxtext/trainers/pre_train/train.py
+  s_3acc833b37012b::t_aabfecacfb537f 332-336,352,709,724-728,732,741,743,858
+src/maxtext/utils/gradient_accumulation.py
+  s_3acc833b37012b::t_aabfecacfb537f 188,206,237
+src/maxtext/configs/types.py
+  s_3acc833b37012b::t_aabfecacfb537f 983-985,5274-5281
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_3acc833b37012b::t_45c3b5e9b3d193 345-356
+  s_3acc833b37012b::t_63b94be96e8fcf 323-344,357-364
+src/maxtext/layers/attention_mla.py
+  s_3acc833b37012b::t_aabfecacfb537f 1129
+src/maxtext/layers/dsa_production.py
+  s_3acc833b37012b::t_aabfecacfb537f 847,890-893,938-944,1008,1030-1041
+tests/unit/loss_weighting_test.py
+  s_3acc833b37012b::t_8f951f9ba94fde 280,283-284,289,297-302,318-319,324-325,328,381-390
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d9b8fc7fd01c158e4f196a68fcb5934288b839c6",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

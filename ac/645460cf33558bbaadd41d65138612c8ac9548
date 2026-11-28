@@ -1,0 +1,23 @@
+tests/unit/antvl/vldata_config_test.py
+  s_373ee26b3c9709::t_c56f455db88428 684-686
+tests/unit/token_exchange_multihop_test.py
+  s_373ee26b3c9709::t_dbf2914438850e 227,268
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_373ee26b3c9709::t_dbf2914438850e 106,108-109,116-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ac645460cf33558bbaadd41d65138612c8ac9548",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

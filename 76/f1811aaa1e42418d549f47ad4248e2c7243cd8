@@ -1,0 +1,42 @@
+src/maxtext/common/common_types.py
+  h_44a71ae2c427b5 108-112
+src/maxtext/configs/types.py
+  h_44a71ae2c427b5 5295-5313,5315-5316,5318-5320,5327
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 83,101-102,105-112,1338-1339,1398,1639-1646
+src/maxtext/input_pipeline/vl_global_batch.py
+  h_44a71ae2c427b5 1231-1232
+src/maxtext/layers/attention_mla.py
+  h_44a71ae2c427b5 1109
+src/maxtext/layers/dsa_production.py
+  h_44a71ae2c427b5 633,672-673,683-684,686,731,804-808,822,848,858-880,899,918
+src/maxtext/multimodal/training.py
+  h_44a71ae2c427b5 190,192-193,195,202-203
+src/maxtext/trainers/pre_train/train.py
+  h_44a71ae2c427b5 53,409,934
+src/maxtext/utils/sharding.py
+  h_44a71ae2c427b5 85-88
+tests/unit/dsa_standalone/production_adapter_test.py
+  h_44a71ae2c427b5 557-587
+tests/unit/ling3_vl_cpu_validation_test.py
+  h_44a71ae2c427b5 1048,1062-1065,1119-1120,1128-1131,1168
+tests/unit/loss_weighting_test.py
+  h_44a71ae2c427b5 280,283,373-376
+tests/unit/multimodal_training_adapter_test.py
+  h_44a71ae2c427b5 34,42
+tests/unit/vl_cost_balanced_placement_test.py
+  h_44a71ae2c427b5 10,364-367,401-430
+tests/unit/vl_global_placement_test.py
+  h_44a71ae2c427b5 529-530,545
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "76f1811aaa1e42418d549f47ad4248e2c7243cd8",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
