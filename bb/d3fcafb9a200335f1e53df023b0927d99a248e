@@ -1,64 +1,48 @@
-src/maxtext/input_pipeline/vl_global_batch.py
-  s_373ee26b3c9709::t_facc91af7808ee 728-730
-  s_373ee26b3c9709::t_c60cb88d70ae0e 27,30-32
-src/maxtext/input_pipeline/vl_row_placement.py
-  s_373ee26b3c9709::t_facc91af7808ee 472-475
-  s_373ee26b3c9709::t_07fa8f78dac27b 420,458,522,538-539
-  s_373ee26b3c9709::t_950adcdb4c1621 461,469-471,476-478
-tests/unit/ling3_vl_failed_frames_test.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 19
-tests/unit/multimodal_training_adapter_test.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 57,63
-src/maxtext/input_pipeline/antvl/ratio_dataset.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 259
-src/maxtext/layers/token_exchange.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 72
-tests/unit/vl_global_placement_test.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 197
-  s_373ee26b3c9709::t_facc91af7808ee 149
-tests/unit/antvl/vl_packing_replay_test.py
-  s_373ee26b3c9709::t_facc91af7808ee 28
-tests/unit/antvl/global_placement_simulation_test.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 155-156
-src/maxtext/input_pipeline/vit_tile_balance.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 51,85,120,152,200,271
-  s_373ee26b3c9709::t_facc91af7808ee 183,268-269
-tests/unit/ling3_vl_cpu_validation_test.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 893,928,930,937-938,1050,1052-1053
-  s_373ee26b3c9709::t_facc91af7808ee 894-915
-tests/unit/antvl/planner_placement_test.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 21
-  s_373ee26b3c9709::t_facc91af7808ee 44-46
-tests/unit/token_exchange_multihop_test.py
-  s_373ee26b3c9709::t_facc91af7808ee 67,304
-src/maxtext/input_pipeline/vit_tile_cost.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 108
-tests/unit/token_exchange_test.py
-  s_373ee26b3c9709::t_facc91af7808ee 22-24,182-184,206-209,261
-  s_373ee26b3c9709::t_07fa8f78dac27b 38
-tests/unit/vit_tile_balance_test.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 3-5,18,128
-  s_373ee26b3c9709::t_facc91af7808ee 19-33,88
-tools/antvl/vl_packing_replay.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 172
 src/maxtext/input_pipeline/antvl/chunk_codec.py
-  s_373ee26b3c9709::t_facc91af7808ee 361
+  s_373ee26b3c9709::t_3d66a784a4547c 361
 src/maxtext/input_pipeline/antvl/materialize.py
-  s_373ee26b3c9709::t_07fa8f78dac27b 922
-src/maxtext/input_pipeline/vl_data_processing.py
-  s_373ee26b3c9709::t_e0d2b343e300d8 30,32-34
+  s_373ee26b3c9709::t_27a97625daf25d 922
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_373ee26b3c9709::t_ed5a698cc551c4 259
+src/maxtext/input_pipeline/vit_tile_cost.py
+  s_373ee26b3c9709::t_cff0e084e21afb 108
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_0cd78fe8dd34e4 27,30-32,728-730
+tests/unit/antvl/global_placement_simulation_test.py
+  s_373ee26b3c9709::t_3d04f4a29d814f 155-156
+tests/unit/antvl/planner_placement_test.py
+  s_373ee26b3c9709::t_a1bdc2c9c04ac5 21,44-46
+tests/unit/antvl/vl_packing_replay_test.py
+  s_373ee26b3c9709::t_23c6181b1cd7e2 28
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_d8348f4699aca6 893-915,928,930,937-938,1050,1052-1053
+tests/unit/ling3_vl_failed_frames_test.py
+  s_373ee26b3c9709::t_2f82c9717c237c 19
+tests/unit/multimodal_training_adapter_test.py
+  s_373ee26b3c9709::t_cf815575ade0df 57,63
+tests/unit/token_exchange_multihop_test.py
+  s_373ee26b3c9709::t_39fade7338bbde 67,304
+tests/unit/token_exchange_test.py
+  s_373ee26b3c9709::t_447a359ef39992 22-24,38,182-184,206-209,261
+tests/unit/vit_tile_balance_test.py
+  s_373ee26b3c9709::t_b287eb1b52c614 3-5,18-33,88,128
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "bbd3fcafb9a200335f1e53df023b0927d99a248e",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_373ee26b3c9709": {
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6-astra"
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
