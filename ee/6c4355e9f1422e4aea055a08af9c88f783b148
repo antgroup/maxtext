@@ -1,44 +1,69 @@
-src/maxtext/tools/hlo/analysis/control_frontier.h
-  s_9128c46ba57206::t_c0e77e52b1ce0e 44-48
-src/maxtext/tools/hlo/analysis/hlo_ordering.cc
-  s_9128c46ba57206::t_ddc1010c5adac2 292-315
-src/maxtext/tools/hlo/bindings/patch_bridge.py
-  s_9128c46ba57206::t_2ceadf08f24696 64
-src/maxtext/tools/hlo/ir/hlo_editor.cc
-  s_9128c46ba57206::t_4259d40bc8f05a 416-417
-src/maxtext/tools/hlo/ir/hlo_editor.h
-  s_9128c46ba57206::t_a231e5de14ced1 30
-src/maxtext/tools/hlo/passes/execution/pre_stage.cc
-  s_9128c46ba57206::t_f70f9a42e1a31c 9,15-36,216-224
 src/maxtext/tools/hlo/pipeline/compiler.cc
-  s_9128c46ba57206::t_67edc2af949392 780-798,800,802-803,806,811-814,818-819,825-880
-src/maxtext/tools/hlo/pipeline/construction.cc
-  s_9128c46ba57206::t_82de3e06b1f6da 15-38,487-499,797-798,976-978
+  s_9128c46ba57206::t_3f078bd759e08f 785-786,832
+  h_44a71ae2c427b5 780-784,787-788,792-793,796,802-803,818-819,825-831,833-835,837-870
+  s_9128c46ba57206::t_0822d3378efce5 789-791,794-795,797-798,800,806,811-814,836,871-880
 src/maxtext/tools/hlo/pipeline/construction.h
-  s_9128c46ba57206::t_b6d7b336b71e59 11-18,102-103
-src/maxtext/tools/hlo/runtime/loader.py
-  s_9128c46ba57206::t_010abcf825ccb5 48
-src/maxtext/tools/hlo/serialization/patch.cc
-  s_9128c46ba57206::t_a36790bdaab489 42-43,399-401
-src/maxtext/tools/hlo/serialization/patch.h
-  s_9128c46ba57206::t_be411924430790 7,41-42
-tests/unit/hlo/hlo_memory_optimization_test.py
-  s_9128c46ba57206::t_de7965a6b9b662 55,64-65,78-79
-tests/unit/hlo/hlo_memory_region_constraints_test.py
-  s_9128c46ba57206::t_5543cc46adb2c1 1-131
-tests/unit/hlo/hlo_pipeline_construction_test.py
-  s_9128c46ba57206::t_14672ed19bbf66 135,138,201-220
-tests/unit/hlo/hlo_pipeline_loop_test.py
-  s_9128c46ba57206::t_bd2c8bdb994773 327-380
+  h_44a71ae2c427b5 11-18,102-103
 tests/unit/hlo/pipeline_construction_probe.cc
-  s_9128c46ba57206::t_897c0a1a478ce7 194-199
+  s_9128c46ba57206::t_c5e7eee71305a3 194-195
+  s_9128c46ba57206::t_9edd441c336359 196-199
+tests/unit/hlo/hlo_pipeline_construction_test.py
+  h_44a71ae2c427b5 135,138
+  s_9128c46ba57206::t_e10e601e38189e 201-220
+src/maxtext/tools/hlo/pipeline/construction.cc
+  h_44a71ae2c427b5 15-38,487-498,797-798
+  s_9128c46ba57206::t_b6fa79232e435e 499,976-978
+src/maxtext/tools/hlo/ir/hlo_editor.cc
+  h_44a71ae2c427b5 416-417
+tests/unit/hlo/hlo_pipeline_loop_test.py
+  h_44a71ae2c427b5 327-380
+src/maxtext/tools/hlo/serialization/patch.cc
+  h_44a71ae2c427b5 42,399
+  s_9128c46ba57206::t_11a8aa8b87f9d1 43,400-401
+src/maxtext/tools/hlo/runtime/loader.py
+  h_44a71ae2c427b5 48
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  h_44a71ae2c427b5 292-314
+  s_9128c46ba57206::t_3d2c44792a4f93 315
+tests/unit/hlo/hlo_memory_optimization_test.py
+  h_44a71ae2c427b5 64-65,78-79
+  s_328d9f0c74549c::t_11089a19e45ef8 55
+src/maxtext/tools/hlo/bindings/patch_bridge.py
+  h_44a71ae2c427b5 64
+src/maxtext/tools/hlo/passes/execution/pre_stage.cc
+  s_9128c46ba57206::t_9348934cd3460a 21-29,33-36
+  h_44a71ae2c427b5 9,17-20
+  s_9128c46ba57206::t_fc5ef2f2763944 15-16,30-32
+  s_9128c46ba57206::t_717d6e0806b968 216-224
+tests/unit/hlo/hlo_memory_region_constraints_test.py
+  h_44a71ae2c427b5 1-131
+src/maxtext/tools/hlo/analysis/control_frontier.h
+  h_44a71ae2c427b5 44-48
+src/maxtext/tools/hlo/serialization/patch.h
+  h_44a71ae2c427b5 7,41
+  s_9128c46ba57206::t_712589a816ad4e 42
+src/maxtext/tools/hlo/ir/hlo_editor.h
+  s_9128c46ba57206::t_22c4a2907d3c8a 30
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "ee6c4355e9f1422e4aea055a08af9c88f783b148",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_9128c46ba57206": {
       "agent_id": {
         "tool": "codex",

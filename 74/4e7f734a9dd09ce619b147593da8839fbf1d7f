@@ -1,59 +1,9 @@
-src/maxtext/input_pipeline/vl_row_placement.py
-  s_373ee26b3c9709::t_1dfd819d035cdc 55,279,293-301,706
 src/maxtext/input_pipeline/vit_tile_cost.py
-  s_373ee26b3c9709::t_1dfd819d035cdc 1-14,17-118
-  s_373ee26b3c9709::t_cbf5aadf0a8799 15-16
-src/maxtext/input_pipeline/vl_data_processing.py
-  s_4522460500d7f9::t_5a063f75cf2124 30-31
-  s_373ee26b3c9709::t_1dfd819d035cdc 108,112-115
+  s_373ee26b3c9709::t_c6c087ea4f4cd6 1-118
 src/maxtext/input_pipeline/vl_global_batch.py
-  s_4522460500d7f9::t_5a063f75cf2124 26-27
-  s_373ee26b3c9709::t_1dfd819d035cdc 238-245
-src/maxtext/input_pipeline/vit_tile_balance.py
-  s_373ee26b3c9709::t_1dfd819d035cdc 20,24,47
+  s_373ee26b3c9709::t_26a014ea2380f0 26-27,238-245
 tests/unit/vit_tile_balance_test.py
-  s_373ee26b3c9709::t_cbf5aadf0a8799 190-244
-tests/unit/hlo/hlo_dcn_combine_plan_test.py
-  h_44a71ae2c427b5 7-8,14,16,213-266,393-432
-  h_44a71ae2c427b5 267,433
-src/maxtext/tools/hlo/pipeline/dcn_region.h
-  h_44a71ae2c427b5 46
-tests/unit/hlo/hlo_dcn_conflicts_test.py
-  h_44a71ae2c427b5 115-132
-  h_44a71ae2c427b5 35,54-55,57-62,94,133
-src/maxtext/tools/hlo/analysis/hlo_semantics.cc
-  h_44a71ae2c427b5 575-582,584-586,588-596,599-600
-  h_44a71ae2c427b5 550-563,568-574
-src/maxtext/tools/hlo/pipeline/storage_analysis.cc
-  h_44a71ae2c427b5 94-114
-tests/unit/hlo/hlo_dcn_writeback_test.py
-  h_44a71ae2c427b5 549-595
-  h_44a71ae2c427b5 596
-tests/unit/hlo/hlo_ab_pipeline_policy_test.py
-  h_44a71ae2c427b5 184-303
-src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_gather_chain.cc
-  h_44a71ae2c427b5 3-4,59
-  h_44a71ae2c427b5 28-34,62-63
-tests/unit/hlo/hlo_dcn_admission_test.py
-  h_44a71ae2c427b5 163,194-207,209-215,217-249
-  h_44a71ae2c427b5 216
-src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_conflicts.cc
-  h_44a71ae2c427b5 37-40,80-82,84,118
-  h_44a71ae2c427b5 32,41,74-75,83,105-109,121,126-130
-tests/unit/hlo/oracles/collectives.py
-  h_44a71ae2c427b5 1,7-8,13,145-146,238
-  h_44a71ae2c427b5 239
-src/maxtext/tools/hlo/pipeline/state.h
-  h_44a71ae2c427b5 104-106
-src/maxtext/tools/hlo/pipeline/dcn_region.cc
-  h_44a71ae2c427b5 166-169,171-180,182-185,189,191,193-226,228,265-266,314-315
-src/maxtext/tools/hlo/analysis/hlo_semantics.h
-  h_44a71ae2c427b5 76-77
-  h_44a71ae2c427b5 63-71
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
-  h_44a71ae2c427b5 1457-1461,1463-1464
-tests/unit/hlo/dcn_conflicts_probe.cc
-  h_44a71ae2c427b5 41-44
+  s_373ee26b3c9709::t_3917f481b74c38 190-244
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -70,15 +20,7 @@ tests/unit/hlo/dcn_conflicts_probe.cc
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_4522460500d7f9": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
-        "model": "gpt-6.1-sol"
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

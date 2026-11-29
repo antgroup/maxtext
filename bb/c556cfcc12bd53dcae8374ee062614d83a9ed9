@@ -1,13 +1,9 @@
-src/maxtext/input_pipeline/vl_row_placement.py
-  s_373ee26b3c9709::t_442e53903fa1d4 368-376,388-391,605-606,703-710
-src/maxtext/input_pipeline/vit_tile_balance.py
-  s_373ee26b3c9709::t_442e53903fa1d4 16,237-238,337,356,358,370-376
 .github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
-  s_373ee26b3c9709::t_df9f8413f6f804 4,81-84,142,171,434
+  s_373ee26b3c9709::t_9e8e50c12e7d91 4,81-84,142,171,434
 tests/unit/tiny_vl_ci_review_test.py
-  s_373ee26b3c9709::t_e89cb8482568f8 42-52,57-64,72,155-160
+  s_373ee26b3c9709::t_c7a4dd7babcd7c 42-52,57-64,72,155-160
 tests/unit/vit_tile_balance_test.py
-  s_373ee26b3c9709::t_28e04f93c5f789 247-262
+  s_373ee26b3c9709::t_a8af16dff9fd22 247-262
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -19,7 +15,7 @@ tests/unit/vit_tile_balance_test.py
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6-astra"
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
