@@ -1,0 +1,70 @@
+src/maxtext/tools/hlo/serialization/patch.cc
+  h_44a71ae2c427b5 42-43,399-400
+  h_44a71ae2c427b5 401
+  s_9128c46ba57206::t_0d713bc284dcfd 401
+src/maxtext/tools/hlo/ir/hlo_editor.h
+  h_44a71ae2c427b5 30
+src/maxtext/tools/hlo/pipeline/construction.h
+  h_44a71ae2c427b5 11-18,102-103
+tests/unit/hlo/hlo_pipeline_construction_test.py
+  h_44a71ae2c427b5 135,138
+  h_44a71ae2c427b5 201-220
+  s_9128c46ba57206::t_2715d9147f0a3e 201-220
+src/maxtext/tools/hlo/bindings/patch_bridge.py
+  h_44a71ae2c427b5 64
+tests/unit/hlo/hlo_memory_optimization_test.py
+  h_44a71ae2c427b5 55,64-65,78-79
+src/maxtext/tools/hlo/runtime/loader.py
+  h_44a71ae2c427b5 48
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  h_44a71ae2c427b5 292-314
+  h_44a71ae2c427b5 315
+  s_9128c46ba57206::t_9f16474550b2ac 315
+tests/unit/hlo/pipeline_construction_probe.cc
+  h_44a71ae2c427b5 199
+  h_44a71ae2c427b5 194-198
+  s_9128c46ba57206::t_9edd441c336359 194-198
+src/maxtext/tools/hlo/ir/hlo_editor.cc
+  h_44a71ae2c427b5 416-417
+src/maxtext/tools/hlo/passes/execution/pre_stage.cc
+  h_44a71ae2c427b5 9,15-36
+  h_44a71ae2c427b5 216-224
+  s_9128c46ba57206::t_c76ba8286dbe3d 216-224
+src/maxtext/tools/hlo/pipeline/compiler.cc
+  h_44a71ae2c427b5 780-794,797-798,800,802-803,806,811-814,818-819,825-841,843-880
+  h_44a71ae2c427b5 795-796,842
+  s_9128c46ba57206::t_3f078bd759e08f 795-796,842
+src/maxtext/tools/hlo/serialization/patch.h
+  h_44a71ae2c427b5 7,41-42
+tests/unit/hlo/hlo_memory_region_constraints_test.py
+  h_44a71ae2c427b5 1-131
+src/maxtext/tools/hlo/analysis/control_frontier.h
+  h_44a71ae2c427b5 44-48
+src/maxtext/tools/hlo/pipeline/construction.cc
+  h_44a71ae2c427b5 15-38,487-498,797-798
+  h_44a71ae2c427b5 499,976-978
+  s_9128c46ba57206::t_171392a96187cc 499,976-978
+tests/unit/hlo/hlo_pipeline_loop_test.py
+  h_44a71ae2c427b5 327-380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f12261c5f463725832bf186328a0037dfef02441",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,32 +1,11 @@
-src/maxtext/input_pipeline/synthetic_data_processing.py
-  s_a5290762b8bc3d::t_eab9d0ee6da41b 121,123-124
-src/maxtext/input_pipeline/antvl/global_planner.py
-  s_a5290762b8bc3d::t_fef98f16135895 64,345
-src/maxtext/input_pipeline/vl_data_processing.py
-  s_a5290762b8bc3d::t_f7c9b30784327b 1479,1495
-  s_a5290762b8bc3d::t_71e42dabeb9e4b 18,158,181,358,370-371,1342,1496,1716
-  s_a5290762b8bc3d::t_30c4717d477acf 1497-1499
-src/maxtext/input_pipeline/vl_row_placement.py
-  s_a5290762b8bc3d::t_9b0f8e23860b5a 341-350,367-375,377-385,389-391
-  s_a5290762b8bc3d::t_30c4717d477acf 386-388
-  s_a5290762b8bc3d::t_c46c95ddbd29e1 376,692-694
-  s_a5290762b8bc3d::t_cc77aea40cd8a6 62,115,217,351-366,686,690-691,695,700-701
 src/maxtext/common/data_loader.py
-  s_a5290762b8bc3d::t_30c4717d477acf 111
-  s_a5290762b8bc3d::t_de25eba2ebd9f1 110,112-113,117-122
-  s_a5290762b8bc3d::t_7a8853ec955080 114-116
-tests/unit/host_cpu_sharding_test.py
-  s_a5290762b8bc3d::t_30c4717d477acf 110-115
-  s_a5290762b8bc3d::t_6878771d653862 26,89-105,126-130,132,134-137,139-142,144-150,153-155,158,160-167
-  s_a5290762b8bc3d::t_596cff33025deb 131,133,138,143,151-152,156-157,159,169-170
-  s_a5290762b8bc3d::t_2293cf845d6d60 27,106-109,116-125
-  s_a5290762b8bc3d::t_1f244107dfd78d 168
+  s_373ee26b3c9709::t_0ff3103170c298 110-122
 src/maxtext/input_pipeline/host_cpu_sharding.py
-  s_a5290762b8bc3d::t_ddd5c5c71ba8f0 293-304,306,308
-  s_a5290762b8bc3d::t_30c4717d477acf 34-36
-  s_a5290762b8bc3d::t_88656a14fd4eac 27,37-38,71-83,86-100,129,261-262,278-279,283,287-292,309
-  s_a5290762b8bc3d::t_965185ea9be988 257,286
-  s_a5290762b8bc3d::t_98d111c75854f0 29,84-85,313
+  s_373ee26b3c9709::t_c5c8d0efa6d893 27,29,34-38,71-100,129,257,261-262,278-279,283,286-304,306,308-309,313
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  s_373ee26b3c9709::t_d8f4eaec5c5448 121,123-124
+tests/unit/host_cpu_sharding_test.py
+  s_373ee26b3c9709::t_4e6a3007bcd442 26-27,89-170
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -34,10 +13,10 @@ src/maxtext/input_pipeline/host_cpu_sharding.py
   "base_commit_sha": "6d00215e1d53f3ef2e81ebd1b9112a86dbdaf61d",
   "prompts": {},
   "sessions": {
-    "s_a5290762b8bc3d": {
+    "s_373ee26b3c9709": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a20e4d-24a7-7270-9bfc-59551c81c596",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"

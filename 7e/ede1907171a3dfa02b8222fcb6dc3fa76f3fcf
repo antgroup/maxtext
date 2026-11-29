@@ -1,0 +1,44 @@
+tests/unit/loss_weighting_test.py
+  s_373ee26b3c9709::t_22328ef3941f48 270-272,359-360
+  s_373ee26b3c9709::t_8e29db6816a98e 17,19,239-254,259,261-269,273,275,277-279,284,357-358,364-365,368,373,375-394
+  s_373ee26b3c9709::t_e3f36b2b69ad0f 293-296
+  s_373ee26b3c9709::t_67cec795cb139f 299-300
+  s_373ee26b3c9709::t_569edaa6efd534 18,274,276,280-281,283,307-310,362-363,404-406
+  s_373ee26b3c9709::t_a3a109aef5b80e 237-238,255-258,260,332,361
+src/maxtext/multimodal/training.py
+  s_373ee26b3c9709::t_43ca92f8ac56cf 170,179,182
+  s_373ee26b3c9709::t_5cee9fa60e5be1 11,17,166-169,171-178,180-181
+  s_1ba52a65075793::t_1f4c56373592ad 183-184
+src/maxtext/models/ling3_vl.py
+  s_373ee26b3c9709::t_d0518d7b07063c 1064-1065,1079-1081,1095-1103
+  s_373ee26b3c9709::t_e8c8eaa53c88fb 1088-1089,1091
+  s_373ee26b3c9709::t_197ce7e6b3ad9d 1082-1085,1090,1092-1094,1116
+  s_1ba52a65075793::t_3564b06d1d9290 1104
+src/maxtext/trainers/pre_train/train.py
+  s_373ee26b3c9709::t_ff50ad3a37e383 942-944
+  s_373ee26b3c9709::t_dcd0a448cbebd4 939-941
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7eede1907171a3dfa02b8222fcb6dc3fa76f3fcf",
+  "prompts": {},
+  "sessions": {
+    "s_1ba52a65075793": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a206ad-2086-7ac3-be51-60efa886f73c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/maxtext/configs/types.py
+  s_3acc833b37012b::t_c5eee34d9fd4b6 1833-1838
+tests/unit/vocabulary_tiling_weights_test.py
+  s_3acc833b37012b::t_9551c6608f8df9 186-187,196-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f6df55c19c40225d5a00b3dc4be55917fa71f712",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
