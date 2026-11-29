@@ -28,12 +28,12 @@ src/maxtext/tools/hlo/passes/registry.py
 src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.py
   s_9128c46ba57206::t_4065b1f3475a7f 14,17
 src/maxtext/tools/hlo/passes/memory_optimization/README.md
-  s_9128c46ba57206::t_ba61ad94580af4 31,71-73,131-155
+  s_9128c46ba57206::t_ba61ad94580af4 31,71-73,131-155,131-149,154-155
 src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
   s_9128c46ba57206::t_40e8cad021fd6c 751,758
 tests/unit/hlo/hlo_memory_optimization_test.py
   s_9128c46ba57206::t_fc5ef2f2763944 38,41,43,51
-  s_9128c46ba57206::t_4065b1f3475a7f 36-37,39-40,42,44-47,49-50,52-63,66-94,96-97,103,105-114,116
+  s_9128c46ba57206::t_4065b1f3475a7f 36-37,39-40,42,44-47,49-50,52-63,66-94,96-97,96,103,105-114,108-114,116
   s_9128c46ba57206::t_3d7de2d42b203f 48,95,115
   s_9128c46ba57206::t_a4bac90f5b6598 64-65,98-102,104
 src/maxtext/tools/hlo/passes/memory_optimization/motion.h

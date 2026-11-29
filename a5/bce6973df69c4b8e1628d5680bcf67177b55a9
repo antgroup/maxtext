@@ -4,6 +4,17 @@ tests/unit/hlo/hlo_dcn_module_test.py
   s_9128c46ba57206::t_7090b784392e17 121-132
 tests/unit/hlo/hlo_fusion_slicing_test.py
   s_9128c46ba57206::t_96263c4a82ed1e 5,292-357
+tests/unit/hlo/hlo_collective_candidate_discovery_test.py
+  s_9128c46ba57206::t_2c46caff5c5e5a 13,321
+tests/unit/hlo/hlo_collective_handoff_test.py
+  s_9128c46ba57206::t_2c46caff5c5e5a 10,196
+tests/unit/hlo/support/xla.py
+  s_9128c46ba57206::t_556ff57fc1e1d7 3-4
+  s_9128c46ba57206::t_2c46caff5c5e5a 1-2,5-10
+tests/unit/hlo/memory_preparation_probe.cc
+  s_9128c46ba57206::t_16039adbd91b00 1245-1252
+tests/unit/hlo/hlo_memory_region_constraints_test.py
+  s_9128c46ba57206::t_2c46caff5c5e5a 90,92,122
 ---
 {
   "schema_version": "authorship/3.0.0",
