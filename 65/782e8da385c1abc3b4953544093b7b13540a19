@@ -1,0 +1,31 @@
+src/maxtext/input_pipeline/_sft_pack_datasource.py
+  s_373ee26b3c9709::t_049f51a6e2ae10 164-167,181-182,288,295-304
+src/maxtext/input_pipeline/antsft/indexed.py
+  s_373ee26b3c9709::t_cc4cb8b5c48991 214,217-234
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_373ee26b3c9709::t_336934dc382aaf 84
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_373ee26b3c9709::t_d706ea8b235d80 252-267,278
+tests/unit/antvl/planner_placement_test.py
+  s_373ee26b3c9709::t_ac7fbd0252ebaf 1,4,7,131-174
+tests/unit/sft/antsft_indexed_test.py
+  s_373ee26b3c9709::t_bae1d430d4d4f2 10,137-139,332-334
+tests/unit/sft/sft_pack_datasource_test.py
+  s_373ee26b3c9709::t_7f24dba9989231 112-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "65782e8da385c1abc3b4953544093b7b13540a19",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

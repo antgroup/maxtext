@@ -1,18 +1,32 @@
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.cc
-  s_9128c46ba57206::t_7b141cde780626 1122-1161
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.h
-  s_9128c46ba57206::t_d297ce161df242 71-74
+  s_9128c46ba57206::t_ce7f5654fae1dc 71-74
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/search.cc
-  s_9128c46ba57206::t_ea820df1d9e23e 143,170
+  s_9128c46ba57206::t_ce7f5654fae1dc 143,170
 tests/unit/hlo/hlo_native_timing_guard_test.py
-  s_9128c46ba57206::t_af984ae189e120 97-126
+  s_4522460500d7f9::t_ba1981724eb3b9 97-126
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.cc
+  s_9128c46ba57206::t_ce7f5654fae1dc 1122-1160
+  s_9128c46ba57206::t_fd4b8f1a39372e 1161
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.4",
   "base_commit_sha": "39e176c70b628f3f9260742396735f814f2a06d8",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_9128c46ba57206": {
       "agent_id": {
         "tool": "codex",

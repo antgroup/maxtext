@@ -1,0 +1,36 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_3b92ab9695b27e::t_71ce1b9c2efbc3 834
+scripts/submit/k8s_templates.py
+  s_3b92ab9695b27e::t_71ce1b9c2efbc3 1168-1169
+scripts/submit/presets.py
+  s_3b92ab9695b27e::t_71ce1b9c2efbc3 623
+.github/workflows/ling3-tiny-vl-gbs1024-reusable.yml
+  s_3b92ab9695b27e::t_71ce1b9c2efbc3 12,398
+.github/workflows/ci_resource_cleanup.yml
+  s_3b92ab9695b27e::t_71ce1b9c2efbc3 9,15,30,41,75-82
+  s_3b92ab9695b27e::t_5e06cfd7e9e96b 83
+tests/unit/submit_dynamic_slicing_test.py
+  s_3b92ab9695b27e::t_61445f7c3f6e95 24-37
+tests/unit/retained_jobsets_test.py
+  s_3b92ab9695b27e::t_61445f7c3f6e95 174,180-228
+scripts/ci/retained_jobsets.py
+  s_3b92ab9695b27e::t_170a6eb2173fd5 1,24-25,119-130,145,149-178,180,191-192,202,204-205,208
+.github/workflows/ling3-tiny-vl-gbs1024.yml
+  s_3b92ab9695b27e::t_61445f7c3f6e95 12,43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4d0067063e3fbf8b9cad5afb44ddeb483f59e973",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

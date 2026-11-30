@@ -1,0 +1,24 @@
+tests/unit/fp8_full_foundation_test.py
+  s_888208fa793605::t_12d90e52448424 76,79,88-104
+  s_888208fa793605::t_9fed9e4f0fd83a 105
+tests/unit/first_last_layers_bf16_test.py
+  s_888208fa793605::t_12d90e52448424 192,216
+src/maxtext/layers/quantizations.py
+  s_888208fa793605::t_292143730ac2cf 1101,1104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3609d09c32930a7a6d0e5f9d519b45fa2f026883",
+  "prompts": {},
+  "sessions": {
+    "s_888208fa793605": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20cdf-9cf3-7443-94fa-f3efba97117e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
