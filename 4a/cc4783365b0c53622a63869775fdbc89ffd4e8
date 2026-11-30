@@ -1,0 +1,21 @@
+docs/guides/ling3_tiny_vl_256k_accuracy_ci.md
+  s_1b606705c009e7::t_ce205fc736d551 11,15,24
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_1b606705c009e7::t_ce205fc736d551 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4acc4783365b0c53622a63869775fdbc89ffd4e8",
+  "prompts": {},
+  "sessions": {
+    "s_1b606705c009e7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ba5-8b1c-7b11-a48f-30f7a91660ed",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
