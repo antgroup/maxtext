@@ -1,0 +1,61 @@
+tests/unit/antvl/media_read_reuse_test.py
+  s_89c701a292eeab::t_005b4ce9183654 335,337-339,341-344,346-350,354-414,418-442
+  s_373ee26b3c9709::t_2afc7a931a22a0 417,443-444
+  s_373ee26b3c9709::t_933291321bdf7d 5,17-18,334,336,340,345,351-353
+  s_373ee26b3c9709::t_675e7e064b1b89 415-416
+tests/unit/antvl/native_processing_test.py
+  s_373ee26b3c9709::t_e3012b895fa7e1 1116
+  s_373ee26b3c9709::t_f5e27d944e3803 1073,1075-1101,1103-1111,1113-1115,1117-1119,1121-1123,1125-1126
+  s_373ee26b3c9709::t_7b14aaeab83dd2 1193-1236
+  s_373ee26b3c9709::t_54524818774da6 1074,1102,1120
+  s_373ee26b3c9709::t_3da644b8da163a 1112,1124
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_373ee26b3c9709::t_da03db8db4bd70 361,377-378,1227,1245
+  s_373ee26b3c9709::t_ff78353ea70b8b 1229
+  s_373ee26b3c9709::t_9a0418b6752c54 13,1188-1189,1192-1193,1195-1196,1198-1203,1205-1210,1214,1216-1226,1230-1244,1246-1252
+  s_373ee26b3c9709::t_2442bf0b96d2cb 6,932,962-966,1066-1067,1069,1077-1092
+  s_373ee26b3c9709::t_38b4dfd965573d 1185
+src/maxtext/input_pipeline/antvl/utils.py
+  s_373ee26b3c9709::t_99738ea4db85b4 5,7,71-78,89-90,92-96,98-100,109
+  s_373ee26b3c9709::t_ab18152cecc192 6,29,32,36,39,41,57-70,88,91,101-108,110
+  s_373ee26b3c9709::t_6fa7dba1d37d2c 79-87,97
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_373ee26b3c9709::t_ab18152cecc192 7,121-134
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_373ee26b3c9709::t_ff78353ea70b8b 315
+  s_373ee26b3c9709::t_668d94002ee62d 22,305-306,316-318,320,329-344
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_373ee26b3c9709::t_ab18152cecc192 13,397,408-410
+src/maxtext/input_pipeline/antvl/processors.py
+  s_373ee26b3c9709::t_da03db8db4bd70 971-979,981,988,1028,1121,1130-1135
+  s_373ee26b3c9709::t_38b4dfd965573d 1127
+  s_373ee26b3c9709::t_19581804371320 22,405-427,508,510-523,532-535,549-555,580,594,661,664-665
+  s_373ee26b3c9709::t_29c3b6141c2ed8 509
+  s_373ee26b3c9709::t_7e498cea9a814f 524,590,601
+  s_373ee26b3c9709::t_9a0418b6752c54 1120,1144-1146,1161
+  s_89c701a292eeab::t_e248609f0ee77f 980,1136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1714c9ca2b80fc89d36b4c91e279ed134c3478fd",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
