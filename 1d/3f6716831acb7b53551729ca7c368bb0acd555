@@ -1,0 +1,40 @@
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1835-1840,5419
+src/maxtext/input_pipeline/antvl/materialize.py
+  h_4eaa2209a71a46 185-188,191-192
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  h_4eaa2209a71a46 185-190,360-361,380
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 215,383-385,401
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 352-366,469-470,501,532-533,535-542,557
+src/maxtext/layers/quantizations.py
+  h_4eaa2209a71a46 990-993,1040,1051,1060,1070
+tests/unit/antvl/lazy_segment_cache_test.py
+  h_4eaa2209a71a46 191-194,222
+tests/unit/antvl/nlp_attention_test.py
+  h_4eaa2209a71a46 37,39,49-53,69-70,83-87,102
+tests/unit/dsa_mla_tops_test.py
+  h_4eaa2209a71a46 183-236
+tests/unit/dsa_standalone/scatter_indexer_test.py
+  h_4eaa2209a71a46 1-131
+tests/unit/fp8_full_foundation_test.py
+  h_4eaa2209a71a46 89-111
+tests/unit/optimizers_test.py
+  h_4eaa2209a71a46 1216-1236
+tests/unit/vl_post_processor_test.py
+  h_4eaa2209a71a46 82-107
+tests/unit/vocabulary_tiling_weights_test.py
+  h_4eaa2209a71a46 186-187,196-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1d3f6716831acb7b53551729ca7c368bb0acd555",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
