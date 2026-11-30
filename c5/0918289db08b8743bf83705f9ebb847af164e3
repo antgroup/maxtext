@@ -1,0 +1,27 @@
+tests/unit/latent_moe_powlu_test.py
+  s_a09c1a32af08dd::t_8ec63947d0fd4a 337-338
+src/maxtext/common/common_types.py
+  s_a09c1a32af08dd::t_9c3fb68ff68f69 84-85
+src/maxtext/configs/types.py
+  s_a09c1a32af08dd::t_5309c07e42d342 47,4345,4347,4351,4356
+src/maxtext/layers/linears.py
+  s_a09c1a32af08dd::t_122020336452c3 34,463-464
+src/maxtext/layers/moe.py
+  s_a09c1a32af08dd::t_8ee4000e97c4ec 819,823
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c50918289db08b8743bf83705f9ebb847af164e3",
+  "prompts": {},
+  "sessions": {
+    "s_a09c1a32af08dd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22c82-97fe-74f0-8b2a-71bc39b6e111",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
