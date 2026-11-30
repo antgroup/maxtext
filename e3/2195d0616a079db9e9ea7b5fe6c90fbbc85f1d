@@ -1,0 +1,26 @@
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_3b92ab9695b27e::t_190b4f46bb67af 194-197
+tests/unit/vl_launcher_revision_test.py
+  s_3b92ab9695b27e::t_8e1d630a95f5e6 138-139,146-150
+  s_3b92ab9695b27e::t_85053770bc6f43 151-152
+.github/workflows/ling3-tiny-vl-gbs1024-reusable.yml
+  s_3b92ab9695b27e::t_8e1d630a95f5e6 69
+.github/workflows/ling3-tiny-vl-gbs1024.yml
+  s_3b92ab9695b27e::t_8e1d630a95f5e6 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e32195d0616a079db9e9ea7b5fe6c90fbbc85f1d",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

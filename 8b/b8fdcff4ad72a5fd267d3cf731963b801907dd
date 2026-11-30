@@ -1,0 +1,33 @@
+.github/workflows/ling3-tiny-vl-gbs1024-reusable.yml
+  s_3b92ab9695b27e::t_fd58c8145226d5 1-269,271-557
+  s_3b92ab9695b27e::t_91c71420a4b64d 270
+tests/unit/central2_storage_migration_test.py
+  s_3b92ab9695b27e::t_91c71420a4b64d 111-112
+  s_3b92ab9695b27e::t_a7cc00eb11de3f 36,170
+.github/workflows/ling3-tiny-vl-gbs1024-nightly.yml
+  s_3b92ab9695b27e::t_fd58c8145226d5 13
+tests/unit/tiny_vl_checkpoint_defaults_test.py
+  s_3b92ab9695b27e::t_a7cc00eb11de3f 52-53,66
+.github/workflows/ling3-tiny-vl-gbs1024.yml
+  s_3b92ab9695b27e::t_fd58c8145226d5 82-94
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_3b92ab9695b27e::t_a7cc00eb11de3f 14,105-107,140,160,169,178,199,201,207-211
+tests/unit/tiny_vl_ci_review_test.py
+  s_3b92ab9695b27e::t_a7cc00eb11de3f 200,374-377
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8bb8fdcff4ad72a5fd267d3cf731963b801907dd",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
