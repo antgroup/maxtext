@@ -1,0 +1,18 @@
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1007
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 12,64-67,69-72,170-176,1128-1138
+tests/unit/dsa_standalone/canon_r4_preset_test.py
+  h_4eaa2209a71a46 2,15,18-27,29,31,37-40,42,44,46,48-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "740e64028776aeffdbec68defaab539c64592e28",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
