@@ -1,0 +1,27 @@
+src/maxtext/layers/vision_bucket.py
+  s_987e70a603a113::t_41d688a531fb1b 52-57,62-66,75-76,79-83,86,92,94,97-98,101-106,108-111,114-115,118-119,122-123,127-131,133
+  s_987e70a603a113::t_3f1b6fbf59b481 7
+tests/unit/vl_packing_tiers_test.py
+  s_987e70a603a113::t_c98cf0717dcb08 626-627
+  s_987e70a603a113::t_541eeb814490c9 717-718
+  s_987e70a603a113::t_11b0f25611af83 623-625
+  s_987e70a603a113::t_630ff3b7c34d73 628-630,714-716
+tests/unit/dsa_standalone/vision_bucket_test.py
+  s_987e70a603a113::t_8d140cb9398cde 170-177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "770ad374a4ecff4a1bad615ac9702517d0d4eed4",
+  "prompts": {},
+  "sessions": {
+    "s_987e70a603a113": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f55-0841-79c2-b259-10187d41fcb2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}
