@@ -1,0 +1,51 @@
+tests/unit/dsa_mla_tops_test.py
+  s_7192862f72cb60::t_be7274e031dd97 264,271,373-386,390-392,395-396,398-407
+  s_7192862f72cb60::t_d89dc5a1e7f95b 387-389,393-394,397
+  s_7192862f72cb60::t_5dbac533a9bfae 408-409
+docs/guides/dsa_prepared_training_bridge.md
+  s_7192862f72cb60::t_7a5b9cc7fbb31f 138-143
+src/maxtext/common/common_types.py
+  s_2db1c08ac7c749::t_8ad370777b969e 132-134
+src/maxtext/configs/base.yml
+  s_2db1c08ac7c749::t_a7e569df988b98 493
+src/maxtext/configs/types.py
+  s_2db1c08ac7c749::t_39f87312b3b007 1020,1024-1027,5184-5188,5195,5197
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_2db1c08ac7c749::t_658ca5642e34a2 120
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_2db1c08ac7c749::t_fa53f7118356b7 754
+src/maxtext/layers/attention_mla.py
+  s_7192862f72cb60::t_216371c608dc35 19,1061-1063,1067-1123,1168
+src/maxtext/layers/dsa_production.py
+  s_2db1c08ac7c749::t_4faee3741258b6 271-287,304
+src/maxtext/layers/multi_token_prediction.py
+  s_2db1c08ac7c749::t_a56ad2ba8731e2 387-390
+src/maxtext/models/models.py
+  s_2db1c08ac7c749::t_409c9203cb7128 394-398
+src/maxtext/trainers/pre_train/train.py
+  s_2db1c08ac7c749::t_c50a59b8ba6252 413-414
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "08df0e3a0231b0e846b2dc0270b5acea50c0ed30",
+  "prompts": {},
+  "sessions": {
+    "s_2db1c08ac7c749": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22b50-1c96-7031-976f-2c7230258465",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    },
+    "s_7192862f72cb60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2123b-15bd-71e2-8ba1-98138cab3276",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
