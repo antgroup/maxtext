@@ -1,0 +1,26 @@
+scripts/submit/hf_watcher.py
+  s_3acc833b37012b::t_f3021669d769a8 17,159-161,163-164
+tests/unit/inference_assets_test.py
+  s_3acc833b37012b::t_f3021669d769a8 1024
+  s_3acc833b37012b::t_089310781368c7 993-994
+scripts/submit/hf_watcher_test.py
+  s_3acc833b37012b::t_089310781368c7 79-102
+src/maxtext/checkpoint_conversion/utils/ling3_csa.py
+  s_3acc833b37012b::t_f3021669d769a8 44-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "98a53659fa2ba0cdbbd71fcfec0ee08e20d316a1",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

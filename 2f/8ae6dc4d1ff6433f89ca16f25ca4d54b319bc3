@@ -1,0 +1,26 @@
+src/maxtext/layers/multi_token_prediction.py
+  s_3acc833b37012b::t_f2aa7feb225335 483,494-498,555,564
+  s_3acc833b37012b::t_5ba7ad62bbe1f8 499-505,556-563,565-567
+src/maxtext/configs/base.yml
+  s_3acc833b37012b::t_5ba7ad62bbe1f8 228-229
+src/maxtext/configs/types.py
+  s_3acc833b37012b::t_5ba7ad62bbe1f8 697-699,4860-4867
+src/maxtext/multimodal/utils.py
+  s_3acc833b37012b::t_5ba7ad62bbe1f8 326-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2f8ae6dc4d1ff6433f89ca16f25ca4d54b319bc3",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
