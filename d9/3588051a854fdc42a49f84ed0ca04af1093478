@@ -1,10 +1,12 @@
 src/maxtext/tools/hlo/cost/cost_features.cc
   h_44a71ae2c427b5 824-838,920-927
   h_44a71ae2c427b5 818-819,839-843
+  s_9128c46ba57206::t_3c7b40bab43bbb 818-819,839-843
 tests/unit/hlo/hlo_cost_model_test.py
   h_44a71ae2c427b5 114-146
 src/maxtext/tools/hlo/cost/cost_model.cc
   h_44a71ae2c427b5 1093-1096
+  s_4522460500d7f9::t_940ff05a22e339 1093-1096
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -14,6 +16,24 @@ src/maxtext/tools/hlo/cost/cost_model.cc
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }

@@ -1,36 +1,69 @@
 src/maxtext/common/common_types.py
   h_44a71ae2c427b5 110-114
+  s_373ee26b3c9709::t_f6a13cb47200e3 110-114
 src/maxtext/configs/types.py
   h_44a71ae2c427b5 5297-5315,5317-5318,5320-5322,5329
+  s_373ee26b3c9709::t_f0158b527b3e68 5297-5315,5317-5318,5320-5322,5329
 src/maxtext/input_pipeline/vl_data_processing.py
   h_44a71ae2c427b5 83,101-102,105-110,115,1391-1392,1451,1821-1828
   s_373ee26b3c9709::t_8ca010edfed932 111-114
+  s_373ee26b3c9709::t_69855888ea047d 1821-1825,1827-1828
+  s_373ee26b3c9709::t_7cecaca8bd98e5 1391-1392,1826
+  s_373ee26b3c9709::t_f6a13cb47200e3 83,101-102,105-110,115
+  s_373ee26b3c9709::t_891704f28b7570 1451
 src/maxtext/input_pipeline/vl_global_batch.py
   h_44a71ae2c427b5 1231-1232
+  s_373ee26b3c9709::t_69855888ea047d 1231-1232
 src/maxtext/layers/attention_mla.py
   h_44a71ae2c427b5 1132
+  s_373ee26b3c9709::t_69855888ea047d 1132
 src/maxtext/layers/dsa_production.py
   h_44a71ae2c427b5 850,891-892,902-903,905,1032-1036,1050,1077,1087-1109,1133,1153
   s_373ee26b3c9709::t_8ca010edfed932 954
+  s_373ee26b3c9709::t_5760c854a5786d 1087-1109
+  s_373ee26b3c9709::t_69855888ea047d 850,891-892,902-903,905,1032-1036,1050,1077,1133,1153
 src/maxtext/multimodal/training.py
   h_44a71ae2c427b5 192,194-195,197,204-205
+  s_373ee26b3c9709::t_eae47165352c95 192,194-195,197,204-205
 src/maxtext/trainers/pre_train/train.py
   h_44a71ae2c427b5 53,409,940
+  s_373ee26b3c9709::t_69855888ea047d 409
+  s_373ee26b3c9709::t_f6a13cb47200e3 53,940
 src/maxtext/utils/sharding.py
   h_44a71ae2c427b5 85-88
+  s_373ee26b3c9709::t_6754779f6b610e 85-88
 tests/unit/dsa_standalone/production_adapter_test.py
   h_44a71ae2c427b5 782-812
+  s_373ee26b3c9709::t_5760c854a5786d 788
+  s_373ee26b3c9709::t_adcefb28da68ba 797
+  s_373ee26b3c9709::t_846b55542a961e 782-787,789-796,798-812
 tests/unit/ling3_vl_cpu_validation_test.py
   h_44a71ae2c427b5 1048,1062-1065,1119-1120,1128-1131,1168
+  s_373ee26b3c9709::t_846b55542a961e 1062,1131
+  s_373ee26b3c9709::t_fa5fd0d64999bf 1048,1063-1065,1119-1120,1128-1129
+  s_373ee26b3c9709::t_53dd58d8b2535c 1130
+  s_373ee26b3c9709::t_8258b1d2b71014 1168
 tests/unit/loss_weighting_test.py
   h_44a71ae2c427b5 280,283,373-376
+  s_373ee26b3c9709::t_00e2ce9405ca6d 280,283,373-376
 tests/unit/multimodal_training_adapter_test.py
   h_44a71ae2c427b5 34,42
+  s_373ee26b3c9709::t_b54086ac5f8ec0 34,42
 tests/unit/vl_cost_balanced_placement_test.py
   h_44a71ae2c427b5 10,364-367,425-440,442-455
   s_373ee26b3c9709::t_8ca010edfed932 441
+  s_373ee26b3c9709::t_00e2ce9405ca6d 10,364-367,425-440,442-453
+  s_373ee26b3c9709::t_a154c8d231769c 454-455
 tests/unit/vl_global_placement_test.py
   h_44a71ae2c427b5 548-549,564
+  s_373ee26b3c9709::t_b54086ac5f8ec0 548-549,564
+tests/unit/antvl/offline_pack_test.py
+  s_373ee26b3c9709::t_56fb66fc51136f 342-346
+  s_373ee26b3c9709::t_a7f364208ca09e 434
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_373ee26b3c9709::t_54c913bddeb1a5 164-165,170,175,188-189,191-193,208-209,211,218-219,227-230
+  s_373ee26b3c9709::t_8d4d079dbbf637 186
+  s_373ee26b3c9709::t_938e11d9b0b87e 231
 ---
 {
   "schema_version": "authorship/3.0.0",

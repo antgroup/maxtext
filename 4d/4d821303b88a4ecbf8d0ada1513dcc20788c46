@@ -1,0 +1,32 @@
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1614-1619
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 3730-3753
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1065-1066,1068-1073,1137
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 299-322
+src/maxtext/layers/vision_bucket.py
+  h_4eaa2209a71a46 1-182
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 899-1058,1061-1062,1643-1644
+tests/unit/dsa_standalone/production_adapter_test.py
+  h_4eaa2209a71a46 935-1007
+tests/unit/dsa_standalone/vision_bucket_test.py
+  h_4eaa2209a71a46 1-160
+tests/unit/ling3_vl_sharding_test.py
+  h_4eaa2209a71a46 983-1136
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 898-918
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4d4d821303b88a4ecbf8d0ada1513dcc20788c46",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

@@ -1,25 +1,25 @@
+docs/guides/optimization/two_stage_reduce_scatter.md
+  h_44a71ae2c427b5 50-59
+tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
+  h_44a71ae2c427b5 31,53-83
+  s_9128c46ba57206::t_2286e106080dc2 84
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
+  h_44a71ae2c427b5 70
 tests/unit/hlo/hlo_runtime_template_compile_test.py
   h_44a71ae2c427b5 533-577
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
   h_44a71ae2c427b5 181-201,459,469,488-491,508-512,530
-src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.h
-  h_44a71ae2c427b5 27
 src/maxtext/tools/hlo/bindings/pass_api.cc
   h_44a71ae2c427b5 668-673,703-704
-docs/guides/optimization/two_stage_reduce_scatter.md
-  h_44a71ae2c427b5 50-59
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
   h_44a71ae2c427b5 325-331
-tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
-  h_44a71ae2c427b5 31,53-83
-  h_44a71ae2c427b5 84
 tests/unit/hlo/hlo_two_stage_plan_test.py
   h_44a71ae2c427b5 18,35-89
-  h_44a71ae2c427b5 90
-src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
-  h_44a71ae2c427b5 70
+  s_9128c46ba57206::t_74e82d31064794 90
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.h
+  h_44a71ae2c427b5 27
 tests/unit/hlo/oracles/collectives.py
-  h_44a71ae2c427b5 16
+  s_328d9f0c74549c::t_2777e1df40f6cc 16
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -29,6 +29,24 @@ tests/unit/hlo/oracles/collectives.py
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }

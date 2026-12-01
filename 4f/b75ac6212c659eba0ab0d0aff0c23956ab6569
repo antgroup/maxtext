@@ -5,16 +5,31 @@ src/maxtext/input_pipeline/antvl/global_planner.py
   s_373ee26b3c9709::t_1d9498e99df40d 63,185-187,189,318-319,322-330,336
 src/maxtext/input_pipeline/antvl/lazy_segment_cache.py
   s_373ee26b3c9709::t_244ad619b225cc 4,6,8,13,18,20,23-24,26,77-80,86-89,119-136,147-156,199-226,237-238,240-244,267-272
+  s_373ee26b3c9709::t_7fe43d2e34c054 4,8,18,20,119,121-122,124,126-127,130-131,133,135-136,199,212,240,268-272
+  s_373ee26b3c9709::t_d31871d5728e84 6,147-148,150,200,203-206,210-211,213-215,222-226,241-244,267
+  s_373ee26b3c9709::t_2808ebb1a8bac6 13
+  s_1b6c0fffa5fd66::t_f0a82894cd6ca9 123,128,149,151-156
+  s_373ee26b3c9709::t_1f6f2eb0073058 4,6,8,13,18,20,119,121-122,124,126-127,130-131,133,135-136,147-148,150,199-200,203-206,210-215,222-226,240-244,267-271,272
+  s_373ee26b3c9709::t_c436239dc94b00 23-24,77-80,86-89,237-238
 src/maxtext/input_pipeline/antvl/ratio_dataset.py
   s_373ee26b3c9709::t_eb43e63f30f835 102-110
 tests/unit/antvl/lazy_segment_cache_test.py
   s_373ee26b3c9709::t_2ba2821b8ccb14 3,5-7,11,15-16,25-50,67-89,96-98,104,106,108-121,128-132,134,138,142,146,149-183
+  s_373ee26b3c9709::t_a1a7b895bd3d6a 5,11,34-35,47-48,98,149-150
+  s_373ee26b3c9709::t_13369c0cb2c301 38
+  s_373ee26b3c9709::t_cb60d8b6a1f8e9 119,132
+  s_373ee26b3c9709::t_10a6256d9dd4fa 6,25-29,31,36-37,39-45,49-50,96,109,112-113,120,146
+  s_373ee26b3c9709::t_994eaa60458563 5-6,11,25-29,31,34-45,47-50,96,98,109,112-113,119-120,132,146,149-150
+  s_373ee26b3c9709::t_e5ace80c8203ae 15,30,32-33,67-89,110-111,114,134,138,142
 .github/workflows/ling3-tiny-vl-256k-gbs32.yml
   s_373ee26b3c9709::t_40478bd79e47bf 444,453-454
+  s_373ee26b3c9709::t_c6aa2d84093364 453-454
 scripts/ci/ling3_tiny_vl_256k_accuracy.py
   s_373ee26b3c9709::t_a2104a9dbca1cd 147-150
+  s_373ee26b3c9709::t_6e5ee6bfc91334 147-150
 tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_0ae651eb1def4f 71-72
+  s_373ee26b3c9709::t_2d228e44a9ed87 71-72
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -22,6 +37,14 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   "base_commit_sha": "4fb75ac6212c659eba0ab0d0aff0c23956ab6569",
   "prompts": {},
   "sessions": {
+    "s_1b6c0fffa5fd66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212ca-672d-7740-83d6-72674c1f3ff1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
     "s_373ee26b3c9709": {
       "agent_id": {
         "tool": "codex",

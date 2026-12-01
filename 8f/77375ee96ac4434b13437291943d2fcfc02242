@@ -1,0 +1,32 @@
+src/maxtext/input_pipeline/antvl/lazy_segment_cache.py
+  s_373ee26b3c9709::t_ed5003fd5adb5c 26,120,125,129,132,134,201-202,207-209,216-217
+  s_373ee26b3c9709::t_589f89e0cf2fb5 218-221
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_373ee26b3c9709::t_190654e3bf31f0 161-163
+  s_373ee26b3c9709::t_589f89e0cf2fb5 3,7,16,46,97,104,106,108,115-118,121,128-131,153-160,164-183
+  s_373ee26b3c9709::t_1500a824f531b9 184-185
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_373ee26b3c9709::t_589f89e0cf2fb5 105-106
+  s_373ee26b3c9709::t_ed5003fd5adb5c 102-104,107-110
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_373ee26b3c9709::t_ed5003fd5adb5c 66,315-316,319-327,333
+  s_373ee26b3c9709::t_a72706d88cfd86 182-184,186
+src/maxtext/input_pipeline/_sft_loss_mask.py
+  s_373ee26b3c9709::t_190654e3bf31f0 107,140,150,155,183-185,190,227-233,237-240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8f77375ee96ac4434b13437291943d2fcfc02242",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

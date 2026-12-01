@@ -1,0 +1,69 @@
+src/maxtext/common/data_loader.py
+  s_373ee26b3c9709::t_b205a98faa8d8e 78-87,107-114,137-140,216-219
+  s_373ee26b3c9709::t_049f627a9f8c0b 110-112,137-140
+src/maxtext/configs/base.yml
+  s_373ee26b3c9709::t_562fed57aeee2a 1375
+src/maxtext/configs/types.py
+  s_373ee26b3c9709::t_51bb226d73a624 3571-3573
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_373ee26b3c9709::t_e06055fb3b88bf 1-244
+  s_373ee26b3c9709::t_cbd9ea0060cd70 20-21,25,28,65-71,73-84,89,162-163,175,179,183,190,201,214,234
+  s_373ee26b3c9709::t_330da3029a452d 87-88,90-93,96-98,106,114-135,139-142,147,149-153,159-161,165-169,173,186-189,191-193,195-200,238-244
+  s_373ee26b3c9709::t_049f627a9f8c0b 15,94-95,136-138,143-146,148
+  s_373ee26b3c9709::t_66727b3bad98f4 99-105,107-112,184-185
+  s_373ee26b3c9709::t_63ac363877e3c1 154-158
+  s_373ee26b3c9709::t_beb50d83a91098 85-86,113,164
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_373ee26b3c9709::t_5712166b13a217 28,156-157
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_373ee26b3c9709::t_051143e653eb35 146-148,194
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  s_373ee26b3c9709::t_691a5413d1777f 121-126,145-152
+  s_373ee26b3c9709::t_330da3029a452d 121-124,145-152
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_0f065c5c68ddd3 331,344,1463-1469,1488-1497,1509-1514,1535,1575,1588,1591,1597
+  s_373ee26b3c9709::t_63ac363877e3c1 1463-1469,1488-1497,1509,1575
+  s_373ee26b3c9709::t_330da3029a452d 331,344,1510-1514,1535,1588,1591
+  s_373ee26b3c9709::t_ac81233f1c8b9f 1597
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_1f72fa088b2712 943,989-993,1018-1042
+  s_373ee26b3c9709::t_9052c0ac361df0 943,989-993,1018-1041
+  s_373ee26b3c9709::t_896f02b88034e6 1042
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_e3d7be3387860a 672,692-694
+  s_373ee26b3c9709::t_63ac363877e3c1 672,692-694
+src/maxtext/multimodal/ling3_vl_inputs.py
+  s_373ee26b3c9709::t_bb79f7ec0ca8c8 293
+  s_373ee26b3c9709::t_9052c0ac361df0 293
+src/maxtext/utils/train_utils.py
+  s_373ee26b3c9709::t_b6076e5b4d5912 145-147
+tests/unit/host_cpu_sharding_test.py
+  s_373ee26b3c9709::t_2d1bb4ade25864 1-87
+  s_373ee26b3c9709::t_a44ea03d63f8d4 17,19-20,22,24,26,55-87
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_373ee26b3c9709::t_464595eeb40acd 1101-1115,1133-1135,1141
+  s_373ee26b3c9709::t_442749460c26d7 1101-1112,1114,1141
+  s_373ee26b3c9709::t_e297bed500ad81 1113,1115,1133-1135
+tests/unit/vl_global_batch_test.py
+  s_373ee26b3c9709::t_6dd9ab4b83d010 10-11,16,1093-1116
+  s_373ee26b3c9709::t_e297bed500ad81 11,16,1102
+  s_373ee26b3c9709::t_25b5e8ee4ea54e 1101,1110
+  s_373ee26b3c9709::t_604011c487279d 10,1109,1111
+  s_373ee26b3c9709::t_a3ff490de7b02d 1093-1100,1103-1108,1112-1116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4a694bb4242fdbc0464617c29eb52e0338b638e1",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

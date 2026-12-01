@@ -1,0 +1,28 @@
+src/maxtext/utils/vocabulary_tiling.py
+  s_fad41e35eca43d::t_c81641cf97b151 18,24,35-153,208-211,214,216,242-244,296,391-392,396,405-408,410-415,417,423-426,478
+  s_fad41e35eca43d::t_d970adf1befc38 280,358
+tests/unit/vocabulary_tiling_cp_test.py
+  s_fad41e35eca43d::t_c81641cf97b151 1-187
+docs/reference/core_concepts/tiling.md
+  s_fad41e35eca43d::t_c81641cf97b151 47,72-86,96,98
+src/maxtext/configs/base.yml
+  s_fad41e35eca43d::t_c81641cf97b151 748-750
+src/maxtext/utils/train_utils.py
+  s_fad41e35eca43d::t_c81641cf97b151 36,224-227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1bfea534765e85c8c97cb8456db2c8a2466cb64f",
+  "prompts": {},
+  "sessions": {
+    "s_fad41e35eca43d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
