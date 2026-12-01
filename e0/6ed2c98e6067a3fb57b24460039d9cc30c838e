@@ -1,0 +1,32 @@
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_3b92ab9695b27e::t_33ca9ef267dae7 21-23,28,39
+scripts/ci/ling3_plus_vl_256k_validation.py
+  s_3b92ab9695b27e::t_33ca9ef267dae7 31-32,204-205,307,309-310,315
+  s_3b92ab9695b27e::t_77a2942c91d73b 4-6
+.github/workflows/ling3-plus-vl-256k-kda-all-gather-nightly.yml
+  s_3b92ab9695b27e::t_33ca9ef267dae7 33
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_3b92ab9695b27e::t_33ca9ef267dae7 71,73-76,95,101-103
+tests/unit/plus_vl_256k_ci_test.py
+  s_3b92ab9695b27e::t_77a2942c91d73b 348,350-351
+  s_3b92ab9695b27e::t_b0389850a3334f 349
+  s_3b92ab9695b27e::t_be1c945daf37d5 311,315,317,329,338-347,352-357,402
+.github/workflows/ling3-plus-vl-256k-nightly.yml
+  s_3b92ab9695b27e::t_33ca9ef267dae7 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e06ed2c98e6067a3fb57b24460039d9cc30c838e",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

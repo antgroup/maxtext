@@ -1,0 +1,32 @@
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_3b92ab9695b27e::t_6a6432cf4227cc 152,170,218,226-227
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_3b92ab9695b27e::t_6a6432cf4227cc 51-54,189,215,874
+docs/guides/loss_validation_ci_workflow.md
+  s_3b92ab9695b27e::t_6a6432cf4227cc 74
+.github/workflows/ling3_plus_vl_256k_nightly_reusable.yml
+  s_3b92ab9695b27e::t_6a6432cf4227cc 33,53-54
+tests/unit/plus_vl_256k_ci_test.py
+  s_3b92ab9695b27e::t_ac9497c9778efe 1011-1013
+  s_3b92ab9695b27e::t_6a6432cf4227cc 999,1001-1008,1027,1053-1057
+  s_3b92ab9695b27e::t_25b2ed819013e5 1058-1059
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_3b92ab9695b27e::t_ca4a6c1483d197 83-86
+  s_3b92ab9695b27e::t_6a6432cf4227cc 81-82,87-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5b7d37dd840fa2cb68305bfc460e6182e7ac3119",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
