@@ -1,0 +1,23 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_373ee26b3c9709::t_c6aa2d84093364 453-454
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  s_373ee26b3c9709::t_6e5ee6bfc91334 147-150
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_373ee26b3c9709::t_2d228e44a9ed87 71-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b59ab1ecefa3d53a17a1e54791478b495ec69080",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+.github/ci/flash-vl-256k-kda-compact-vit/aot-job.json
+  s_49894517e32ba5::t_0d90f123719fb8 1-129
+.github/ci/flash-vl-256k-kda-compact-vit/jobset.json
+  s_49894517e32ba5::t_0d90f123719fb8 1-267
+.github/ci/flash-vl-256k-kda-compact-vit/recipe.json
+  s_49894517e32ba5::t_b765e672c0f13d 2670
+  s_49894517e32ba5::t_0d90f123719fb8 1-2669,2671
+.github/workflows/flash-vl-256k-kda-compact-vit.yml
+  s_49894517e32ba5::t_b765e672c0f13d 1-81
+.github/ci/flash-vl-256k-kda-compact-vit/render.py
+  s_49894517e32ba5::t_b765e672c0f13d 1-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b79d6e951a851d1fda0f385b36ed099f787373a1",
+  "prompts": {},
+  "sessions": {
+    "s_49894517e32ba5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207cf-86df-7751-bdd5-bba40993db4a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

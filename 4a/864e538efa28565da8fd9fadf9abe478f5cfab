@@ -1,0 +1,27 @@
+tests/unit/sft/antsft_test.py
+  s_f9df8a2f39314b::t_8d26c5a9855fd0 94,102-104,125-126,277-278
+tests/unit/sft/antsft_normalization_test.py
+  s_f9df8a2f39314b::t_8d26c5a9855fd0 201,210-211,217,235,263
+tests/unit/sft/antsft_conversion_test.py
+  s_f9df8a2f39314b::t_8d26c5a9855fd0 1,58,60-63,66,76-83,90,109-116,164-166,205-206
+src/maxtext/input_pipeline/antsft/converter.py
+  s_f9df8a2f39314b::t_8d26c5a9855fd0 9-24,26-27,29-36,38,40-93,96,105,139,149-165,167-168
+tests/unit/sft/fixtures/conversation-reference.json
+  s_f9df8a2f39314b::t_8d26c5a9855fd0 2,65-66,93-94,327-328,355-356,575-576,606-607,638-639,704-705,772-773,842-843,873-874,905-906,1059-1060,1090-1091,1121-1122,1192-1193,1259-1260,1326-1327,1357-1358,1388-1389,1752-1753,1778-1783,1788
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4a864e538efa28565da8fd9fadf9abe478f5cfab",
+  "prompts": {},
+  "sessions": {
+    "s_f9df8a2f39314b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fa7-dfe5-7511-84cc-a87dbc0ed6c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

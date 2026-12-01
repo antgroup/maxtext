@@ -1,0 +1,25 @@
+tests/unit/plus_vl_256k_ci_test.py
+  s_1902a5d2fa0267::t_75e3abf3bc628a 500-540
+scripts/ci/ling3_plus_vl_256k_validation.py
+  s_1902a5d2fa0267::t_0a0644f5f27e28 243-248,353,359-386,457-459,479
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_1902a5d2fa0267::t_8c72509c09e47f 65-72,156-157,445-451,453
+.github/workflows/ling3-plus-vl-256k-kda-all-gather.yml
+  s_1902a5d2fa0267::t_8c72509c09e47f 23-34,78-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b36c32a53016d8073982b46fef60f9388238b897",
+  "prompts": {},
+  "sessions": {
+    "s_1902a5d2fa0267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186ee-4cc2-7b23-a7b7-9c65987f62a9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

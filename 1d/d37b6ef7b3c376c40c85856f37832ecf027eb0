@@ -1,0 +1,21 @@
+src/maxtext/layers/attention_mla.py
+  s_c7f4dfc4a98788::t_7ea419c03ec6f1 387
+src/maxtext/layers/dsa_production.py
+  s_c7f4dfc4a98788::t_d2d15fae2e56a6 359
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1dd37b6ef7b3c376c40c85856f37832ecf027eb0",
+  "prompts": {},
+  "sessions": {
+    "s_c7f4dfc4a98788": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e381-545f-7e01-8177-3bd7e020ae01",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

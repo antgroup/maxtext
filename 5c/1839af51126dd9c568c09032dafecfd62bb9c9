@@ -1,0 +1,16 @@
+src/maxtext/utils/flash_replay.py
+  h_4eaa2209a71a46 517-523
+tests/unit/flash_replay_test.py
+  h_4eaa2209a71a46 194-195,200,204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5c1839af51126dd9c568c09032dafecfd62bb9c9",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

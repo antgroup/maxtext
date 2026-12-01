@@ -1,0 +1,20 @@
+src/maxtext/input_pipeline/antvl/lazy_segment_cache.py
+  h_4eaa2209a71a46 85,88-92
+tests/unit/antvl/lazy_segment_cache_test.py
+  h_4eaa2209a71a46 156-157,159,362-417
+tests/unit/antvl/nlp_sharing_test.py
+  h_4eaa2209a71a46 473-534
+tools/antvl/DUMP_AND_PARITY.md
+  h_4eaa2209a71a46 721-731
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6faa5de124765383feb44896b6389805ab2dca52",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

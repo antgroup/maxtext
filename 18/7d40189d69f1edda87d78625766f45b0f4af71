@@ -1,0 +1,20 @@
+tests/unit/moe_test.py
+  s_08cd5f40b59e6a::t_c48951b5666fa8 494,538-551
+  s_08cd5f40b59e6a::t_89d6e348ccdc65 514
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "187d40189d69f1edda87d78625766f45b0f4af71",
+  "prompts": {},
+  "sessions": {
+    "s_08cd5f40b59e6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2311a-0595-7972-8fa9-24892e346d79",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

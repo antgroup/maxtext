@@ -1,0 +1,22 @@
+tests/unit/antvl/training_entry_test.py
+  s_373ee26b3c9709::t_f15e283098bbbb 1052-1056
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_d308d15804f7ac 1381-1383
+  s_373ee26b3c9709::t_e6b27ac83ad282 1455-1457
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "13c32e26abd25119518e690aaaadc74a6aa1584b",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

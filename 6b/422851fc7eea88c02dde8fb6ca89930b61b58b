@@ -1,0 +1,44 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_50d271453802b8::t_990444eb506709 13-16,107-110,292,441
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_50d271453802b8::t_990444eb506709 1-184
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  s_50d271453802b8::t_990444eb506709 121-124
+tests/unit/tiny_vl_ci_review_test.py
+  s_50d271453802b8::t_990444eb506709 127-128,136,165-166,183
+.github/workflows/build_tpu_pretrain_image.yml
+  s_50d271453802b8::t_04b690ea8764a5 48-50
+  s_50d271453802b8::t_7168cf025363b5 11-14,46-47,93-95
+src/maxtext/configs/types.py
+  s_50d271453802b8::t_990444eb506709 3571-3573
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_50d271453802b8::t_990444eb506709 146-148,194
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_50d271453802b8::t_990444eb506709 28,156-157
+src/maxtext/common/data_loader.py
+  s_50d271453802b8::t_990444eb506709 78-87,107-112,210-213
+src/maxtext/configs/base.yml
+  s_50d271453802b8::t_990444eb506709 1375
+src/maxtext/utils/train_utils.py
+  s_50d271453802b8::t_990444eb506709 145-147
+tests/unit/host_cpu_sharding_test.py
+  s_50d271453802b8::t_990444eb506709 1-49
+src/dependencies/dockerfiles/maxtext_tpu_pretrain.Dockerfile
+  s_50d271453802b8::t_ccbfe394c66394 29-30,39,49-50,56,58,68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6b422851fc7eea88c02dde8fb6ca89930b61b58b",
+  "prompts": {},
+  "sessions": {
+    "s_50d271453802b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ef-3796-7812-b85c-9f543119d35c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

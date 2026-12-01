@@ -1,0 +1,35 @@
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_83760685e78040::t_aee80bcfe4274a 177-179,184,186
+tests/unit/moe_z_loss_reporting_test.py
+  s_83760685e78040::t_aee80bcfe4274a 92-93,97,99,127-128
+tests/unit/loss_weighting_test.py
+  s_83760685e78040::t_aee80bcfe4274a 16,18,196-197,310
+  s_83760685e78040::t_e807867e3ea4fa 262-289
+  s_83760685e78040::t_80710df47384df 307-309
+src/maxtext/layers/dsa_production.py
+  s_83760685e78040::t_d5c527f201d123 304,593-606,676,749-750
+src/maxtext/layers/multi_token_prediction.py
+  s_83760685e78040::t_fd01a96562e003 173-177,179-186,189-190,505-509,511,513,522,524,527
+src/maxtext/models/models.py
+  s_83760685e78040::t_3f61b5f670f9ce 37,109-111
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_83760685e78040::t_b62aeadb756c52 221-232,246,248,258
+src/maxtext/trainers/pre_train/train.py
+  s_83760685e78040::t_f8075c1bdadffe 48,295-298,323-324,328,450,482-483
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f76812b88bd5648c1adf7329d5485f69ef0f8a6f",
+  "prompts": {},
+  "sessions": {
+    "s_83760685e78040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-5621-7582-b674-f5a2cc224c2f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+pyproject.toml
+  s_f90d955fd2120f::t_70c6c0e70dff46 42-43
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_f90d955fd2120f::t_f55f5809071cfa 159
+  s_f90d955fd2120f::t_d7d3309197127b 23-28,31,38-39,42,48-49,61-62,71-74,100-102,104,129-150,153-155,160-192
+  s_f90d955fd2120f::t_a758c22cba220d 193-194
+tests/unit/remat_utils_test.py
+  s_f90d955fd2120f::t_d7d3309197127b 40,43-56
+src/maxtext/configs/pyconfig.py
+  s_f90d955fd2120f::t_117e3eb998a6c0 172-173
+src/maxtext/configs/types.py
+  s_f90d955fd2120f::t_ed5f412b74dc91 5106-5110
+src/maxtext/layers/attention_mla.py
+  s_f90d955fd2120f::t_01bf7c4ca85431 1052-1054,1069
+src/maxtext/layers/dsa_production.py
+  s_f90d955fd2120f::t_3905e0ddeecec0 109-112,384-386,390-401,406-407,409-410,417-418,421-425,427,431-437,439-451,455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "91d12eff40eba00e576f986b93e7421a60ed2d14",
+  "prompts": {},
+  "sessions": {
+    "s_f90d955fd2120f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210fa-9536-7183-b9f2-81d3faeb05d7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

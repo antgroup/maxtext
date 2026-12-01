@@ -1,0 +1,19 @@
+src/maxtext/layers/linears.py
+  s_aa407d68f67271::t_b67994e36e178d 32,122-123,133-140,142,169,188,195,317
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fa7d7a8486975a79e40a85e3b09ce3729ad80cb2",
+  "prompts": {},
+  "sessions": {
+    "s_aa407d68f67271": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edd5-3a70-7b00-a1d1-5d9b6eaaf110",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

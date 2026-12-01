@@ -1,0 +1,31 @@
+src/maxtext/tools/hlo/analysis/fusion.cc
+  s_4522460500d7f9::t_301e70882539d6 32-72,963,968,1071,1082
+tests/unit/hlo/hlo_dcn_module_test.py
+  s_9128c46ba57206::t_7090b784392e17 121-132
+tests/unit/hlo/hlo_fusion_slicing_test.py
+  s_9128c46ba57206::t_96263c4a82ed1e 5,292-357
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c51b1b66b9a34d5e2171d95ff6b837150392da90",
+  "prompts": {},
+  "sessions": {
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

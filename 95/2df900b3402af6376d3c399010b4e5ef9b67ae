@@ -1,0 +1,29 @@
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_52fe0fc264e931::t_2cbe1501c52ac0 19,48,102-115,128,141-145
+scripts/submit/k8s_templates.py
+  s_52fe0fc264e931::t_2cbe1501c52ac0 897
+scripts/pretrain_ling3_tiny_vl.sh
+  s_52fe0fc264e931::t_2cbe1501c52ac0 847-848,852-855
+.github/workflows/ling3-tiny-vl-gbs1024-fp8.yml
+  s_52fe0fc264e931::t_2cbe1501c52ac0 1-68
+scripts/submit/presets.py
+  s_52fe0fc264e931::t_2cbe1501c52ac0 612
+.github/workflows/ling3-tiny-vl-gbs1024.yml
+  s_52fe0fc264e931::t_2cbe1501c52ac0 8-11,33-36,68,77,88-89,174-176,245-257,319-322,363-367,400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "952df900b3402af6376d3c399010b4e5ef9b67ae",
+  "prompts": {},
+  "sessions": {
+    "s_52fe0fc264e931": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211ed-5832-7892-8067-6fb7d09c4fca",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

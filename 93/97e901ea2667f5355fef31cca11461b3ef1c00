@@ -1,0 +1,73 @@
+scripts/alignment/validate_vldata_aot_config.py
+  s_21b7ac1d6df6f2::t_42ded36b7833b8 15-16
+scripts/submit/submit.py
+  s_21b7ac1d6df6f2::t_42ded36b7833b8 95,232,246,1058,1332,1408,1456,1517
+.github/workflows/ling32-tiny-vl-resume.yml
+  s_21b7ac1d6df6f2::t_a1c1343ae3d344 1-96
+scripts/pretrain_ling3_tiny_vl.sh
+  s_21b7ac1d6df6f2::t_42ded36b7833b8 52-53
+scripts/submit/presets.py
+  s_21b7ac1d6df6f2::t_42ded36b7833b8 481-506,508
+scripts/pretrain_ling32_tiny_vl.sh
+  s_21b7ac1d6df6f2::t_9db16cabbde7ff 1-6
+scripts/submit/k8s_templates.py
+  s_21b7ac1d6df6f2::t_42ded36b7833b8 526,677
+  s_21b7ac1d6df6f2::t_a1c1343ae3d344 605,623,798,803-804,811
+scripts/ci/ling32_tiny_vl_resume.py
+  s_21b7ac1d6df6f2::t_a1c1343ae3d344 1-48,62-111,113-162,165-175,178,181-190,193-266
+  s_21b7ac1d6df6f2::t_9db16cabbde7ff 49-61,112,163,191-192
+  s_21b7ac1d6df6f2::t_04ea2396786fb0 164,176-177,179-180
+tests/unit/ling32_e768_resume_test.py
+  s_21b7ac1d6df6f2::t_04ea2396786fb0 25,32-59
+  s_21b7ac1d6df6f2::t_d48086ae0e95c1 1-24,26-31
+src/maxtext/common/common_types.py
+  s_21b7ac1d6df6f2::t_3f543bb41a27f7 75
+src/maxtext/configs/experiments/ling3.2-tiny-vl-from-scratch.yml
+  s_21b7ac1d6df6f2::t_c20839de7e773c 1-33
+src/maxtext/configs/models/ling3.2-tiny-vl.yml
+  s_21b7ac1d6df6f2::t_4e66a1cda5d6d2 1-174
+src/maxtext/configs/types.py
+  s_21b7ac1d6df6f2::t_00f11adbe93ab8 293,1295-1298,1413-1415,4253-4255,4293-4296,4589-4593
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_21b7ac1d6df6f2::t_b95a61e013306f 1100-1101,1103-1108,1126-1132
+src/maxtext/layers/attention_kda.py
+  s_21b7ac1d6df6f2::t_38bfb168462efd 292,308,324,341,364,382,401
+src/maxtext/layers/attention_mla.py
+  s_21b7ac1d6df6f2::t_1024bb72c83a8e 808,825,849,866,893,918,934
+src/maxtext/layers/attentions.py
+  s_21b7ac1d6df6f2::t_f35d0663c9129c 742
+src/maxtext/layers/decoders.py
+  s_21b7ac1d6df6f2::t_0ee8b1bc9e5a83 45,761,1340-1360
+src/maxtext/layers/embeddings.py
+  s_21b7ac1d6df6f2::t_40f42273ab9a18 30,156-160,179-180
+src/maxtext/layers/gradient_precision.py
+  s_21b7ac1d6df6f2::t_ce1d9b47bfa4e9 1-92
+src/maxtext/layers/linears.py
+  s_21b7ac1d6df6f2::t_2c10008df0bc52 34,160,194-196,272-273,284-290,341,386,509,527,544
+src/maxtext/layers/ling3_scan_layout.py
+  s_21b7ac1d6df6f2::t_e10b55e035469c 53-76,127-130
+src/maxtext/layers/moe.py
+  s_21b7ac1d6df6f2::t_f0f4353b606189 500-531,3043-3082
+src/maxtext/models/ling3.py
+  s_21b7ac1d6df6f2::t_ebfcffadda7d62 119-120
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_21b7ac1d6df6f2::t_3ab3c0a709d3df 714-715
+src/maxtext/trainers/pre_train/train.py
+  s_21b7ac1d6df6f2::t_961616097875e3 651-654,976-979,985,1084,1090
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9397e901ea2667f5355fef31cca11461b3ef1c00",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

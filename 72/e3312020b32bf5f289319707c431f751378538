@@ -1,0 +1,37 @@
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_5b8c2118af813d 299
+  s_373ee26b3c9709::t_3d3c1b4148c537 316
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_373ee26b3c9709::t_5b8c2118af813d 3-4,37-56
+  s_373ee26b3c9709::t_44b9b400a66f07 57-58
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_373ee26b3c9709::t_63485c770e369f 515-519,540-544
+  s_373ee26b3c9709::t_5b8c2118af813d 17-18,61-71,126,198,500-514,520-539,545-562,565-566,632-633,636-637,639-640
+  s_373ee26b3c9709::t_3d3c1b4148c537 563-564
+tests/unit/antvl/offline_pack_test.py
+  s_373ee26b3c9709::t_b649512d24a3a1 695,701-702,705
+tests/unit/antvl/sft_dataset_test.py
+  s_373ee26b3c9709::t_b649512d24a3a1 103-104,137-138,148-149,153
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_373ee26b3c9709::t_5b8c2118af813d 17,111-121,123-126
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_373ee26b3c9709::t_3d3c1b4148c537 318-322
+  s_373ee26b3c9709::t_b649512d24a3a1 276-279,303,305,329-330,332,337-338
+  s_373ee26b3c9709::t_63485c770e369f 280-282
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "72e3312020b32bf5f289319707c431f751378538",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

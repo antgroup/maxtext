@@ -1,0 +1,23 @@
+.github/ci/ling3-plus-vl-256k-enhance-256chips-fp8-ag-aot.yaml
+  s_1e34323d7fa09b::t_f804f7a0bf7b78 47,146
+scripts/ci/plus_vl_enhance_ci.py
+  s_1e34323d7fa09b::t_a17fa10f1c5968 228-244,314,316-322
+tests/unit/plus_vl_enhance_ci_test.py
+  s_1e34323d7fa09b::t_a36025228d97f4 245,664-684
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c50e7fcc2e9adce35c0f376539beb0dba07325be",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

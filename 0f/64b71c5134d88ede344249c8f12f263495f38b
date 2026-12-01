@@ -1,0 +1,18 @@
+docs/guides/ling3_tiny_vl_256k_csa_gpu_migration.md
+  h_4eaa2209a71a46 7-15,17-21
+scripts/submit/submit.py
+  h_4eaa2209a71a46 507,512-514
+tests/unit/tiny_vl_csa_synthetic_submit_test.py
+  h_4eaa2209a71a46 33-37,42-44,56-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0f64b71c5134d88ede344249c8f12f263495f38b",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

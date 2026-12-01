@@ -1,0 +1,41 @@
+tests/unit/vocabulary_tiling_gradient_barrier_test.py
+  s_5d71e4a5e224e3::t_e7887b14db1767 32-33,66-68,79
+tests/unit/jit_train_compiler_options_test.py
+  s_5d71e4a5e224e3::t_e7887b14db1767 12-13,26,40-42,59-60,62-70
+  s_5d71e4a5e224e3::t_ac20d7887c4c09 61
+  s_5d71e4a5e224e3::t_eea033c01c7405 73-80
+  s_5d71e4a5e224e3::t_228c626050f6c3 71-72
+tests/unit/vldata_custom_mix_test.py
+  s_5d71e4a5e224e3::t_ac20d7887c4c09 69-70
+  s_5d71e4a5e224e3::t_e7887b14db1767 51-68,71-72
+tests/unit/vocabulary_tiling_weights_test.py
+  s_5d71e4a5e224e3::t_ac20d7887c4c09 51-53,58
+  s_5d71e4a5e224e3::t_e7887b14db1767 7,21-22,31-50,54-57,59-69
+  s_5d71e4a5e224e3::t_1a813169a45f52 70-71
+scripts/alignment/vldata_schema.py
+  s_5d71e4a5e224e3::t_6753e29d1a7215 104
+src/maxtext/utils/gradient_barrier.py
+  s_5d71e4a5e224e3::t_2c0790945b73ce 36-40,54
+src/maxtext/utils/maxtext_utils.py
+  s_5d71e4a5e224e3::t_69eabfd3aebf61 2267-2269,2271-2273
+src/maxtext/utils/train_utils.py
+  s_5d71e4a5e224e3::t_94c4e9c871081a 112
+src/maxtext/utils/vocabulary_tiling.py
+  s_5d71e4a5e224e3::t_800315eface3dc 30,262-266
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c197c204614f729bfdb51f31f8ac4f4ccc6e206c",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

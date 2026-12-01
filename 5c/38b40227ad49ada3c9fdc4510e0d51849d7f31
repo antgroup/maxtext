@@ -1,0 +1,31 @@
+.github/workflows/loss_validation_ling3_flash_64chips_nightly.yml
+  s_3b92ab9695b27e::t_7d88a4e7c6ac3d 9-10,22,26-27
+tests/unit/loss_validation_cluster_test.py
+  s_3b92ab9695b27e::t_7d88a4e7c6ac3d 178,185,189-191,194,196,200-201,344-347
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_3b92ab9695b27e::t_7d88a4e7c6ac3d 29
+.github/workflows/loss_validation_ling3_flash_64chips_manual.yml
+  s_3b92ab9695b27e::t_7d88a4e7c6ac3d 1,10,22,28-44,57,61-65
+tests/unit/cp_loss_validation_config_test.py
+  s_3b92ab9695b27e::t_7d88a4e7c6ac3d 14,282,287-292,294-297,299,304,306-356
+tests/unit/hlo_ci/loss_validation_cluster_test.py
+  s_3b92ab9695b27e::t_7d88a4e7c6ac3d 178,185,189-191,194,196,200-201,344-347
+.github/workflows/loss_validation_ling3_flash_64chips_reusable.yml
+  s_3b92ab9695b27e::t_7d88a4e7c6ac3d 1-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5c38b40227ad49ada3c9fdc4510e0d51849d7f31",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

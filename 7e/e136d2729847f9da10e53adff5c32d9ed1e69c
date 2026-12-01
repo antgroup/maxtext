@@ -1,0 +1,21 @@
+.github/workflows/ling3-tiny-vl-gbs1024-nightly.yml
+  s_3b92ab9695b27e::t_64f5b318c8209d 5-6,9-11,24-39
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_3b92ab9695b27e::t_64f5b318c8209d 209-226,230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7ee136d2729847f9da10e53adff5c32d9ed1e69c",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

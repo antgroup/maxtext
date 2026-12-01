@@ -1,0 +1,42 @@
+tests/unit/retained_jobsets_test.py
+  s_3b92ab9695b27e::t_deb1f6169eaddd 183-185
+  s_3b92ab9695b27e::t_24ed619b37a8f1 233-276
+tests/unit/plus_vl_nightly_capacity_test.py
+  s_3b92ab9695b27e::t_24ed619b37a8f1 187-189
+scripts/submit/presets.py
+  s_3b92ab9695b27e::t_60d909b9eaa788 654
+scripts/submit/k8s_templates.py
+  s_3b92ab9695b27e::t_60d909b9eaa788 1184-1185
+scripts/ci/retained_jobsets.py
+  s_3b92ab9695b27e::t_60d909b9eaa788 1,26-27,151-154,161-162,177-201,205,218-219,231,233-234
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_3b92ab9695b27e::t_60d909b9eaa788 366-367
+tests/unit/plus_vl_256k_ci_test.py
+  s_3b92ab9695b27e::t_ddbd7246a9a1de 555-559,621,627-629,631
+scripts/ci/plus_vl_nightly_capacity.py
+  s_3b92ab9695b27e::t_60d909b9eaa788 11,25
+.github/workflows/ci_resource_cleanup.yml
+  s_3b92ab9695b27e::t_60d909b9eaa788 84-94
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_3b92ab9695b27e::t_24ed619b37a8f1 95-100
+tests/unit/submit_dynamic_slicing_test.py
+  s_3b92ab9695b27e::t_24ed619b37a8f1 7,26-34,36,38,40-41,43
+scripts/ci/ling3_plus_vl_256k_validation.py
+  s_3b92ab9695b27e::t_60d909b9eaa788 366-367
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1e3f877d034f9becae709233ad3d35630bb750a3",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

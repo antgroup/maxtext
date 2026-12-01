@@ -1,0 +1,21 @@
+experiment/gpu356903216-bf16-alignment/README.md
+  s_5d71e4a5e224e3::t_8fb338c0acd3f4 23,25,27
+experiment/gpu356903216-bf16-alignment/alignment.yaml
+  s_5d71e4a5e224e3::t_fe121567b67636 1,5-12,20-21,45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f475f598d66cab5c47590a209f65163a0f98e69b",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
