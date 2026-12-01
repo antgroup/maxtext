@@ -1,0 +1,24 @@
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_3b92ab9695b27e::t_eb2a50ef15278e 76-77
+  s_3b92ab9695b27e::t_d4052bb8b8e9db 74-75
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_3b92ab9695b27e::t_eb2a50ef15278e 22-23
+docs/guides/loss_validation_ci_workflow.md
+  s_3b92ab9695b27e::t_ec50a034a98102 15,22-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c873b17fdb820b2f924e297b34a0bccac56d8db7",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
