@@ -1,0 +1,23 @@
+tests/unit/router_algorithm_metrics_test.py
+  s_08cd5f40b59e6a::t_f7a7f503c1d4ae 646-647,655-656,658-660
+  s_08cd5f40b59e6a::t_ddd1be520b5717 657
+  s_08cd5f40b59e6a::t_fe7337394955d8 648-654
+src/maxtext/trainers/pre_train/router_metrics.py
+  s_08cd5f40b59e6a::t_0e3056329e3156 145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "945d47b6314fbb50bf108de792eabeb89bcbe051",
+  "prompts": {},
+  "sessions": {
+    "s_08cd5f40b59e6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2311a-0595-7972-8fa9-24892e346d79",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
