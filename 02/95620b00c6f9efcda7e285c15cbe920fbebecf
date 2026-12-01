@@ -1,0 +1,49 @@
+.github/workflows/aot_hbm_ling3_plus_vl_dp12_daily.yml
+  s_89c701a292eeab::t_28d15266b21c83 620
+.github/workflows/hlo_loss_validation_ling3.yml
+  s_89c701a292eeab::t_4256741e5fc756 192-193
+docs/guides/ling3_aot_suite.md
+  s_89c701a292eeab::t_51557618bab8f8 75,195,359-361,365-368,387,400-401
+scripts/ci/ling3_aot_suite.py
+  s_89c701a292eeab::t_7a0c0a1b9f4e38 34,391
+src/maxtext/tools/hlo/bindings/module_bridge.py
+  s_89c701a292eeab::t_c50054c7da2e7a 513-519
+src/maxtext/tools/hlo/bindings/runtime_api.cc
+  s_89c701a292eeab::t_34a4e7332918b2 10,25,173-312,318-319
+src/maxtext/tools/hlo/scheduling/timing.cc
+  s_89c701a292eeab::t_5ec5d41b18d188 69-70,81-82,87-89,125-126
+src/maxtext/tools/hlo/scheduling/timing.h
+  s_89c701a292eeab::t_1194546409f370 6,290-291
+src/maxtext/tools/hlo/scripts/README.md
+  s_89c701a292eeab::t_1e718a5a1a688b 10,13-23
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_34cab6c3bcbb93 1-564
+src/maxtext/tools/hlo/scripts/verify_schedule_equivalence.py
+  s_89c701a292eeab::t_669da2f8b4d6e8 168-179
+tests/unit/hlo/hlo_optimization_verifier_test.py
+  s_89c701a292eeab::t_8d31559894b3d0 1-87
+tests/unit/hlo_ci/aot_hbm_ling3_plus_vl_dp12_workflow_test.py
+  s_89c701a292eeab::t_fd1a65d22d3603 1075-1078
+tests/unit/hlo_ci/ling3_aot_suite_test.py
+  s_89c701a292eeab::t_568508d0dd92b9 173,271,566,660,846,848-849,996
+tests/unit/hlo_loss_validation_workflow_test.py
+  s_89c701a292eeab::t_df455108b1e030 240-247
+tests/unit/ling3_aot_suite_test.py
+  s_89c701a292eeab::t_ceeea9e6890326 304,403,675,842,844-845,984
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0295620b00c6f9efcda7e285c15cbe920fbebecf",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
