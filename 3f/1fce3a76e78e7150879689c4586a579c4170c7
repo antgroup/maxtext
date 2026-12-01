@@ -1,0 +1,27 @@
+.github/workflows/ling3_plus_vl_256k_nightly_reusable.yml
+  s_3b92ab9695b27e::t_567b623b0c46b4 33,52-53
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_3b92ab9695b27e::t_567b623b0c46b4 151,168,211-220,225
+tests/unit/plus_vl_256k_ci_test.py
+  s_3b92ab9695b27e::t_567b623b0c46b4 988-998,1000,1005,1013
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_3b92ab9695b27e::t_567b623b0c46b4 47-50,184,202
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_3b92ab9695b27e::t_567b623b0c46b4 80-83,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3f1fce3a76e78e7150879689c4586a579c4170c7",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
