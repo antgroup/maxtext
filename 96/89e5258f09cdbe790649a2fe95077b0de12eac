@@ -1,0 +1,31 @@
+src/maxtext/input_pipeline/sft_epoch.py
+  s_53a3e50d02f395::t_78eacdfec1e95a 440-442
+  s_53a3e50d02f395::t_74666c623110b5 13-14,19-21,362-373,376-380,383-384,387-394,396-438,443,447-450,456-466,469-478,483-484,587,594,598
+  s_53a3e50d02f395::t_66813d4d6b26c8 374-375,381-382,385-386,395,444-446,451-455,467-468
+  s_53a3e50d02f395::t_126bcb1e1ae488 439
+tests/unit/sft/sft_epoch_plan_test.py
+  s_53a3e50d02f395::t_66813d4d6b26c8 197-220,222-223,225-235
+  s_53a3e50d02f395::t_78eacdfec1e95a 221,224
+tools/antsft/derive_epoch_steps.py
+  s_53a3e50d02f395::t_22de67e5de6b48 1-44,46,48-66,68-80
+  s_53a3e50d02f395::t_74666c623110b5 45,47
+  s_53a3e50d02f395::t_66813d4d6b26c8 67
+tests/unit/sft/sft_auto_ratio_test.py
+  s_53a3e50d02f395::t_7a08e21820d895 181,188,232-256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9689e5258f09cdbe790649a2fe95077b0de12eac",
+  "prompts": {},
+  "sessions": {
+    "s_53a3e50d02f395": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22fc3-9271-7210-962f-e8f8acef2fb3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

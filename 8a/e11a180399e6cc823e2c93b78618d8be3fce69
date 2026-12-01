@@ -1,0 +1,25 @@
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_3b92ab9695b27e::t_c7a981bfdadb64 119-120
+tests/unit/plus_vl_central_nightly_test.py
+  s_3b92ab9695b27e::t_c7a981bfdadb64 107,118-120
+tests/unit/plus_vl_nightly_capacity_test.py
+  s_3b92ab9695b27e::t_9dc59216c9cfcc 5,7,185-194,200,202,204-226
+scripts/ci/plus_vl_nightly_capacity.py
+  s_3b92ab9695b27e::t_c7a981bfdadb64 11,24-28,30-39,142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8ae11a180399e6cc823e2c93b78618d8be3fce69",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
