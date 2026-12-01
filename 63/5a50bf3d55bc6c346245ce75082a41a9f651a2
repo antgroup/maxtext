@@ -1,0 +1,30 @@
+tests/unit/vocabulary_tiling_cp_test.py
+  s_fad41e35eca43d::t_26d2fbeb3ba600 194-209,211-254
+  s_fad41e35eca43d::t_c15191d0fbf0bb 210
+src/maxtext/utils/vocabulary_tiling.py
+  s_75578c1a49642e::t_3f4e476a827731 42-46,60-61,138-169,251,290,330,439,455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "635a50bf3d55bc6c346245ce75082a41a9f651a2",
+  "prompts": {},
+  "sessions": {
+    "s_75578c1a49642e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a72-70c8-7f03-aba1-a83e2a82e289",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fad41e35eca43d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

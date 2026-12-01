@@ -1,33 +1,59 @@
 src/maxtext/common/common_types.py
   h_44a71ae2c427b5 110-114
+  s_373ee26b3c9709::t_f6a13cb47200e3 110-114
 src/maxtext/configs/types.py
   h_44a71ae2c427b5 5279-5297,5299-5300,5302-5304,5311
+  s_373ee26b3c9709::t_f0158b527b3e68 5279-5297,5299-5300,5302-5304,5311
 src/maxtext/input_pipeline/vl_data_processing.py
   h_44a71ae2c427b5 83,101-102,105-112,1338-1339,1398,1639-1646
+  s_373ee26b3c9709::t_69855888ea047d 1639-1643,1645-1646
+  s_373ee26b3c9709::t_7cecaca8bd98e5 1338-1339,1644
+  s_373ee26b3c9709::t_f6a13cb47200e3 83,101-102,105-112
+  s_373ee26b3c9709::t_891704f28b7570 1398
 src/maxtext/input_pipeline/vl_global_batch.py
   h_44a71ae2c427b5 1231-1232
+  s_373ee26b3c9709::t_69855888ea047d 1231-1232
 src/maxtext/layers/attention_mla.py
   h_44a71ae2c427b5 1109
+  s_373ee26b3c9709::t_69855888ea047d 1109
 src/maxtext/layers/dsa_production.py
   h_44a71ae2c427b5 633,672-673,683-684,686,731,804-808,822,848,858-880,899,918
+  s_373ee26b3c9709::t_5760c854a5786d 858-880
+  s_373ee26b3c9709::t_69855888ea047d 633,672-673,683-684,686,731,804-808,822,848,899,918
 src/maxtext/multimodal/training.py
   h_44a71ae2c427b5 190,192-193,195,202-203
+  s_373ee26b3c9709::t_eae47165352c95 190,192-193,195,202-203
 src/maxtext/trainers/pre_train/train.py
   h_44a71ae2c427b5 53,409,934
+  s_373ee26b3c9709::t_69855888ea047d 409
+  s_373ee26b3c9709::t_f6a13cb47200e3 53,934
 src/maxtext/utils/sharding.py
   h_44a71ae2c427b5 85-88
+  s_373ee26b3c9709::t_6754779f6b610e 85-88
 tests/unit/dsa_standalone/production_adapter_test.py
   h_44a71ae2c427b5 557-587
+  s_373ee26b3c9709::t_5760c854a5786d 563
+  s_373ee26b3c9709::t_adcefb28da68ba 572
+  s_373ee26b3c9709::t_846b55542a961e 557-562,564-571,573-587
 tests/unit/ling3_vl_cpu_validation_test.py
   h_44a71ae2c427b5 1048,1062-1065,1119-1120,1128-1131,1168
+  s_373ee26b3c9709::t_846b55542a961e 1062,1131
+  s_373ee26b3c9709::t_fa5fd0d64999bf 1048,1063-1065,1119-1120,1128-1129
+  s_373ee26b3c9709::t_53dd58d8b2535c 1130
+  s_373ee26b3c9709::t_8258b1d2b71014 1168
 tests/unit/loss_weighting_test.py
   h_44a71ae2c427b5 280,283,373-376
+  s_373ee26b3c9709::t_00e2ce9405ca6d 280,283,373-376
 tests/unit/multimodal_training_adapter_test.py
   h_44a71ae2c427b5 34,42
+  s_373ee26b3c9709::t_b54086ac5f8ec0 34,42
 tests/unit/vl_cost_balanced_placement_test.py
   h_44a71ae2c427b5 10,364-367,401-430
+  s_373ee26b3c9709::t_00e2ce9405ca6d 10,364-367,401-428
+  s_373ee26b3c9709::t_a154c8d231769c 429-430
 tests/unit/vl_global_placement_test.py
   h_44a71ae2c427b5 529-530,545
+  s_373ee26b3c9709::t_b54086ac5f8ec0 529-530,545
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -37,6 +63,16 @@ tests/unit/vl_global_placement_test.py
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }

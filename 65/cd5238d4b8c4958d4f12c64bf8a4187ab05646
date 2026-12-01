@@ -1,0 +1,19 @@
+tests/unit/fail_fast_test.py
+  s_1e34323d7fa09b::t_b58be7e54818ea 91-92,101,104-111,113-114,116-122,129-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "65cd5238d4b8c4958d4f12c64bf8a4187ab05646",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

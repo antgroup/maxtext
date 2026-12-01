@@ -1,0 +1,45 @@
+.github/workflows/loss_validation_ling32_tiny_vl_e768_8chips_manual.yml
+  s_21b7ac1d6df6f2::t_b173d2574b373a 1-35
+tests/unit/antvl/reference_loader_scatter_test.py
+  s_21b7ac1d6df6f2::t_127fa52de70a7d 81-87
+  s_21b7ac1d6df6f2::t_768b57d1ead03d 1-80,88-107
+.github/workflows/loss_validation_ling32_tiny_vl_e768_reusable.yml
+  s_21b7ac1d6df6f2::t_b173d2574b373a 7,31,35,61,94-95,104,110
+.github/ci/ling32-tiny-vl-e768-loss-validation-8chips.yml
+  s_21b7ac1d6df6f2::t_b173d2574b373a 1-14
+scripts/submit/submit.py
+  s_21b7ac1d6df6f2::t_a589008771236d 442-446
+  s_21b7ac1d6df6f2::t_6b03e1855369fd 433-435,452
+src/maxtext/configs/types.py
+  s_21b7ac1d6df6f2::t_57fbb201643015 2067-2072
+src/maxtext/input_pipeline/antvl/builder.py
+  s_21b7ac1d6df6f2::t_d9711b21ff2380 85,121-129,259-272,410
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_21b7ac1d6df6f2::t_a8779613dc31a1 73-74,78-80
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_21b7ac1d6df6f2::t_cbf66eadb0ce03 444-512
+src/maxtext/input_pipeline/antvl/periodic_schedule.py
+  s_21b7ac1d6df6f2::t_8d7bf2d8d56e51 188-190
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_21b7ac1d6df6f2::t_5ab30d7981c177 79-83,115,174,205-213,267,310-329,333,349,636,676-678
+src/maxtext/input_pipeline/routing_config.py
+  s_21b7ac1d6df6f2::t_edfa001a174007 7,58,71-73,95-97,99-106
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_21b7ac1d6df6f2::t_2807d87d068c30 329-333,1278-1300,1537-1546,1893-1894,2127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7d005a8fa62a61e6ee104200b4c6e3452871db32",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

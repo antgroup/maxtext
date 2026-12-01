@@ -1,0 +1,24 @@
+.github/ci/tpu-dataloader-validation-jobset.yaml
+  s_373ee26b3c9709::t_1c0f3a7099d7ae 69,80,162-163
+tests/unit/test_retokenizer.py
+  s_373ee26b3c9709::t_23d270a7e298e9 10,25,322-356
+  s_373ee26b3c9709::t_0bd488e3ba5c04 14
+tools/lazy_dataloader/check_lazy_outputs.py
+  s_373ee26b3c9709::t_1c0f3a7099d7ae 56,402-407,499-500,1012-1033,1045,1058-1065,1070-1071,1148,1158,1160,1179,1191,1193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d0b4cce601fe1f25df0ed901ef576e727c8489ed",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+src/maxtext/common/data_loader.py
+  s_46be787eb269e0::t_efd6c0b20359a6 90,92-96,99-102,105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7742d34ef2831cbc4ff569716e458615de5786c7",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_46be787eb269e0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a200c1-16a8-7213-ae89-6744245eb6cc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

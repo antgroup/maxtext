@@ -1,30 +1,17 @@
-src/maxtext/input_pipeline/antsft/indexed.py
-  s_373ee26b3c9709::t_aca6d8654a999e 214,217-234
-src/maxtext/input_pipeline/antvl/sample_prefetch.py
-  s_373ee26b3c9709::t_bdfeba378a830e 84
 src/maxtext/input_pipeline/_sft_pack_datasource.py
-  s_373ee26b3c9709::t_c9e96f914dabe1 164-167,181-182,288,295-304
-tests/unit/sft/antsft_indexed_test.py
-  s_373ee26b3c9709::t_a2ff2c81f28fb0 138-139
-  s_373ee26b3c9709::t_b71196443b1e80 332-334
-  s_373ee26b3c9709::t_eceb62da32dec7 10,137
-tests/unit/antvl/planner_placement_test.py
-  s_373ee26b3c9709::t_fa542b183aa25d 144
-  s_373ee26b3c9709::t_b3c979c60b35e2 165,174
-  s_373ee26b3c9709::t_266246ff6fb791 1,4,7,131-143,145-164,166-173
-src/maxtext/input_pipeline/antvl/global_planner.py
-  s_373ee26b3c9709::t_62ba68dc418c82 312
-  s_373ee26b3c9709::t_8768196f8a5295 58-62
-  s_373ee26b3c9709::t_b316220f81a813 12,55,301-311,313-320,335-336,340-341
-tests/unit/sft/sft_pack_datasource_test.py
-  s_373ee26b3c9709::t_c501062432945a 112-128
-src/maxtext/input_pipeline/vl_row_placement.py
-  s_373ee26b3c9709::t_a03718f60f1eae 6-8,113
-src/maxtext/input_pipeline/vl_data_processing.py
-  s_373ee26b3c9709::t_0a09e2e7d6d6eb 1470-1471
-  s_a5290762b8bc3d::t_d90bc9be0b5d97 1472,1928
+  s_373ee26b3c9709::t_049f51a6e2ae10 164-167,181-182,288,295-304
+src/maxtext/input_pipeline/antsft/indexed.py
+  s_373ee26b3c9709::t_cc4cb8b5c48991 214,217-234
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_373ee26b3c9709::t_336934dc382aaf 84
 src/maxtext/input_pipeline/antvl/sft_dataset.py
-  s_373ee26b3c9709::t_d55ac58e0c3aa9 252-267,278
+  s_373ee26b3c9709::t_d706ea8b235d80 252-267,278
+tests/unit/antvl/planner_placement_test.py
+  s_373ee26b3c9709::t_ac7fbd0252ebaf 1,4,7,131-174
+tests/unit/sft/antsft_indexed_test.py
+  s_373ee26b3c9709::t_bae1d430d4d4f2 10,137-139,332-334
+tests/unit/sft/sft_pack_datasource_test.py
+  s_373ee26b3c9709::t_7f24dba9989231 112-128
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -36,14 +23,6 @@ src/maxtext/input_pipeline/antvl/sft_dataset.py
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_a5290762b8bc3d": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a20e4d-24a7-7270-9bfc-59551c81c596",
         "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"

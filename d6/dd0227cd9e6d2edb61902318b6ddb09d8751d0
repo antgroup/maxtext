@@ -1,0 +1,19 @@
+tests/unit/hlo_ci/ling3_aot_suite_test.py
+  s_1e34323d7fa09b::t_930d84e81effe7 329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d6dd0227cd9e6d2edb61902318b6ddb09d8751d0",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

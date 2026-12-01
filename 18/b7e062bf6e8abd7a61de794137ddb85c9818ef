@@ -1,0 +1,18 @@
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 607-618,628
+tests/unit/dsa_mla_tops_test.py
+  h_4eaa2209a71a46 440-475
+tests/unit/dsa_standalone/production_adapter_test.py
+  h_4eaa2209a71a46 817-845
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "18b7e062bf6e8abd7a61de794137ddb85c9818ef",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
