@@ -1,0 +1,19 @@
+pyproject.toml
+  s_7192862f72cb60::t_c219c6ae8aedec 42-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a82f0d5a52304dac543d93b1284cc5861cc98eb1",
+  "prompts": {},
+  "sessions": {
+    "s_7192862f72cb60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2123b-15bd-71e2-8ba1-98138cab3276",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
