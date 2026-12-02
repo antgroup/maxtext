@@ -1,0 +1,19 @@
+tests/unit/fp8_per_expert_group_quant_test.py
+  s_e12f4bf7a14331::t_3a822ad84efd41 471-472
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6e695898fb3aefa825fdb61c9e8e83b0d63d7c2c",
+  "prompts": {},
+  "sessions": {
+    "s_e12f4bf7a14331": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e368-b8d4-7673-a24d-e7279b491b3e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

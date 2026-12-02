@@ -1,0 +1,20 @@
+src/maxtext/tools/hlo/bindings/module_bridge.py
+  h_44a71ae2c427b5 87,170,201,343,363,423
+tests/unit/hlo/hlo_collective_post_stage_test.py
+  h_44a71ae2c427b5 957
+tests/unit/hlo/hlo_collective_pre_stage_test.py
+  h_44a71ae2c427b5 276,419,619,1051,1109
+tests/unit/hlo/hlo_memory_optimization_test.py
+  h_44a71ae2c427b5 495
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f37ecc5a70f834e6521f981aab6a13101b3072ec",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

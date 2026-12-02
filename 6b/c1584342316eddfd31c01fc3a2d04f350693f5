@@ -1,0 +1,39 @@
+tests/unit/sft/antsft_streaming_test.py
+  s_61c74eb50e9e20::t_09c6fe84e48fb8 392-393,414-417
+tests/unit/sft/fixtures/antsft-stream-cb04e839b0.json
+  s_61c74eb50e9e20::t_09c6fe84e48fb8 1-109
+tests/unit/sft/antsft_validation_policy_test.py
+  s_61c74eb50e9e20::t_09c6fe84e48fb8 3,22,224-309
+tools/antsft/VALIDATION.md
+  s_61c74eb50e9e20::t_09c6fe84e48fb8 47-52
+src/maxtext/input_pipeline/antsft/index_builder.py
+  s_61c74eb50e9e20::t_347e946a82c764 26,282,293,307-309,313
+src/maxtext/input_pipeline/antsft/index_compat.py
+  s_61c74eb50e9e20::t_a52b74d744b5f9 1,7-8,108-148,151-154,167-170,172,174
+src/maxtext/input_pipeline/antsft/indexed.py
+  s_61c74eb50e9e20::t_76a51560d5cefc 35,110
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_61c74eb50e9e20::t_568044fff43f71 506-521,527
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_61c74eb50e9e20::t_4b86dde0820753 74
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_61c74eb50e9e20::t_bbe65c3741d6ca 238-242,339-347,349-352
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_61c74eb50e9e20::t_66438b4e165301 2311-2312,2328-2329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6bc1584342316eddfd31c01fc3a2d04f350693f5",
+  "prompts": {},
+  "sessions": {
+    "s_61c74eb50e9e20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211cf-6eb7-7f92-a5e3-68cc37ade7b5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

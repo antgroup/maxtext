@@ -1,0 +1,14 @@
+tests/unit/cp_loss_validation_config_test.py
+  h_2210e1c7d72f1d 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2aee64926508c5321705c2c36aa34e8e7e7b8f93",
+  "prompts": {},
+  "humans": {
+    "h_2210e1c7d72f1d": {
+      "author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

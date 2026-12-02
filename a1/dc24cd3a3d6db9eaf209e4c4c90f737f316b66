@@ -1,0 +1,27 @@
+pyproject.toml
+  s_c7f4dfc4a98788::t_4b484d8c47cebe 45
+src/maxtext/layers/dsa_production.py
+  s_c7f4dfc4a98788::t_9cc1df0742c507 90,112-114
+  h_e95c01fb1609aa 90,112-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a1dc24cd3a3d6db9eaf209e4c4c90f737f316b66",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_c7f4dfc4a98788": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e381-545f-7e01-8177-3bd7e020ae01",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

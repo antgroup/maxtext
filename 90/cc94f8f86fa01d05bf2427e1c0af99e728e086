@@ -1,0 +1,19 @@
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_50d271453802b8::t_100c7505dce72d 81-101,106,108-109,114-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "90cc94f8f86fa01d05bf2427e1c0af99e728e086",
+  "prompts": {},
+  "sessions": {
+    "s_50d271453802b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ef-3796-7812-b85c-9f543119d35c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

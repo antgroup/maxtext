@@ -1,0 +1,101 @@
+docs/guides/mla_segment_tile_skip.md
+  s_cb3a0bb649feda::t_45398e46fe27f5 1-41
+docs/guides.md
+  s_cb3a0bb649feda::t_f32db5bfc51245 87
+tests/unit/mla_segment_splash_test.py
+  s_cb3a0bb649feda::t_45398e46fe27f5 1-460
+src/maxtext/configs/base.yml
+  s_cb3a0bb649feda::t_e615e12bbaa12b 1435
+src/maxtext/configs/types.py
+  s_cb3a0bb649feda::t_f9250e31f56401 725-728
+src/maxtext/layers/attention_op.py
+  s_cb3a0bb649feda::t_5111400267ac26 1129,1340-1341,1521-1530,1683,1926-1931,1942,1971
+src/maxtext/layers/segment_splash.py
+  s_cb3a0bb649feda::t_644599edc6e076 1,83-92,104,122-129,139-148,150,160,164-186,194,204,213
+.github/ci/ling3-plus-vl-256k-enhance-256chips-fp8-ag-aot.yaml
+  s_1e34323d7fa09b::t_17afa9f52503fb 1-13,16-407
+  s_1e34323d7fa09b::t_0dcc1f8293e9f3 14
+  s_1e34323d7fa09b::t_fe27edb8dff98b 15
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_1e34323d7fa09b::t_b36950ed79a12f 1,3-4,8-13,23-25,27-28,35,42,47-49,51-56,58-63,83-97,99-105,107-110,116-117,119,129-137,185-190,192-206,297-301,303-318,321,322-328,330-331
+  s_1e34323d7fa09b::t_e010d333cc213c 5-7,38-41,50
+  s_1e34323d7fa09b::t_ed497123ff0a50 64,98,320,333
+  s_1e34323d7fa09b::t_0dcc1f8293e9f3 184,302
+  s_1e34323d7fa09b::t_b11bab3190ce91 106,111-115
+  s_1e34323d7fa09b::t_ec563a652e97d6 2,14-18,66-83,118,120-128
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_1e34323d7fa09b::t_e2fed5b07bd50a 1-4,10-11,38-56,84-86,90-108
+  s_1e34323d7fa09b::t_e010d333cc213c 33-37
+  s_1e34323d7fa09b::t_e713ee21e70283 57-61,87-89,112-117,121-122
+  s_1e34323d7fa09b::t_ed4e0e083e7d65 62-68
+  s_1e34323d7fa09b::t_b11bab3190ce91 69-71,74-83,109-111,118-120,123-130
+  s_1e34323d7fa09b::t_fe27edb8dff98b 72-73
+  s_1e34323d7fa09b::t_ec563a652e97d6 12-17
+scripts/ci/plus_vl_enhance_ci.py
+  s_1e34323d7fa09b::t_b4897ad0a674f5 1-3,5,7-26,28-34,98-168,195-199,201-202,204-234,243-259,332-374,376,378-385,388,390-391,396-406,407-411
+  s_1e34323d7fa09b::t_0dcc1f8293e9f3 6,35-37,59-71,73-80,89-97,193-194,203
+  s_1e34323d7fa09b::t_5ba012adef5c35 72,81,83,200
+  s_1e34323d7fa09b::t_475d506ea3de59 4,27,82,84-88,169-177,179-189,191-192,235-242
+  s_1e34323d7fa09b::t_f7493a59c7a07b 178,190
+  s_1e34323d7fa09b::t_ec563a652e97d6 38-58,377,389
+tests/unit/plus_vl_enhance_ci_test.py
+  s_1e34323d7fa09b::t_6629fa2623e0f8 1-2,4-21,34-47,49-54,64-84,141-209
+  s_1e34323d7fa09b::t_e010d333cc213c 22-26,28-33
+  s_1e34323d7fa09b::t_e713ee21e70283 3,55-63,89-111,113-123,135-140
+  s_1e34323d7fa09b::t_ed4e0e083e7d65 112,124-125,133-134
+  s_1e34323d7fa09b::t_81a7a228683255 48,85,126-132
+  s_1e34323d7fa09b::t_8d60b9799e6976 86-88
+  s_1e34323d7fa09b::t_d70b863bbab609 210-243
+scripts/ci/resolve_plus_vl_enhance_datasets.py
+  s_1e34323d7fa09b::t_5ba012adef5c35 10,33-59,138,153,159-163,182
+  s_1e34323d7fa09b::t_f0ad9e477185c4 27
+  s_1e34323d7fa09b::t_0dcc1f8293e9f3 1-8,11-12,16-17,19-25,29,31,134-137,142,147,175-180,184-192
+  s_1e34323d7fa09b::t_376de3e373427e 30,32,148-152,181
+  s_1e34323d7fa09b::t_f685bf1d3cb7da 13,173-174
+  s_1e34323d7fa09b::t_7ff3c4f3a584de 15,154-158,171-172
+  s_1e34323d7fa09b::t_035c78ef436f96 9,14,18,26,28,60-63,66-94,100-113,121-133,139-141,143-146,183
+  s_1e34323d7fa09b::t_fe27edb8dff98b 64-65
+  s_1e34323d7fa09b::t_f7493a59c7a07b 95-99,114-120,164-170
+.github/ci/ling3-plus-vl-256k-enhance-resolved-datasets.yaml
+  s_1e34323d7fa09b::t_8cc4112caf18be 1-2,4-19,29-1954,1956-2182
+  s_1e34323d7fa09b::t_265d21503d8cd3 3,20-28,1955
+tests/unit/plus_vl_mdata_keys_test.py
+  s_1e34323d7fa09b::t_fe27edb8dff98b 48,81
+  s_1e34323d7fa09b::t_4bd49cb922d54b 145-184,186-206
+  s_1e34323d7fa09b::t_8d60b9799e6976 28-33,42-47,49-50,54-56,80,82,84-86,131-139
+  s_1e34323d7fa09b::t_082752259697dc 1-27,34-37,39,41,51-53,57-79,83,87-90,92-130,140-144
+  s_1e34323d7fa09b::t_95281ada89fa53 38,91
+  s_1e34323d7fa09b::t_25fcf51334cd79 40,185
+scripts/ci/plus_vl_mdata_keys.py
+  s_1e34323d7fa09b::t_95281ada89fa53 21-24,30-31,179,184,186,251
+  s_1e34323d7fa09b::t_f7493a59c7a07b 27,29,32-35,39,43-68,72-88,92-98,102-123,127-178,181-183,185,187-195,245-250
+  s_1e34323d7fa09b::t_fe27edb8dff98b 199,205,212-213,224
+  s_1e34323d7fa09b::t_475d506ea3de59 196-198,200-204,206-211,214-223,225-244,252-268
+  s_1e34323d7fa09b::t_6c23822a577e38 1-20,25-26,28,36-38,40-42,69-71,89-91,99-101,124-126,180
+.github/ci/mdata_kms_public_key.json
+  s_1e34323d7fa09b::t_6c23822a577e38 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "55999e6154ad35e5cd33e99d31dc12636d2982e4",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    },
+    "s_cb3a0bb649feda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a99a-a8b5-7aa2-b7e9-ffcce8fa3438",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

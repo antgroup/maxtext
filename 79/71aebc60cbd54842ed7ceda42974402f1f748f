@@ -1,0 +1,50 @@
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_c273b6647c8202::t_2d87414b2481ab 5,83-84
+  s_c273b6647c8202::t_6b51167d768ce0 4,6-7,15,37,39-40,62,64-67
+  s_c273b6647c8202::t_9543a0e0dc9a05 1-3,8-14,16-36,38,41-61,63,68-82,85-123
+.github/ci/tiny-vl-csa-1m/vldata.yaml
+  s_c273b6647c8202::t_6f0536df6826fa 1-123
+scripts/ci/central_vl_sft/render.py
+  s_c273b6647c8202::t_2d87414b2481ab 34-35
+.github/ci/tiny-vl-csa-1m/jobset.yaml
+  s_c273b6647c8202::t_9543a0e0dc9a05 1-73
+scripts/ci/tiny_vl_csa_1m.py
+  s_c273b6647c8202::t_9543a0e0dc9a05 1-14,19-21,23-34,57-60,62-66,68-69,71-79,84-97
+  s_c273b6647c8202::t_6f0536df6826fa 35-40,44-49
+  s_c273b6647c8202::t_2d87414b2481ab 41-42,80-83
+  s_c273b6647c8202::t_6b51167d768ce0 43,52-56,61,67,70
+  s_c273b6647c8202::t_2d98586267a4ca 15-18,22
+  s_c273b6647c8202::t_648ba15e1d0302 50-51
+.github/ci/tiny-vl-csa-1m/recipe.yaml
+  s_c273b6647c8202::t_f4285974df867a 1-9,11-12,15-56,58-63,66-74,89-101
+  s_c273b6647c8202::t_6b51167d768ce0 57,75-88
+  s_c273b6647c8202::t_42c61025765142 64-65
+  s_c273b6647c8202::t_648ba15e1d0302 10,13-14,102
+.github/ci/tiny-vl-csa-1m/cursor-162655.json
+  s_c273b6647c8202::t_6b51167d768ce0 1-142
+tests/unit/optimizers_test.py
+  s_c273b6647c8202::t_648ba15e1d0302 1216,1225,1227,1233,1242
+  s_c273b6647c8202::t_2d98586267a4ca 1217-1224,1226,1228-1232,1234-1241
+src/maxtext/configs/base.yml
+  s_c273b6647c8202::t_d7f49e8a62e799 476
+src/maxtext/configs/types.py
+  s_c273b6647c8202::t_59ce47c328b4c3 971
+src/maxtext/optimizers/optimizers.py
+  s_c273b6647c8202::t_73ffc9c568edab 318-335,346-347,349-353,368-371
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7971aebc60cbd54842ed7ceda42974402f1f748f",
+  "prompts": {},
+  "sessions": {
+    "s_c273b6647c8202": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20db1-7057-7550-9fc0-11bb6d242b5a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

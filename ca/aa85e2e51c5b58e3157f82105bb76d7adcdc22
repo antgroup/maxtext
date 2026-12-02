@@ -1,0 +1,22 @@
+.github/workflows/ling3-tiny-vl-csa-1m-case3-central.yml
+  h_4eaa2209a71a46 53,91
+scripts/ci/compile_vl_buckets.py
+  h_4eaa2209a71a46 84
+scripts/ci/tiny_vl_csa_1m.py
+  h_4eaa2209a71a46 118,122,127
+src/maxtext/common/profiler.py
+  h_4eaa2209a71a46 51,129,145-151
+tests/unit/profiler_test.py
+  h_4eaa2209a71a46 17,174-205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "caaa85e2e51c5b58e3157f82105bb76d7adcdc22",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

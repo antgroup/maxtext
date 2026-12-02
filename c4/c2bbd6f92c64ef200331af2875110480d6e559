@@ -1,0 +1,21 @@
+experiment/tiny-vl-1m-h800-alignment/README.md
+  s_5d71e4a5e224e3::t_0d2a3b85b4494f 3,8,17
+experiment/tiny-vl-1m-h800-alignment/alignment.yaml
+  s_5d71e4a5e224e3::t_0d2a3b85b4494f 114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c4c2bbd6f92c64ef200331af2875110480d6e559",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

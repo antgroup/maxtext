@@ -1,0 +1,19 @@
+src/maxtext/configs/models/ling3-tiny-vl-csa.yml
+  s_7192862f72cb60::t_839770156e3ea5 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3d5f12a68a0859ecb1ed5a1ea8091293e6a44167",
+  "prompts": {},
+  "sessions": {
+    "s_7192862f72cb60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2123b-15bd-71e2-8ba1-98138cab3276",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+src/maxtext/checkpoint_conversion/fullstate/ling3_source.py
+  s_3acc833b37012b::t_7fcc6a72052c95 70-77
+  s_3acc833b37012b::t_c46a24eaad86a1 301
+src/maxtext/checkpoint_conversion/utils/ling3_csa.py
+  s_3acc833b37012b::t_073e0b1e02dfeb 20,23-38,44-47,49,51-56
+  s_3acc833b37012b::t_7fcc6a72052c95 39-43,48,50
+src/maxtext/common/ling3_csa.py
+  s_3acc833b37012b::t_c46a24eaad86a1 17-30
+scripts/ci/tiny_vl_csa_1m.py
+  s_3acc833b37012b::t_c46a24eaad86a1 205
+src/maxtext/common/inference_assets.py
+  s_3acc833b37012b::t_7fcc6a72052c95 416
+  s_3acc833b37012b::t_cb941ce8f7cb40 501,503-504
+  s_3acc833b37012b::t_c46a24eaad86a1 177-178,183,262,319,329,346,409-411,415
+  s_3acc833b37012b::t_073e0b1e02dfeb 494-500,502,505-510
+tests/unit/inference_assets_test.py
+  s_3acc833b37012b::t_cb941ce8f7cb40 865-867,871,889-890,892-903,952,985-1028
+  s_3acc833b37012b::t_33581c5985d9a4 65-68,193,861,863,868-869,879-880,883,911,938-939,963,965-972,976
+  s_3acc833b37012b::t_b11e028c9388b9 862,864,870,891,951
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_3acc833b37012b::t_33581c5985d9a4 26,31,44,159-164
+  s_3acc833b37012b::t_ca2dbb4b0b2ecf 165-166
+src/maxtext/checkpoint_conversion/to_huggingface.py
+  s_3acc833b37012b::t_cb941ce8f7cb40 544,857-860
+  s_3acc833b37012b::t_073e0b1e02dfeb 105,110,240,245,247-248,479-488,506,542-543,547-548,552-553,565,585-588,842-856,866-870
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b38fc565b1d998d27ac50bba4479849ebca2ae53",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

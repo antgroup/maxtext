@@ -1,0 +1,27 @@
+tests/unit/vl_global_placement_test.py
+  s_373ee26b3c9709::t_bf4ed767130d23 405
+tests/unit/vl_global_batch_test.py
+  s_373ee26b3c9709::t_bf4ed767130d23 1057-1058
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_373ee26b3c9709::t_bf4ed767130d23 228
+src/maxtext/configs/base.yml
+  s_373ee26b3c9709::t_bf4ed767130d23 1577
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_bf4ed767130d23 5,9,11,18,22,24,30,32,110,125,127-129,131-133,142,227,232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7cdcb1dd95b6f9c3450a39ff44586c5b62a2f5a9",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

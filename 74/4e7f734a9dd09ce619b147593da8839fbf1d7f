@@ -1,0 +1,28 @@
+src/maxtext/input_pipeline/vit_tile_cost.py
+  s_373ee26b3c9709::t_c6c087ea4f4cd6 1-118
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_26a014ea2380f0 26-27,238-245
+tests/unit/vit_tile_balance_test.py
+  s_373ee26b3c9709::t_3917f481b74c38 190-244
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "744e7f734a9dd09ce619b147593da8839fbf1d7f",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

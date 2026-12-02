@@ -1,0 +1,167 @@
+tests/utils/dcp_fixture.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1-290
+scripts/pretrain_ling3_tiny_vl.sh
+  s_c1f7a0e85bcb92::t_af9636e0662da1 73-85,87-88,92,100,447
+.github/CODEOWNERS
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1
+tests/unit/configs_value_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 42,102-109,170
+scripts/comm/env_check.sh
+  s_c1f7a0e85bcb92::t_af9636e0662da1 43-109
+scripts/compile_ling3.sh
+  s_c1f7a0e85bcb92::t_af9636e0662da1 160-171,372
+tests/unit/checkpointing_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 19,27,30,34,42-44,57-58,160-336,402-425
+tests/unit/joint_weight_gradient_scatter_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1-407
+tests/unit/vl_post_processor_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 727-751
+scripts/submit/submit.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 484-486,489-491,493-500
+tests/unit/antvl/media_read_reuse_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 361-387
+docs/guides/sft_pack_dataloader.md
+  s_c1f7a0e85bcb92::t_af9636e0662da1 14-38,135-153
+scripts/pretrain_ling3_tiny.sh
+  s_c1f7a0e85bcb92::t_af9636e0662da1 172-173,175,177,180
+scripts/pretrain_ling3_plus_vl.sh
+  s_c1f7a0e85bcb92::t_af9636e0662da1 294-295,298,300-301,305
+scripts/pretrain_ling3_plus.sh
+  s_c1f7a0e85bcb92::t_af9636e0662da1 198-199,201,203
+tests/unit/sft/thinking_policy_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 126-131
+tests/unit/dcp_restore_e2e_driver.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1-424
+tests/unit/antvl/native_processing_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 705-1266
+tests/unit/moe_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1912,1918,1957
+tests/unit/megatron_dcp_range_reader_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1-536
+tests/unit/antvl/external_state_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 806-825
+tests/unit/megatron_dcp_source_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 22,132-139,141-144,149-199,210-215,220-227,372-605,791-802
+  s_c1f7a0e85bcb92::t_136acd117ce189 803
+tests/unit/k8s_templates_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 346-374
+docs/guides/checkpointing_solutions/gcs_checkpointing.md
+  s_c1f7a0e85bcb92::t_af9636e0662da1 26-39
+tests/unit/mtc_job_name_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1-190
+tests/unit/dcp_restore_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1-484
+tests/unit/sft/antsft_distributed_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 26-31
+tests/unit/sft/sft_pack_indexed_entry_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1-291
+tests/unit/glibc_rseq_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 31-35,76-78,83
+tests/unit/antvl/ratio_schedule_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 8,13,141-149
+  s_c1f7a0e85bcb92::t_b1050350fa9f4a 150-151
+tests/unit/plus_vl_completion_save_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 15,19,36-38
+tests/unit/env_check_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 1-207
+scripts/_lib/config_overlay.sh
+  s_c1f7a0e85bcb92::t_af9636e0662da1 130-159
+tests/unit/config_overlay_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 9,14,41-42,482-620
+tests/unit/ling3_vl_launch_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 174-199
+tests/unit/sft/sft_pack_datasource_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 207-216
+scripts/submit/presets.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 862-863,865-867,928-931
+scripts/pretrain_ling3_flash.sh
+  s_c1f7a0e85bcb92::t_af9636e0662da1 178-179,181,183
+tests/unit/sft/antsft_indexed_test.py
+  s_c1f7a0e85bcb92::t_af9636e0662da1 20,160-171,183,191-198,242,388-394,454-485
+.github/workflows/ling3-plus-vl-256k-fp8.yml
+  s_c1f7a0e85bcb92::t_b7ba5f93ec3b9e 2,12-15,19,100
+.github/workflows/ling3-plus-vl-256k-kda-all-gather.yml
+  s_c1f7a0e85bcb92::t_d87699540fb818 23-30,74-75
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_c1f7a0e85bcb92::t_735c53c0e90cb2 26-29,33,146,260-262,271-277,324-325
+.github/workflows/ling3-plus-vl-256k-validation.yml
+  s_c1f7a0e85bcb92::t_57759902bc86a4 16-19,23,118,148
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_c1f7a0e85bcb92::t_3917aa42a2fe39 15-40
+src/maxtext/checkpoint_conversion/fullstate/ling3_source.py
+  s_c1f7a0e85bcb92::t_87d3c05457f03a 255-269,271-279,281,289-292
+src/maxtext/checkpoint_conversion/megatron/dcp_io.py
+  s_c1f7a0e85bcb92::t_9775a1467e81c2 28-32,47,49,103,105-106,108-141,152,158-184,187-196,202-208,210,215,217-226,231-275,284-296,298-302,304,306,324-338,340,342-349,351-353,355,359-362,372-381,384-387,406,488-518
+src/maxtext/checkpoint_conversion/megatron/dcp_range_reader.py
+  s_c1f7a0e85bcb92::t_94fe569a1e35ea 1-810
+src/maxtext/checkpoint_conversion/megatron/dcp_restore.py
+  s_c1f7a0e85bcb92::t_0be08758e9d116 1-852
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  s_c1f7a0e85bcb92::t_36139440aabb66 73,144,147-148,161-162,286,293-297,299-300,366-386,398-400,409-410,414-419,468-471,508-510,532-635,637,639,641,644,646,654-659,681-685,687,691-693,698,705-715,718-728,732-733,748-749
+src/maxtext/common/checkpointing.py
+  s_c1f7a0e85bcb92::t_6792ab94ecfa74 38,52,59,65-66,322-381,396-401,427-428,431-432,441,464,613,615,1962-1984,2184,2207-2212,2233-2245,2247,2262-2265,2432,2445-2451,2681-2697
+src/maxtext/common/special_lr_checkpoint.py
+  s_c1f7a0e85bcb92::t_2a86bb88f6088e 1-181
+src/maxtext/configs/base.yml
+  s_c1f7a0e85bcb92::t_c9a2c2c97266a7 50-59,305-306
+src/maxtext/configs/types.py
+  s_c1f7a0e85bcb92::t_0e8e2991915752 334-349,353,977-985,2176-2184,2208-2209,2221-2224,4026-4027,4346-4356,4359-4360,4363,4365-4372,4723-4728,4731-4734
+src/maxtext/input_pipeline/_sft_pack_datasource.py
+  s_c1f7a0e85bcb92::t_9d30c102ff36c6 33,233
+src/maxtext/input_pipeline/antsft/distributed.py
+  s_c1f7a0e85bcb92::t_a1db8108fe84ea 13-15,21-22
+src/maxtext/input_pipeline/antsft/index_builder.py
+  s_c1f7a0e85bcb92::t_16038fafaa5951 5,25-26,243,263,277,303-304,309-310
+src/maxtext/input_pipeline/antsft/index_compat.py
+  s_c1f7a0e85bcb92::t_1ebd67edcbe33b 50-61,63-64,77-79,81-85,88-90,92-95
+src/maxtext/input_pipeline/antsft/index_format.py
+  s_c1f7a0e85bcb92::t_572835cf20bee4 1-17
+src/maxtext/input_pipeline/antsft/indexed.py
+  s_c1f7a0e85bcb92::t_ea4d64f50380c4 5,28,32,34,54-55,58-59,112,140-141,166-171,197-198,270-271
+src/maxtext/input_pipeline/antsft/pack_sampling.py
+  s_c1f7a0e85bcb92::t_14f832fd73bfe3 33-37
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_c1f7a0e85bcb92::t_98e695c447d00c 268-277,279-284,388-389,396-406,592,603-606,609,613,620-624,626-628
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_c1f7a0e85bcb92::t_743024735a094b 9,100-107,109-110,145,154,224
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_c1f7a0e85bcb92::t_8850506d49be54 46,53,95,102,126-128
+src/maxtext/input_pipeline/antvl/processors.py
+  s_c1f7a0e85bcb92::t_26b65757fc6bd7 18,20,22,34,111-113,115-125,620-634,686,696-697,699-705,707-713,715-731,733,735-736,738-775,816-833,840-863,865,867-917,919-995
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_c1f7a0e85bcb92::t_3947ecf227ef24 26-28,30-31
+src/maxtext/input_pipeline/antvl/utils.py
+  s_c1f7a0e85bcb92::t_3e8d5497acdd81 3-7,22-51
+src/maxtext/input_pipeline/sft_pack_data_processing.py
+  s_c1f7a0e85bcb92::t_3d36d07aa98fae 42-50,59-74,81,141-153,162-179,228-258,297-298,306-309
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_c1f7a0e85bcb92::t_ee09d52ba026f8 511-515
+src/maxtext/kernels/megablox/ops.py
+  s_c1f7a0e85bcb92::t_813b2f73b325a6 72,107,128,151,164,472,476-481,506,729
+src/maxtext/layers/moe.py
+  s_c1f7a0e85bcb92::t_ac05a3319235b1 188-189,192-203,205,210-211,214,216-220,1441,1519,1554,1757-1758,1773
+src/maxtext/models/deepseek_batchsplit.py
+  s_c1f7a0e85bcb92::t_32590195a8edda 987
+src/maxtext/utils/max_utils.py
+  s_c1f7a0e85bcb92::t_b7190599ec4373 414-476,485-486,520
+src/maxtext/utils/maxtext_utils.py
+  s_c1f7a0e85bcb92::t_9f117deb3415cf 1717-1730,1750
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_c1f7a0e85bcb92::t_7b05f59a663c5b 134-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7e0f1d184fc462213d9b5c6dbe0d96ea741aea00",
+  "prompts": {},
+  "sessions": {
+    "s_c1f7a0e85bcb92": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a19fec-6f0b-74d3-83f8-afc4cfc0eee6",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

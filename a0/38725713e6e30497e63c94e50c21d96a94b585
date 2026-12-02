@@ -1,0 +1,16 @@
+.github/ci/hlo/ling3-plus-vl-256k-tuning.yml
+  h_44a71ae2c427b5 9-12
+.github/workflows/ling3-plus-vl-validation.yml
+  h_44a71ae2c427b5 342-344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a038725713e6e30497e63c94e50c21d96a94b585",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_1e34323d7fa09b::t_8353f3e6778a6e 58-65,67
+tests/unit/plus_vl_enhance_ci_test.py
+  s_1e34323d7fa09b::t_e962fa1b7f670c 1008-1020
+  s_1e34323d7fa09b::t_770800fe9bad59 8,962-1007,1021-1034
+.github/workflows/ling3-plus-vl-256k-enhance-reusable.yml
+  s_1e34323d7fa09b::t_8353f3e6778a6e 18-21,35,63,149-152,156-157,164,198-207,215,223-241,249,261
+scripts/ci/plus_vl_enhance_ci.py
+  s_1e34323d7fa09b::t_e962fa1b7f670c 34,379,398
+  s_1e34323d7fa09b::t_8353f3e6778a6e 375-376,378,380-385,387-391,793,822-829
+  s_1e34323d7fa09b::t_f23bdd7021ba7e 377,386,794
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-a2a.yml
+  s_1e34323d7fa09b::t_8353f3e6778a6e 17-20,44
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_1e34323d7fa09b::t_8353f3e6778a6e 17-20,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9b54b525a06ac9c74fafb9612e7ea64f647ea918",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

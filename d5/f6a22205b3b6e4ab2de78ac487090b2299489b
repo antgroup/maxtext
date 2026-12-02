@@ -1,0 +1,23 @@
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_998c661df1587d::t_455819e346fce1 66-68,78,572
+  s_998c661df1587d::t_4e0cc210b30a1b 35,38-39,42-43,49-51,65,70-77,79-83,571,573-599
+  s_998c661df1587d::t_5fc4fed5be1c6f 69,600-601
+src/maxtext/layers/dsa_production.py
+  s_998c661df1587d::t_a16f15a6748998 112-116,128-130,514-524,1005
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d5f6a22205b3b6e4ab2de78ac487090b2299489b",
+  "prompts": {},
+  "sessions": {
+    "s_998c661df1587d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211cc-526f-7833-b975-846ed8ac3b65",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

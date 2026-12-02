@@ -1,0 +1,36 @@
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_1e34323d7fa09b::t_71e3cb38a0471a 2,83,299,316
+  s_1e34323d7fa09b::t_b8bcc6d8b2cdaa 312-313,318-320
+.github/ci/ling3-plus-vl-256k-enhance-256chips-fp8-ag-aot.yaml
+  s_1e34323d7fa09b::t_71e3cb38a0471a 205-206
+  s_1e34323d7fa09b::t_2567f47fcd95d5 6,34-35,78
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_1e34323d7fa09b::t_b8bcc6d8b2cdaa 128-134
+  s_1e34323d7fa09b::t_71e3cb38a0471a 30-33,54-62,94,106-115,119,122
+tests/unit/plus_vl_enhance_ci_test.py
+  s_1e34323d7fa09b::t_1973a257c0693d 461-514
+  s_1e34323d7fa09b::t_9b9dbedc9c4fce 77
+  s_1e34323d7fa09b::t_71e3cb38a0471a 56,78-79,83-87
+  s_1e34323d7fa09b::t_992d265e8b4737 19-21,42,301,305-309,515-566
+scripts/ci/plus_vl_enhance_ci.py
+  s_1e34323d7fa09b::t_b8bcc6d8b2cdaa 12,447-448,459-474,476-513,530-531,543-548
+  s_1e34323d7fa09b::t_9b9dbedc9c4fce 381
+  s_1e34323d7fa09b::t_71e3cb38a0471a 340-352,411-412,475
+  s_1e34323d7fa09b::t_d8cdd063e61f37 63,65-68,87-96,173-175,248-251,278,353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "228cbf829f627e220152f7db846a0a7634608c48",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

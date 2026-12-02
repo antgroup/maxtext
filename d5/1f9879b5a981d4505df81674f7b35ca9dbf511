@@ -1,0 +1,19 @@
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_cb3a0bb649feda::t_7e17f3f1b1af0c 19-22,26,36,40,61,95-152,201,207-225,233,255
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d51f9879b5a981d4505df81674f7b35ca9dbf511",
+  "prompts": {},
+  "sessions": {
+    "s_cb3a0bb649feda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a99a-a8b5-7aa2-b7e9-ffcce8fa3438",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+src/maxtext/common/data_loader.py
+  s_373ee26b3c9709::t_0ff3103170c298 110-122
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_373ee26b3c9709::t_c5c8d0efa6d893 27,29,34-38,71-100,129,257,261-262,278-279,283,286-304,306,308-309,313
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  s_373ee26b3c9709::t_d8f4eaec5c5448 121,123-124
+tests/unit/host_cpu_sharding_test.py
+  s_373ee26b3c9709::t_4e6a3007bcd442 26-27,89-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6d00215e1d53f3ef2e81ebd1b9112a86dbdaf61d",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

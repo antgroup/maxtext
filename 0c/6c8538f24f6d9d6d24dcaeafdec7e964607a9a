@@ -1,0 +1,23 @@
+tests/unit/ci_resource_cleanup_test.py
+  s_3b92ab9695b27e::t_e55b99130a7e54 105-106
+  s_3b92ab9695b27e::t_ff769fe4d064ca 21-22,67-68,75,85,92-93,95,101-104,112,114
+.github/workflows/ci_resource_cleanup.yml
+  s_3b92ab9695b27e::t_963d857922102f 9,144,160,165,187,197,205-209
+  s_3b92ab9695b27e::t_15a0d15112bb5a 210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0c6c8538f24f6d9d6d24dcaeafdec7e964607a9a",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

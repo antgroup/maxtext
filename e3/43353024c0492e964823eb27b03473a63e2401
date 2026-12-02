@@ -1,0 +1,23 @@
+src/maxtext/trainers/pre_train/train.py
+  s_221c9446aeb8fb::t_aa16eaae669ca7 888-897
+src/maxtext/utils/gradient_accumulation.py
+  s_221c9446aeb8fb::t_e2d8326c82f8de 50-56
+tests/unit/raw_sum_router_freeze_test.py
+  s_221c9446aeb8fb::t_984f8324d63b51 111-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e343353024c0492e964823eb27b03473a63e2401",
+  "prompts": {},
+  "sessions": {
+    "s_221c9446aeb8fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a655-3595-7dd2-8cbf-20de45ae6eda",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

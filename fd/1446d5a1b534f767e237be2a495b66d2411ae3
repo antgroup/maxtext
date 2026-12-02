@@ -1,0 +1,27 @@
+tests/unit/hlo/hlo_collective_handoff_test.py
+  h_44a71ae2c427b5 5,11,92-195,197-222
+  h_44a71ae2c427b5 223
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  h_44a71ae2c427b5 99-128
+tests/unit/hlo/hlo_closed_dcn_parallel_test.py
+  h_44a71ae2c427b5 161-202
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  h_44a71ae2c427b5 1876-1882
+  h_44a71ae2c427b5 1883-1885
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
+  h_44a71ae2c427b5 24-25,435-444,509,520-582,608,671-682
+  h_44a71ae2c427b5 445,510,583,609,683
+src/maxtext/tools/hlo/analysis/control_frontier.h
+  h_44a71ae2c427b5 30-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fd1446d5a1b534f767e237be2a495b66d2411ae3",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

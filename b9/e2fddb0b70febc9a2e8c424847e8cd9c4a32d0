@@ -1,0 +1,91 @@
+src/maxtext/utils/train_utils.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 110-112
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 356-361,784-785,1589-1591,1971-1973,1983-1984,2063-2064,4819-4820,5060,5091
+  s_5d71e4a5e224e3::t_a27e4da7f58f37 2060
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 144-152,161-168,179-180,190-198,248
+experiment/tiny-vl-1m-h800-alignment/alignment.yaml
+  s_5d71e4a5e224e3::t_c4a7d9c841ba30 84-104,108-112,124
+  s_5d71e4a5e224e3::t_2a4ced18066f19 1-83,105-107,113-123,125-134
+tests/unit/antvl/record_pipeline_test.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 122-133
+tests/unit/antvl/jsonl_reader_test.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 305
+tests/unit/jit_train_compiler_options_test.py
+  s_5d71e4a5e224e3::t_42d3f5e491772e 33
+  s_5d71e4a5e224e3::t_2a4ced18066f19 1-32,34-69
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 236-245,248-252,254-257,454-464,1070-1071,1073
+src/maxtext/utils/gradient_barrier.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 1-51
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 369
+src/maxtext/layers/attention_op.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 1703-1707,1710-1711,1713
+  s_5d71e4a5e224e3::t_aec03162138398 1708-1709,1712,1714
+src/maxtext/input_pipeline/antvl/processors.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 84,112-118,120,137-150,703-713
+tests/unit/vocabulary_tiling_mtp_e2e_test.py
+  s_5d71e4a5e224e3::t_42d3f5e491772e 199-215
+  s_5d71e4a5e224e3::t_2a4ced18066f19 32,116-140,142,144-147,182-194
+src/maxtext/layers/segment_splash.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 273-290,308
+src/maxtext/utils/vocabulary_tiling.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 30,41-42,59-60,62-64,120,133-134,173,176,179-180,191,196-197,264-265,272,279-280
+experiment/tiny-vl-1m-h800-alignment/README.md
+  s_5d71e4a5e224e3::t_9a5b66e861e23d 11-14
+  s_5d71e4a5e224e3::t_c4a7d9c841ba30 3,7,15
+  s_5d71e4a5e224e3::t_2a4ced18066f19 1-2,4-6,8-10,16-27
+src/maxtext/input_pipeline/_megatron_blending.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 92-99
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_5d71e4a5e224e3::t_42d3f5e491772e 75,82
+src/maxtext/configs/base.yml
+  s_5d71e4a5e224e3::t_2a4ced18066f19 1491-1492
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 22-26,28-29,879,886-887,906,940,962-972,974-1021,1191-1194,1254,1273,1299-1300,1308-1317,1336-1337,1484-1486
+  s_5d71e4a5e224e3::t_dd100d904c9dae 27
+  s_5d71e4a5e224e3::t_a27e4da7f58f37 973
+tests/unit/mla_segment_splash_test.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 307-319
+src/maxtext/trainers/pre_train/train.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 482-491,493-517,868
+tests/unit/antvl/training_entry_test.py
+  s_5d71e4a5e224e3::t_a27e4da7f58f37 418-420
+  s_5d71e4a5e224e3::t_42d3f5e491772e 411,480
+  s_5d71e4a5e224e3::t_2a4ced18066f19 412-417,421-479,481-486
+src/maxtext/common/checkpointing.py
+  s_5d71e4a5e224e3::t_42d3f5e491772e 2710
+  s_5d71e4a5e224e3::t_2a4ced18066f19 2705-2709,2711-2715
+tests/unit/external_trainer_state_test.py
+  s_5d71e4a5e224e3::t_42d3f5e491772e 34-43
+  s_5d71e4a5e224e3::t_2a4ced18066f19 1-33,44-62
+tests/unit/antvl/native_processing_test.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 346-413
+  s_5d71e4a5e224e3::t_42d3f5e491772e 71
+tests/unit/vocabulary_tiling_gradient_barrier_test.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 1-110
+tests/unit/vocabulary_tiling_weights_test.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 3,9,78-79,129-241
+tests/unit/constant_learning_rate_test.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 141-163
+tests/unit/vl_global_batch_test.py
+  s_5d71e4a5e224e3::t_2a4ced18066f19 28,133-179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b9e2fddb0b70febc9a2e8c424847e8cd9c4a32d0",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

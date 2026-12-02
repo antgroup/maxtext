@@ -1,0 +1,28 @@
+tests/unit/antvl/nlp_sharing_test.py
+  h_4eaa2209a71a46 14-15,55-197
+tests/unit/antvl/build_nlp_source_lengths_test.py
+  h_4eaa2209a71a46 1-47
+tools/antvl/DUMP_AND_PARITY.md
+  h_4eaa2209a71a46 688-720
+tools/antvl/build_nlp_source_lengths.py
+  h_4eaa2209a71a46 1-90
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1800-1810,1849-1854
+src/maxtext/input_pipeline/_lazy_datasource.py
+  h_4eaa2209a71a46 735,757,962-963,1020,1031
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  h_4eaa2209a71a46 6,11,91,138,148-217,297-358
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_4eaa2209a71a46 1417-1418
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "33cb18e1cbadcf26614c42a549804eab4172269b",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

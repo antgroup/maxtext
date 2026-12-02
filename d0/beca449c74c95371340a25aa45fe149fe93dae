@@ -1,0 +1,22 @@
+tests/unit/moe_test.py
+  s_08cd5f40b59e6a::t_880cd41ab3a10a 493-494,517-519,526-534,547-548
+  s_08cd5f40b59e6a::t_63424cdfd629e5 495-516,520-525,535-546,549-554
+src/maxtext/layers/moe.py
+  s_08cd5f40b59e6a::t_13c1faf587c91e 1194-1203,1214,1225-1231,1286,1525,1785-1789,1810,1869,1937,1944,2300,2640-2641,2670-2676,2901,2959,3056,3109,3123,3138,3141,3155,3168,3175-3184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d0beca449c74c95371340a25aa45fe149fe93dae",
+  "prompts": {},
+  "sessions": {
+    "s_08cd5f40b59e6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2311a-0595-7972-8fa9-24892e346d79",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

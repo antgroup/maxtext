@@ -1,0 +1,19 @@
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_36234cb741fedc::t_40bc9c88ed6584 216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0d850f3b7e879cc28b7d39dabdb17329406dac64",
+  "prompts": {},
+  "sessions": {
+    "s_36234cb741fedc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20726-00b5-7fb0-97da-d4a6dbd9c624",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

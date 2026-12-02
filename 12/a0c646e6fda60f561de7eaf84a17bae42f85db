@@ -1,0 +1,27 @@
+src/maxtext/configs/base.yml
+  s_aa407d68f67271::t_fa586835085c9d 466
+src/maxtext/configs/types.py
+  s_aa407d68f67271::t_00bc317bdf2c44 962-964
+src/maxtext/layers/attention_mla.py
+  s_aa407d68f67271::t_77df79533642dc 787-791,943,959,969,1021-1026,1036-1039,1162-1164
+src/maxtext/layers/attentions.py
+  s_aa407d68f67271::t_236861f5243e85 713-715,742
+src/maxtext/layers/dsa_production.py
+  s_aa407d68f67271::t_bb3581a40250ad 355,357-366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "12a0c646e6fda60f561de7eaf84a17bae42f85db",
+  "prompts": {},
+  "sessions": {
+    "s_aa407d68f67271": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1edd5-3a70-7b00-a1d1-5d9b6eaaf110",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

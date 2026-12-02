@@ -1,0 +1,19 @@
+tests/unit/tiny_vl_ci_review_test.py
+  s_373ee26b3c9709::t_882b1cb77eca22 127-128,136,165-167,182-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fad122dff862274f849a6a26257fbdd8a130f603",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
