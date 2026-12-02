@@ -1,42 +1,28 @@
-scripts/datasets/ant_datasets_vl_dev_32k_sliding_window.yml
-  s_9884f58158fb21::t_d9d063c96dbaea 15
-scripts/datasets/ant_datasets_vl_dev_32k.yml
-  s_9884f58158fb21::t_d9d063c96dbaea 31
-  s_9884f58158fb21::t_d4d4748dd214d4 17
-scripts/datasets/ant_datasets_vl_dev_256k.yml
-  s_9884f58158fb21::t_d9d063c96dbaea 13
-scripts/datasets/ant_datasets_vl_cvss7x2x.yml
-  s_9884f58158fb21::t_d9d063c96dbaea 17,23
-scripts/datasets/ling3_tiny_vl_sft.yml
-  s_9884f58158fb21::t_d9d063c96dbaea 8
-scripts/datasets/ant_datasets_vl_dev.yml
-  s_9884f58158fb21::t_d9d063c96dbaea 7,12
 scripts/alignment/vldata_schema.py
-  s_9884f58158fb21::t_d9d063c96dbaea 59,106
+  s_fad41e35eca43d::t_b5ec31e3f70c76 59,106
+scripts/datasets/ant_datasets_vl_dev.yml
+  s_fad41e35eca43d::t_a6cef39c4cfe6b 7,12
 tests/unit/antvl/submit_mdata_test.py
-  s_9884f58158fb21::t_d9d063c96dbaea 99,115,206,220
-tests/unit/antvl/sft_dataset_test.py
-  s_9884f58158fb21::t_d9d063c96dbaea 399,419
-  s_9884f58158fb21::t_5c8df524646c2d 392-393
+  s_fad41e35eca43d::t_7b9daf633f4819 99,115,206,220
 tests/unit/vldata_config_test.py
-  s_9884f58158fb21::t_5c8df524646c2d 45-46,49,69
-  s_9884f58158fb21::t_d1d1202b8b8f5b 339,377
-  s_9884f58158fb21::t_d9d063c96dbaea 43-44,48,50-52,54-56,63,67,71-72
-  s_9884f58158fb21::t_19683ef56f09d3 47,53,57-62,64-66,68,70
-scripts/datasets/ant_datasets_vl_tiny8k_353419728.yml
-  s_9884f58158fb21::t_d9d063c96dbaea 22
+  s_fad41e35eca43d::t_5bf32f9f19ea03 43-72,339,377
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.5",
   "base_commit_sha": "af79b4eb83aeaca001e0b8ef3aa5da075fccb324",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
-    "s_9884f58158fb21": {
+    "s_fad41e35eca43d": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1e459-07ab-7f73-bdcb-8519cec4355c",
-        "model": "gpt-6.1-sol"
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

@@ -3,6 +3,8 @@ tests/unit/hlo/hlo_ab_planning_test.py
   s_9f6e18bc7f5b70::t_1a53f1b40f8f9f 223
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
   s_9f6e18bc7f5b70::t_3eb617b29e95e2 1090,1093-1094,1098-1099
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_a327a268be7acf 2
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -10,6 +12,14 @@ src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
   "base_commit_sha": "089a9ad28511182cd5b489ed699d21c904c6a685",
   "prompts": {},
   "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_9f6e18bc7f5b70": {
       "agent_id": {
         "tool": "codex",

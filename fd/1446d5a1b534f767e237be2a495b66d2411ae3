@@ -1,27 +1,44 @@
-tests/unit/hlo/hlo_collective_handoff_test.py
-  h_44a71ae2c427b5 5,11,92-195,197-222
-  h_44a71ae2c427b5 223
-src/maxtext/tools/hlo/analysis/hlo_ordering.cc
-  h_44a71ae2c427b5 99-128
-tests/unit/hlo/hlo_closed_dcn_parallel_test.py
-  h_44a71ae2c427b5 161-202
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
-  h_44a71ae2c427b5 1876-1882
-  h_44a71ae2c427b5 1883-1885
-src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
-  h_44a71ae2c427b5 24-25,435-444,509,520-582,608,671-682
-  h_44a71ae2c427b5 445,510,583,609,683
-src/maxtext/tools/hlo/analysis/control_frontier.h
-  h_44a71ae2c427b5 30-34
+tests/unit/expert_chunks_test.py
+  s_fad41e35eca43d::t_b2d191a3fb1922 1-433
+docs/guides/ling3_expert_chunks.md
+  s_fad41e35eca43d::t_a18a08765ce217 1-101
+tests/unit/conftest.py
+  s_fad41e35eca43d::t_407d5fd041dc4d 8-18
+src/maxtext/layers/expert_chunks.py
+  s_fad41e35eca43d::t_9d213798b3e8e6 1-366
+src/maxtext/configs/types.py
+  s_89c701a292eeab::t_52dc81183460e3 1016-1019
+src/maxtext/layers/moe.py
+  s_89c701a292eeab::t_5de02739d45db8 35,808-839,2989-2992,3007-3059
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_567ad88d8c6a1d 302-303,573-574
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.5",
   "base_commit_sha": "fd1446d5a1b534f767e237be2a495b66d2411ae3",
   "prompts": {},
   "humans": {
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fad41e35eca43d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }

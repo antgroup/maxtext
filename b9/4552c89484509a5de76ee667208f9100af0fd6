@@ -1,27 +1,27 @@
-scripts/ci/ling3_tiny_vl_256k_accuracy.py
-  s_bf05fc6325b9a0::t_beb68d595ac923 372-373
-  s_bf05fc6325b9a0::t_7d2dc9851181a8 376-377
-  s_bf05fc6325b9a0::t_af95334dcd0348 146,183-192,233-238,361,369
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_bf05fc6325b9a0::t_c718d8bfcd734f 193-195,234,796,807
+  s_bf05fc6325b9a0::t_7d2dc9851181a8 405-412
+  s_bf05fc6325b9a0::t_beb68d595ac923 319
+  s_bf05fc6325b9a0::t_af95334dcd0348 2,9-12,76-79,144,175-176,357
 tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_bf05fc6325b9a0::t_beb68d595ac923 272,289-290,311-312
   s_bf05fc6325b9a0::t_8cff86ec324b12 273-288
   s_bf05fc6325b9a0::t_fd4a9b8df28bf0 155-164
-  s_bf05fc6325b9a0::t_beb68d595ac923 272,289-290,311-312
-.github/workflows/ling3-tiny-vl-256k-gbs32.yml
-  s_bf05fc6325b9a0::t_7d2dc9851181a8 405-412
-  s_bf05fc6325b9a0::t_af95334dcd0348 2,9-12,76-79,144,175-176,357
-  s_bf05fc6325b9a0::t_c718d8bfcd734f 193-195,234,796,807
-  s_bf05fc6325b9a0::t_beb68d595ac923 319
 tests/unit/tiny_vl_ci_review_test.py
-  s_bf05fc6325b9a0::t_dd37a87b89484f 145-151
+  s_bf05fc6325b9a0::t_da587e3a83d885 396,405
   s_bf05fc6325b9a0::t_81bd3db0ece87c 421-423,486-489
   s_bf05fc6325b9a0::t_6338109e5f7510 131,169
   s_bf05fc6325b9a0::t_7c521d029fc5f3 137-144,152-158
+  s_bf05fc6325b9a0::t_dd37a87b89484f 145-151
   s_bf05fc6325b9a0::t_79f62756b60550 53-86
-  s_bf05fc6325b9a0::t_da587e3a83d885 396,405
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  s_bf05fc6325b9a0::t_af95334dcd0348 146,183-192,233-238,361,369
+  s_bf05fc6325b9a0::t_7d2dc9851181a8 376-377
+  s_bf05fc6325b9a0::t_beb68d595ac923 372-373
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.5",
   "base_commit_sha": "b94552c89484509a5de76ee667208f9100af0fd6",
   "prompts": {},
   "sessions": {
