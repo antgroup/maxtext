@@ -1,0 +1,48 @@
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
+  s_89c701a292eeab::t_f066a8e051c27b 739
+  s_89c701a292eeab::t_e2c9fa1924515e 738,741-757,795-804,868-872
+  s_89c701a292eeab::t_c9d2003547b0ce 866-867
+tests/unit/hlo/hlo_two_stage_apply_test.py
+  s_89c701a292eeab::t_06970786e85824 400-419
+  s_89c701a292eeab::t_ed6b528c64bcc3 254-266
+tests/unit/hlo/hlo_two_stage_template_test.py
+  s_89c701a292eeab::t_c9d2003547b0ce 213-221
+  s_89c701a292eeab::t_799b819c63d4e2 244-251,255,259
+  s_89c701a292eeab::t_02ff730b3f8fa8 212,222
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_6e9dcd8f886eae 148-168,174,185-189,192-194,196-209,211-222,234,239-241,244,246-248,252-265,270,291,306,309-315,333-336
+  s_89c701a292eeab::t_51d9cf5c418363 373-381,450,452,455-467,469-471,478-479
+  s_89c701a292eeab::t_3e27a8a271752a 195
+  s_89c701a292eeab::t_b4cea531816cc3 169,210
+  s_89c701a292eeab::t_bcd2fc8cabb7b8 337
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
+  s_89c701a292eeab::t_f066a8e051c27b 10,785,892
+  s_89c701a292eeab::t_e2c9fa1924515e 760-763,767,779-784,786-789,887-891,893-894
+src/maxtext/tools/hlo/scripts/verify_two_stage_templates.py
+  s_89c701a292eeab::t_51d9cf5c418363 116,118,316-324,339-341,360
+src/maxtext/tools/hlo/ir/hlo_editor.h
+  s_89c701a292eeab::t_e2c9fa1924515e 55-56
+src/maxtext/tools/hlo/ir/hlo_editor.cc
+  s_89c701a292eeab::t_e2c9fa1924515e 43-44
+tests/unit/hlo/hlo_rs_template_verifier_test.py
+  s_89c701a292eeab::t_3e27a8a271752a 164
+  s_89c701a292eeab::t_459f120c15a25e 16,141-144,146-163,165-208
+  s_89c701a292eeab::t_b4cea531816cc3 145
+  s_89c701a292eeab::t_820230a9f5576b 209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a1cb97875c21b9a08694754c83d64b3144befd99",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
