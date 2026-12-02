@@ -46,6 +46,14 @@ src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
         "model": "gpt-6-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_bf05fc6325b9a0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bfa2-fd8a-7c52-a2e3-c79e7baf0997",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }
