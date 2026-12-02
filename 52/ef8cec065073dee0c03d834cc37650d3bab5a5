@@ -1,19 +1,31 @@
-src/maxtext/input_pipeline/vl_row_placement.py
-  s_373ee26b3c9709::t_e039d325dd778a 529
-  s_373ee26b3c9709::t_b1fc5cefa48184 635-636
-  s_373ee26b3c9709::t_c6da188c352be5 536
+src/maxtext/checkpoint_conversion/utils/hf_shape.py
+  s_89c701a292eeab::t_f9002504a886bd 1352-1368
+src/maxtext/checkpoint_conversion/utils/param_mapping.py
+  s_89c701a292eeab::t_a574f167be822d 54-55,3533-3541,3598-3623
+src/maxtext/common/inference_assets.py
+  s_89c701a292eeab::t_cc1599a57bb3dc 130-149,199-219,281,299-303,361-362
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_d58993481fe5d4 880
+src/maxtext/configs/types.py
+  s_89c701a292eeab::t_8f77eb31ed6dc0 2562,4939-4944
+src/maxtext/input_pipeline/sft_epoch.py
+  s_89c701a292eeab::t_e247c936397145 182-201,259,263,279,283
+tests/unit/inference_assets_test.py
+  s_89c701a292eeab::t_d18482856d5cd4 175-187
+tests/unit/ling3_checkpoint_conversion_test.py
+  s_89c701a292eeab::t_b14d82a309d145 51-97
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.5",
   "base_commit_sha": "52ef8cec065073dee0c03d834cc37650d3bab5a5",
   "prompts": {},
   "sessions": {
-    "s_373ee26b3c9709": {
+    "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-sol"
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
