@@ -1,5 +1,5 @@
 src/maxtext/common/data_loader.py
-  s_373ee26b3c9709::t_95a2b54f32a518 116
+  s_373ee26b3c9709::t_a15c57391a1e2e 116
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -11,7 +11,7 @@ src/maxtext/common/data_loader.py
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-astra"
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

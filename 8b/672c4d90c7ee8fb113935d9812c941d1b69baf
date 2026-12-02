@@ -1,0 +1,28 @@
+docs/guides/hlo_post_scheduler.md
+  h_44a71ae2c427b5 318-322,361-365
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/README.md
+  h_44a71ae2c427b5 27-33
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/coordinator.cc
+  h_44a71ae2c427b5 555,561,563-565,567-576,578,580-592
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session.cc
+  h_44a71ae2c427b5 304-308
+src/maxtext/tools/hlo/utils/executor.cc
+  h_44a71ae2c427b5 59-88,120-121,170-236
+src/maxtext/tools/hlo/utils/executor.h
+  h_44a71ae2c427b5 5,15,22-23,25-29
+tests/unit/hlo/hlo_native_executor_test.py
+  h_44a71ae2c427b5 167-195
+tests/unit/hlo/hlo_region_parallel_test.py
+  h_44a71ae2c427b5 10-16,105-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8b672c4d90c7ee8fb113935d9812c941d1b69baf",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

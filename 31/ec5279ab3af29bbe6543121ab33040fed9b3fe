@@ -1,0 +1,36 @@
+docs/guides/ling3_tiny_vl_256k_csa_gpu_migration.md
+  h_4eaa2209a71a46 1-87
+scripts/datasets/ling3_tiny_vl_256k_csa_gb200_synthetic.yml
+  h_4eaa2209a71a46 1-40
+scripts/datasets/ling3_tiny_vl_256k_csa_h200_synthetic.yml
+  h_4eaa2209a71a46 1-40
+scripts/submit/examples/ling3_tiny_vl_256k_csa_gb200_354334700_synthetic.yml
+  h_4eaa2209a71a46 1-58
+scripts/submit/examples/ling3_tiny_vl_256k_csa_h200_358388006_synthetic.yml
+  h_4eaa2209a71a46 1-58
+scripts/submit/presets.py
+  h_4eaa2209a71a46 602-604
+scripts/submit/submit.py
+  h_4eaa2209a71a46 505-506,508,510-518,558,671,727,1041-1046,1329-1335
+scripts/submit/tiny_vl_profile.py
+  h_4eaa2209a71a46 15-18,106-112
+src/maxtext/configs/experiments/ling3-tiny-vl-256k-csa-gb200-354334700.yml
+  h_4eaa2209a71a46 1-88
+src/maxtext/configs/experiments/ling3-tiny-vl-256k-csa-h200-358388006.yml
+  h_4eaa2209a71a46 1-88
+tests/unit/tiny_vl_compact_workflow_test.py
+  h_4eaa2209a71a46 24,35-53
+tests/unit/tiny_vl_csa_synthetic_submit_test.py
+  h_4eaa2209a71a46 1-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "31ec5279ab3af29bbe6543121ab33040fed9b3fe",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

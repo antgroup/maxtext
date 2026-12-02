@@ -1,0 +1,18 @@
+.github/workflows/ling3-tiny-vl-csa-1m-case3-central.yml
+  h_4eaa2209a71a46 91
+scripts/ci/compile_vl_buckets.py
+  h_4eaa2209a71a46 6-7,10,15-76,95-99,106-107
+scripts/ci/tiny_vl_csa_1m.py
+  h_4eaa2209a71a46 215-218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "63dfaef927c4dbe0ae56bf9d255b6b46ed12e861",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

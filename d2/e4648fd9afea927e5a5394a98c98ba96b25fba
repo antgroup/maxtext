@@ -1,0 +1,21 @@
+.github/ci/tiny-vl-csa-1m/reuse_east_aot.py
+  s_987e70a603a113::t_38ed7bfeed7a81 1-106
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_987e70a603a113::t_38ed7bfeed7a81 9,27,32,52-53,55,85,89-95,98,101-102,104-111,116-117,120
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d2e4648fd9afea927e5a5394a98c98ba96b25fba",
+  "prompts": {},
+  "sessions": {
+    "s_987e70a603a113": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f55-0841-79c2-b259-10187d41fcb2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+tests/unit/ling3_vl_sharding_test.py
+  s_ce9ace17c13414::t_bd7330e0eaf45a 1209-1576
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_ce9ace17c13414::t_bd7330e0eaf45a 1113-1114,1165,1194,1203,1269,1427-1854
+tests/unit/dsa_standalone/production_tpu_test.py
+  s_ce9ace17c13414::t_bd7330e0eaf45a 109-243
+tests/unit/dsa_standalone/vision_bucket_test.py
+  s_ce9ace17c13414::t_bd7330e0eaf45a 295-377
+.github/ci/tiny-vl-csa-1m/recipe.yaml
+  s_ce9ace17c13414::t_bd7330e0eaf45a 109,115,143
+tests/unit/segment_splash_test.py
+  s_ce9ace17c13414::t_bd7330e0eaf45a 1413-1508
+src/maxtext/configs/base.yml
+  s_ce9ace17c13414::t_7e2dbdde566fb9 1415,1617-1619
+src/maxtext/configs/types.py
+  s_ce9ace17c13414::t_e0cb22c00346cf 3786-3803
+src/maxtext/layers/attention_mla.py
+  s_ce9ace17c13414::t_d99d7febd237f0 99-138,1104-1115,1117-1119,1121-1153,1167-1168,1191,1194,1198,1203,1212,1214-1219
+src/maxtext/layers/attention_op.py
+  s_ce9ace17c13414::t_7bfea3c0b71534 1143,1219,1433,2019-2023,2047,2207-2213,2276-2285,2301,2437-2440,2464,2988,3011
+src/maxtext/layers/decoders.py
+  s_ce9ace17c13414::t_c3d885b0962643 36,989-991,1020-1023
+src/maxtext/layers/dsa_production.py
+  s_ce9ace17c13414::t_b4d8f300312127 424-464,486,494-495,503,508-514,531-532,537-544,605,610,665-796,1165,1168,1170,1283-1296,1300-1314,1320-1325,1349-1353,1378,1386-1396,1398-1400,1402-1437,1456,1492-1493,1497,1513,1516,1534
+src/maxtext/layers/segment_splash.py
+  s_ce9ace17c13414::t_c20ada0727f126 13,20-29,158-168,229-235,268-275,292,294-295,299,302,344-350,424-428,452,461-509,524-536,538-541,544-556,558-572,574,576,685,748-753,757,777,793,829,1031-1034,1079-1082,1090-1095,1101-1109,1121-1125,1152-1156,1199-1207,1214-1313,1327,1350-1359,1386-1388,1408-1412,1416,1419-1424,1428,1494-1495,1579,1587,1590,1592,1601,1608,1611,1613,1616,1651-1653
+src/maxtext/layers/vision_bucket.py
+  s_ce9ace17c13414::t_f1912e227e0cc3 6,10-11,88-141,145,160,176-177,199-210,243-247,250-266,274-286,300,311-315,332,357,385,395-400,421,445
+src/maxtext/models/ling3_vl.py
+  s_ce9ace17c13414::t_da50a83d266c9d 42,581,592-606,616-618,658-661,666,729-735,890-905,920,1011-1103,1107-1109,1121,1135-1136,1196-1204,1278,1349-1355,1392,1409,1965
+src/maxtext/trainers/pre_train/train.py
+  s_ce9ace17c13414::t_d91b5b1152b6f5 713,721-745
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "cfa6f2db9f0763c7cc3808dea287b4a507c36e3e",
+  "prompts": {},
+  "sessions": {
+    "s_ce9ace17c13414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a61a-2c93-7361-9c81-e19d003db437",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

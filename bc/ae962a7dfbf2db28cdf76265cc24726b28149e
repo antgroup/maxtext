@@ -1,0 +1,23 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_373ee26b3c9709::t_a3cff2b4a73e62 444
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_a327a268be7acf 3-4,11-52
+tests/unit/vl_cost_balanced_placement_test.py
+  s_373ee26b3c9709::t_18281f629f2487 101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bcae962a7dfbf2db28cdf76265cc24726b28149e",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

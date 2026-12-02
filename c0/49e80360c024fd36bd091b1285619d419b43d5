@@ -1,0 +1,24 @@
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_987e70a603a113::t_8a233f87be9194 1213-1218,1237-1239,1269-1274,1437-1438,1443-1445,1464-1466
+  s_987e70a603a113::t_dbf417eb966900 1439-1442
+tests/unit/host_cpu_sharding_test.py
+  s_987e70a603a113::t_8a233f87be9194 189-195
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_987e70a603a113::t_c4538e165d6d1f 236-237
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c049e80360c024fd36bd091b1285619d419b43d5",
+  "prompts": {},
+  "sessions": {
+    "s_987e70a603a113": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f55-0841-79c2-b259-10187d41fcb2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

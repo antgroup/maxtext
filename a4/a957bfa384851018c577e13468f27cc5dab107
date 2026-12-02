@@ -1,0 +1,23 @@
+tests/unit/aot_cpu_placement_test.py
+  s_08cd5f40b59e6a::t_d50f445d48c6aa 115,132-133
+.github/ci/cpu-compile-ling3-job.yaml
+  s_08cd5f40b59e6a::t_3e9c99718ddb79 20,31
+scripts/submit_compile_ling3_job.sh
+  s_08cd5f40b59e6a::t_3e9c99718ddb79 64-65,268,280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a4a957bfa384851018c577e13468f27cc5dab107",
+  "prompts": {},
+  "sessions": {
+    "s_08cd5f40b59e6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2311a-0595-7972-8fa9-24892e346d79",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

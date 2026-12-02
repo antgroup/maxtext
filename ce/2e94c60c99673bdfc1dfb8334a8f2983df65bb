@@ -1,0 +1,40 @@
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_9a785beab709cf 209,348-350,912-914
+  s_6b61d2fa0a4398::t_53af00d82b4d77 755-761,765,767-777,783-790,792-805,865-866,868-869
+  s_89c701a292eeab::t_1faef749ce580a 18,23,196,206
+  s_89c701a292eeab::t_b36d97d456ad56 590,595,597-598,601-621,648,708,712-720,1177-1180
+  s_6b61d2fa0a4398::t_d8233ccfe3769f 721
+src/maxtext/tools/hlo/scripts/verify_dcn_payload.py
+  s_89c701a292eeab::t_f664f8657b7d7e 30,41-61
+  s_6b61d2fa0a4398::t_893bcbeef3635a 62-63
+src/maxtext/tools/hlo/scripts/verify_two_stage_templates.py
+  s_89c701a292eeab::t_38995a743a02c3 65
+tests/unit/hlo/hlo_rs_template_verifier_test.py
+  s_89c701a292eeab::t_e2b8da266a5656 740-744,763-770,772-775,884-889,891-899,917-921,924-935
+  s_89c701a292eeab::t_2c16dad04a6488 17,77-92,94-96
+  s_89c701a292eeab::t_e2e1828d1b9d27 93,97-98,771,890,922-923
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ce2e94c60c99673bdfc1dfb8334a8f2983df65bb",
+  "prompts": {},
+  "sessions": {
+    "s_6b61d2fa0a4398": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23255-e7e4-7c71-bf77-86b0d0707fff",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

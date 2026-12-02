@@ -1,0 +1,21 @@
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_52fe0fc264e931::t_19dbdb500b5b30 19,48-49,104,106-112,115-116,120-123,131-134
+.github/workflows/ling3-tiny-vl-gbs1024.yml
+  s_52fe0fc264e931::t_19dbdb500b5b30 9,34,90,239-240,322-323,365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f5babb402d5aecd8070633c6884516e794124a93",
+  "prompts": {},
+  "sessions": {
+    "s_52fe0fc264e931": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211ed-5832-7892-8067-6fb7d09c4fca",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

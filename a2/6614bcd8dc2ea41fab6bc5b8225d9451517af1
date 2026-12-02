@@ -1,0 +1,14 @@
+docs/guides/loss_spike_diagnostics.md
+  h_4eaa2209a71a46 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a26614bcd8dc2ea41fab6bc5b8225d9451517af1",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
