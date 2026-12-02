@@ -1,0 +1,29 @@
+src/maxtext/layers/multi_token_prediction.py
+  s_3acc833b37012b::t_64561e37a62107 34,390-393,580-593
+src/maxtext/layers/quantizations.py
+  s_3acc833b37012b::t_f9df0fef0c027a 18,1112-1121
+src/maxtext/models/ling3.py
+  s_3acc833b37012b::t_fa27bdc99d7f5d 49,418-422
+src/maxtext/models/models.py
+  s_3acc833b37012b::t_4bd062298133bb 20,395-399,783-787
+src/maxtext/trainers/pre_train/mtp_alignment_probe.py
+  s_3acc833b37012b::t_e46e41f1da5bec 1-220
+src/maxtext/trainers/pre_train/train.py
+  s_3acc833b37012b::t_5dec0379e3f5bf 100,110,1387-1403
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1a8f99d5e44d6d06c23f4ed3b0c45b4670284ef5",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
