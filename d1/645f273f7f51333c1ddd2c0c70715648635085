@@ -1,0 +1,22 @@
+.github/ci/tiny-vl-csa-256k/EXPERIMENTS.md
+  h_4eaa2209a71a46 1,13,20-23,41-42,48,68-84
+.github/ci/tiny-vl-csa-256k/a9.yaml
+  h_4eaa2209a71a46 1-44
+.github/workflows/ling3-tiny-vl-csa-256k-a9.yml
+  h_4eaa2209a71a46 1-164
+scripts/ci/tiny_vl_csa_256k.py
+  h_4eaa2209a71a46 65,158
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 169-170,188,190,193-195,238,241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d1645f273f7f51333c1ddd2c0c70715648635085",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
