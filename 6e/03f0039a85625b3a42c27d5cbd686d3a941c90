@@ -20,6 +20,14 @@ src/maxtext/tools/hlo/utils/min_cut.cc
   "base_commit_sha": "6e03f0039a85625b3a42c27d5cbd686d3a941c90",
   "prompts": {},
   "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_9f6e18bc7f5b70": {
       "agent_id": {
         "tool": "codex",
