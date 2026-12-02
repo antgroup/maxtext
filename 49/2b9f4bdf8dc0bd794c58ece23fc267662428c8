@@ -1,0 +1,19 @@
+src/maxtext/tools/hlo/bindings/pass_bridge.py
+  s_89c701a292eeab::t_19706d2e325730 60,148,155,196,208,263,367,379,435,478,513,553,584,1031,1075,1087,1100,1178,1191,1240,1283,1320,1400,1412,1442,1457,1516
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "492b9f4bdf8dc0bd794c58ece23fc267662428c8",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
