@@ -1,0 +1,46 @@
+tests/unit/hlo/hlo_rs_template_verifier_test.py
+  s_89c701a292eeab::t_b2cd56b5356a75 43-48,409-411
+  s_89c701a292eeab::t_5413058112b94d 20,28-30,37-40,42,49-54,56-60,385-408,412-438
+  s_89c701a292eeab::t_ef6e99cd4514b1 41
+  s_89c701a292eeab::t_b88856a605b9e5 55
+  s_89c701a292eeab::t_b2ad1130e810a4 439
+src/maxtext/tools/hlo/scripts/verify_tensor_projection.py
+  s_89c701a292eeab::t_d19cdc1366007b 88,90-92,158
+  s_89c701a292eeab::t_bba9933e81d96e 146
+  s_89c701a292eeab::t_61c95b20f7e576 39-50,198-199
+  s_89c701a292eeab::t_a3c666a8b143c2 89,169-170
+  s_89c701a292eeab::t_b2cd56b5356a75 103-105,197
+  s_89c701a292eeab::t_af6d599402a05c 129-131,136,151,157,159-160,164
+  s_89c701a292eeab::t_5da82b86ff8c96 1-38,51-87,93-102,106-128,132-135,137-145,147-150,152-156,161-163,165-168,171-196,200
+src/maxtext/tools/hlo/analysis/backend_config.cc
+  s_89c701a292eeab::t_1cfa7de751d16d 45-55
+src/maxtext/tools/hlo/scripts/verify_dcn_payload.py
+  s_89c701a292eeab::t_17d071b40ffe0d 172-176,178
+  s_89c701a292eeab::t_d4ae36740d532e 90,106,114
+  s_89c701a292eeab::t_e1798e711d5357 141-145
+  s_89c701a292eeab::t_485c2ac95cc12a 1,3-9,12-13,16-20,23-24,26-41,45,53-59,61,63,65-70,80-82,84-85,89,91-105,107-113,115-124,127-128,131-132,134,136-140,146-157,162-164,166-171
+tests/unit/hlo/hlo_dcn_combine_plan_test.py
+  s_89c701a292eeab::t_7b2fa6a72986b5 16,101-123
+  s_89c701a292eeab::t_d3a491841d5e3e 124
+tests/unit/hlo/hlo_dcn_packet_test.py
+  s_89c701a292eeab::t_543ee62c3bc522 18,326-334,503-504,511-512,591-594
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_81d5278f862e70 12,438-442
+  s_89c701a292eeab::t_1172e5f334deaf 454
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0a3cc50f589272399a03394fec7799c46d124240",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

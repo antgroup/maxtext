@@ -1,0 +1,21 @@
+.github/ci/tiny-vl-csa-1m/recipe.yaml
+  s_df456cb43e0d36::t_aae29bb94e86bd 16,81-86,88
+.github/ci/tiny-vl-csa-1m/vldata.yaml
+  s_df456cb43e0d36::t_aae29bb94e86bd 55-56,77-78,98-99,120-121,143-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9e676f7d9841ec0a5fad00b96bfef25c59bf98b0",
+  "prompts": {},
+  "sessions": {
+    "s_df456cb43e0d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21297-c813-7850-9f3e-e425bd84ee0a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
