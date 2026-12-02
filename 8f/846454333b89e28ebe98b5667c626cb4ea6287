@@ -1,0 +1,29 @@
+.github/workflows/aot_hbm_ling3_plus_vl_dp12_daily.yml
+  s_89c701a292eeab::t_93d613f6508893 620
+.github/workflows/hlo_loss_validation_ling3.yml
+  s_89c701a292eeab::t_53177d5f8fd167 192-193
+docs/guides/ling3_aot_suite.md
+  s_89c701a292eeab::t_3b4ea7680e2a6a 75,195,359-361,365-368,387,400-401
+scripts/ci/ling3_aot_suite.py
+  s_89c701a292eeab::t_596f3e86f660a2 34,391
+tests/unit/hlo_ci/ling3_aot_suite_test.py
+  s_89c701a292eeab::t_4f0b58fc310b81 38-49,185,283,578,672,858,860-861,1008
+tests/unit/ling3_aot_suite_test.py
+  s_89c701a292eeab::t_c2304e66c677f8 304,403,675,842,844-845,984
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f846454333b89e28ebe98b5667c626cb4ea6287",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
