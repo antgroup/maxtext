@@ -1,0 +1,43 @@
+src/maxtext/tools/hlo/scripts/replay_tc_isolated_cost.py
+  s_89c701a292eeab::t_2acbf97c00e3a7 1-9
+src/maxtext/tools/hlo/scripts/sc_local_microbench.py
+  s_89c701a292eeab::t_66a4de787d11c5 1-551
+src/maxtext/tools/hlo/scripts/sc_local_ops_microbench.py
+  s_89c701a292eeab::t_c2c57253f906da 1-443
+src/maxtext/tools/hlo/scripts/tc_fallback_calibrate.py
+  s_89c701a292eeab::t_ed43f58bcc4015 1-557
+src/maxtext/tools/hlo/scripts/tc_fallback_inventory.py
+  s_89c701a292eeab::t_027dabcc95a365 1-397
+src/maxtext/tools/hlo/scripts/tc_fallback_memory_routes.py
+  s_89c701a292eeab::t_d7c42e6adf8ac2 1-212
+src/maxtext/tools/hlo/scripts/tc_fallback_microbench.py
+  s_89c701a292eeab::t_d11153a1159ae8 1-724
+src/maxtext/tools/hlo/scripts/tc_fusion_artifacts.py
+  s_89c701a292eeab::t_29eac7108d1c98 1-298
+src/maxtext/tools/hlo/scripts/tc_fusion_calibrate.py
+  s_89c701a292eeab::t_5bfc5d28f1c68c 1-681
+src/maxtext/tools/hlo/scripts/tc_sort_microbench.py
+  s_89c701a292eeab::t_e9125fa9e0f2fc 1-668
+tests/unit/hlo/hlo_tc_artifact_contract_test.py
+  s_89c701a292eeab::t_fd95f9c0cf1849 1-290
+tests/unit/hlo/hlo_tc_calibration_test.py
+  s_89c701a292eeab::t_dfe44e34472869 1-754
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_89c701a292eeab::t_73c30c24776f0a 1-296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "308e5086aaf8fe3a8b9bcfd88a8ae771007f22da",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
