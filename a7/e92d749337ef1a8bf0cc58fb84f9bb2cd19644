@@ -1,0 +1,35 @@
+.agents/skills/maxtext-hlo-optimization/SKILL.md
+  s_89c701a292eeab::t_0a588508142641 1-90
+src/maxtext/tools/hlo/scripts/README.md
+  s_89c701a292eeab::t_792208933b6634 10,13-44,61-665
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_5d997091c3190b 1-1980
+src/maxtext/tools/hlo/scripts/verify_tensor_projection.py
+  s_89c701a292eeab::t_7f4d11c321f2bd 1-666
+src/maxtext/tools/hlo/scripts/verify_two_stage_templates.py
+  s_89c701a292eeab::t_3bf2820e2b4bc8 1-384
+tests/unit/hlo/hlo_ab_planning_test.py
+  s_89c701a292eeab::t_d50b59d8ddbb1f 17-21,26-27,497-599
+tests/unit/hlo/hlo_dcn_packet_test.py
+  s_89c701a292eeab::t_cc49562ffed923 18,138,326-343,512-513,520-530,609-612
+tests/unit/hlo/hlo_rs_template_verifier_test.py
+  s_89c701a292eeab::t_5b1a081a5ad589 1-1736
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  s_89c701a292eeab::t_4d00260f063ea9 8-9,20-21,28,31-32,1682-1779
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a7e92d749337ef1a8bf0cc58fb84f9bb2cd19644",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
