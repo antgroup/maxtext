@@ -1,0 +1,56 @@
+.github/workflows/tpu_pretrain_smoke_test.yml
+  h_4eaa2209a71a46 355-357,360,363-367,377,381-383
+docs/guides.md
+  h_4eaa2209a71a46 47
+docs/guides/flash_tensor_boundaries.md
+  h_4eaa2209a71a46 1-78
+src/maxtext/layers/attention_kda.py
+  h_4eaa2209a71a46 624-639,653-663,685-692,701-708,948-973,981,1002-1009
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1135-1142,1701-1712
+src/maxtext/layers/attention_op.py
+  h_4eaa2209a71a46 83,2072-2104,2239-2246
+src/maxtext/layers/moe.py
+  h_4eaa2209a71a46 1197,1207-1210,1803-1820,1829-1830,1865,1867-1869,1917,1953,2093-2098,2191
+src/maxtext/layers/multi_token_prediction.py
+  h_4eaa2209a71a46 34,372-388,393,405,551-574
+src/maxtext/models/ling3.py
+  h_4eaa2209a71a46 369-384,386-393,459-474,476-483
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 105,890-921,1007-1009,1068,1098,1113-1116,1118,1124-1125,1130,1135-1137,1142,1175,1297
+src/maxtext/utils/backends/pact.py
+  h_4eaa2209a71a46 74-77
+src/maxtext/utils/dump_config.py
+  h_4eaa2209a71a46 28-29,141-143
+src/maxtext/utils/dump_manager.py
+  h_4eaa2209a71a46 121,127,142
+src/maxtext/utils/dump_points.py
+  h_4eaa2209a71a46 75-103
+src/maxtext/utils/pact_layer_dump.py
+  h_4eaa2209a71a46 32,91-92,137,155-158,342-356
+src/maxtext/utils/tensor_dump.py
+  h_4eaa2209a71a46 24-26,323-378
+tests/unit/ci_bootstrap_test.py
+  h_4eaa2209a71a46 49-50,56,73,79-81,83,98
+tests/unit/ci_comment_workflow_test.py
+  h_4eaa2209a71a46 71-133
+tests/unit/flash_boundary_dump_test.py
+  h_4eaa2209a71a46 1-215
+tests/unit/loss_normalizer_groups_test.py
+  h_4eaa2209a71a46 38-40
+tests/unit/moe_routing_dump_test.py
+  h_4eaa2209a71a46 1-223
+tests/unit/multi_token_prediction_test.py
+  h_4eaa2209a71a46 135,141,149-153,165-166,181-185,192,210-211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "87c582b35cefe6d374d7a586b3a73c95e2d6136f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

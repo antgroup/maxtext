@@ -1,0 +1,18 @@
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 361-362,366
+third_party/tops_rc10/LOCAL_PATCH_SHA256.json
+  h_4eaa2209a71a46 3
+third_party/tops_rc10/tops/ops/kda/chunk_fwd.py
+  h_4eaa2209a71a46 50-51,482-483
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bc035d8a948ec8aeb18c975d9628f7dfabbf4454",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
