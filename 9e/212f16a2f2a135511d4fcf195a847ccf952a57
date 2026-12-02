@@ -1,0 +1,22 @@
+src/maxtext/common/metric_logger.py
+  h_8411564378d751 242-244
+src/maxtext/configs/base.yml
+  h_8411564378d751 300
+src/maxtext/configs/types.py
+  h_8411564378d751 1015
+src/maxtext/layers/moe.py
+  h_8411564378d751 797-798,981-982,1574,1865,2231-2235,2357-2358,3224,3239-3242,3454-3456,3520-3521
+src/maxtext/trainers/pre_train/train.py
+  h_8411564378d751 765-770,1108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9e212f16a2f2a135511d4fcf195a847ccf952a57",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}
