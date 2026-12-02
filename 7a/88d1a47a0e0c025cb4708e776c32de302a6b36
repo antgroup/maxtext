@@ -1,55 +1,41 @@
-src/maxtext/trainers/pre_train/train_compile.py
-  s_373ee26b3c9709::t_8ce0ed63628c7f 216,296
-  s_373ee26b3c9709::t_3ca9bb8450916d 32,122
-  s_373ee26b3c9709::t_e955109795ec15 32,122,216,296
-  s_373ee26b3c9709::t_2426b0d863b212 32,122,216,296
-src/maxtext/trainers/pre_train/train.py
-  s_373ee26b3c9709::t_8ce0ed63628c7f 1434
-  s_373ee26b3c9709::t_3ca9bb8450916d 1340,1358
-  s_373ee26b3c9709::t_b3875268207338 1339-1340,1358,1434
-  s_373ee26b3c9709::t_2426b0d863b212 1339-1340,1358,1434
-  s_373ee26b3c9709::t_accd037ead769b 1339
-src/maxtext/utils/train_utils.py
-  s_373ee26b3c9709::t_d1b99179cddfef 99-101
-  s_373ee26b3c9709::t_2426b0d863b212 99-101,138,144-145,147-151,173
-  s_373ee26b3c9709::t_accd037ead769b 138,144-145,147-151,173
-src/maxtext/utils/maxtext_utils.py
-  s_373ee26b3c9709::t_8ce0ed63628c7f 132,135
-  s_373ee26b3c9709::t_3ca9bb8450916d 130-131,133-134,136-140,323,333,337
-  s_373ee26b3c9709::t_d1b99179cddfef 334-336
-  s_373ee26b3c9709::t_73b9158dde309c 130-140,323,333-337
-  s_373ee26b3c9709::t_2426b0d863b212 130-140,323,333-337
+src/maxtext/input_pipeline/load_sharding.py
+  s_fad41e35eca43d::t_71b16028f2c1f2 127-131
 src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
-  s_373ee26b3c9709::t_cdd86dddbaa75c 78,84,109
-  s_373ee26b3c9709::t_2426b0d863b212 78,84,109
-  s_373ee26b3c9709::t_accd037ead769b 78,84,109
+  s_fad41e35eca43d::t_486731cd1e82f2 78,84,109
+src/maxtext/trainers/pre_train/train.py
+  s_89c701a292eeab::t_34ed117e8ee7bf 1339-1340,1358,1434
+src/maxtext/trainers/pre_train/train_compile.py
+  s_fad41e35eca43d::t_dab886db59ea18 32,37,99,122,216,296
+src/maxtext/utils/maxtext_utils.py
+  s_89c701a292eeab::t_34217d1b3b6aed 130-140,323,333-337
+src/maxtext/utils/train_utils.py
+  s_89c701a292eeab::t_c4b0ddaf054f0f 99-101,138-151,173
+tests/unit/train_compile_test.py
+  s_fad41e35eca43d::t_21f9bd61032f47 41,80-82
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.5",
   "base_commit_sha": "7a88d1a47a0e0c025cb4708e776c32de302a6b36",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
-    "s_373ee26b3c9709": {
+    "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
-    "s_50d271453802b8": {
+    "s_fad41e35eca43d": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1f1ef-3796-7812-b85c-9f543119d35c",
-        "model": "gpt-6.2-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_6684784ea9efbc": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a2167e-5df1-7562-b41f-7d458d28e974",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
         "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
