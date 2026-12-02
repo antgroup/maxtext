@@ -1,65 +1,38 @@
-src/maxtext/input_pipeline/antvl/nlp_dataset.py
-  s_9884f58158fb21::t_ebe64964387ad7 156,172
-  s_9884f58158fb21::t_4f68e60d9a7275 171
-src/maxtext/input_pipeline/antvl/sft_dataset.py
-  s_9884f58158fb21::t_ebe64964387ad7 57,73
-  s_9884f58158fb21::t_4f68e60d9a7275 97,102,117,129
-  s_9884f58158fb21::t_5274601cf6f0ca 70-72
-tests/unit/antvl/record_cp_sft_test.py
-  s_9884f58158fb21::t_6feb2dc704ad62 25-37
-  s_9884f58158fb21::t_89796bbd5c16d8 1-18,21-24,38,41-44,47-51,53,55-69
-  s_9884f58158fb21::t_52fedaae52e033 19-20,39-40,45-46,52,54
-tests/unit/antvl/vldata_config_test.py
-  s_9884f58158fb21::t_6feb2dc704ad62 436-446,461-470,526-528
-  s_9884f58158fb21::t_b5598d74f3af62 533,542
-  s_9884f58158fb21::t_89796bbd5c16d8 511,514-522,525,529-530,543-552
-  s_9884f58158fb21::t_5274601cf6f0ca 61-62,65-66,68,78-79,82-84,447-460,473-481,484-490,494-508
-  s_9884f58158fb21::t_52fedaae52e033 89-113,132-143,471-472,482-483,491-493,512-513,523-524,531-532
-  s_9884f58158fb21::t_9c01cbdcf598d2 114-131,534-541
-  s_9884f58158fb21::t_eec4fe09a7702a 509-510
-tests/unit/antvl/sft_dataset_test.py
-  s_9884f58158fb21::t_b5598d74f3af62 331-345
-  s_9884f58158fb21::t_5274601cf6f0ca 301-302,318,325-326
-src/maxtext/input_pipeline/antvl/config.py
-  s_9884f58158fb21::t_ebe64964387ad7 63-64,66-67,183,203
-  s_9884f58158fb21::t_4f68e60d9a7275 65,68-73
-src/maxtext/input_pipeline/antvl/media_processor.py
-  s_9884f58158fb21::t_89796bbd5c16d8 67
-  s_9884f58158fb21::t_ebe64964387ad7 97,102-103
-  s_9884f58158fb21::t_3ce5efeaf30573 98-101
-src/maxtext/input_pipeline/antsft/distributed.py
-  s_9884f58158fb21::t_4f68e60d9a7275 56-57,65,71
-  s_9884f58158fb21::t_ebe64964387ad7 62
-tools/antvl/antmmf_config.py
-  s_9884f58158fb21::t_0e8dbf7763322b 111
-  s_9884f58158fb21::t_5274601cf6f0ca 186-188
-tests/unit/sft/antsft_distributed_test.py
-  s_9884f58158fb21::t_89796bbd5c16d8 149-150,153-157,160-170,177-183
-  s_9884f58158fb21::t_52fedaae52e033 151-152,158-159,171-176
-tools/antvl/DUMP_AND_PARITY.md
-  s_9884f58158fb21::t_89796bbd5c16d8 719-728,731-736
-  s_9884f58158fb21::t_b5598d74f3af62 729-730
-  s_9884f58158fb21::t_cec22421989d24 693-718
-tests/unit/antvl/vl_record_padding_test.py
-  s_9884f58158fb21::t_cec22421989d24 8,26-27,38-39,58-62,66-82
-  s_9884f58158fb21::t_9c01cbdcf598d2 63-65
 src/maxtext/configs/types.py
-  s_9884f58158fb21::t_ebe64964387ad7 1869-1877
-  s_9884f58158fb21::t_cec22421989d24 1579
-  s_9884f58158fb21::t_4f68e60d9a7275 1573-1577,1580-1582
-  s_9884f58158fb21::t_52fedaae52e033 1578
+  s_89c701a292eeab::t_f9aef20d75cca5 1573-1582,1869-1877
+src/maxtext/input_pipeline/antvl/config.py
+  s_89c701a292eeab::t_5edcf802e25a3f 63-73,183,203
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_89c701a292eeab::t_d2c915b71583b1 156,171-172
+tools/antvl/DUMP_AND_PARITY.md
+  s_89c701a292eeab::t_26c5f214257378 693-736
+tools/antvl/antmmf_config.py
+  s_fad41e35eca43d::t_f14cac6d91819d 111,186-188
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.5",
   "base_commit_sha": "4251bd4daab883a1ec8ac2292ef8e86c1237bbe5",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
-    "s_9884f58158fb21": {
+    "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1e459-07ab-7f73-bdcb-8519cec4355c",
-        "model": "gpt-6.1-sol"
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fad41e35eca43d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

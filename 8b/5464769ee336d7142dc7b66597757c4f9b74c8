@@ -1,0 +1,31 @@
+src/maxtext/tools/hlo/analysis/topology.cc
+  s_89c701a292eeab::t_f973a94c615d13 57-58,60-62,64,72-86,88-96,151-154,157,165
+src/maxtext/tools/hlo/analysis/topology.h
+  s_89c701a292eeab::t_44330c1431347f 24-25
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  s_89c701a292eeab::t_aaf0ffaf0116be 689-696,728
+src/maxtext/tools/hlo/bindings/pass_bridge.py
+  s_89c701a292eeab::t_5a64c7f72fe88d 1415-1417
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
+  s_89c701a292eeab::t_25ec95aeaf4975 70,147
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
+  s_89c701a292eeab::t_a7627d2dccc0d0 172,191-228,371-375,392-398,400,402-403,408-412,544
+tests/unit/hlo/hlo_tpu_topology_test.py
+  s_89c701a292eeab::t_ba46e3bf869e4c 17,19-20,29-62,191-307,356-357
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8b5464769ee336d7142dc7b66597757c4f9b74c8",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

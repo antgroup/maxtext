@@ -1,0 +1,54 @@
+src/maxtext/tools/hlo/scripts/tc_fusion_artifacts.py
+  s_89c701a292eeab::t_fd6daa1e64a3bf 1-10,12-42,43-73,75-85,87-305
+tests/unit/hlo/hlo_tc_composed_fusion_test.py
+  s_89c701a292eeab::t_684cff4733fb92 1-141
+src/maxtext/tools/hlo/scripts/tc_fallback_microbench.py
+  s_89c701a292eeab::t_365e43eff7e598 1-171,175-183,193-624,626-627,639-663,666-711
+src/maxtext/tools/hlo/passes/collective_placement/hlo_pass.py
+  s_89c701a292eeab::t_d6219e5242c114 445
+src/maxtext/tools/hlo/scripts/tc_sort_microbench.py
+  s_89c701a292eeab::t_2cf5c50f77422a 1-142,147-502,504-511,513-527,529-602,603-610,616-722
+src/maxtext/tools/hlo/scripts/tc_fallback_inventory.py
+  s_89c701a292eeab::t_a41d30b87554db 1-397
+tests/unit/hlo/hlo_tc_fallback_inventory_test.py
+  s_89c701a292eeab::t_77b58d7beacf4c 1-126
+tests/unit/hlo/hlo_tc_fusion_calibrate_test.py
+  s_89c701a292eeab::t_5cbf4d0e30dbe5 1-230
+tests/unit/hlo/hlo_tc_fusion_artifacts_test.py
+  s_89c701a292eeab::t_32afcce1059599 1-97,112-194
+src/maxtext/tools/hlo/scripts/tc_fallback_calibrate.py
+  s_89c701a292eeab::t_a6b43861a4abf1 1-6,8-30,32-33,36-39,43-51,53-61,71-75,77,79-83,85,87-89,98-99,101-103,107-115,120-138,140-142,144-157,159-174,176-211,213-473
+src/maxtext/tools/hlo/cost/tc_fallback_design.md
+  s_89c701a292eeab::t_dbbc927119bbe4 1-96,98-123,176-182
+src/maxtext/tools/hlo/scripts/replay_tc_isolated_cost.py
+  s_89c701a292eeab::t_1edf5dd18b74b8 1-24,26-81
+  s_89c701a292eeab::t_d6219e5242c114 25
+src/maxtext/tools/hlo/scripts/tc_fallback_memory_routes.py
+  s_89c701a292eeab::t_d6219e5242c114 31,165-170,206
+  s_89c701a292eeab::t_884cb342de8476 1-30,32-164,171-205,207-213
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_89c701a292eeab::t_02d56bdc45081f 1-4,6,8,10-107,144-179,218-219
+src/maxtext/tools/hlo/scripts/tc_composed_fusion.py
+  s_89c701a292eeab::t_741f586f9d7406 1-242
+src/maxtext/tools/hlo/scripts/tc_fusion_calibrate.py
+  s_89c701a292eeab::t_5982ff1175d586 1-446
+tests/unit/hlo/hlo_tc_fallback_memory_routes_test.py
+  s_89c701a292eeab::t_d6219e5242c114 13,42-50
+  s_89c701a292eeab::t_62ad5dfe33db4f 1-12,14-41,51-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e7ee78da9591afa230ddba832ce793417544b538",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
+  }
+}
