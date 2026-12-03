@@ -1,0 +1,25 @@
+.github/ci/air-vl-csa-1m/retry_verified_aot.py
+  s_5701b95c35c394::t_264936c8a7bb04 1-16,18-20
+  s_5701b95c35c394::t_ea44d1122b86fb 17,21-83
+.github/workflows/ling3-vl-csa-1m-reusable.yml
+  s_5701b95c35c394::t_59331da71e136f 96
+  s_5701b95c35c394::t_264936c8a7bb04 14,35,42-43,85,90-95,108-112,120,155,165
+.github/workflows/ling3-air-vl-csa-1m.yml
+  s_5701b95c35c394::t_264936c8a7bb04 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "19dcf1d538058adc002d08020ee623b9364161c6",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+src/maxtext/configs/models/ling3-flash-vl-csa.yml
+  s_b45be735f17d1c::t_27e6bc2b5eb818 1-19
+src/maxtext/utils/plus_vl_cp.py
+  s_b45be735f17d1c::t_27e6bc2b5eb818 1-3,11
+src/maxtext/checkpoint_conversion/utils/ling3_fp8.py
+  s_b45be735f17d1c::t_27e6bc2b5eb818 76,98
+src/maxtext/configs/types.py
+  s_b45be735f17d1c::t_d5adac2978ebec 5356,5359
+  s_b45be735f17d1c::t_27e6bc2b5eb818 37,299
+src/maxtext/checkpoint_conversion/fullstate/ling3_source.py
+  s_b45be735f17d1c::t_27e6bc2b5eb818 68,70,72,77
+src/maxtext/common/ling3_csa.py
+  s_b45be735f17d1c::t_27e6bc2b5eb818 15-23,31-32,42
+src/maxtext/common/common_types.py
+  s_b45be735f17d1c::t_27e6bc2b5eb818 23,75
+src/maxtext/common/inference_assets.py
+  s_b45be735f17d1c::t_27e6bc2b5eb818 202
+tests/unit/ling3_csa_hf_source_test.py
+  s_b45be735f17d1c::t_27e6bc2b5eb818 39
+src/maxtext/utils/globals.py
+  s_b45be735f17d1c::t_27e6bc2b5eb818 85
+tests/unit/pyconfig_test.py
+  s_b45be735f17d1c::t_27e6bc2b5eb818 157,170-171,176-180
+src/maxtext/checkpoint_conversion/README.md
+  s_b45be735f17d1c::t_9460b32cfc7fe8 40-41,100-107,109-113
+tests/unit/deploy/hf_conversion/ling3_fp8_test.py
+  s_b45be735f17d1c::t_9df275451e28c8 227-235
+tests/unit/inference_assets_test.py
+  s_b45be735f17d1c::t_a281d997aa17bc 199,202,218-219,223
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bbcae2885a30b5ad0ac895a904ae8b0080e24620",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
