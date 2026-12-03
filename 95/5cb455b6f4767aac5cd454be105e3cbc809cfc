@@ -1,0 +1,19 @@
+scripts/ci/baselines/central-vl-256k-sft/ling3-tiny-vl-csa.yaml
+  s_ce9ace17c13414::t_795d2ffd45e6b7 4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "955cb455b6f4767aac5cd454be105e3cbc809cfc",
+  "prompts": {},
+  "sessions": {
+    "s_ce9ace17c13414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a61a-2c93-7361-9c81-e19d003db437",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
