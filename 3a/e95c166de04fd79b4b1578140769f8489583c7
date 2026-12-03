@@ -1,0 +1,52 @@
+docs/perf/tiny-vl-csa-256k-b2.md
+  h_4eaa2209a71a46 15
+docs/perf/tiny-vl-csa-256k-b4.md
+  h_4eaa2209a71a46 9-18
+docs/performance/vit-tiers-partial-offload.md
+  h_4eaa2209a71a46 57
+scripts/ci/tiny_vl_csa_256k.py
+  h_4eaa2209a71a46 2,19-22,31,37-38,43,47,51,63-66,68-73,80-84,87,89-96,98-102,104-135,137-168,171-177,180-223,226-227,231-246
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1018-1020,3834
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1150-1152
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 543,551-553,555,1471-1475
+src/maxtext/layers/normalizations.py
+  h_4eaa2209a71a46 84,90
+src/maxtext/layers/quantizations.py
+  h_4eaa2209a71a46 831,1017
+src/maxtext/layers/segment_splash.py
+  h_4eaa2209a71a46 526-528,989-991,1175-1179
+src/maxtext/layers/vit_tier_offload.py
+  h_4eaa2209a71a46 17-18,36-38,47
+src/maxtext/layers/vit_tier_residuals.py
+  h_4eaa2209a71a46 7,14-15,38,46,58,66-67,71,78
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 669-673,1212-1220,1840,1903,1941-1946,1950-1955,2106-2107,2114-2117,2121-2122,2130,2140-2143,2147
+src/maxtext/trainers/pre_train/aot_diagnostics.py
+  h_4eaa2209a71a46 2,14,17,25,32-37,41-45,49,52-54,58-59,80-81,94,105-107
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1818-1819
+src/maxtext/utils/ga_mla_reduction.py
+  h_4eaa2209a71a46 44-46,148-158
+src/maxtext/utils/gradient_accumulation.py
+  h_4eaa2209a71a46 180-182,185-187,286-288
+tests/unit/fp8_replica_local_test.py
+  h_4eaa2209a71a46 45
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 2-3,9,11-12,16,18,22,24,27-35,37-44,46-107,109,111,114-130,134,136-150,153-185,188,190-204,206,209-213,227-250,252-254,257-263,265-270,272-275,284-285,294-295,297,306-340,342,344-362
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 19,365-376,503,518,528,919,921-923,934,936-941,947,950,952-962,964-965,969,982,984-991,998-1008,1016,1018,1020-1022,1034-1042,1044-1051,1059-1068,1115-1123,1129,1131-1138,1141-1149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3ae95c166de04fd79b4b1578140769f8489583c7",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
