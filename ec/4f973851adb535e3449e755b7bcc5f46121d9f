@@ -1,0 +1,48 @@
+.github/ci/tiny-vl-csa-256k/README.md
+  h_4eaa2209a71a46 1-11
+.github/ci/tiny-vl-csa-256k/ais-baseline.yaml
+  h_4eaa2209a71a46 1-513
+.github/ci/tiny-vl-csa-256k/b2.yaml
+  h_4eaa2209a71a46 1-62
+.github/ci/tiny-vl-csa-256k/prepare.sh
+  h_4eaa2209a71a46 1-23
+.github/workflows/ling3-tiny-vl-csa-256k-b2.yml
+  h_4eaa2209a71a46 1-235
+docs/guides/tiny_vl_256k_csa_ci.md
+  h_4eaa2209a71a46 1-38
+scripts/ci/tiny_vl_csa_1m_aot.py
+  h_4eaa2209a71a46 39-45,47
+scripts/ci/tiny_vl_csa_256k.py
+  h_4eaa2209a71a46 1-235
+scripts/ci/tiny_vl_csa_256k_metrics.py
+  h_4eaa2209a71a46 1-10
+scripts/ci/tiny_vl_csa_256k_subset.py
+  h_4eaa2209a71a46 1-51
+scripts/ci/tiny_vl_csa_256k_tops.py
+  h_4eaa2209a71a46 1-63
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1626-1629
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1017,1638,4939,5006-5018
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1182
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 62-63,65-71,164-174
+tests/unit/dsa_standalone/b2_mega_preset_test.py
+  h_4eaa2209a71a46 1-162
+tests/unit/dsa_standalone/kda_cp_preprocess_remat_test.py
+  h_4eaa2209a71a46 1-214
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 1-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ec4f973851adb535e3449e755b7bcc5f46121d9f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
