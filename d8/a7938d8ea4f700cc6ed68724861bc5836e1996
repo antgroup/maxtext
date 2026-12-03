@@ -1,0 +1,29 @@
+.github/ci/air-vl-csa-1m/recipe.yaml
+  s_5701b95c35c394::t_5c2038a9ea22af 27,29,31,33-35
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_5701b95c35c394::t_5c2038a9ea22af 377-378
+src/maxtext/configs/base.yml
+  s_5701b95c35c394::t_9f2a3a4c15a05c 182
+src/maxtext/configs/types.py
+  s_5701b95c35c394::t_6224cb91720c3e 598
+src/maxtext/layers/ling3_scan_layout.py
+  s_5701b95c35c394::t_4b953c7db66b11 49
+src/maxtext/layers/quantizations.py
+  s_5701b95c35c394::t_e38219af213aa9 1070,1093,1117-1131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d8a7938d8ea4f700cc6ed68724861bc5836e1996",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
