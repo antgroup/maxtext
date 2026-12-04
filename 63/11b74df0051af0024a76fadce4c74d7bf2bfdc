@@ -1,0 +1,27 @@
+docs/reference/core_concepts/tiling.md
+  s_89c701a292eeab::t_3d4edfd7813570 47,72-86,96,98
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_e9087810a8c15f 749-751
+src/maxtext/utils/train_utils.py
+  s_89c701a292eeab::t_a00d8043a06762 36
+src/maxtext/utils/vocabulary_tiling.py
+  s_89c701a292eeab::t_ae7c8f723947d5 18,24,35-153,208-211,214,216,242-244,280,296,358,391-392,396,405-408,410-415,417,423-424
+tests/unit/vocabulary_tiling_cp_test.py
+  s_89c701a292eeab::t_7fabfcf4cb303d 1-124,126,128,130-133,137-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6311b74df0051af0024a76fadce4c74d7bf2bfdc",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
