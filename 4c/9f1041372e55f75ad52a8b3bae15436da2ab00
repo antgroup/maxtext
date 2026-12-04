@@ -1,0 +1,18 @@
+docs/DELIVERY_EP_INPUT_MASK_20261204.md
+  h_6883ea9fa624e7 1-36
+src/maxtext/layers/moe.py
+  h_6883ea9fa624e7 35,712,717,879-880,1297,1535-1571,1600,1609-1620,1725-1728,1814-1824,1931-1935,1946-1948,1970,1975,2122,2722-2733,2776
+src/maxtext/training_engine/maxtext_engine.py
+  h_6883ea9fa624e7 38,192-226,2733-2739,2748-2750,2958,3755,3832-3840,3859-3867,3879-3884,3891-3895,3924,3949
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4c9f1041372e55f75ad52a8b3bae15436da2ab00",
+  "prompts": {},
+  "humans": {
+    "h_6883ea9fa624e7": {
+      "author": "问樵 <wenqiao.hys@antgroup.com>"
+    }
+  }
+}
