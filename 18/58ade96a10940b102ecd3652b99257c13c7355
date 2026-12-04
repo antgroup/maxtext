@@ -1,0 +1,36 @@
+tests/unit/vit_splash_residuals_test.py
+  s_eec0cd42af5112::t_ce39d4c346dcde 1-10,12-173,175-194
+  s_eec0cd42af5112::t_6f9bb71cd06239 174,195
+  s_eec0cd42af5112::t_4a2e26f8736ae6 226-228
+  s_eec0cd42af5112::t_0c44602148e9ed 11
+  s_eec0cd42af5112::t_bb2ae7ac99ed09 196-198,223-225
+  s_eec0cd42af5112::t_e02c2a5aca0443 229-231
+  s_eec0cd42af5112::t_66d615e0c880dd 199-222,232-244
+src/maxtext/layers/attention_op.py
+  s_eec0cd42af5112::t_ed0625ce17c8d0 686,1716-1726,2352-2366
+src/maxtext/layers/remat_utils.py
+  s_eec0cd42af5112::t_6b5bc55dc882e1 47-58
+src/maxtext/models/ling3_vl.py
+  s_eec0cd42af5112::t_4a57aebff96080 576-579,582-593,719-720
+docs/guides/ling3_vl_vision_attention.md
+  s_eec0cd42af5112::t_66d615e0c880dd 142-172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1858ade96a10940b102ecd3652b99257c13c7355",
+  "prompts": {},
+  "sessions": {
+    "s_eec0cd42af5112": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b06b-ab70-79b3-aa17-26f7a0921af7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_66d615e0c880dd": 5
+  }
+}
