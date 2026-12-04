@@ -1,0 +1,18 @@
+.github/ci/tiny-vl-csa-256k/README.md
+  h_4eaa2209a71a46 4-5,73-78
+.github/ci/tiny-vl-csa-256k/ais-baseline.yaml
+  h_4eaa2209a71a46 1,7
+.github/workflows/ling3-tiny-vl-csa-256k-h200.yml
+  h_4eaa2209a71a46 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9e18fafe319f22f32597035a2467e92dcc65db54",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+tests/unit/antvl/nlp_attention_test.py
+  s_5701b95c35c394::t_9c7e87db6ca2e1 98,101,112,117
+  s_5701b95c35c394::t_055329c2ebc823 99-100,113-115
+  s_5701b95c35c394::t_ba95b0a49da2f4 66-68
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_5701b95c35c394::t_3d20fdb5e715a5 225
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_5701b95c35c394::t_055329c2ebc823 401
+.github/ci/air-vl-csa-1m/vldata.yaml
+  s_5701b95c35c394::t_a2fee795548e2d 2512
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1fb1ece58d2788f7379c008337ba22996a2258bf",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

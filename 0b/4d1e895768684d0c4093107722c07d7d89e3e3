@@ -1,0 +1,14 @@
+scripts/ci/compile_vl_buckets.py
+  h_4eaa2209a71a46 81-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0b4d1e895768684d0c4093107722c07d7d89e3e3",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

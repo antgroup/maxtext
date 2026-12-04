@@ -1,0 +1,33 @@
+docs/guides/dsa_prepared_training_bridge.md
+  s_7192862f72cb60::t_246ee4950f81fc 138-143
+tests/unit/dsa_mla_tops_test.py
+  s_7192862f72cb60::t_4ee932056bcb0c 375,388,396-399,406-416
+src/maxtext/configs/types.py
+  s_7192862f72cb60::t_7aef2ae0825a22 1020,5186,5188
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_7192862f72cb60::t_b86456c44119cf 120
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_7192862f72cb60::t_f1cf89a1173112 754
+src/maxtext/layers/dsa_production.py
+  s_7192862f72cb60::t_317b8dd97aae90 276-289,297
+src/maxtext/models/models.py
+  s_7192862f72cb60::t_c44a8216ad5cb1 396-399
+src/maxtext/trainers/pre_train/train.py
+  s_7192862f72cb60::t_e33946cebeb7ec 413-416
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1b1f4ede2cdc6691aee6e07e25e91e145c02c110",
+  "prompts": {},
+  "sessions": {
+    "s_7192862f72cb60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2123b-15bd-71e2-8ba1-98138cab3276",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

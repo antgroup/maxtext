@@ -1,0 +1,22 @@
+.agents/skills/cpu-dataloader-replay/SKILL.md
+  h_4eaa2209a71a46 1-38
+.agents/skills/cpu-dataloader-replay/agents/openai.yaml
+  h_4eaa2209a71a46 1-6
+.agents/skills/cpu-dataloader-replay/references/implementation.md
+  h_4eaa2209a71a46 1-68
+.agents/skills/gke-partial-training-data-sync/SKILL.md
+  h_4eaa2209a71a46 1-28
+.agents/skills/gke-partial-training-data-sync/references/implementation.md
+  h_4eaa2209a71a46 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b9a709991243bfff906b296609cd1c1bba8cc443",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

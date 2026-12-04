@@ -1,0 +1,27 @@
+tests/unit/router_algorithm_metrics_test.py
+  s_08cd5f40b59e6a::t_f93d88959dbff0 605-607,618-621,625,633-634,637-640
+  s_08cd5f40b59e6a::t_624e166db85232 38-43,441-447
+  s_08cd5f40b59e6a::t_010e78c1f7f2a2 608-617,626-627,630-631
+  s_08cd5f40b59e6a::t_f188d2ad600ffd 632,635-636,641-645,888
+  s_08cd5f40b59e6a::t_eb15f05bf6d9d9 622-624,628-629
+src/maxtext/trainers/pre_train/router_metrics.py
+  s_08cd5f40b59e6a::t_b5ee8003aab46e 30-31,39-40,47-57,98-109,111,113,130-139,145-158
+src/maxtext/trainers/pre_train/train.py
+  s_08cd5f40b59e6a::t_08f15dc16594ed 785-790,799,831,948-957,1129-1136,1149,1232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "01fd02759dc72fe41f54a338c9209da60146cb39",
+  "prompts": {},
+  "sessions": {
+    "s_08cd5f40b59e6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2311a-0595-7972-8fa9-24892e346d79",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

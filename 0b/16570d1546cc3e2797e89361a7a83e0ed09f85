@@ -1,0 +1,20 @@
+tests/unit/antvl/build_nlp_source_lengths_test.py
+  h_4eaa2209a71a46 1-47
+tests/unit/antvl/nlp_sharing_test.py
+  h_4eaa2209a71a46 14-15,55-197
+tools/antvl/DUMP_AND_PARITY.md
+  h_4eaa2209a71a46 688-720
+tools/antvl/build_nlp_source_lengths.py
+  h_4eaa2209a71a46 1-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0b16570d1546cc3e2797e89361a7a83e0ed09f85",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

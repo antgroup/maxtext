@@ -1,0 +1,45 @@
+src/maxtext/tools/hlo/cost/basic_op_costs.h
+  s_89c701a292eeab::t_4df58e13f7198b 43-65
+  s_89c701a292eeab::t_56ddb389e26ebd 1-2,5,7-41,66-67,84,86-89,92-93
+  s_89c701a292eeab::t_8488604c9ece91 42
+  s_89c701a292eeab::t_ca77c98d1d928f 3-4,6,68-83,85,90-91
+src/maxtext/tools/hlo/cost/tc_fallback_design.md
+  s_89c701a292eeab::t_550600fbd07129 14,18
+  s_89c701a292eeab::t_8488604c9ece91 11-13,15-17,19
+tests/unit/hlo/hlo_cost_model_test.py
+  s_89c701a292eeab::t_2906e1311718d0 363,371,886-899
+  s_89c701a292eeab::t_811a6f31e4c913 900
+src/maxtext/tools/hlo/cost/tpu7x_op_costs.cc
+  s_89c701a292eeab::t_ca77c98d1d928f 1-72,76-141
+  s_89c701a292eeab::t_8488604c9ece91 73-75
+src/maxtext/tools/hlo/cost/calibrated_costs.cc
+  s_89c701a292eeab::t_ca77c98d1d928f 596,656-663,666-670,673,675,680-686,689-690,693-694,698,703-705,711,713,1213,1216,1320,1380-1381,1393,1406-1407,1424,1440,1442-1443,1446-1447,1449,1471-1475,1484
+  s_89c701a292eeab::t_8488604c9ece91 1189-1191,1197,1207
+  s_89c701a292eeab::t_4df58e13f7198b 104-111,828-829,847-849,874-876,906-907,954-956,1044-1045,1063-1064,1170-1171,1176-1177,1182-1183,1210-1211,1214-1215,1231-1232,1295-1296,1318-1319,1321,1325-1326,1342,1370-1373,1448,1450,1453-1455,1494,1512
+  s_89c701a292eeab::t_550600fbd07129 1343-1344,1451-1452,1530-1535,1537-1543
+  s_89c701a292eeab::t_56ddb389e26ebd 12,71,73,827,833,835,837,878,881,884,896,900-901,937,1008,1018-1019,1041-1043,1046-1048,1050,1062,1065,1067,1122-1126,1134,1165,1167,1173,1179,1228,1239,1242,1246,1252-1253,1256,1262,1265,1268,1272,1275,1336
+src/maxtext/tools/hlo/cost/basic_op_costs.cc
+  s_89c701a292eeab::t_ca77c98d1d928f 5,7-8
+  s_89c701a292eeab::t_56ddb389e26ebd 1-4,6,9-12
+src/maxtext/tools/hlo/runtime/loader.py
+  s_89c701a292eeab::t_ca77c98d1d928f 91
+  s_89c701a292eeab::t_4df58e13f7198b 90
+src/maxtext/tools/hlo/scripts/README.md
+  s_89c701a292eeab::t_dfe0eda862ba3e 55-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "976d789075f8e1232abd30c1ff7846dcf0bc1170",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

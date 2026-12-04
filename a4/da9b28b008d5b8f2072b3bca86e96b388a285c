@@ -1,0 +1,29 @@
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_9717d417811e06 345-347,623-625
+  s_89c701a292eeab::t_223e981cc42fe0 358-359,490-491,498-528,570,596,598,661-662,687-688,714-716
+  s_89c701a292eeab::t_4705659b03b959 13,213
+  s_89c701a292eeab::t_2b604ab916a7df 545-546,548-549,551-552,554-562,564,567,569,574-595,597,599-609,612-617,645-646
+tests/unit/hlo/hlo_rs_template_verifier_test.py
+  s_89c701a292eeab::t_60da15d257fd0f 636-646,652-654,660-670
+  s_89c701a292eeab::t_885411bfbe5963 671-684,690-691,693-695,701-733,735-737,744-756,760-797
+  s_89c701a292eeab::t_bba7d62446230d 455,470,473-487,508
+  s_89c701a292eeab::t_4d7323304fe666 647-651,655-659,685-689,692,696-700,734,738-743,757-759
+src/maxtext/tools/hlo/scripts/verify_dcn_payload.py
+  s_89c701a292eeab::t_9a20c2c96c0919 24-31,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a4da9b28b008d5b8f2072b3bca86e96b388a285c",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

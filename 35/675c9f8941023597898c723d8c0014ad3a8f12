@@ -1,0 +1,36 @@
+.github/ci/tiny-vl-csa-256k/b5.yaml
+  h_4eaa2209a71a46 1-66
+.github/ci/tiny-vl-csa-256k/b51.yaml
+  h_4eaa2209a71a46 1-69
+.github/workflows/ling3-tiny-vl-csa-256k-b5.yml
+  h_4eaa2209a71a46 1-235
+.github/workflows/ling3-tiny-vl-csa-256k-b51.yml
+  h_4eaa2209a71a46 1-235
+docs/perf/tiny-vl-csa-256k-b51.md
+  h_4eaa2209a71a46 1-38
+scripts/ci/tiny_vl_csa_256k.py
+  h_4eaa2209a71a46 65,159
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 428
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1648-1651
+src/maxtext/layers/decoders.py
+  h_4eaa2209a71a46 1298-1305
+src/maxtext/layers/remat_utils.py
+  h_4eaa2209a71a46 125-142,145-148
+tests/unit/remat_utils_test.py
+  h_4eaa2209a71a46 152-177
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 330-382
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "35675c9f8941023597898c723d8c0014ad3a8f12",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

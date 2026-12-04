@@ -1,0 +1,22 @@
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_3acc833b37012b::t_91bf02509c7827 295-297
+  s_3acc833b37012b::t_b6f2d9ec5eac3f 283-294,298-318
+src/maxtext/layers/dsa_production.py
+  s_3acc833b37012b::t_b6f2d9ec5eac3f 1009-1013
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "aa6f3ce853bc05964fb9a12a8e2e2ab623e2a1ed",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

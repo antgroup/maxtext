@@ -1,0 +1,55 @@
+tests/unit/hlo/hlo_single_sc_rs_test.py
+  s_89c701a292eeab::t_c19890e7737c4c 86-87
+  s_89c701a292eeab::t_df38469c4997e3 13,98,109-110
+  s_89c701a292eeab::t_73e39bb979668c 81-85,88-97,99-108,111
+src/maxtext/tools/hlo/bindings/patch_bridge.py
+  s_89c701a292eeab::t_94be256f0e0c6a 66
+src/maxtext/tools/hlo/ir/hlo_editor.cc
+  s_89c701a292eeab::t_94be256f0e0c6a 376-377,464
+  s_6b61d2fa0a4398::t_d57f1ba6e448c7 465
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  s_89c701a292eeab::t_73e39bb979668c 904-920
+src/maxtext/tools/hlo/serialization/patch.h
+  s_89c701a292eeab::t_94be256f0e0c6a 7,43-44
+src/maxtext/tools/hlo/ir/hlo_editor.h
+  s_89c701a292eeab::t_94be256f0e0c6a 28-29
+src/maxtext/tools/hlo/scripts/verify_schedule_equivalence.py
+  s_89c701a292eeab::t_94be256f0e0c6a 452-453
+src/maxtext/tools/hlo/serialization/patch.cc
+  s_89c701a292eeab::t_94be256f0e0c6a 27,77-78,355-356
+  s_6b61d2fa0a4398::t_b8e7190eca0fcf 357
+src/maxtext/tools/hlo/analysis/core_assignment.cc
+  s_89c701a292eeab::t_1b73e7e58d3679 18-22,398,407,427,549
+src/maxtext/tools/hlo/scheduling/runtime_order.cc
+  s_89c701a292eeab::t_1b73e7e58d3679 261
+src/maxtext/tools/hlo/runtime/loader.py
+  s_89c701a292eeab::t_94be256f0e0c6a 48
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_post_stage.cc
+  s_89c701a292eeab::t_94be256f0e0c6a 6,275-283,286-287
+  s_6b61d2fa0a4398::t_d57f1ba6e448c7 284-285
+  s_6b61d2fa0a4398::t_cf06309351e426 242-243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a45094f2cd529a8588de615f7e45d8172f21a081",
+  "prompts": {},
+  "sessions": {
+    "s_6b61d2fa0a4398": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23255-e7e4-7c71-bf77-86b0d0707fff",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+docs/performance/vit-tiers-partial-offload.md
+  h_4eaa2209a71a46 1-25
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 405,1419-1421,1623-1625
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 548-550,1563-1570,3771-3775,3826,3828,4921,5550-5569
+src/maxtext/layers/attention_kda.py
+  h_4eaa2209a71a46 41,976-978
+src/maxtext/layers/linears.py
+  h_4eaa2209a71a46 295
+src/maxtext/layers/quantizations.py
+  h_4eaa2209a71a46 773,777,779-782,828-834,1017-1018
+src/maxtext/layers/remat_utils.py
+  h_4eaa2209a71a46 118-124
+src/maxtext/layers/vit_cp_local.py
+  h_4eaa2209a71a46 75-77
+src/maxtext/layers/vit_tier_offload.py
+  h_4eaa2209a71a46 1-66
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 47-67,328-332,371-372,388-399,619,621-623,650-651,657-661,672-674,688,691-692,710,715,1755-1758,1765-1766,1772-1786,1815-1816,1838-1848,1864-1888,1890-1897,1921-1961,1963-2022,2039-2051
+tests/unit/fp8_replica_local_test.py
+  h_4eaa2209a71a46 39,45-46,72,91,95,150-181
+tests/unit/remat_utils_test.py
+  h_4eaa2209a71a46 23,58-151
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 20,434-436,475-510,513-518,892-1083
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a91f7637a6e102b97bc358c42dbd66735c33150c",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32-nightly.yml
+  s_987e70a603a113::t_aac9a4c340c492 1,5-6,13,17-31,36-37
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_987e70a603a113::t_aac9a4c340c492 2,27-34,105-112,173,177-198
+tests/unit/antvl/media_read_reuse_test.py
+  s_987e70a603a113::t_aac9a4c340c492 453
+tests/unit/ling3_tiny_vl_32k_perf_config_test.py
+  s_987e70a603a113::t_aac9a4c340c492 1-71
+tests/unit/retained_jobsets_test.py
+  s_987e70a603a113::t_aac9a4c340c492 174,180-227
+tests/unit/spike_monitor_test.py
+  s_987e70a603a113::t_aac9a4c340c492 282-299
+tests/unit/tiny_vl_checkpoint_defaults_test.py
+  s_987e70a603a113::t_aac9a4c340c492 54-55,68
+tests/unit/submit_dynamic_slicing_test.py
+  s_987e70a603a113::t_aac9a4c340c492 7,25-36
+  s_987e70a603a113::t_3a82e63379b775 37-38
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_987e70a603a113::t_aac9a4c340c492 21-48,63-64,69,239
+tests/unit/vl_resolved_dataset_workflow_test.py
+  s_987e70a603a113::t_aac9a4c340c492 17
+tests/unit/vl_packing_tiers_test.py
+  s_987e70a603a113::t_aac9a4c340c492 1-848
+tests/unit/central2_storage_migration_test.py
+  s_987e70a603a113::t_aac9a4c340c492 36-40
+docs/guides/loss_validation_ci_workflow.md
+  s_987e70a603a113::t_aac9a4c340c492 1-76
+tests/unit/vl_cost_balanced_placement_test.py
+  s_987e70a603a113::t_aac9a4c340c492 704-730
+scripts/ci/ling3_tiny_vl_256k_runtime_summary.py
+  s_987e70a603a113::t_aac9a4c340c492 1-74
+scripts/submit/presets.py
+  s_987e70a603a113::t_aac9a4c340c492 653
+scripts/submit/k8s_templates.py
+  s_987e70a603a113::t_aac9a4c340c492 1182-1183
+tests/unit/aot_shaped_batch_type_test.py
+  s_987e70a603a113::t_aac9a4c340c492 1-59
+tests/unit/ling3_vl_synthetic_test.py
+  s_987e70a603a113::t_aac9a4c340c492 459-460,462-463,469-561
+  s_987e70a603a113::t_89a83f9af7dd6b 562-563
+tests/unit/router_cp_loss_test.py
+  s_987e70a603a113::t_aac9a4c340c492 203
+tests/unit/tiny_vl_ci_review_test.py
+  s_987e70a603a113::t_aac9a4c340c492 35,59,136,243,248-255,408-410,422-430,433,649
+tests/unit/vl_launcher_revision_test.py
+  s_987e70a603a113::t_aac9a4c340c492 139-142,152-156
+  s_987e70a603a113::t_2ebb996409681c 157-159
+docs/guides.md
+  s_987e70a603a113::t_aac9a4c340c492 87
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  s_987e70a603a113::t_aac9a4c340c492 11,31-32,149-157,164-173,185-186,188-193,198-204,210-213,339-342,349,355,486-492,505-506
+scripts/ci/retained_jobsets.py
+  s_987e70a603a113::t_aac9a4c340c492 1,24-25,119-130,145,149-177,179,190-191,201,203-204,207
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_987e70a603a113::t_aac9a4c340c492 1-1150
+.github/workflows/ci_resource_cleanup.yml
+  s_987e70a603a113::t_aac9a4c340c492 9,15,30,41,75-82
+  s_987e70a603a113::t_d5478f59531347 83
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_987e70a603a113::t_aac9a4c340c492 67-134,537,549,560-561,567-572,574-577,585-588,612-616
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_987e70a603a113::t_aac9a4c340c492 168-172,177-178,186-189,254,264-300
+  s_987e70a603a113::t_89a9f59b7bb6c9 301
+.github/workflows/ling3-tiny-vl-gbs1024.yml
+  s_987e70a603a113::t_aac9a4c340c492 12,43
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_987e70a603a113::t_aac9a4c340c492 1021-1072,1226,1285-1350
+  s_987e70a603a113::t_5d72d4de22aae6 1351-1352
+tests/unit/antvl/global_placement_simulation_test.py
+  s_987e70a603a113::t_aac9a4c340c492 87-91,97,101-104,106,113-118,120,164-165,180,219-229,244-246
+.github/workflows/ling3-tiny-vl-gbs1024-reusable.yml
+  s_987e70a603a113::t_aac9a4c340c492 12,398
+src/maxtext/configs/base.yml
+  s_987e70a603a113::t_64c4264fdd2f9d 1420-1421
+src/maxtext/configs/experiments/ling3-tiny-vl-32k-perf.yml
+  s_987e70a603a113::t_8f4653901c8fee 1-94
+src/maxtext/configs/types.py
+  s_987e70a603a113::t_68a7f5d02327ed 2127-2143,3778-3798,5464-5477
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_987e70a603a113::t_584ac75cd18835 439
+src/maxtext/input_pipeline/vit_tile_balance.py
+  s_987e70a603a113::t_ff8d5e1f6ca3e8 17,24-32,55-153,310-314,335
+src/maxtext/input_pipeline/vit_tile_cost.py
+  s_987e70a603a113::t_4aaa90eb0ad87a 11,205-279
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_987e70a603a113::t_2f941dc146b418 145-185,1058-1080,1730-1737,1763-1771,1945-1950,1955-1967,1970,1983,1991
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_987e70a603a113::t_c4c70ff77b5216 281,285-291,396-416,1315-1323
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_987e70a603a113::t_1f63b2fe329ec4 47-57,132-139,184-197,216-220,322-323,338-339,1216,1230-1232,1238,1242-1268,1275-1279,1282-1295,1326-1329,1334-1338,1341-1343,1349-1351,1354,1356,1361-1367,1389,1416-1423,1447,1449-1452,1471-1504
+src/maxtext/input_pipeline/vl_synthetic_data_processing.py
+  s_987e70a603a113::t_967bef6dbb08e0 34,317,369-372,400-401
+src/maxtext/layers/vit_cp_local.py
+  s_987e70a603a113::t_e5af04fd810917 1-81
+src/maxtext/models/ling3_vl.py
+  s_987e70a603a113::t_bd2757cd6ded59 25,42,223-231,431-432,469-548,600-615,639-641,644-646,870-875,915-922,931,968,971-974,1004,1121,1134,1137-1139,1174,1191-1192,1210-1213,1230-1270,1511-1733,1753-1758,1760-1761,1769-1789,1792-1796,1801-1818,1823-1824,1834-1837
+src/maxtext/multimodal/training.py
+  s_987e70a603a113::t_cb087dc6ba371e 124-130
+src/maxtext/trainers/pre_train/train.py
+  s_987e70a603a113::t_da524752cc8b47 1418-1423
+src/maxtext/utils/maxtext_utils.py
+  s_987e70a603a113::t_3ac7a62116b9c2 144-149,153,156-163
+src/maxtext/utils/sharding.py
+  s_987e70a603a113::t_a505abb6773524 119-124
+src/maxtext/utils/spike_monitor.py
+  s_987e70a603a113::t_aed8ba1945abab 151-164
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e951773397970861669839641c26e90469161e85",
+  "prompts": {},
+  "sessions": {
+    "s_987e70a603a113": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f55-0841-79c2-b259-10187d41fcb2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

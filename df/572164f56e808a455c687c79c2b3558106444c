@@ -1,0 +1,77 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_89c701a292eeab::t_7abc265d7d705b 444,453-454
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  s_89c701a292eeab::t_3af88b7a6da3c3 147-150
+src/maxtext/common/common_types.py
+  s_89c701a292eeab::t_598962ba7acbc1 110-114
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_c42df95e3a7db4 1414,1420-1421
+src/maxtext/configs/types.py
+  s_89c701a292eeab::t_e139466535c5a6 3700-3704,3746-3748,3752-3757,4786-4787,5304-5336
+src/maxtext/input_pipeline/antvl/builder.py
+  s_89c701a292eeab::t_db12e6dfaed8c0 328,388
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_89c701a292eeab::t_e613f637f94635 337-338,342-343,369,376,395-396,618,641
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_89c701a292eeab::t_b8878c89364832 13,17,20,33-34,40,44,48-49,54-56,64,67,69-71,93,96,114-124,126-129,150,173,183-185,187,289,310-352,359,374,376,379-387,389-403,405,407-419,429-430,435
+src/maxtext/input_pipeline/antvl/lazy_segment_cache.py
+  s_89c701a292eeab::t_ce3948f3e69a13 1-380
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_89c701a292eeab::t_7163528c316491 1095,1131-1133,1137,1150-1152,1202,1212-1216
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_89c701a292eeab::t_fbb00a0660b3fe 328-329,354-356,358,383-406
+src/maxtext/input_pipeline/antvl/preprocessing_coordinator.py
+  s_89c701a292eeab::t_0916a571382e26 10,29,50-57,61,68-69,121,149-154,161-175,182-183,188-190,192-193,225,230-231,238-239,263-268
+src/maxtext/input_pipeline/antvl/processors.py
+  s_89c701a292eeab::t_fac32d84b5d38d 32,1055-1056,1075-1081
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_89c701a292eeab::t_4a4168f353d650 7,13-15,17-18,61-71,115-123,126,168,198,226,277,286,290-292,347,350-351,354,358-362,364,366-378,385-392,396-397,446,507-573,639-640,643-644,646-647
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_89c701a292eeab::t_3b6591d39e939a 34-39,88,106-107,110-119,185,298-306,310-316,318-322,374,386-388,500-501,504,541-546,593-596,598,739-763,765,863-865,1012,1023-1025,1445-1446,1453,1506,1554,1575-1598,1616-1624,1627-1628,1644,1652-1653,1766-1778,1780-1800,1802-1805,1807-1808,1810,1817,1823,1833-1838,1840,1890,1896-1904,1906-1911,1928-1929,1933-1934,1936-1943,2051-2052,2077-2078,2194,2197-2209,2213,2215,2228-2233,2340-2341,2401-2402,2430,2439-2441,2547-2555,2616,2632-2637,2664-2687,2704,2706
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_89c701a292eeab::t_d56133aba3ef2b 513-532,1251-1256
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_89c701a292eeab::t_b4d3ac1bfc51d9 6-11,19-23,25-26,57,59,61,69,80-83,96,104,106-108,121-125,202-206,224-227,239-240,263-265,269-274,276-286,292,304,310-329,366-394,443-447,449,467-471,501,508,519,521,523,528,532-533,540,547-549,551-553,558,560-562,566-569,572,576,578,581-583,602,621,627-629,631,636-643,646-648,651-679,706,708,710-714,728-733,735-741,743-745,752-753,756-764,766,768-769,774-776,782,784-788,792,796-896,908-1119,1131-1133,1140,1146-1166,1168,1170,1172-1173,1176-1182,1187-1193,1201,1203-1204,1265,1268-1269,1277,1281,1289,1297,1299,1302,1304,1313-1315,1336-1340,1372-1403
+src/maxtext/layers/attention_mla.py
+  s_89c701a292eeab::t_301da11d7d44cd 1132
+src/maxtext/layers/dsa_production.py
+  s_89c701a292eeab::t_f1792bba8adb15 850,891-892,902-903,954,1031-1038,1051,1079,1089-1111,1135,1155
+src/maxtext/multimodal/training.py
+  s_89c701a292eeab::t_e1101fe47b3bfa 192,194-195,197,204-205
+src/maxtext/trainers/pre_train/train.py
+  s_89c701a292eeab::t_f5bb1db4edea5a 53,409,940
+src/maxtext/utils/sharding.py
+  s_89c701a292eeab::t_25bdf426e26e69 85-88
+tests/unit/antvl/global_placement_simulation_test.py
+  s_89c701a292eeab::t_cb6fb2f71a890d 24,32-42,90-93,97-98,108-111,116,122-128,148,182-184,187-188,190-192,198-199,202
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_89c701a292eeab::t_e09f19420624a9 1-359
+tests/unit/antvl/media_read_reuse_test.py
+  s_89c701a292eeab::t_28e799feedfdd9 13,402-403,411-457
+tests/unit/antvl/preprocessing_coordinator_test.py
+  s_89c701a292eeab::t_8d48bc364de13e 10,16,20-44,108
+tests/unit/dsa_standalone/production_adapter_test.py
+  s_89c701a292eeab::t_ab672540a34d1a 782-816
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_89c701a292eeab::t_2fe12aa87047e2 71-72
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_89c701a292eeab::t_67958f477c4d99 36,1048,1062-1065,1084,1108,1111,1119-1120,1128-1133,1170,1180-1181,1189-1190,1226
+tests/unit/vl_cost_balanced_placement_test.py
+  s_89c701a292eeab::t_007a79979699ed 5,12-13,23,49-172,492-495,553-583
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df572164f56e808a455c687c79c2b3558106444c",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

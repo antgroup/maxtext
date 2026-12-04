@@ -1,0 +1,21 @@
+.github/workflows/ling3-plus-vl-256k-validation.yml
+  s_3b92ab9695b27e::t_b377e5ea12c62c 1,4-7,10-19,21,31,34-37
+.github/workflows/ling3-plus-vl-256k-kda-all-gather.yml
+  s_3b92ab9695b27e::t_b377e5ea12c62c 1,4-7,10-19,21,31,34,36-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f981c61fa176bf90b56f8844df8e2f32cf248ba6",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

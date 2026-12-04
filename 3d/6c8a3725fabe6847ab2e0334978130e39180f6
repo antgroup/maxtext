@@ -1,0 +1,23 @@
+tests/unit/rechunk_checkpoint_test.py
+  s_bde14a126db46e::t_8d61c2a5878872 20,165
+  s_bde14a126db46e::t_e71104c3f4209d 166-192
+  s_bde14a126db46e::t_2c943ac3b4430b 193-194
+src/maxtext/checkpoint_conversion/rechunk_checkpoint.py
+  s_bde14a126db46e::t_60d444d427ace9 75,123,136-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3d6c8a3725fabe6847ab2e0334978130e39180f6",
+  "prompts": {},
+  "sessions": {
+    "s_bde14a126db46e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a207b3-2760-7590-babf-78bb2d4b9ff5",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+docs/guides/dsa_prepared_training_bridge.md
+  s_b45be735f17d1c::t_11ca773ace2dd7 980-982,989-993,1006-1012
+src/maxtext/checkpoint_conversion/README.md
+  s_b45be735f17d1c::t_91992d6669b73d 108-124
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  s_b45be735f17d1c::t_7607d5489833bc 1032-1034
+src/maxtext/configs/types.py
+  s_b45be735f17d1c::t_30428d5ed43ada 1001-1004,5358-5361,5364-5365
+tests/unit/megatron_dcp_source_test.py
+  s_b45be735f17d1c::t_5c4a167b5f7e6d 1059,1061-1064
+tests/unit/optimizers_test.py
+  s_b45be735f17d1c::t_f729019d077a9f 369-370,373-375,403-428
+tests/unit/pyconfig_test.py
+  s_b45be735f17d1c::t_9cd170f4d842b1 182-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9965847b6c791326ffd47be7a4ee18f71df57bf0",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

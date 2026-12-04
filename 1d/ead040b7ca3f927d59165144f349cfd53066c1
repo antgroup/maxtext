@@ -1,0 +1,28 @@
+src/maxtext/layers/moe.py
+  s_3acc833b37012b::t_3fc8bf5e4b3761 430-439,1207,1215-1217,1517,1520-1521,1791,1808,1814,1818,2307-2310,2350-2351,2353,2365,2367,3021,3033-3036,3133,3147,3149,3175-3176,3315,3352
+  s_3acc833b37012b::t_c2d8d59e15aca5 1269,1280,1874,1954
+  s_3acc833b37012b::t_bf43c4d9c4abc2 1906,1943,1952
+  s_3acc833b37012b::t_035e17bf6a1502 1955
+src/maxtext/models/ling3.py
+  s_3acc833b37012b::t_3dd721808373c3 417-421
+  s_3acc833b37012b::t_53619168b5467c 28
+src/maxtext/trainers/pre_train/mtp_alignment_probe.py
+  s_3acc833b37012b::t_3dd721808373c3 37-40,142,224-229
+  s_3acc833b37012b::t_53619168b5467c 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1dead040b7ca3f927d59165144f349cfd53066c1",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
