@@ -2,12 +2,14 @@ tests/unit/hlo/hlo_dcn_batches_test.py
   s_0e9fa4c8cce281::t_a8a8739f973767 163
   s_0e9fa4c8cce281::t_f81b402e755784 9,161-162,164-211
   s_fad41e35eca43d::t_6b343c35b44f17 212
+  s_2481f479ce0cf9::t_b61326e9fc7760 212
 src/maxtext/tools/hlo/analysis/hlo_semantics.cc
   s_0e9fa4c8cce281::t_ceb412c28d6471 8,171,397-398,400,402-403,406-431,722-723,725,729-730,732,737-738,751
 tests/unit/hlo/hlo_scheduling_catalog_test.py
   s_0e9fa4c8cce281::t_54a2adcfc3cd1b 125
   s_0e9fa4c8cce281::t_6b5b0f7203294b 13,109-124,126-131
   s_fad41e35eca43d::t_5fa7aa8421defc 132-133
+  s_0e9fa4c8cce281::t_b5158f4989c633 132-133
 src/maxtext/tools/hlo/bindings/module_bridge.py
   h_44a71ae2c427b5 87,170,201,343,363,423
   s_0e9fa4c8cce281::t_15a54b7cb69133 279,284,292
@@ -22,6 +24,7 @@ tests/unit/hlo/hlo_resource_cost_context_test.py
   s_0e9fa4c8cce281::t_f81b402e755784 95-115
 tests/unit/hlo/hlo_collective_post_stage_test.py
   s_0e9fa4c8cce281::t_fa836a3f4ee3ce 326
+  h_44a71ae2c427b5 21,61-96,957
 src/maxtext/tools/hlo/bindings/pass_api.cc
   s_0e9fa4c8cce281::t_15a54b7cb69133 384
 tests/unit/hlo/hlo_collective_pre_stage_test.py
@@ -38,6 +41,8 @@ tests/unit/hlo/hlo_scheduling_graph_test.py
   s_0e9fa4c8cce281::t_f81b402e755784 205-213,223,324-326
 src/maxtext/tools/hlo/bindings/runtime_api.cc
   s_0e9fa4c8cce281::t_15a54b7cb69133 465,572
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  h_44a71ae2c427b5 91-95,207,293-297,583-584,586,1215-1216,1259,1272-1273,1283-1284,2760-2761,2764-2769,2819
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -57,6 +62,14 @@ src/maxtext/tools/hlo/bindings/runtime_api.cc
         "model": "gpt-6.1-sol"
       },
       "human_author": null
+    },
+    "s_2481f479ce0cf9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e831-97fd-7b80-bd5d-5732f9cd0745",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
     "s_fad41e35eca43d": {
       "agent_id": {

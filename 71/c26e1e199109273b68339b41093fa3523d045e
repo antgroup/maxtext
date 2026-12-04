@@ -1,0 +1,53 @@
+.github/ci/air-vl-csa-1m/vl-common.enc.json
+  s_5701b95c35c394::t_195a96dea5c2ac 1
+.github/ci/air-vl-csa-1m/README.md
+  s_5701b95c35c394::t_195a96dea5c2ac 1-11
+.github/ci/air-vl-csa-1m/vldata.yaml
+  s_5701b95c35c394::t_195a96dea5c2ac 1-3143
+tests/unit/first_last_layers_bf16_test.py
+  s_5701b95c35c394::t_195a96dea5c2ac 206-222
+.github/ci/air-vl-csa-1m/stage_keys.py
+  s_5701b95c35c394::t_195a96dea5c2ac 1-20
+tests/unit/tiny_vl_csa_1m_loss_test.py
+  s_5701b95c35c394::t_195a96dea5c2ac 91-105
+.github/ci/air-vl-csa-1m/gpu-loss-360732654.csv
+  s_5701b95c35c394::t_195a96dea5c2ac 1-4234
+scripts/ci/tiny_vl_csa_1m.py
+  s_5701b95c35c394::t_195a96dea5c2ac 1,21-26,36,57,138-139,163-199,201,213,244-250,263
+.github/workflows/ling3-air-vl-csa-1m.yml
+  s_5701b95c35c394::t_195a96dea5c2ac 1-23
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_5701b95c35c394::t_195a96dea5c2ac 31-40
+.github/workflows/ling3-vl-csa-1m-reusable.yml
+  s_5701b95c35c394::t_195a96dea5c2ac 1-208
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_5701b95c35c394::t_195a96dea5c2ac 3,8-10,49,52,55,57-58,60,64,74,99,101-110,112,115,119,123-124,134,151,173,193-195
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_5701b95c35c394::t_195a96dea5c2ac 40-42,289-291,312-357
+.github/ci/air-vl-csa-1m/recipe.yaml
+  s_5701b95c35c394::t_195a96dea5c2ac 1-130
+src/maxtext/configs/base.yml
+  s_5701b95c35c394::t_7c0ebdd605d8d3 182
+src/maxtext/configs/types.py
+  s_5701b95c35c394::t_6dfd0932fd1e9a 598
+src/maxtext/layers/ling3_scan_layout.py
+  s_5701b95c35c394::t_abc566c73a7afa 49
+src/maxtext/layers/quantizations.py
+  s_5701b95c35c394::t_83d7d851ad4730 1069-1074,1076,1099,1118-1119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "71c26e1e199109273b68339b41093fa3523d045e",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

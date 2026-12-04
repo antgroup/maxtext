@@ -1,0 +1,22 @@
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_eec0cd42af5112::t_7f24de4ec37972 38,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "29b65da59e6caf124985eaac3665edb43683e4e9",
+  "prompts": {},
+  "sessions": {
+    "s_eec0cd42af5112": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b06b-ab70-79b3-aa17-26f7a0921af7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7f24de4ec37972": 5
+  }
+}

@@ -4,18 +4,38 @@ src/maxtext/input_pipeline/load_sharding.py
 src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
   s_fad41e35eca43d::t_486731cd1e82f2 78,84,109
   s_0e9fa4c8cce281::t_cc4286df4b3e60 78,84,109
+  s_373ee26b3c9709::t_cdd86dddbaa75c 78,84,109
+  s_373ee26b3c9709::t_2426b0d863b212 78,84,109
+  s_373ee26b3c9709::t_accd037ead769b 78,84,109
 src/maxtext/trainers/pre_train/train.py
   s_89c701a292eeab::t_34ed117e8ee7bf 1339-1340,1358,1434
   s_0e9fa4c8cce281::t_484c6607302ce7 1339-1340,1358,1434
+  s_373ee26b3c9709::t_b3875268207338 1339-1340,1358,1434
+  s_373ee26b3c9709::t_2426b0d863b212 1339-1340,1358,1434
+  s_373ee26b3c9709::t_3ca9bb8450916d 1340,1358
+  s_373ee26b3c9709::t_accd037ead769b 1339
+  s_373ee26b3c9709::t_8ce0ed63628c7f 1434
 src/maxtext/trainers/pre_train/train_compile.py
   s_fad41e35eca43d::t_dab886db59ea18 32,37,99,122,216,296
   s_0e9fa4c8cce281::t_1dc1d9ac017fa0 32,37,99,122,216,296
+  s_373ee26b3c9709::t_e955109795ec15 32,122,216,296
+  s_373ee26b3c9709::t_2426b0d863b212 32,122,216,296
+  s_373ee26b3c9709::t_3ca9bb8450916d 32,122
+  s_373ee26b3c9709::t_8ce0ed63628c7f 216,296
 src/maxtext/utils/maxtext_utils.py
   s_89c701a292eeab::t_34217d1b3b6aed 130-140,323,333-337
   s_0e9fa4c8cce281::t_e42ea50fe7695e 130-140,333-337
+  s_373ee26b3c9709::t_73b9158dde309c 130-140,323,333-337
+  s_373ee26b3c9709::t_2426b0d863b212 130-140,323,333-337
+  s_373ee26b3c9709::t_8ce0ed63628c7f 132,135
+  s_373ee26b3c9709::t_d1b99179cddfef 334-336
+  s_373ee26b3c9709::t_3ca9bb8450916d 130-131,133-134,136-140,323,333,337
 src/maxtext/utils/train_utils.py
   s_89c701a292eeab::t_c4b0ddaf054f0f 99-101,138-151,173
   s_0e9fa4c8cce281::t_e56477b4948707 99-101,138-151,173
+  s_373ee26b3c9709::t_2426b0d863b212 99-101,138,144-145,147-151,173
+  s_373ee26b3c9709::t_d1b99179cddfef 99-101
+  s_373ee26b3c9709::t_accd037ead769b 138,144-145,147-151,173
 tests/unit/train_compile_test.py
   s_fad41e35eca43d::t_21f9bd61032f47 41,80-82
   s_0e9fa4c8cce281::t_048c791a401258 41,80-82
@@ -117,6 +137,14 @@ src/maxtext/input_pipeline/vl_row_placement.py
         "tool": "codex",
         "id": "01a18c6f-f989-7842-a534-61339bff5c04",
         "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_50d271453802b8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f1ef-3796-7812-b85c-9f543119d35c",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

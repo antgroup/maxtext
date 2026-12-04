@@ -1,0 +1,39 @@
+src/MaxText/layers/moe.py
+  s_f8848b835ec888::t_22f14937f57d1b 624-635
+  s_f8848b835ec888::t_ce7c900eadb0c1 724-726,731-733
+tests/unit/moe_test.py
+  s_f8848b835ec888::t_0f068b2648b3b5 491-544
+  s_f8848b835ec888::t_288643087965b9 489-490
+src/MaxText/configs/types.py
+  s_f8848b835ec888::t_0753ca24c25273 967-976
+DELIVERY_RL_4X_CONCURRENCY_20261126.md
+  s_f8848b835ec888::t_2c813a74e2896b 1-171
+src/maxtext/configs/types.py
+  s_82a7aeed721c55::t_39602500e7dbbf 967-976
+src/maxtext/layers/moe.py
+  s_82a7aeed721c55::t_07427dc894bba8 624-635,724-726,731-733
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "28b07a9c1a86f37330737502ab95e1ce8ced808c",
+  "prompts": {},
+  "sessions": {
+    "s_82a7aeed721c55": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_82a7aeed721c55",
+        "model": "unknown"
+      },
+      "human_author": "wenqiao.hys <wenqiao.hys@antgroup.com>"
+    },
+    "s_f8848b835ec888": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "eb591f1a-e56e-4add-bb7a-6b534e4721dc",
+        "model": "antchat/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "wenqiao.hys <wenqiao.hys@antgroup.com>"
+    }
+  }
+}

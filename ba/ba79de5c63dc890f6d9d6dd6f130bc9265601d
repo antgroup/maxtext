@@ -3,6 +3,7 @@ src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session.cc
 src/maxtext/tools/hlo/utils/executor.cc
   s_9f6e18bc7f5b70::t_fd01e9557b01a1 59-88,120-121,170-235
   s_89c701a292eeab::t_9fd9356adcf206 236
+  s_9f6e18bc7f5b70::t_aefbeae0f081e3 236
 docs/guides/hlo_post_scheduler.md
   s_9f6e18bc7f5b70::t_a644726ba78570 321-322
   s_9f6e18bc7f5b70::t_38d65aabf09c0e 318-320
@@ -20,6 +21,7 @@ tests/unit/hlo/hlo_region_parallel_test.py
   s_9f6e18bc7f5b70::t_19611ad5c259cd 119-123
   s_9f6e18bc7f5b70::t_662065b9a77ff1 10-16,105-107,109-110,112-118,124-146
   s_89c701a292eeab::t_79226f786ccaaf 147
+  s_9f6e18bc7f5b70::t_d3be406f210f95 147
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/coordinator.cc
   s_9f6e18bc7f5b70::t_12145b0c652af9 581-583,587-588
   s_9f6e18bc7f5b70::t_30cedf78844378 555,561,563-565,567-576,578,580,584-586,589-592

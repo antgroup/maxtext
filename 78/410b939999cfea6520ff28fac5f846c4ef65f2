@@ -1,0 +1,39 @@
+.github/workflows/ling3-vl-csa-1m-reusable.yml
+  s_5701b95c35c394::t_a167811f3106eb 23,63,72-79
+scripts/ci/tiny_vl_csa_1m_subset.py
+  s_5701b95c35c394::t_15f6b87a492058 69-78,83-100,102-126
+  s_5701b95c35c394::t_409fc8acff8fd4 7,101
+scripts/ci/tiny_vl_csa_1m_storage.py
+  s_5701b95c35c394::t_a167811f3106eb 18-19,21-22,63-69,72-75,109,116-117,168,177
+  s_5701b95c35c394::t_e8da37aec9071d 20
+tests/unit/vldata_config_test.py
+  s_5701b95c35c394::t_15f6b87a492058 132
+.github/workflows/ling3-air-vl-csa-1m.yml
+  s_5701b95c35c394::t_a167811f3106eb 6-10,12,25
+scripts/ci/tiny_vl_csa_1m.py
+  s_5701b95c35c394::t_a167811f3106eb 170-180,190-191,213-216,246,277
+.github/ci/air-vl-csa-1m/README.md
+  s_5701b95c35c394::t_c87fc3bfed3bd3 3,9-10
+src/maxtext/configs/types.py
+  s_5701b95c35c394::t_39af64c5695273 2195-2197
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_5701b95c35c394::t_08fb94b0a6d9a9 107-108
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_5701b95c35c394::t_6187074c251834 16,303,314-315,318-335,342-344,346,359-364,375-377,385-408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "78410b939999cfea6520ff28fac5f846c4ef65f2",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

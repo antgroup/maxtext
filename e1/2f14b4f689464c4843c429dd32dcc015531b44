@@ -1,0 +1,21 @@
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_5701b95c35c394::t_029c6a142c5a16 379-382
+.github/ci/air-vl-csa-1m/recipe.yaml
+  s_5701b95c35c394::t_029c6a142c5a16 25,32-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e12f14b4f689464c4843c429dd32dcc015531b44",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

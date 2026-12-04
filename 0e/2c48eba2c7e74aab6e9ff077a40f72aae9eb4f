@@ -1,0 +1,27 @@
+.github/ci/tiny-vl-csa-1m/README.md
+  s_5701b95c35c394::t_0e579aa4a36be8 5,28
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_5701b95c35c394::t_0e579aa4a36be8 89,92-93,196
+scripts/ci/tiny_vl_csa_1m_storage.py
+  s_5701b95c35c394::t_0e579aa4a36be8 12-15
+scripts/ci/tiny_vl_csa_1m.py
+  s_5701b95c35c394::t_0e579aa4a36be8 25-26
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_5701b95c35c394::t_0e579aa4a36be8 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0e2c48eba2c7e74aab6e9ff077a40f72aae9eb4f",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
