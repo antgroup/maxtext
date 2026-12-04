@@ -1,5 +1,7 @@
 scripts/pretrain_ling3_tiny_vl.sh
   s_eec0cd42af5112::t_e3d67a9a1580b7 348-350
+tests/unit/ling3_vl_launch_test.py
+  s_eec0cd42af5112::t_3e8ea9aa950d71 176
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -15,5 +17,8 @@ scripts/pretrain_ling3_tiny_vl.sh
       },
       "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
+  },
+  "trace_turns": {
+    "t_3e8ea9aa950d71": 5
   }
 }
