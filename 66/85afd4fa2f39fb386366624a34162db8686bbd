@@ -1,0 +1,40 @@
+src/maxtext/tools/hlo/cost/cost_features.cc
+  s_89c701a292eeab::t_0c62d22500c4aa 1048-1059
+src/maxtext/tools/hlo/cost/cost_features.h
+  s_89c701a292eeab::t_0c62d22500c4aa 64
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_0c62d22500c4aa 9,16,19-23,25,1455-1821
+  s_89c701a292eeab::t_1f5ebbc50a528d 24
+  s_89c701a292eeab::t_f344e06215636e 1822-1823
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_89c701a292eeab::t_0c62d22500c4aa 37
+src/maxtext/tools/hlo/scripts/sc_local_microbench.py
+  s_89c701a292eeab::t_0c62d22500c4aa 1,16,359,383,449,451-454,539,545,555-998
+  s_89c701a292eeab::t_1f5ebbc50a528d 450
+  s_89c701a292eeab::t_33b38d24f1f85a 999-1000
+tests/unit/hlo/hlo_tc_calibration_test.py
+  s_89c701a292eeab::t_0c62d22500c4aa 1,21,254,910-1189
+src/maxtext/tools/hlo/scripts/tc_fusion_artifacts.py
+  s_89c701a292eeab::t_0c62d22500c4aa 1,4-5,8,15,239-398,400-436,441
+  s_89c701a292eeab::t_1f5ebbc50a528d 399
+.agents/skills/maxtext-hlo-optimization/SKILL.md
+  s_89c701a292eeab::t_d06624ab082476 76
+src/maxtext/tools/hlo/scripts/README.md
+  s_89c701a292eeab::t_e1c0ebe2977d4d 95,107,110,113,115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6685afd4fa2f39fb386366624a34162db8686bbd",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

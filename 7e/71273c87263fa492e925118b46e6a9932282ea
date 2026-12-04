@@ -6,6 +6,7 @@ tests/unit/hlo/hlo_region_parallel_test.py
   s_9f6e18bc7f5b70::t_25acfbf63e11ef 108,111
   s_9f6e18bc7f5b70::t_19611ad5c259cd 119-123
   s_9f6e18bc7f5b70::t_d3be406f210f95 147
+  s_89c701a292eeab::t_79226f786ccaaf 147
 tests/unit/hlo/hlo_native_executor_test.py
   s_9f6e18bc7f5b70::t_6bda069f5ea0b2 167-195
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/README.md
@@ -14,6 +15,7 @@ src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/README.md
 src/maxtext/tools/hlo/utils/executor.cc
   s_9f6e18bc7f5b70::t_fd01e9557b01a1 59-88,120-121,170-235
   s_9f6e18bc7f5b70::t_aefbeae0f081e3 236
+  s_89c701a292eeab::t_9fd9356adcf206 236
 docs/guides/hlo_post_scheduler.md
   s_9f6e18bc7f5b70::t_a644726ba78570 321-322
   s_9f6e18bc7f5b70::t_38d65aabf09c0e 318-320
@@ -30,11 +32,27 @@ src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session.cc
   "base_commit_sha": "7e71273c87263fa492e925118b46e6a9932282ea",
   "prompts": {},
   "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_9f6e18bc7f5b70": {
       "agent_id": {
         "tool": "codex",
         "id": "01a20cbb-8669-7a42-ab6a-52c94a8d1428",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fad41e35eca43d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

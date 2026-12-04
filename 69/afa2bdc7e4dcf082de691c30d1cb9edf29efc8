@@ -1,3 +1,63 @@
+src/maxtext/tools/hlo/analysis/fusion.cc
+  s_9128c46ba57206::t_b00b5c54b1cb57 857-866,888-962,964-967,969-991,994-1034,1368,1496,1522-1532
+src/maxtext/tools/hlo/analysis/hlo_semantics.cc
+  s_328d9f0c74549c::t_2337f175ac2beb 581-594,599-613,615-617,619-627,630-631
+src/maxtext/tools/hlo/analysis/hlo_semantics.h
+  s_328d9f0c74549c::t_5e697cb9b8b048 63-71,76-77
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_discovery.cc
+  s_328d9f0c74549c::t_ea7f005b439025 1107-1146,1228
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
+  s_328d9f0c74549c::t_7b9459cabadb62 1459-1463,1465-1466
+src/maxtext/tools/hlo/passes/collective_pipeline/dcn_pipeline.cc
+  s_9128c46ba57206::t_2cc9ce630d742e 15
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
+  s_328d9f0c74549c::t_e25501f7bb747b 22,168-180,246-247,420-422,442-461,926,928-931
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
+  s_328d9f0c74549c::t_98848ca108d372 55-57
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_conflicts.cc
+  s_9128c46ba57206::t_0f2fba117247de 32,37-41,74-75,80-84,105-109,118,121,126-130
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_gather_chain.cc
+  s_328d9f0c74549c::t_943e7c8d4f2c35 3-4,29-35,65,68-69
+src/maxtext/tools/hlo/pipeline/construction.cc
+  s_9128c46ba57206::t_6b1bc4fce77717 1735-1736,1793-1796,1815,1821-1822,1824
+src/maxtext/tools/hlo/pipeline/construction.h
+  s_9128c46ba57206::t_a21279ed6304ba 158-159
+src/maxtext/tools/hlo/pipeline/dcn_region.cc
+  s_9128c46ba57206::t_0a6b206e7ce943 166-169,171-180,182-185,189,191,193-226,228,265-266,314-315
+src/maxtext/tools/hlo/pipeline/dcn_region.h
+  s_9128c46ba57206::t_8c233781d2c6e7 46
+src/maxtext/tools/hlo/pipeline/loops.cc
+  s_9128c46ba57206::t_30434583f0d4a5 318-321,629,661
+src/maxtext/tools/hlo/pipeline/loops.h
+  s_9128c46ba57206::t_4aa486727859f7 150-151
+src/maxtext/tools/hlo/pipeline/state.h
+  s_9128c46ba57206::t_7301fe630b404f 104-106
+src/maxtext/tools/hlo/pipeline/storage_analysis.cc
+  s_9128c46ba57206::t_19829ec1a86a07 94-114
+tests/unit/hlo/dcn_conflicts_probe.cc
+  s_9128c46ba57206::t_288bfe32d16b3e 41-44
+tests/unit/hlo/hlo_ab_pipeline_policy_test.py
+  s_328d9f0c74549c::t_0ffe0c4f47d70e 233-352
+tests/unit/hlo/hlo_collective_dcn_extension_test.py
+  s_328d9f0c74549c::t_f60650fbe6399c 147-148
+tests/unit/hlo/hlo_collective_pre_materialization_test.py
+  s_9128c46ba57206::t_63bfb7994c4560 95-173
+tests/unit/hlo/hlo_dcn_admission_test.py
+  s_9128c46ba57206::t_c32285f938e655 163,194-207,209-249
+tests/unit/hlo/hlo_dcn_combine_plan_test.py
+  s_328d9f0c74549c::t_ba37661228faa6 7-8,14,16,213-267,464-504
+tests/unit/hlo/hlo_dcn_conflicts_test.py
+  s_9128c46ba57206::t_14cf39cd37cad0 35,54-55,57-62,94,115-133
+tests/unit/hlo/hlo_dcn_writeback_test.py
+  s_9128c46ba57206::t_e7138c1c7106ae 549-596
+tests/unit/hlo/hlo_forward_dcn_hoist_test.py
+  s_328d9f0c74549c::t_d96d4c0e0386f1 311-344
+tests/unit/hlo/hlo_fusion_slicing_test.py
+  s_9128c46ba57206::t_9eee8b1740980a 69-92,224-240,243-244,405-459,480-504,509-575
+tests/unit/hlo/oracles/collectives.py
+  s_328d9f0c74549c::t_1d3a427713c736 1,7-8,13,145-146,199,224-226,238-239
+tests/unit/hlo/pipeline_loop_probe.cc
+  s_9128c46ba57206::t_93f19d7e277b01 354
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -5,11 +65,27 @@
   "base_commit_sha": "69afa2bdc7e4dcf082de691c30d1cb9edf29efc8",
   "prompts": {},
   "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_373ee26b3c9709": {
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

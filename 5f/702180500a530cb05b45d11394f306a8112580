@@ -1,0 +1,22 @@
+src/maxtext/tools/hlo/scripts/sc_local_ops_microbench.py
+  s_89c701a292eeab::t_8b228a1db84322 196-208,235
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_89c701a292eeab::t_cc274c7ce6815f 15-16,19,26-33
+  s_89c701a292eeab::t_866b6a9a27f306 34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5f702180500a530cb05b45d11394f306a8112580",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
