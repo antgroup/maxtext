@@ -23,5 +23,8 @@ tests/unit/vit_splash_residuals_test.py
       },
       "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
+  },
+  "trace_turns": {
+    "t_dc0474f6cc0d39": 5
   }
 }
