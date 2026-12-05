@@ -88,6 +88,8 @@ src/maxtext/tools/hlo/bindings/pass_api.cc
   s_89c701a292eeab::t_bece1de08fa696 862-863
   s_89c701a292eeab::t_960349b6d30206 866-867
   s_89c701a292eeab::t_afd0b87297b6a1 864-865
+src/maxtext/tools/hlo/analysis/async_collective.cc
+  s_89c701a292eeab::t_03ecfc73f03be6 364
 ---
 {
   "schema_version": "authorship/3.0.0",
