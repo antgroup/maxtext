@@ -1,11 +1,11 @@
 .github/workflows/hlo_loss_validation_ling3.yml
-  s_89c701a292eeab::t_63f26ed613f454 5,39,43,80,84,309,311
+  s_4197abad8766a3::t_cca9843fd00dc9 5,39,43,80,84,309,311
 .github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
-  s_fad41e35eca43d::t_24237ec7330ec9 39,67
+  s_fad41e35eca43d::t_3d77bafcea0531 39,67
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "5ed51b7cb51677c5868691bd64cbb56cea18ecf8",
   "prompts": {},
   "humans": {
@@ -14,11 +14,11 @@
     }
   },
   "sessions": {
-    "s_89c701a292eeab": {
+    "s_4197abad8766a3": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-astra"
+        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
