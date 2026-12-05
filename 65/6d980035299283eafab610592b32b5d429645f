@@ -1,0 +1,16 @@
+src/MaxText/layers/moe_prematerialize.py
+  h_6883ea9fa624e7 1-445
+src/maxtext/layers/moe_prematerialize.py
+  h_6883ea9fa624e7 1-445
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "656d980035299283eafab610592b32b5d429645f",
+  "prompts": {},
+  "humans": {
+    "h_6883ea9fa624e7": {
+      "author": "问樵 <wenqiao.hys@antgroup.com>"
+    }
+  }
+}
