@@ -1,14 +1,19 @@
 src/maxtext/utils/vocabulary_tiling.py
   s_fad41e35eca43d::t_c81641cf97b151 18,24,35-153,208-211,214,216,242-244,296,391-392,396,405-408,410-415,417,423-424
   s_fad41e35eca43d::t_d970adf1befc38 280,358
+  s_89c701a292eeab::t_ae7c8f723947d5 18,24,35-153,208-211,214,216,242-244,280,296,358,391-392,396,405-408,410-415,417,423-424
 tests/unit/vocabulary_tiling_cp_test.py
   s_fad41e35eca43d::t_c81641cf97b151 1-124,126,128,130-133,137-191
+  s_89c701a292eeab::t_7fabfcf4cb303d 1-124,126,128,130-133,137-191
 docs/reference/core_concepts/tiling.md
   s_fad41e35eca43d::t_c81641cf97b151 47,72-86,96,98
+  s_89c701a292eeab::t_3d4edfd7813570 47,72-86,96,98
 src/maxtext/configs/base.yml
   s_fad41e35eca43d::t_c81641cf97b151 749-751
+  s_89c701a292eeab::t_e9087810a8c15f 749-751
 src/maxtext/utils/train_utils.py
   s_fad41e35eca43d::t_c81641cf97b151 36,224-227
+  s_89c701a292eeab::t_a00d8043a06762 36,224-227
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -16,6 +21,14 @@ src/maxtext/utils/train_utils.py
   "base_commit_sha": "7eb37e372bf729a161cb6d8789ea98d0f41d74a3",
   "prompts": {},
   "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_fad41e35eca43d": {
       "agent_id": {
         "tool": "codex",
