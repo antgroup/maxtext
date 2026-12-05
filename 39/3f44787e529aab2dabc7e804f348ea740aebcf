@@ -1,0 +1,19 @@
+docs/DELIVERY_KDA_SLOT_PIN_20261205.md
+  s_cf6e8fdcf0f896::t_c1072543b8dca0 1-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "393f44787e529aab2dabc7e804f348ea740aebcf",
+  "prompts": {},
+  "sessions": {
+    "s_cf6e8fdcf0f896": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e72e933a-abbc-461b-85ae-1b87159f2422",
+        "model": "glink/Kimi-K3.1-Pro:glink_domestic"
+      },
+      "human_author": "问樵 <wenqiao.hys@antgroup.com>"
+    }
+  }
+}

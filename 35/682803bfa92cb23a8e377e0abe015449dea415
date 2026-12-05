@@ -1,0 +1,27 @@
+.github/workflows/ling3-air-vl-csa-1m-adpaf.yml
+  s_c1c7248eba6f6e::t_baf98b9a61fa22 1,6,32
+scripts/ci/tiny_vl_csa_1m_aot.py
+  s_c1c7248eba6f6e::t_a7f6929c8aa4e6 67-68,120
+.github/ci/tiny-vl-csa-1m/jobset.yaml
+  s_c1c7248eba6f6e::t_6cb3cfb8bd1f94 12,15,43-54,59-66,75
+.github/ci/air-vl-csa-1m/recipe.yaml
+  s_c1c7248eba6f6e::t_fc56c9e2ee3008 82,86-87,93
+scripts/ci/tiny_vl_csa_1m.py
+  s_c1c7248eba6f6e::t_9d77879986dd13 1,98,116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "35682803bfa92cb23a8e377e0abe015449dea415",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
