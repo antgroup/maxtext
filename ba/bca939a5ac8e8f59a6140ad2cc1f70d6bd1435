@@ -1,21 +1,21 @@
 src/maxtext/input_pipeline/antvl/builder.py
-  s_89c701a292eeab::t_ea4b3421947c06 73,93,130-131,475
+  s_89c701a292eeab::t_1993d611f22b23 73,93,130-131,475
 src/maxtext/input_pipeline/antvl/materialize.py
-  s_89c701a292eeab::t_326246dd7d0f76 611,900-901,925,947-952,956,960,1003,1018
+  s_89c701a292eeab::t_10976dfcbc9f75 611,900-901,925,947-952,956,960,1003,1018
 src/maxtext/input_pipeline/antvl/processors.py
-  s_89c701a292eeab::t_521eb492db1ad5 963-966
+  s_89c701a292eeab::t_3db1ebb4be2e77 963-966
 src/maxtext/input_pipeline/vl_data_processing.py
-  s_89c701a292eeab::t_64b018615a517c 1076-1082,1098,1320
+  s_89c701a292eeab::t_6b2d3611530796 1076-1082,1098,1320
 src/maxtext/input_pipeline/vl_global_batch.py
-  s_89c701a292eeab::t_dae4692cd1788b 700-702,711,720
+  s_89c701a292eeab::t_efa31702156e4e 700-702,711,720
 tests/unit/antvl/native_processing_test.py
-  s_89c701a292eeab::t_a894e6bf6095ca 50-65,950-953,977,988,992-994,1038-1049,1052-1054
+  s_89c701a292eeab::t_f5d61d7b0f5325 50-65,950-953,977,988,992-994,1038-1049,1052-1054
 tests/unit/vl_global_batch_test.py
-  s_fad41e35eca43d::t_c02843983757f9 243-258,557-558,563-564,582-583
+  s_fad41e35eca43d::t_79c30fede717cc 243-258,557-558,563-564,582-583
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "babca939a5ac8e8f59a6140ad2cc1f70d6bd1435",
   "prompts": {},
   "sessions": {
@@ -23,7 +23,7 @@ tests/unit/vl_global_batch_test.py
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-astra"
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
