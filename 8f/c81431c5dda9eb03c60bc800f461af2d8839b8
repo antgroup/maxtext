@@ -18,15 +18,18 @@ src/maxtext/tools/hlo/utils/min_cut.cc
 src/maxtext/input_pipeline/vl_row_placement.py
   h_44a71ae2c427b5 9,238,303-304,529,536,635-636
   s_89c701a292eeab::t_b4d3ac1bfc51d9 238,536,635-636
+  s_89c701a292eeab::t_980a7beb379136 238,536,635-636
 src/maxtext/input_pipeline/antvl/global_planner.py
   h_44a71ae2c427b5 309
   s_89c701a292eeab::t_b8878c89364832 139,162,309,313,314-320,321-322
+  s_89c701a292eeab::t_eba1782e9819b1 139,162,309,313,314-320,321-322
 tests/unit/antvl/planner_placement_test.py
   s_9c62c53e492162::t_877747e29c2bdc 109-110
 src/maxtext/input_pipeline/vl_data_processing.py
   h_44a71ae2c427b5 2342
   s_373ee26b3c9709::t_cb13795432c1f6 1497
   s_89c701a292eeab::t_3b6591d39e939a 1497,1506,2342
+  s_89c701a292eeab::t_a7db93de442d90 1497,1506,2342
 tests/unit/vl_collation_group_placement_test.py
   h_44a71ae2c427b5 6-7
   s_373ee26b3c9709::t_e401a06167200c 2
@@ -52,6 +55,14 @@ src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4197abad8766a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
         "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
