@@ -1,0 +1,21 @@
+tests/unit/inference_assets_test.py
+  s_df456cb43e0d36::t_abf98938b769be 869-870,883,990-995
+src/maxtext/checkpoint_conversion/to_huggingface.py
+  s_df456cb43e0d36::t_621c86fccfb75f 849-866
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ea93258f78bb59885a4aa90f87398ce438a11984",
+  "prompts": {},
+  "sessions": {
+    "s_df456cb43e0d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21297-c813-7850-9f3e-e425bd84ee0a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
