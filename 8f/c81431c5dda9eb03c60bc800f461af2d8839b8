@@ -33,12 +33,16 @@ src/maxtext/input_pipeline/vl_data_processing.py
 tests/unit/vl_collation_group_placement_test.py
   h_44a71ae2c427b5 6-7
   s_373ee26b3c9709::t_e401a06167200c 2
+  s_373ee26b3c9709::t_a327a268be7acf 2
+  s_373ee26b3c9709::t_9e67c31150daf1 6-7
 src/maxtext/layers/dsa_production.py
   s_373ee26b3c9709::t_d8b280c9ff9ad2 681,816
 src/maxtext/input_pipeline/antvl/offline_pack_indexed_record.py
   s_373ee26b3c9709::t_a7f9eff43e85a4 138-139,141
 src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
   h_44a71ae2c427b5 178
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_373ee26b3c9709::t_0c55cb349e9f68 222,238,242,246,248-249
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -51,6 +55,14 @@ src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
     }
   },
   "sessions": {
+    "s_1b6c0fffa5fd66": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a212ca-672d-7740-83d6-72674c1f3ff1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    },
     "s_373ee26b3c9709": {
       "agent_id": {
         "tool": "codex",
