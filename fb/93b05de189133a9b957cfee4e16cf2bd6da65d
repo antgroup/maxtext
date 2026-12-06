@@ -1,7 +1,7 @@
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "fb93b05de189133a9b957cfee4e16cf2bd6da65d",
   "prompts": {},
   "sessions": {
@@ -9,7 +9,7 @@
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-astra"
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

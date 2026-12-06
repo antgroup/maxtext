@@ -1,85 +1,43 @@
-src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
-  s_0e9fa4c8cce281::t_d10f492abe78e4 136-137,136-144
-  s_0e9fa4c8cce281::t_cabda22e88b9d1 132-135,138-140
-  s_fad41e35eca43d::t_7340025ae977e4 141-144
-  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 132-135
-  s_fad41e35eca43d::t_50c1ea0a709dad 132-144
 tests/unit/hlo/fixtures/pipeline.py
-  s_0e9fa4c8cce281::t_7e5b2abb631f5f 1179
-  s_0e9fa4c8cce281::t_2035fd4e104ad9 1077-1104,1108-1123,1127-1138
-  s_0e9fa4c8cce281::t_67b22fccb29570 1105-1107,1124-1126,1147-1149,1168-1170
-  s_0e9fa4c8cce281::t_3d9a5635523720 1139-1146,1150-1167,1171-1178,1180-1202
   s_fad41e35eca43d::t_93dea9c83fe1be 1077-1202
-src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
-  s_0e9fa4c8cce281::t_67b22fccb29570 64
-  s_0e9fa4c8cce281::t_9d6d67c0918e41 63
-  s_fad41e35eca43d::t_b02ab819a06aa7 63-64
-src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
-  s_0e9fa4c8cce281::t_9d6d67c0918e41 59-86
-  s_fad41e35eca43d::t_032cf367135ff4 59-86
 src/maxtext/tools/hlo/passes/README.md
+  s_0e9fa4c8cce281::t_25fc62ad711804 27-36,43-45,55-58
+  s_0e9fa4c8cce281::t_50d74cb9430422 6-15,46-54
   s_0e9fa4c8cce281::t_4b8b3f9ba7e865 37-42
-  s_0e9fa4c8cce281::t_25fc62ad711804 27-36,27-44,43-45,54-58,55-58
-  s_0e9fa4c8cce281::t_50d74cb9430422 6-15,45-53,46-54
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
+  s_fad41e35eca43d::t_b02ab819a06aa7 63-64
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
+  s_fad41e35eca43d::t_50c1ea0a709dad 136-137
+  s_0e9fa4c8cce281::t_cabda22e88b9d1 132-135,138-140
+  s_fad41e35eca43d::t_164a93ad5ea11a 141-144
 tests/unit/hlo/hlo_placement_partition_test.py
-  s_0e9fa4c8cce281::t_3d9a5635523720 21-22,96,104,112,120,125,188-196
-  s_fad41e35eca43d::t_4e994614f2d2d5 197
-  s_0e9fa4c8cce281::t_b63e1d16b9cd25 197
-  s_fad41e35eca43d::t_b66e0f6e39b9f5 21-22,96,104,112,120,125,188-197
+  s_fad41e35eca43d::t_b66e0f6e39b9f5 21-22,96,104,112,120,125,188-196
+  s_fad41e35eca43d::t_c31ecfa26791bc 197
 tests/unit/hlo/hlo_forward_dcn_hoist_test.py
-  s_0e9fa4c8cce281::t_67b22fccb29570 71-73
-  s_0e9fa4c8cce281::t_3d9a5635523720 16,41-56
-  s_0e9fa4c8cce281::t_6c5cde677df9e3 57-70,74-97
-  s_fad41e35eca43d::t_c8bb00d84be3d5 98
-  s_2481f479ce0cf9::t_ee3541ab3821e2 98
-  s_fad41e35eca43d::t_1d2bb75cfb3fa6 16,41-98
+  s_fad41e35eca43d::t_1d2bb75cfb3fa6 16,41-97
+  s_fad41e35eca43d::t_54f0cf5e50875e 98
 tests/unit/hlo/hlo_collective_candidate_discovery_test.py
-  s_0e9fa4c8cce281::t_3d9a5635523720 11,42-48
-  s_fad41e35eca43d::t_2a40392c9310d5 49
-  s_2481f479ce0cf9::t_f38c7609c91d8d 49
-  s_fad41e35eca43d::t_1ac4e40f0d88f4 11,42-49
+  s_fad41e35eca43d::t_1ac4e40f0d88f4 11,42-48
+  s_fad41e35eca43d::t_59171213ccadc4 49
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
+  s_fad41e35eca43d::t_032cf367135ff4 59-86
 tests/unit/hlo/hlo_forward_statistics_analysis_test.py
-  s_0e9fa4c8cce281::t_6c5cde677df9e3 12,191-245
-  s_fad41e35eca43d::t_d1e55ff6aa94b3 246-247
-  s_2481f479ce0cf9::t_6bc4c3d2b4a4c0 246-247
-  s_fad41e35eca43d::t_78775eb5f822d3 12,191-247
+  s_fad41e35eca43d::t_78775eb5f822d3 12,191-245
+  s_fad41e35eca43d::t_115ddd0993ef83 246-247
 src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.h
-  s_fad41e35eca43d::t_c0191e278db26f 19-20
-  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 19-20
-  s_fad41e35eca43d::t_35fbe829c7d99f 19-20
+  s_fad41e35eca43d::t_9909b003576674 19-20
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_partition.cc
-  s_fad41e35eca43d::t_6503f6fe752558 168
-  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 168
-  s_fad41e35eca43d::t_4d5c9c67a57d6d 168
+  s_4197abad8766a3::t_10b6e565fde990 168
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
-  s_fad41e35eca43d::t_7fb69bb61ead20 262
-  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 262
-  s_fad41e35eca43d::t_3e5137abd7b675 262
+  s_fad41e35eca43d::t_3a3df402f306eb 262
 src/maxtext/tools/hlo/passes/collective_placement/pre_scheduler/collective_placement_candidates.cc
-  s_fad41e35eca43d::t_e7c12511565650 255
-  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 255
-  s_fad41e35eca43d::t_beaa6e0830ba54 255
-src/maxtext/configs/types.py
-  s_373ee26b3c9709::t_701782f8230ab2 3570
-src/maxtext/input_pipeline/vl_data_processing.py
-  s_373ee26b3c9709::t_4b33c5f41b33b5 1385
-src/maxtext/common/data_loader.py
-  s_373ee26b3c9709::t_d64ea2fc7c6bb4 124
-.github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
-  s_373ee26b3c9709::t_ad39eb0781c1d6 370
-.github/ci/hlo/ling3-plus-vl-256chips-256k.yml
-  s_373ee26b3c9709::t_337da6a23f0e1f 54
+  s_fad41e35eca43d::t_f6a0c6d74e3466 255
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "e6de84fc9b1818ffa3e93bf362f116b5e101c096",
   "prompts": {},
-  "humans": {
-    "h_44a71ae2c427b5": {
-      "author": "Henry Huang <henry.hj@antgroup.com>"
-    }
-  },
   "sessions": {
     "s_0e9fa4c8cce281": {
       "agent_id": {
@@ -89,51 +47,11 @@ src/maxtext/common/data_loader.py
       },
       "human_author": null
     },
-    "s_2481f479ce0cf9": {
+    "s_4197abad8766a3": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1e831-97fd-7b80-bd5d-5732f9cd0745",
-        "model": "gpt-6.1-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_373ee26b3c9709": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_4522460500d7f9": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
-        "model": "gpt-6.1-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_89c701a292eeab": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_993e07f3de1ed2": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1d4de-0c76-7101-9e86-51a0a3666180",
-        "model": "gpt-6.1-sol"
-      },
-      "human_author": null
-    },
-    "s_c671aa0765c6e0": {
-      "agent_id": {
-        "tool": "claude",
-        "id": "s_c671aa0765c6e0",
-        "model": "unknown"
+        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

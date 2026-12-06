@@ -1,15 +1,15 @@
 scripts/alignment/vldata_schema.py
-  s_fad41e35eca43d::t_b5ec31e3f70c76 59,106
+  s_89c701a292eeab::t_e9d36f35a80a96 59,106
 scripts/datasets/ant_datasets_vl_dev.yml
-  s_fad41e35eca43d::t_a6cef39c4cfe6b 7,12
+  s_fad41e35eca43d::t_4cc19bb08ed7ea 7,12
 tests/unit/antvl/submit_mdata_test.py
-  s_fad41e35eca43d::t_7b9daf633f4819 99,115,206,220
+  s_fad41e35eca43d::t_da5295d8968e10 99,115,206,220
 tests/unit/vldata_config_test.py
-  s_fad41e35eca43d::t_5bf32f9f19ea03 43-72,339,377
+  s_89c701a292eeab::t_5ef85a59ef0492 43-72,339,377
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "af79b4eb83aeaca001e0b8ef3aa5da075fccb324",
   "prompts": {},
   "humans": {
@@ -18,6 +18,14 @@ tests/unit/vldata_config_test.py
     }
   },
   "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_fad41e35eca43d": {
       "agent_id": {
         "tool": "codex",

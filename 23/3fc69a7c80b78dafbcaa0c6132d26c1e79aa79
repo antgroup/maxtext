@@ -1,17 +1,17 @@
 docs/reference/core_concepts/tiling.md
-  s_89c701a292eeab::t_3d4edfd7813570 47,72-86,96,98
+  s_89c701a292eeab::t_e59809564e36d8 47,72-86,96,98
 src/maxtext/configs/base.yml
-  s_89c701a292eeab::t_e9087810a8c15f 747-749
+  s_89c701a292eeab::t_e6b4a5b7204355 747-749
 src/maxtext/utils/train_utils.py
-  s_89c701a292eeab::t_a00d8043a06762 36,224-227
+  s_89c701a292eeab::t_a0a25bd38d287d 36,224-227
 src/maxtext/utils/vocabulary_tiling.py
-  s_89c701a292eeab::t_ae7c8f723947d5 18,24,35-153,208-211,214,216,242-244,280,296,358,391-392,396,405-408,410-415,417,423-426,478
+  s_89c701a292eeab::t_fe80a05af9501a 18,24,35-153,208-211,214,216,242-244,280,296,358,391-392,396,405-408,410-415,417,423-426,478
 tests/unit/vocabulary_tiling_cp_test.py
-  s_89c701a292eeab::t_7fabfcf4cb303d 1-187
+  s_89c701a292eeab::t_25238a751e26ad 1-187
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "233fc69a7c80b78dafbcaa0c6132d26c1e79aa79",
   "prompts": {},
   "sessions": {

@@ -1,21 +1,21 @@
-tests/unit/expert_chunks_test.py
-  s_fad41e35eca43d::t_b2d191a3fb1922 1-433
-docs/guides/ling3_expert_chunks.md
-  s_fad41e35eca43d::t_a18a08765ce217 1-101
-tests/unit/conftest.py
-  s_fad41e35eca43d::t_407d5fd041dc4d 8-18
-src/maxtext/layers/expert_chunks.py
-  s_fad41e35eca43d::t_9d213798b3e8e6 1-366
-src/maxtext/configs/types.py
-  s_89c701a292eeab::t_52dc81183460e3 1016-1019
 src/maxtext/layers/moe.py
-  s_89c701a292eeab::t_5de02739d45db8 35,808-839,2989-2992,3007-3059
+  s_4197abad8766a3::t_045c2d83607dc8 35,808-839,2989-2992,3007-3059
+docs/guides/ling3_expert_chunks.md
+  s_89c701a292eeab::t_cf4ac179c5fc22 1-101
+tests/unit/expert_chunks_test.py
+  s_89c701a292eeab::t_3c9533491ef959 1-433
 src/maxtext/configs/base.yml
-  s_89c701a292eeab::t_567ad88d8c6a1d 302-303,573-574
+  s_89c701a292eeab::t_db035ebed59e99 302-303,573-574
+src/maxtext/layers/expert_chunks.py
+  s_89c701a292eeab::t_c4e3e96224f933 1-366
+tests/unit/conftest.py
+  s_89c701a292eeab::t_01c1034921c049 8-18
+src/maxtext/configs/types.py
+  s_89c701a292eeab::t_c85f13963d86c3 1016-1019
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "fd1446d5a1b534f767e237be2a495b66d2411ae3",
   "prompts": {},
   "humans": {
@@ -24,19 +24,19 @@ src/maxtext/configs/base.yml
     }
   },
   "sessions": {
+    "s_4197abad8766a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_fad41e35eca43d": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
-        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

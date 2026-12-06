@@ -1,9 +1,9 @@
 tests/unit/ling3_tiny_vl_256k_accuracy_test.py
-  s_89c701a292eeab::t_49cc5858a72a88 192-194
+  s_89c701a292eeab::t_c0f9e99646da1d 192-194
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "2193ef9fe6f92c93bbb4e8fedede23c9ced15308",
   "prompts": {},
   "sessions": {

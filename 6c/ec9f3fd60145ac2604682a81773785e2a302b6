@@ -1,58 +1,30 @@
-tests/unit/ling3_aot_suite_test.py
-  s_9f6e18bc7f5b70::t_00a893d7dcc65a 304,403,666,833,835-836,975
-.github/workflows/aot_hbm_ling3_plus_vl_dp12_daily.yml
-  s_9f6e18bc7f5b70::t_0c6884ab2ca2b1 623
+scripts/ci/ling3_aot_suite.py
+  s_9f6e18bc7f5b70::t_a9eff40c06d497 34
+  s_9f6e18bc7f5b70::t_0c6884ab2ca2b1 391
 tests/unit/hlo_ci/ling3_aot_suite_test.py
-  s_9f6e18bc7f5b70::t_0c6884ab2ca2b1 987
   s_9f6e18bc7f5b70::t_00a893d7dcc65a 173,271,557,651,837,839-840
-docs/guides/ling3_aot_suite.md
-  s_9f6e18bc7f5b70::t_0c6884ab2ca2b1 387
-  s_9f6e18bc7f5b70::t_2d0fb660328b13 365-368
-  s_9f6e18bc7f5b70::t_a9eff40c06d497 75,195,359-361,400-401
+  s_9f6e18bc7f5b70::t_0c6884ab2ca2b1 987
 tests/unit/hlo_ci/aot_hbm_ling3_plus_vl_dp12_workflow_test.py
   s_9f6e18bc7f5b70::t_9c0c4e4bddb302 1075-1078
-tests/unit/hlo_loss_validation_workflow_test.py
-  s_9f6e18bc7f5b70::t_9c0c4e4bddb302 240-247
-scripts/ci/ling3_aot_suite.py
-  s_9f6e18bc7f5b70::t_0c6884ab2ca2b1 391
-  s_9f6e18bc7f5b70::t_a9eff40c06d497 34
+tests/unit/ling3_aot_suite_test.py
+  s_9f6e18bc7f5b70::t_00a893d7dcc65a 304,403,666,833,835-836,975
 .github/workflows/hlo_loss_validation_ling3.yml
   s_9f6e18bc7f5b70::t_0c6884ab2ca2b1 192-193
-src/maxtext/input_pipeline/host_cpu_sharding.py
-  s_373ee26b3c9709::t_0c55cb349e9f68 222,238,242,246,248-249
-tests/unit/vl_collation_group_placement_test.py
-  s_373ee26b3c9709::t_9e67c31150daf1 6-7
+.github/workflows/aot_hbm_ling3_plus_vl_dp12_daily.yml
+  s_9f6e18bc7f5b70::t_0c6884ab2ca2b1 623
+tests/unit/hlo_loss_validation_workflow_test.py
+  s_9f6e18bc7f5b70::t_9c0c4e4bddb302 240-247
+docs/guides/ling3_aot_suite.md
+  s_9f6e18bc7f5b70::t_2d0fb660328b13 365-368
+  s_9f6e18bc7f5b70::t_a9eff40c06d497 75,195,359-361,400-401
+  s_9f6e18bc7f5b70::t_0c6884ab2ca2b1 387
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "6cec9f3fd60145ac2604682a81773785e2a302b6",
   "prompts": {},
   "sessions": {
-    "s_1b6c0fffa5fd66": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a212ca-672d-7740-83d6-72674c1f3ff1",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": null
-    },
-    "s_373ee26b3c9709": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_6684784ea9efbc": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a2167e-5df1-7562-b41f-7d458d28e974",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
     "s_9f6e18bc7f5b70": {
       "agent_id": {
         "tool": "codex",
