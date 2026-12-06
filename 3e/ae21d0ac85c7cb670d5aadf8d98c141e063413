@@ -1,0 +1,28 @@
+.github/workflows/ling3-air-vl-csa-1m-adpaf.yml
+  s_c1c7248eba6f6e::t_e44b1589632362 1,6,32,94,113-117
+  s_c1c7248eba6f6e::t_cf946ad960928f 108-112,118-123
+.github/ci/air-vl-csa-1m/recipe.yaml
+  s_c1c7248eba6f6e::t_0d4926321de523 150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3eae21d0ac85c7cb670d5aadf8d98c141e063413",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d4926321de523": 115,
+    "t_9ddf83e2f86433": 115,
+    "t_cf946ad960928f": 115,
+    "t_e44b1589632362": 115
+  }
+}
