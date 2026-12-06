@@ -1,0 +1,26 @@
+.github/ci/air-vl-csa-1m/compare_bf16_anchored.py
+  s_c1c7248eba6f6e::t_7168914b9c1e0e 1-11,20-21,34-42,45-47,55-60,67-72,76-84,88-91,99-102,108,116-120
+  s_c1c7248eba6f6e::t_6d03244d350138 12-19,22-33,43-44,48-54,61-66,73-75,85-87,92-98,103-107,109-115,121
+.github/workflows/air-gbs80-bf16-native-pair.yml
+  s_c1c7248eba6f6e::t_7168914b9c1e0e 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "408dab696f8d1bcf83b31b7c37cab211da890948",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6d03244d350138": 104,
+    "t_7168914b9c1e0e": 104
+  }
+}
