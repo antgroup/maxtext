@@ -1,0 +1,27 @@
+src/maxtext/configs/base.yml
+  s_a6c23575e9d414::t_f5cb3394a421d3 805
+src/maxtext/configs/types.py
+  s_a6c23575e9d414::t_662370c4339eb9 2228-2230,4437-4443
+src/maxtext/input_pipeline/antllm_packed_attention.py
+  s_a6c23575e9d414::t_45da6681bb84c3 1-38
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_a6c23575e9d414::t_0ab18d4ffa1cf7 24,735,738,742,752-757
+tests/unit/test_antllm_packed_attention.py
+  s_a6c23575e9d414::t_6999eca6ec7225 1-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "88d8ddee62b0fd5a87ecb6838fa77c041b518b2f",
+  "prompts": {},
+  "sessions": {
+    "s_a6c23575e9d414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a7d-e8b9-7340-88ef-f846b56fa5a9",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}
