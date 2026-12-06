@@ -1,0 +1,33 @@
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  s_a6c23575e9d414::t_482223d858fdb3 34,40,78,81,434-439,454-458,470
+src/maxtext/checkpoint_conversion/megatron/fqn_map.py
+  s_a6c23575e9d414::t_7c81d9bc58a010 94-96,102-104
+src/maxtext/checkpoint_conversion/utils/param_mapping.py
+  s_a6c23575e9d414::t_dc33cddabc9512 2784-2787,2814-2820,3064-3066,3068-3073
+src/maxtext/common/checkpointing.py
+  s_a6c23575e9d414::t_07c1494f7e166f 2121-2122
+src/maxtext/configs/types.py
+  s_a6c23575e9d414::t_230fe76228d739 4717-4718
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_a6c23575e9d414::t_71d2f7b81eff42 1047-1057
+tests/unit/megatron_dcp_source_test.py
+  s_a6c23575e9d414::t_0ce95218257a9d 192,221-222,253-276
+tests/unit/test_lazy_device_scatter.py
+  s_a6c23575e9d414::t_91b4e721d567bf 6,142-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "325b4fdecc56b4193edc9a9cbdf237f92bdd0a39",
+  "prompts": {},
+  "sessions": {
+    "s_a6c23575e9d414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a7d-e8b9-7340-88ef-f846b56fa5a9",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}
