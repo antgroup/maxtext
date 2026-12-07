@@ -1,0 +1,24 @@
+tests/unit/router_algorithm_metrics_test.py
+  s_ec16fdda0cb88d::t_2c76b5ce9e5c35 38,141-178
+  s_ec16fdda0cb88d::t_b7b951267f251c 179-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "53b3aa93a3a529b8d5a8f825384fb19ec886d4d7",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c76b5ce9e5c35": 2,
+    "t_34105b5e648766": 2
+  }
+}
