@@ -1,15 +1,15 @@
 src/maxtext/input_pipeline/antvl/chunk_reader.py
-  s_fad41e35eca43d::t_0b24ea11984579 9,64-87,321
+  s_fad41e35eca43d::t_4bb05d99dbc8cb 9,64-87,321
 src/maxtext/input_pipeline/antvl/materialize.py
-  s_89c701a292eeab::t_16fa9aa9442ef4 133,279-283,832-898,926,936,938-940
+  s_89c701a292eeab::t_e8fe54f7e90c38 133,279-283,832-898,926,936,938-940
 tests/unit/antvl/chunk_binary_test.py
-  s_fad41e35eca43d::t_53abb62241070e 32-65
+  s_fad41e35eca43d::t_8169f1cfa7d012 32-65
 tests/unit/antvl/native_processing_test.py
-  s_89c701a292eeab::t_f2164f54ebc73b 666-687
+  s_89c701a292eeab::t_691d54a20d40c0 666-687
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "fcdd7475344f66b4327105d4434d342da5620a11",
   "prompts": {},
   "sessions": {
