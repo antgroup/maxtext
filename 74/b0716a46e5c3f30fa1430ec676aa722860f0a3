@@ -1,0 +1,72 @@
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_b45be735f17d1c::t_01557780e46982 570-615
+  s_b45be735f17d1c::t_28a1c09581bce3 92-94,562,617-621,631-632,655,807,816-818,820-825,828-833,1163,1345-1346,1352
+  s_b45be735f17d1c::t_faf62c6bc2e75f 808
+  s_b45be735f17d1c::t_f2329aff99a181 62,560,622,627-629,637-641,656,809-812,1164,1213-1215,1341-1343,1353
+  s_b45be735f17d1c::t_ab159e5d4fbbb1 91
+src/maxtext/models/ling3_vl.py
+  s_b45be735f17d1c::t_41bc88c2d9cbcb 1542,1544-1546
+src/maxtext/layers/attention_mla.py
+  s_b45be735f17d1c::t_41bc88c2d9cbcb 122,125,127,1125-1131
+src/maxtext/models/ling3.py
+  s_b45be735f17d1c::t_8faf614ee7b2a7 417-418,423-426
+tests/unit/vl_global_batch_test.py
+  s_b45be735f17d1c::t_f271ef7305de16 885-894,900,1081,1086-1087,1098-1105
+  s_b45be735f17d1c::t_c89dfe07ae48c0 280-283,288-289,895-899,1082-1083,1088-1091,1095-1097,1145-1146,1153-1155,1157
+src/maxtext/configs/types.py
+  s_b45be735f17d1c::t_bd89dbf1596baf 1226-1227
+tests/unit/ling3_decoder_test.py
+  s_b45be735f17d1c::t_c89dfe07ae48c0 345-356
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_b45be735f17d1c::t_db133950f9f32f 1716
+tests/unit/loss_weighting_test.py
+  s_b45be735f17d1c::t_4a63e73f2af223 374-375
+  s_b45be735f17d1c::t_8e117f69cdb7b0 280-282,315
+  s_b45be735f17d1c::t_ed0222907309e3 286,309-310,343,372-373
+tests/unit/ling3_vl_failed_frames_test.py
+  s_b45be735f17d1c::t_c89dfe07ae48c0 45-48,73
+  s_b45be735f17d1c::t_b93c33f4909e76 49-51
+src/maxtext/trainers/pre_train/train.py
+  s_b45be735f17d1c::t_01557780e46982 55,331,403-404
+  s_b45be735f17d1c::t_41bc88c2d9cbcb 316,332-333,342
+  s_b45be735f17d1c::t_356a54b1710a5e 405-407,411-412
+src/maxtext/layers/dsa_production.py
+  s_b45be735f17d1c::t_41bc88c2d9cbcb 353-362,695-701
+tests/unit/dsa_mla_tops_test.py
+  s_b45be735f17d1c::t_f271ef7305de16 402-406,409-411,416,419,430-433,435-439
+  s_b45be735f17d1c::t_fed2b23bf9adbc 400,407-408,434
+src/maxtext/utils/max_utils.py
+  s_b45be735f17d1c::t_41bc88c2d9cbcb 1300
+src/maxtext/utils/sharding.py
+  s_b45be735f17d1c::t_b93c33f4909e76 65-69
+  s_b45be735f17d1c::t_41bc88c2d9cbcb 63
+  s_b45be735f17d1c::t_f2329aff99a181 64,70
+src/maxtext/layers/multi_token_prediction.py
+  s_b45be735f17d1c::t_8faf614ee7b2a7 391-393
+  s_b45be735f17d1c::t_db133950f9f32f 389,523-528,531
+  s_b45be735f17d1c::t_faf62c6bc2e75f 390,394
+src/maxtext/input_pipeline/vl_static_config.py
+  s_b45be735f17d1c::t_01557780e46982 11,152
+  s_b45be735f17d1c::t_f2329aff99a181 153
+tests/unit/loss_normalizer_groups_test.py
+  s_b45be735f17d1c::t_c89dfe07ae48c0 232,282,287
+src/maxtext/models/models.py
+  s_b45be735f17d1c::t_db133950f9f32f 394-396,401-402
+  s_b45be735f17d1c::t_8faf614ee7b2a7 397-400
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "74b0716a46e5c3f30fa1430ec676aa722860f0a3",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
