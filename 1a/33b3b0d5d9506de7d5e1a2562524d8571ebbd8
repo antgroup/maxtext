@@ -1,0 +1,22 @@
+tests/unit/tiny_vl_ci_review_test.py
+  s_b8e851ade63f5e::t_eb8a3e555116af 525-526,543
+scripts/ci/tiny_vl_aot_contract.py
+  s_b8e851ade63f5e::t_eb8a3e555116af 70,73-74,76,79
+  s_b8e851ade63f5e::t_4101a767b8c6e8 71-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1a33b3b0d5d9506de7d5e1a2562524d8571ebbd8",
+  "prompts": {},
+  "sessions": {
+    "s_b8e851ade63f5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25030-ae9a-7d32-9d37-81365b9da1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
