@@ -1,0 +1,39 @@
+scripts/submit/v2/launch_maxtext.py
+  s_733bc7b720b38a::t_206ac8753b1eae 81
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_733bc7b720b38a::t_9c9d0f8e573978 128
+.github/ci/experiments/README.md
+  s_733bc7b720b38a::t_9c9d0f8e573978 8,39
+tests/unit/tiny_vl_ci_review_test.py
+  s_733bc7b720b38a::t_206ac8753b1eae 99-105
+  s_733bc7b720b38a::t_7c7eab9cccdaa2 8,45-46
+  s_733bc7b720b38a::t_75ce58aa91fac0 35-44,47-67,97-98,106-107,124-125,137,346,593
+scripts/submit/v2/ling_loss_validation.py
+  s_733bc7b720b38a::t_0d0f92e062314b 164-165,176-181
+.github/ci/experiments/ling3_tiny_vl_256k_loss_validation.yaml
+  s_733bc7b720b38a::t_0d0f92e062314b 20-24,134-140,166
+scripts/submit/v2/cli.py
+  s_733bc7b720b38a::t_0d0f92e062314b 36,38-39
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_733bc7b720b38a::t_a9f70bce0e95b2 206,285-328,330-356,372,382
+tests/unit/central2_storage_migration_test.py
+  s_733bc7b720b38a::t_75ce58aa91fac0 10,17-18,121-131,134
+.github/workflows/README.md
+  s_733bc7b720b38a::t_9c9d0f8e573978 24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e25e5f96c2c5986808db621244ef696f69b2ae02",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
