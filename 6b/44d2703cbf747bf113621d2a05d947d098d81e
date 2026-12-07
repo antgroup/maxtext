@@ -1,0 +1,51 @@
+src/dependencies/requirements/requirements_decoupled_jax_0_7.1.txt
+  s_b8e851ade63f5e::t_b1dbe126adfae1 20
+.github/ci/tpu-loss-validation-16chips-jobset.yaml
+  s_b8e851ade63f5e::t_b1dbe126adfae1 90
+  s_b8e851ade63f5e::t_9bd5c3746f0314 96
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_b8e851ade63f5e::t_a062ee322c36ba 27-28
+.github/ci/tpu-loss-validation-ling3-flash-64chips-cp8-jobset.yaml
+  s_b8e851ade63f5e::t_b1dbe126adfae1 85
+.github/ci/tpu-loss-validation-ling3-plus-256chips-jobset.yaml
+  s_b8e851ade63f5e::t_b1dbe126adfae1 106
+  s_b8e851ade63f5e::t_9bd5c3746f0314 112
+.github/ci/tpu-loss-validation-ling3-plus-pdb3-256chips-jobset.yaml
+  s_b8e851ade63f5e::t_b1dbe126adfae1 72
+  s_b8e851ade63f5e::t_9bd5c3746f0314 78
+src/dependencies/requirements/requirements.txt
+  s_b8e851ade63f5e::t_b1dbe126adfae1 24-25
+.github/ci/tpu-loss-validation-ling3-flash-64chips-jobset.yaml
+  s_b8e851ade63f5e::t_b1dbe126adfae1 83
+src/dependencies/requirements/generated_requirements/tpu-post-train-requirements.txt
+  s_b8e851ade63f5e::t_b1dbe126adfae1 240
+.github/ci/tpu-loss-validation-ling3-flash-64chips-cp4-jobset.yaml
+  s_b8e851ade63f5e::t_b1dbe126adfae1 102
+.github/ci/tpu-loss-validation-ling3-flash-64chips-pallas-main-jobset.yaml
+  s_b8e851ade63f5e::t_b1dbe126adfae1 11-12,112
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_b8e851ade63f5e::t_b1dbe126adfae1 475-477
+src/dependencies/requirements/generated_requirements/tpu-requirements.txt
+  s_b8e851ade63f5e::t_b1dbe126adfae1 151
+.github/ci/tpu-loss-validation-64chips-jobset.yaml
+  s_b8e851ade63f5e::t_b1dbe126adfae1 82
+  s_b8e851ade63f5e::t_9bd5c3746f0314 88
+src/dependencies/requirements/generated_requirements/cuda12-requirements.txt
+  s_b8e851ade63f5e::t_b1dbe126adfae1 156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6b44d2703cbf747bf113621d2a05d947d098d81e",
+  "prompts": {},
+  "sessions": {
+    "s_b8e851ade63f5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25030-ae9a-7d32-9d37-81365b9da1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
