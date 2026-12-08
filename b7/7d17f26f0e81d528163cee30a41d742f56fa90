@@ -1,0 +1,58 @@
+scripts/ci/ling3_tiny_vl_256k_plan.py
+  s_733bc7b720b38a::t_2362236a694fb7 1-15,17-56,64-118
+  s_733bc7b720b38a::t_259fb6682c38a2 57-63
+  s_733bc7b720b38a::t_c9b50657f925b0 16
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_733bc7b720b38a::t_f176050b9176d4 60,140
+tests/unit/vl_resolved_dataset_workflow_test.py
+  s_733bc7b720b38a::t_865fdc744bc2e6 14,48-49,52,70-71,75,117-118
+tests/unit/tiny_vl_ci_review_test.py
+  s_733bc7b720b38a::t_7c6dc7e395eb8d 304-309
+  s_733bc7b720b38a::t_259fb6682c38a2 30-32,66-72,96-101,554-559
+  s_733bc7b720b38a::t_f176050b9176d4 18-20,61,64-65,73-92,94-95,102-109,327-333,551-553,561-568
+scripts/submit/v2/cli.py
+  s_733bc7b720b38a::t_584ae28fef7bfa 36,38-39
+tests/unit/vl_launcher_revision_test.py
+  s_733bc7b720b38a::t_f176050b9176d4 154-158
+.github/ci/experiments/ling3_tiny_vl_256k_loss_validation.yaml
+  s_733bc7b720b38a::t_f176050b9176d4 1-165
+.github/workflows/ling3-tiny-vl-256k-gbs32-nightly.yml
+  s_733bc7b720b38a::t_f176050b9176d4 7-17,24,29-30,34,40-41,45
+scripts/submit/v2/ling_loss_validation.py
+  s_733bc7b720b38a::t_584ae28fef7bfa 7,99-100,168-174,265-266
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_733bc7b720b38a::t_f176050b9176d4 172
+scripts/submit/v2/launch_maxtext.py
+  s_733bc7b720b38a::t_d64073cf8a40c4 94
+  s_733bc7b720b38a::t_584ae28fef7bfa 7,59-93,95-98,119-122
+tests/unit/central2_storage_migration_test.py
+  s_733bc7b720b38a::t_865fdc744bc2e6 116-123,130-137
+  s_733bc7b720b38a::t_259fb6682c38a2 124-129
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_733bc7b720b38a::t_f176050b9176d4 50,58,62
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_733bc7b720b38a::t_f176050b9176d4 126-129,572,577-589,591-592
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_733bc7b720b38a::t_49b45a11064a4b 57-64,340-341,425-436,442,1001,1025,1052,1066,1163,1166,1173,1288,1499,1518
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_733bc7b720b38a::t_f176050b9176d4 60,184,205-208,246,248-249,256-257,278-297,299-300,308,311,327,338,344-357,360,362,364,369-406
+  s_733bc7b720b38a::t_c9b50657f925b0 86,358-359,361,363
+tests/unit/router_cp_loss_test.py
+  s_733bc7b720b38a::t_f176050b9176d4 203-212
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b77d17f26f0e81d528163cee30a41d742f56fa90",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

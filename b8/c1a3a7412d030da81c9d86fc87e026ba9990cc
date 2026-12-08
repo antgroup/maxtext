@@ -1,0 +1,16 @@
+src/MaxText/layers/moe.py
+  h_6883ea9fa624e7 35,712,717,879-880,1297,1535-1571,1600,1609-1620,1725-1728,1814-1824,1931-1935,1946-1948,1970,1975,2122,2722-2742,2785
+src/maxtext/layers/moe.py
+  h_6883ea9fa624e7 2722-2733
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b8c1a3a7412d030da81c9d86fc87e026ba9990cc",
+  "prompts": {},
+  "humans": {
+    "h_6883ea9fa624e7": {
+      "author": "问樵 <wenqiao.hys@antgroup.com>"
+    }
+  }
+}
