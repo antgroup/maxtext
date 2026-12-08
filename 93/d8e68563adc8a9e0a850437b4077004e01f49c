@@ -1,0 +1,23 @@
+.github/workflows/ling3-air-vl-csa-1m-adpaf.yml
+  s_c1c7248eba6f6e::t_fec4c57299e9b0 1,6,32
+src/maxtext/layers/attention_mla.py
+  s_c1c7248eba6f6e::t_15610b41e2e3cb 180-181,462-463
+src/maxtext/layers/quantizations.py
+  s_c1c7248eba6f6e::t_366c443ea4f146 1149-1169,1171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "93d8e68563adc8a9e0a850437b4077004e01f49c",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

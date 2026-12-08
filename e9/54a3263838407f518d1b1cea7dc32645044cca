@@ -1,0 +1,40 @@
+.github/workflows/ling3-air-vl-csa-1m-adpaf.yml
+  s_c1c7248eba6f6e::t_bfa41918c348b6 1,6,32,94,108-121
+.github/ci/air-vl-csa-1m/recipe.yaml
+  s_c1c7248eba6f6e::t_cc1d112a6943b4 121
+src/maxtext/configs/base.yml
+  s_c1c7248eba6f6e::t_abdd2fdb632673 435
+src/maxtext/configs/types.py
+  s_c1c7248eba6f6e::t_d4ec42ee2f19e3 1680
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_c1c7248eba6f6e::t_b1c92386b2055e 2071-2078
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_c1c7248eba6f6e::t_5215f958490e1c 559,1279-1280
+src/maxtext/trainers/pre_train/train.py
+  s_c1c7248eba6f6e::t_660d736e8a6f35 101,949-962,1119-1120
+src/maxtext/utils/per_pack_loss.py
+  s_c1c7248eba6f6e::t_3fdd1c1032fa5b 1-17
+src/maxtext/utils/sharding.py
+  s_c1c7248eba6f6e::t_7fc81d15ffd113 86
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e954a3263838407f518d1b1cea7dc32645044cca",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bfa41918c348b6": 108,
+    "t_cc1d112a6943b4": 108,
+    "t_e99360ed7c8f36": 108
+  }
+}
