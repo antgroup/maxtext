@@ -1,0 +1,25 @@
+.github/workflows/ling3-air-vl-csa-1m.yml
+  s_5701b95c35c394::t_88532e1221fc3b 4-5,13,17-19
+.github/workflows/ling3-vl-csa-1m-reusable.yml
+  s_5701b95c35c394::t_88532e1221fc3b 49,92,163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "adb7b4d58af0522f9f5a0afa99716ca1172b68af",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_88532e1221fc3b": 47,
+    "t_cf3b0aaa6fd869": 47
+  }
+}
