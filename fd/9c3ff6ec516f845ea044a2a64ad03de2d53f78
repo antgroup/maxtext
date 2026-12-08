@@ -1,0 +1,56 @@
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_733bc7b720b38a::t_0321f7a895a5c8 104,121,125,127,576
+  s_733bc7b720b38a::t_b0371016cc4e82 126
+  s_733bc7b720b38a::t_5d3a787851438c 587-588
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_733bc7b720b38a::t_b0371016cc4e82 171-173
+  s_733bc7b720b38a::t_0321f7a895a5c8 175
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_733bc7b720b38a::t_d67a0c99419507 120,122-127,149-160,162-177,179-184,186-191,193-194,196,318,323
+  s_733bc7b720b38a::t_5ce10cf5d9226d 138-146,161,178,185,192,195,197-201,376
+  s_733bc7b720b38a::t_5d3a787851438c 445
+scripts/submit/v2/cli.py
+  s_733bc7b720b38a::t_37931c21c72854 44
+  s_733bc7b720b38a::t_ef9a3b9ef0a8c5 45
+  s_733bc7b720b38a::t_31202b4b0c5fd1 46-47
+  s_733bc7b720b38a::t_da6003d04f1c3b 18
+  s_733bc7b720b38a::t_b0371016cc4e82 247
+.github/ci/experiments/ling3_tiny_vl_256k_loss_validation.yaml
+  s_733bc7b720b38a::t_37931c21c72854 2-22
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  s_733bc7b720b38a::t_beb58962a02045 559-573,591,596-597
+  s_733bc7b720b38a::t_f5f4f8fe59489b 26,175-188,210,372-380,385-391,396-417,475-476,481,518-519,534,537,540,575-589,592-595
+  s_733bc7b720b38a::t_7c6f2838471e3f 424-425
+  s_733bc7b720b38a::t_b0371016cc4e82 381-384,392-395,418-423
+.github/ci/experiments/README.md
+  s_733bc7b720b38a::t_0321f7a895a5c8 12
+  s_733bc7b720b38a::t_af20af1504aa8d 13
+docs/guides/loss_validation_submit_v2_design.md
+  s_733bc7b720b38a::t_af20af1504aa8d 17-18,22,35-40,133
+scripts/submit/v2/ling_loss_validation.py
+  s_733bc7b720b38a::t_ef9a3b9ef0a8c5 127-128
+tests/unit/tiny_vl_ci_review_test.py
+  s_733bc7b720b38a::t_5d3a787851438c 147-148
+  s_733bc7b720b38a::t_7d19d72c9f3c48 34-46,48,55,64-74,126-129,163-165
+  s_733bc7b720b38a::t_0321f7a895a5c8 149-151,370-376
+tests/unit/central2_storage_migration_test.py
+  s_733bc7b720b38a::t_f2520d030f8df1 134
+.github/workflows/README.md
+  s_733bc7b720b38a::t_af20af1504aa8d 24-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fd9c3ff6ec516f845ea044a2a64ad03de2d53f78",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}
