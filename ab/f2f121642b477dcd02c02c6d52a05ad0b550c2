@@ -1,0 +1,27 @@
+src/maxtext/common/nonfinite_diagnostics.py
+  s_ec16fdda0cb88d::t_4e6f7848117c9b 380
+src/maxtext/configs/base.yml
+  s_ec16fdda0cb88d::t_c15fc6ec7b846c 1223,1225
+src/maxtext/configs/types.py
+  s_ec16fdda0cb88d::t_f0ebcd3c1f04f5 3667,3670,5499,5503-5504
+src/maxtext/trainers/pre_train/train.py
+  s_ec16fdda0cb88d::t_c76f2c8e88481c 1014,1245
+src/maxtext/utils/gradient_accumulation.py
+  s_ec16fdda0cb88d::t_d780c5ba62f08f 174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "abf2f121642b477dcd02c02c6d52a05ad0b550c2",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
