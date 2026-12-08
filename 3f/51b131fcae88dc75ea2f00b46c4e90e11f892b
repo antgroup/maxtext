@@ -1,0 +1,30 @@
+docs/guides/ling3_vl_vision_attention.md
+  s_eec0cd42af5112::t_11962e598c0331 161,174
+src/maxtext/layers/attention_op.py
+  s_eec0cd42af5112::t_2bcec578aa0f8b 2368,2496
+src/maxtext/layers/segment_splash.py
+  s_eec0cd42af5112::t_21680e2fbf7687 1036,1038-1039,1046-1048,1077,1102,1132,1134-1135,1141
+src/maxtext/layers/vit_splash_residuals.py
+  s_eec0cd42af5112::t_92167adf4f89f8 67,80-100,116-117,120-121,125-127,131,143-150,155,168,170-213,277,290-292,337,347-349
+tests/unit/vit_splash_residuals_test.py
+  s_eec0cd42af5112::t_f708f178c95a32 3,42-48,51,53,59-60,66-75,82,356-357
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3f51b131fcae88dc75ea2f00b46c4e90e11f892b",
+  "prompts": {},
+  "sessions": {
+    "s_eec0cd42af5112": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b06b-ab70-79b3-aa17-26f7a0921af7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_56fda39d6249e9": 20
+  }
+}
