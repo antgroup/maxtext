@@ -1,0 +1,21 @@
+.github/ci/tpu-loss-validation-16chips-job.yaml
+  s_b8e851ade63f5e::t_12db9d9b07f56a 103,107
+.github/ci/tpu-loss-validation-64chips-job.yaml
+  s_b8e851ade63f5e::t_12db9d9b07f56a 98,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0f9bc5b4b36d4cbc0c93f4d6a0cfe3ea78abc626",
+  "prompts": {},
+  "sessions": {
+    "s_b8e851ade63f5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25030-ae9a-7d32-9d37-81365b9da1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

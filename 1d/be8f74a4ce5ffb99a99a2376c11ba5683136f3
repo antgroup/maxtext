@@ -1,0 +1,44 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_733bc7b720b38a::t_992e20c4c1ded8 91-93,95-107,231,352
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_733bc7b720b38a::t_992e20c4c1ded8 24
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_733bc7b720b38a::t_db2dddb5a167ed 301
+  s_733bc7b720b38a::t_992e20c4c1ded8 16-18,33,294,321,330,332-333,335,337,340,352,367,402-403
+  s_733bc7b720b38a::t_ebec7355299786 299-300,302-314
+docs/guides/loss_validation_submit_v2_design.md
+  s_733bc7b720b38a::t_ebec7355299786 52-53
+scripts/ci/ling_loss_validation_preflight.py
+  s_733bc7b720b38a::t_5ffb37b64b5cc9 112-114
+  s_733bc7b720b38a::t_2e8d6a6937129d 1-27,29-44,46-61,63-110,116-123,125-197
+  s_733bc7b720b38a::t_f528cb2aa4af92 28,45,62,111,115,124
+tests/utils/tiny_vl_256k_legacy_fixture.py
+  s_733bc7b720b38a::t_69d10cdb8d1296 1,8-9,11,56-65
+tests/unit/vl_resolved_dataset_workflow_test.py
+  s_733bc7b720b38a::t_992e20c4c1ded8 14
+.github/workflows/README.md
+  s_733bc7b720b38a::t_ebec7355299786 32
+.github/ci/experiments/README.md
+  s_733bc7b720b38a::t_ebec7355299786 21
+scripts/alignment/vl_config.py
+  s_733bc7b720b38a::t_69d10cdb8d1296 1-16,21-23
+  s_733bc7b720b38a::t_f528cb2aa4af92 17-20
+tests/unit/tiny_vl_ci_review_test.py
+  s_733bc7b720b38a::t_992e20c4c1ded8 17-18,153,191,541,552
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1dbe8f74a4ce5ffb99a99a2376c11ba5683136f3",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
