@@ -1,0 +1,19 @@
+src/maxtext/trainers/pre_train/train.py
+  s_960d78d5289c5c::t_5a4255528a9b47 1312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "405d79e96478d447fc73e28a914b5c12e3d59f0c",
+  "prompts": {},
+  "sessions": {
+    "s_960d78d5289c5c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259af-31ac-7600-b50a-2c4d6dafdbcc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}
