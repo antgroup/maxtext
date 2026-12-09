@@ -1,0 +1,32 @@
+docs/guides/loss_validation_submit_v2_design.md
+  s_733bc7b720b38a::t_d081ca38bdb0d0 22-24
+.github/ci/experiments/ling3_flash_8k_loss_validation.yaml
+  s_733bc7b720b38a::t_15c587d0f9688f 11-16
+scripts/ci/loss_validation_cluster.py
+  s_733bc7b720b38a::t_15c587d0f9688f 38-39
+scripts/submit/v2/tpu_jobset.py
+  s_733bc7b720b38a::t_15c587d0f9688f 40,60-71,75-76,86-90
+.github/ci/tpu_loss_validation_ling_jobset.yaml
+  s_733bc7b720b38a::t_15c587d0f9688f 11,44-47,77
+.github/ci/experiments/README.md
+  s_733bc7b720b38a::t_d081ca38bdb0d0 20
+tests/unit/submit_v2_test.py
+  s_733bc7b720b38a::t_9dfe1da27624e1 17,21,39,43,174-205
+  s_733bc7b720b38a::t_047977b28905b3 206-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "64c607f4ad1788f4b92a7cd7e0d139efb3481b23",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+scripts/submit/v2/cli.py
+  s_733bc7b720b38a::t_cc6fae287466ad 80-81
+tests/unit/submit_v2_test.py
+  s_733bc7b720b38a::t_cc6fae287466ad 96,98,129,174,176,178,194,196-199
+tests/unit/cp_loss_validation_config_test.py
+  s_733bc7b720b38a::t_cc6fae287466ad 432
+.github/ci/experiments/README.md
+  s_733bc7b720b38a::t_cc6fae287466ad 20
+docs/guides/loss_validation_submit_v2_design.md
+  s_733bc7b720b38a::t_803709846b0739 116
+  s_733bc7b720b38a::t_cc6fae287466ad 22,112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7d0b680e46ba2ea2effad1ab2a0d24fc3f2ec418",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
