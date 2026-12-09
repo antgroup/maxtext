@@ -1,0 +1,44 @@
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_b45be735f17d1c::t_18e3ad4a618bf1 239
+  s_b45be735f17d1c::t_0480e891bdcc60 236-238
+  s_b45be735f17d1c::t_c10d0e2f773a31 240-242
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_b45be735f17d1c::t_e37d84deba4866 20,767-771
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_b45be735f17d1c::t_cc3ced9e0af3b6 18,496-500
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_b45be735f17d1c::t_de6079fff5e35d 10,337-341
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_b45be735f17d1c::t_5cad5ec66fcefb 18-24,614-616,675-679
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_b45be735f17d1c::t_a2374294fea753 13,355-357
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_b45be735f17d1c::t_075c01998b5a11 37,39,209,218-222,603,626,667-669,1495-1497,2076
+tests/unit/antvl/checkpoint_contract_test.py
+  s_b45be735f17d1c::t_7d127903fbfc23 23-46
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_b45be735f17d1c::t_c2e6f9cc4ffaae 175-179,186-227
+tests/unit/antvl/sft_dataset_test.py
+  s_b45be735f17d1c::t_de494f6ae4514c 584,596,605-628
+tests/unit/antvl/vldata_config_test.py
+  s_b45be735f17d1c::t_0f2a0ed5108e5e 336
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "56007a8cb06dc6a2b5fbb64f19ea8ba30b16db24",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_18e3ad4a618bf1": 462
+  }
+}
