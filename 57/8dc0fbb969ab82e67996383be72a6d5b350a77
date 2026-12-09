@@ -1,0 +1,26 @@
+.github/ci/air-vl-csa-1m/recipe.yaml
+  s_5701b95c35c394::t_95c6e84ab3e032 83-84
+  s_5701b95c35c394::t_fed9bd1307f122 93,96,99
+.github/workflows/ling3-air-vl-csa-1m.yml
+  s_5701b95c35c394::t_fed9bd1307f122 4-5,13,17-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "578dc0fbb969ab82e67996383be72a6d5b350a77",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_95c6e84ab3e032": 50,
+    "t_fed9bd1307f122": 49
+  }
+}
