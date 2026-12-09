@@ -1,0 +1,21 @@
+src/maxtext/configs/types.py
+  s_abe518754735e6::t_2dbe80999a9904 595
+src/maxtext/layers/quantizations.py
+  s_abe518754735e6::t_84c0a67e28285e 1021,1139-1146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6659a1313dfb7e2d14387137181bfe8b86875ec4",
+  "prompts": {},
+  "sessions": {
+    "s_abe518754735e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259bb-462d-7712-98be-26e96bcf65a2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}
