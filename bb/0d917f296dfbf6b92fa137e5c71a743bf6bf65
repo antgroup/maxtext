@@ -1,0 +1,21 @@
+.github/ci/pr2227-small/run_shell_validation.py
+  s_12089791d427a3::t_4ab42bfaecf3e2 1-14
+.github/workflows/build_tpu_pretrain_image.yml
+  s_12089791d427a3::t_7f9cb4f967e1c4 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bb0d917f296dfbf6b92fa137e5c71a743bf6bf65",
+  "prompts": {},
+  "sessions": {
+    "s_12089791d427a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df4-ecdc-76a3-8a78-5b8972811723",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
