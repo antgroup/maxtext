@@ -1,0 +1,24 @@
+.github/workflows/loss_validation_ling3_flash_128chips_256k_nightly.yaml
+  s_d26625f1234f42::t_1e25da359c348e 73
+scripts/reference_losses_ling3_flash_256k.json
+  s_d26625f1234f42::t_1e25da359c348e 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3382e0e9f646f9cb595e5a120424a2dc0e28f60d",
+  "prompts": {},
+  "sessions": {
+    "s_d26625f1234f42": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25acb-fc76-7c03-8c1a-6d840e2cf091",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1e25da359c348e": 9
+  }
+}
