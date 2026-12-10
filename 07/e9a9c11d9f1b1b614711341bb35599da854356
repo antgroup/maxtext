@@ -1,0 +1,46 @@
+tests/unit/nonfinite_diagnostics_test.py
+  s_ec16fdda0cb88d::t_00810f655ff2e8 108,119-134
+src/maxtext/common/metric_logger.py
+  s_ec16fdda0cb88d::t_26c187c06494cc 158,188-194
+src/maxtext/common/nonfinite_diagnostics.py
+  s_ec16fdda0cb88d::t_5865d760222187 28-29,145-150,174-196,207-208,258-328,334,356-386,396-399,404-405
+src/maxtext/configs/base.yml
+  s_ec16fdda0cb88d::t_ef8b971e6190e4 1224-1225
+src/maxtext/configs/types.py
+  s_ec16fdda0cb88d::t_61c49f6cd2245f 3670-3675,5503-5504
+src/maxtext/kernels/megablox/ops.py
+  s_ec16fdda0cb88d::t_56a067062859d5 74-75,121-147
+src/maxtext/layers/attention_mla.py
+  s_ec16fdda0cb88d::t_1f08cd02841038 37,1098-1099,1283-1284
+src/maxtext/layers/dsa_production.py
+  s_ec16fdda0cb88d::t_25230fa2abda0a 152,161-162,164-165,186-195,1377-1381,1604
+src/maxtext/layers/linears.py
+  s_ec16fdda0cb88d::t_a9ff8bd1e322b3 305-312,314
+src/maxtext/layers/moe.py
+  s_ec16fdda0cb88d::t_e775c4c7dc7514 1538,1593-1594,2083,2101,2115,2167
+src/maxtext/trainers/pre_train/train.py
+  s_ec16fdda0cb88d::t_dbac80c40d957a 1015-1016,1256-1259
+src/maxtext/utils/gradient_accumulation.py
+  s_ec16fdda0cb88d::t_afa735ae2d0b2a 52,175-176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "07e9a9c11d9f1b1b614711341bb35599da854356",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_00810f655ff2e8": 1,
+    "t_1b1714f4311c66": 1,
+    "t_edc0b0ced153ee": 1
+  }
+}

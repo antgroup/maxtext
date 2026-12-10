@@ -1,0 +1,96 @@
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_89c701a292eeab::t_076d564cf994e7 1118-1119
+  s_89c701a292eeab::t_b844e6c3a4a50c 1050-1055
+  s_89c701a292eeab::t_657847e85a52cc 981-995,997,999-1000,1007,1011,1017-1019,1021-1028,1030-1031
+  s_89c701a292eeab::t_6ce985e845b737 954-956,1041-1049,1056-1062
+  s_89c701a292eeab::t_7b0c156da16f39 996,1001,1012-1016
+  s_89c701a292eeab::t_f8c9283f030644 20,1101-1117,1120-1126
+  s_89c701a292eeab::t_c773198f21094f 1293-1315
+  s_89c701a292eeab::t_f5d20c90eb6511 968-974
+  s_89c701a292eeab::t_6faf576e6c1881 936-953,957
+  s_89c701a292eeab::t_457c8c8d4494d4 17,27,958-967,1077-1100
+  s_89c701a292eeab::t_4f5c8e17fe867b 998,1002-1006,1008-1010,1020
+  s_89c701a292eeab::t_a38f2958238099 904,908-916,928-935
+  s_89c701a292eeab::t_49dac6120b5cbc 1033-1037
+  s_89c701a292eeab::t_ad95894b7af8e5 895-903,905-907,917-927,975-979
+  s_89c701a292eeab::t_31644678125511 980,1029,1032,1038-1040,1063-1076,1127
+src/maxtext/tools/hlo/verification/dcn.py
+  s_89c701a292eeab::t_bd8130abdfcf28 9,20,26,30,41,45,48,51,53,61,180-205,209-211,254-256,261-262,264-280,290-292,297,302-328,330-335,340,343,345,347-350,382
+  s_89c701a292eeab::t_457c8c8d4494d4 246
+  s_89c701a292eeab::t_657847e85a52cc 351-381
+  s_89c701a292eeab::t_a38f2958238099 33,44,60,64-176
+  s_89c701a292eeab::t_272d6cf6f19412 299-300
+  s_89c701a292eeab::t_9c78cdb40e9fea 1-8,10-19,21-25,27-29,31-32,34-40,42-43,46-47,49-50,52,54-59,62-63,177-179,206-208,212-245,247-253,257-260,263,281-289,293-296,298,301,329,336-339,341-342,344,346
+src/maxtext/tools/hlo/verification/writes.py
+  s_89c701a292eeab::t_c773198f21094f 234-236
+  s_89c701a292eeab::t_657847e85a52cc 177,201-208,226-230,233,239,256-260
+  s_89c701a292eeab::t_272d6cf6f19412 214
+  s_89c701a292eeab::t_071e2383d4599e 5,167-176,178-200,209-213,215-225,231-232,237-238,240-249,253
+src/maxtext/tools/hlo/scripts/verify_mathematical_equivalence.py
+  s_89c701a292eeab::t_457c8c8d4494d4 42-46
+  s_89c701a292eeab::t_b0404c8be61323 65
+src/maxtext/tools/hlo/verification/engine.py
+  s_89c701a292eeab::t_bd8130abdfcf28 442
+  s_89c701a292eeab::t_aa38b17eb1447e 465-467
+  s_89c701a292eeab::t_a8feffb1b212e0 20,25,401,412-414,430,443,468-469
+src/maxtext/tools/hlo/verification/kernels.py
+  s_89c701a292eeab::t_07e17f4560c850 573-579,587-589,596-597,601-609,612-615,651-656
+  s_89c701a292eeab::t_f8c9283f030644 580-586,590-595,598-600,610-611
+  s_89c701a292eeab::t_076d564cf994e7 617
+  s_89c701a292eeab::t_4e865bd5a6770b 571-572,616,618-650,657-659
+src/maxtext/tools/hlo/scripts/README.md
+  s_89c701a292eeab::t_8b7fd7a5b14d5a 41-66
+src/maxtext/tools/hlo/verification/communication_order.py
+  s_89c701a292eeab::t_3bb04642e21ac9 82-90
+src/maxtext/tools/hlo/verification/values.py
+  s_89c701a292eeab::t_eb8dc47a0ecbf5 87-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b73ca48f7d5b9aa1595dab8393f1997f06bbd40",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_076d564cf994e7": 561,
+    "t_07e17f4560c850": 561,
+    "t_272d6cf6f19412": 562,
+    "t_457c8c8d4494d4": 560,
+    "t_49dac6120b5cbc": 558,
+    "t_4f5c8e17fe867b": 562,
+    "t_634d4fd1702d41": 558,
+    "t_657847e85a52cc": 562,
+    "t_6ce985e845b737": 559,
+    "t_6e45af90585922": 562,
+    "t_6faf576e6c1881": 558,
+    "t_7291a6dcb510d3": 559,
+    "t_7b0c156da16f39": 562,
+    "t_7bedc9eafb894f": 562,
+    "t_9e67864c8be8f9": 558,
+    "t_a38f2958238099": 556,
+    "t_a52ccba033aed0": 561,
+    "t_aa38b17eb1447e": 556,
+    "t_ad95894b7af8e5": 556,
+    "t_b279faa09daace": 556,
+    "t_b844e6c3a4a50c": 559,
+    "t_bd8130abdfcf28": 558,
+    "t_c773198f21094f": 559,
+    "t_dad8a640a50ba1": 560,
+    "t_dd4a122cd3e7a2": 560,
+    "t_ddae62710b55a4": 559,
+    "t_eb3ace81f6f284": 559,
+    "t_f347bb13cb5720": 558,
+    "t_f5d20c90eb6511": 560,
+    "t_f8c9283f030644": 561,
+    "t_f8e5b8d3d8b63a": 560
+  }
+}
