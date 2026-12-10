@@ -1,0 +1,62 @@
+tests/unit/plus_vl_sft_workflow_test.py
+  s_e9a31cf21399f1::t_a0d8915861321c 336-343,422
+.github/ci/tpu-plus-vl-sft-jobset.yaml
+  s_e9a31cf21399f1::t_a0d8915861321c 127
+scripts/submit/dump_job.py
+  s_e9a31cf21399f1::t_710c5fd2da890e 22,170-171,178,182
+docs/guides/ling3_plus_vl_sft.md
+  s_e9a31cf21399f1::t_a0d8915861321c 111,137
+.github/workflows/vldata_startup_switches.yml
+  s_e9a31cf21399f1::t_710c5fd2da890e 47
+scripts/ci/baselines/ling3_plus_vl_sft_344670243.yaml
+  s_e9a31cf21399f1::t_a0d8915861321c 12,15,18
+scripts/ci/baselines/ling3_plus_vl_sft_344670243_inputs.yaml
+  s_e9a31cf21399f1::t_a0d8915861321c 19
+.github/workflows/ling3-plus-vl-sft-validation.yml
+  s_e9a31cf21399f1::t_a0d8915861321c 41
+.github/ci/tpu-4chips-ling3-partial-layer-jobset.yaml
+  s_e9a31cf21399f1::t_0218799a940d09 148,154,217-221
+scripts/submit/examples/flash_dcn_dp_benchmark.yaml
+  s_e9a31cf21399f1::t_2f2f873ac46dc7 8,33
+.github/workflows/vldata_validation.yml
+  s_e9a31cf21399f1::t_710c5fd2da890e 104,287
+.github/ci/vldata_dump_339336636.yaml
+  s_e9a31cf21399f1::t_710c5fd2da890e 5,1162,1169-1170
+.github/workflows/benchmark_ling3_flash_dcn_dp.yml
+  s_e9a31cf21399f1::t_2f2f873ac46dc7 204-205,253
+scripts/ci/ling3_plus_vl_sft_validation.py
+  s_e9a31cf21399f1::t_a0d8915861321c 19
+tests/unit/ling3_flash_dcn_dp_benchmark_test.py
+  s_e9a31cf21399f1::t_0ccaa6359521d2 557-560,900-901
+  s_e9a31cf21399f1::t_2f2f873ac46dc7 25,29
+.github/ci/vldata_finalized_pact_reference.yaml
+  s_e9a31cf21399f1::t_710c5fd2da890e 8
+scripts/ci/ling3_flash_dcn_dp_benchmark.py
+  s_e9a31cf21399f1::t_2f2f873ac46dc7 24,27,31,174
+  s_e9a31cf21399f1::t_0ccaa6359521d2 18-21
+tests/unit/antvl/submit_dump_test.py
+  s_e9a31cf21399f1::t_710c5fd2da890e 301,304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1ae2177a54731f1dedc78b6627d39538dd360d73",
+  "prompts": {},
+  "sessions": {
+    "s_e9a31cf21399f1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e12-cdf1-77c0-aa51-888b27061937",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0218799a940d09": 2,
+    "t_0ccaa6359521d2": 3,
+    "t_2f2f873ac46dc7": 3,
+    "t_710c5fd2da890e": 3,
+    "t_a0d8915861321c": 3
+  }
+}
