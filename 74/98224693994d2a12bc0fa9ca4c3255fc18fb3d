@@ -1,0 +1,35 @@
+.github/ci/loss_validation_reference/ling3-tiny-vl-csa/1m_gpu358501096.csv
+  s_3136a0ba676df2::t_2d2645ae6b6401 1-7294
+.github/ci/loss_validation_reference/ling3-tiny-vl-csa/1m_gpu358874281.csv
+  s_3136a0ba676df2::t_17fe2480b9b8dc 1-1432
+.github/ci/tiny-vl-csa-1m/README.md
+  s_3136a0ba676df2::t_98431ea3a284ec 11,63-71
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_3136a0ba676df2::t_abd700d36f433d 79,157-158
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_3136a0ba676df2::t_f62471267eb322 57-60,349,1050,1535-1540
+scripts/ci/gpu_reference.py
+  s_3136a0ba676df2::t_b20fd1e1f1c2f5 1-58
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_3136a0ba676df2::t_085fa079abedd0 21,50,53-57,59
+scripts/compare_loss.py
+  s_3136a0ba676df2::t_eb2728820b5790 27,38-41,48-55,57-59,68,183,194-199,232,344-350,555,557
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_3136a0ba676df2::t_6742ba6942f094 259-262
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7498224693994d2a12bc0fa9ca4c3255fc18fb3d",
+  "prompts": {},
+  "sessions": {
+    "s_3136a0ba676df2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e78-6efb-7910-a14b-b2eaf00ec628",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
