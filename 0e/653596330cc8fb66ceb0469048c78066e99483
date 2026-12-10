@@ -1,0 +1,76 @@
+.github/workflows/aot_compile_ling3_reusable.yml
+  s_86541acb3813ec::t_ef376d17cb09e9 244-251,713,716-718
+  s_86541acb3813ec::t_d41f8d3665ad4a 714
+scripts/ci/ling_loss_validation_preflight.py
+  s_86541acb3813ec::t_043af65f077de3 4,208-228,230,234
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_ef376d17cb09e9 73-76
+  s_86541acb3813ec::t_baf0624294d44a 1332-1334
+  s_86541acb3813ec::t_4bf3ea22e3bac2 1091-1094,1454-1456
+  s_86541acb3813ec::t_043af65f077de3 61-72,1022,1024-1025,1084-1090,1095-1103,1111-1112,1128-1130,1191,1221-1226,1571-1577,1611-1615
+  s_86541acb3813ec::t_d41f8d3665ad4a 1608
+scripts/alignment/vl_config.py
+  s_86541acb3813ec::t_19abd0d68bf2db 18,22-23
+  s_86541acb3813ec::t_ef376d17cb09e9 14
+  s_86541acb3813ec::t_0d2e5a99e09fc9 15-17,19,24
+  s_86541acb3813ec::t_a55728bc59a71e 20-21
+scripts/submit/v2/cli.py
+  s_86541acb3813ec::t_e5ace1bf0a6141 63-66,76,250
+tests/unit/plus_vl_checkpoint_defaults_test.py
+  s_86541acb3813ec::t_f3faa923d31fd3 77-79
+.github/workflows/ling3-plus-vl-fp8-validation.yml
+  s_86541acb3813ec::t_6c2f20ad3b0d92 3-4,243-245,247-297,300-312,316-387,389-407,409-448,451-462,464-481,488-489,493-524,526-529,532-536
+  s_86541acb3813ec::t_4bf3ea22e3bac2 205,246,408
+  s_86541acb3813ec::t_6b334b0688d525 298-299,449-450,482-487
+  s_86541acb3813ec::t_19ab3addf2c831 313-315
+  s_86541acb3813ec::t_0d2e5a99e09fc9 388,463,530-531
+  s_86541acb3813ec::t_ef376d17cb09e9 490-492,525
+.github/workflows/ling3-plus-vl-fp8-nightly.yml
+  s_86541acb3813ec::t_0d2e5a99e09fc9 6-11,29
+.github/ci/experiments/ling3_plus_vl_8k_fp8_loss_validation.yaml
+  s_86541acb3813ec::t_b307b824e86663 2-7,9-11,14-115,117-164
+  s_86541acb3813ec::t_baf0624294d44a 116
+  s_86541acb3813ec::t_bbf015a1fd4218 1
+  s_86541acb3813ec::t_19abd0d68bf2db 8,12-13
+scripts/submit/v2/ling_loss_validation.py
+  s_86541acb3813ec::t_19abd0d68bf2db 154-155,203,205,225,267-270
+  s_86541acb3813ec::t_e5ace1bf0a6141 72
+  s_86541acb3813ec::t_baf0624294d44a 73,115-117,221
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_f3faa923d31fd3 669,685,687-699,701,703-710,716-717
+  s_86541acb3813ec::t_208f40d63d757f 702
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0e653596330cc8fb66ceb0469048c78066e99483",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_043af65f077de3": 1,
+    "t_0d2e5a99e09fc9": 1,
+    "t_19ab3addf2c831": 1,
+    "t_19abd0d68bf2db": 1,
+    "t_208f40d63d757f": 1,
+    "t_4bf3ea22e3bac2": 1,
+    "t_6b334b0688d525": 1,
+    "t_6c2f20ad3b0d92": 1,
+    "t_a55728bc59a71e": 1,
+    "t_b307b824e86663": 1,
+    "t_baf0624294d44a": 1,
+    "t_bbf015a1fd4218": 1,
+    "t_d41f8d3665ad4a": 1,
+    "t_e5ace1bf0a6141": 1,
+    "t_ef376d17cb09e9": 1,
+    "t_f3faa923d31fd3": 1
+  }
+}
