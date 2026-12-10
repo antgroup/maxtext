@@ -1,0 +1,53 @@
+scripts/submit/v2/ling_loss_validation.py
+  s_3a83805c06aab2::t_8909a550fff924 155
+  s_3a83805c06aab2::t_7b2b2f74803aa8 131-134
+  s_3a83805c06aab2::t_db1da65faf9cde 3,5,74,81-98,127-130,135,137,154,156-159,175-178,196-199,202,204-207,209,213,289-291,297-298,302-303
+  s_3a83805c06aab2::t_e4ca87b03e15dd 210-212,258-260,308
+tests/unit/loss_validation_cluster_test.py
+  s_3a83805c06aab2::t_4738798148343a 162-163
+.github/ci/experiments/ling3_tiny_vl_e768_64chips_loss_validation.yaml
+  s_3a83805c06aab2::t_7b2b2f74803aa8 11-14
+  s_3a83805c06aab2::t_db1da65faf9cde 1-4,6-10,15-23,25-39,41-66,83-118,120-131
+  s_3a83805c06aab2::t_e4ca87b03e15dd 5,24,40,67-82,119
+scripts/ci/ling_loss_validation_preflight.py
+  s_3a83805c06aab2::t_db1da65faf9cde 42
+scripts/submit/v2/tpu_jobset.py
+  s_3a83805c06aab2::t_7b2b2f74803aa8 77,79-80
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_3a83805c06aab2::t_a05b53a886fda1 62-70,1024-1025,1049,1051,1053-1055,1165-1166,1171-1177
+  s_3a83805c06aab2::t_4738798148343a 1050,1052,1170
+.github/workflows/loss_validation_ling3_tiny_vl_e768_64chips_nightly.yml
+  s_3a83805c06aab2::t_a05b53a886fda1 15,17-29,31-37,40-79,82-86,88-97,99,103,111-115,118-119,121-146
+  s_3a83805c06aab2::t_e4ca87b03e15dd 38-39,80-81,101-102,104-110
+  s_3a83805c06aab2::t_badd7285d2f413 16,87,98,100,120
+tests/unit/hlo_ci/loss_validation_cluster_test.py
+  s_3a83805c06aab2::t_4738798148343a 162-163
+scripts/submit/v2/launch_maxtext.py
+  s_3a83805c06aab2::t_db1da65faf9cde 70-77,81-82
+  s_3a83805c06aab2::t_7b2b2f74803aa8 78-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "77c5a39604115c981b913beb71e19ad137f467d0",
+  "prompts": {},
+  "sessions": {
+    "s_3a83805c06aab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e01-8e60-7443-b22b-7cc31863553c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4738798148343a": 2,
+    "t_7b2b2f74803aa8": 2,
+    "t_8909a550fff924": 2,
+    "t_a05b53a886fda1": 2,
+    "t_badd7285d2f413": 2,
+    "t_db1da65faf9cde": 2,
+    "t_e4ca87b03e15dd": 2
+  }
+}
