@@ -1,0 +1,25 @@
+tests/unit/ci_resource_cleanup_test.py
+  s_038f17488c7cc1::t_557f6794c73415 122,124
+.github/workflows/ci_resource_cleanup.yml
+  s_038f17488c7cc1::t_557f6794c73415 9,149,283
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "81b5718ecb0c2517900a5cd12e18925605c498f7",
+  "prompts": {},
+  "sessions": {
+    "s_038f17488c7cc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e0b-e7fa-7482-9db3-1f21e60520c5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4dc5a4b69899b5": 6,
+    "t_557f6794c73415": 6
+  }
+}
