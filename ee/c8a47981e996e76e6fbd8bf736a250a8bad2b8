@@ -1,0 +1,37 @@
+scripts/pretrain_ling3_tiny.sh
+  s_038f17488c7cc1::t_3e19a97ee2680a 20
+.github/workflows/tpu_loss_validation_16chips.yml
+  s_038f17488c7cc1::t_3e19a97ee2680a 10,14,22,45,100-101,115-116,138,258
+scripts/pretrain_ling3_plus_vl.sh
+  s_038f17488c7cc1::t_3e19a97ee2680a 36
+.github/workflows/tpu_pretrain_smoke_test.yml
+  s_038f17488c7cc1::t_3e19a97ee2680a 23,27,57,131-132,138-139,258,295,302,309,313
+scripts/pretrain_ling3_flash.sh
+  s_038f17488c7cc1::t_3e19a97ee2680a 20
+scripts/pretrain_ling3_plus.sh
+  s_038f17488c7cc1::t_3e19a97ee2680a 33
+.github/ci/tpu-4chips-docker-test-job.yaml
+  s_038f17488c7cc1::t_3e19a97ee2680a 91
+tests/unit/loss_validation_target_test.py
+  s_038f17488c7cc1::t_3e19a97ee2680a 14
+scripts/pretrain_ling2.sh
+  s_038f17488c7cc1::t_3e19a97ee2680a 19
+scripts/pretrain_multi_dataset_ling2.sh
+  s_038f17488c7cc1::t_3e19a97ee2680a 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "eec8a47981e996e76e6fbd8bf736a250a8bad2b8",
+  "prompts": {},
+  "sessions": {
+    "s_038f17488c7cc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e0b-e7fa-7482-9db3-1f21e60520c5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
