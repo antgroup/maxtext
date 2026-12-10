@@ -1,0 +1,92 @@
+src/maxtext/optimizers/elr.py
+  s_0e509c30b922a5::t_5d69e59737a6aa 87,140,143-147,149-157,159-163,166-168,172-175,179-182,194,208-218,225-236,238-241,243,248-250,257-269,273-275,280-281,283-286
+  s_0e509c30b922a5::t_27b8807bff5fbe 88,237,277-279
+  s_0e509c30b922a5::t_0e01e6c3c40900 246-247
+  s_0e509c30b922a5::t_40428daca7c7b0 21-22,29,205,242,244-245,251-256
+src/maxtext/layers/decoders.py
+  s_0e509c30b922a5::t_002feeacb21f3a 30,492
+  s_0e509c30b922a5::t_27b8807bff5fbe 756
+src/maxtext/utils/moe_gain.py
+  s_0e509c30b922a5::t_6a43258115c587 20
+src/maxtext/utils/parameter_stats.py
+  s_0e509c30b922a5::t_40428daca7c7b0 15,28
+  s_0e509c30b922a5::t_522552abb3a0b5 27,31,38,40,44-49,51-53,55-60,64-79,81,83-88,90-91,96-98,100-101
+src/maxtext/utils/muon_utils.py
+  s_0e509c30b922a5::t_002feeacb21f3a 165
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_8441ddcedba710 462-463,1024,1026-1030,1032
+src/maxtext/layers/moe.py
+  s_0e509c30b922a5::t_002feeacb21f3a 32,35,573,623,707-708,852,2967-2969
+  s_0e509c30b922a5::t_6a43258115c587 1246,1259,1748,1751,2997
+src/maxtext/utils/maxtext_utils.py
+  s_0e509c30b922a5::t_190cf2a1f0e9b0 1761,2027,2055-2059,2062-2063
+src/maxtext/trainers/pre_train/train.py
+  s_0e509c30b922a5::t_6a43258115c587 404,956,1041,1081-1082,1303
+  s_0e509c30b922a5::t_40428daca7c7b0 1012
+src/maxtext/layers/attention_kda.py
+  s_0e509c30b922a5::t_002feeacb21f3a 37,40,88,122,138-139,143-144,147,245,249,258,267,393
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_40428daca7c7b0 4573,4587-4594,4884,4886,4888,4893,4916,4918-4919,4922
+  s_0e509c30b922a5::t_8441ddcedba710 1081,2244,2247,2249-2253,2258-2260,2270-2273,2275-2276,2278-2281,3034,4566-4570,4576-4586,4595,4882
+  s_0e509c30b922a5::t_fa9cfede49a454 57
+src/maxtext/configs/elr_policy.py
+  s_0e509c30b922a5::t_27b8807bff5fbe 43,95-96,131
+  s_0e509c30b922a5::t_0e01e6c3c40900 46,102,106-109,113
+  s_0e509c30b922a5::t_fa9cfede49a454 1-42,44-45,47-94,97-101,103-105,110-112,114-130,132
+src/maxtext/models/ling3.py
+  s_0e509c30b922a5::t_002feeacb21f3a 38,93,102,158-159,171,456,486
+  s_0e509c30b922a5::t_0e01e6c3c40900 455,485
+third_party/optax_muon/_muon.py
+  s_0e509c30b922a5::t_190cf2a1f0e9b0 1945-1964,1972,1991-1994,1996,2002,2005,2026,2095,2144-2145,2246-2247,2310,2319-2325,2358,2361-2363
+  s_0e509c30b922a5::t_196cf93ad119c8 2364
+src/maxtext/configs/pyconfig.py
+  s_0e509c30b922a5::t_fa9cfede49a454 32,221-222
+  s_0e509c30b922a5::t_8441ddcedba710 370,372-373
+src/maxtext/trainers/pre_train/router_metrics.py
+  s_0e509c30b922a5::t_002feeacb21f3a 108-109
+src/maxtext/layers/embeddings.py
+  s_0e509c30b922a5::t_002feeacb21f3a 27,29,139,157-159,200
+  s_0e509c30b922a5::t_27b8807bff5fbe 138
+src/maxtext/layers/elr_amplitudes.py
+  s_0e509c30b922a5::t_002feeacb21f3a 1-14,16-52
+  s_0e509c30b922a5::t_40428daca7c7b0 15
+src/maxtext/optimizers/optimizers.py
+  s_0e509c30b922a5::t_40428daca7c7b0 276-278
+  s_0e509c30b922a5::t_190cf2a1f0e9b0 28,273-275,279-284
+src/maxtext/layers/linears.py
+  s_0e509c30b922a5::t_002feeacb21f3a 32,35,212,265,557
+src/maxtext/layers/normalizations.py
+  s_0e509c30b922a5::t_002feeacb21f3a 60-66,70
+src/maxtext/layers/attention_mla.py
+  s_0e509c30b922a5::t_002feeacb21f3a 35,710,749
+src/maxtext/trainers/pre_train/moe_gain_metrics.py
+  s_0e509c30b922a5::t_6a43258115c587 15,21,24-25,48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4109333f895b960fa82bcafe152b9b7a100bc357",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_002feeacb21f3a": 10,
+    "t_0e01e6c3c40900": 10,
+    "t_190cf2a1f0e9b0": 10,
+    "t_27b8807bff5fbe": 10,
+    "t_40428daca7c7b0": 10,
+    "t_522552abb3a0b5": 10,
+    "t_5d69e59737a6aa": 10,
+    "t_6a43258115c587": 10,
+    "t_8441ddcedba710": 10,
+    "t_fa9cfede49a454": 10
+  }
+}
