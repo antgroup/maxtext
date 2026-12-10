@@ -1,0 +1,19 @@
+tests/unit/cp_loss_validation_config_test.py
+  s_b8e851ade63f5e::t_0af20add8cfb01 572-575
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "852c7bd19c97e144df0c68e9a400fc898006f4bb",
+  "prompts": {},
+  "sessions": {
+    "s_b8e851ade63f5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25030-ae9a-7d32-9d37-81365b9da1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

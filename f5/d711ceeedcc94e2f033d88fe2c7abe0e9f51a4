@@ -1,0 +1,21 @@
+.github/workflows/ling3-air-vl-csa-1m-adpaf.yml
+  s_c1c7248eba6f6e::t_c2b27043305000 1,6,32
+src/maxtext/kernels/megablox/ops.py
+  s_c1c7248eba6f6e::t_f55dd79ac82a6c 251
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f5d711ceeedcc94e2f033d88fe2c7abe0e9f51a4",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

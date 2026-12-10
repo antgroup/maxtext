@@ -1,0 +1,21 @@
+tests/unit/hlo/hlo_rs_template_verifier_test.py
+  s_4197abad8766a3::t_b80eb5dd7d50d2 788,1064,1189
+src/maxtext/tools/hlo/utils/integer.h
+  s_4197abad8766a3::t_44b6569d8653f2 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ae728f679ecbba3d0fb3b9913e5434f39b2701b6",
+  "prompts": {},
+  "sessions": {
+    "s_4197abad8766a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

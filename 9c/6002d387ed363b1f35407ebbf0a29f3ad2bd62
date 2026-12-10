@@ -1,31 +1,31 @@
 deploy/hf-conversion/README.md
-  s_fad41e35eca43d::t_17b88df11a203e 316-372
+  s_fad41e35eca43d::t_66f8e444ae4abd 316-372
 src/maxtext/common/checkpoint_retention.py
-  s_fad41e35eca43d::t_79ca4b19d71f16 1-215
+  s_fad41e35eca43d::t_b7209b6a3517a7 1-215
 src/maxtext/common/checkpointing.py
-  s_89c701a292eeab::t_822eac70f92246 715-718,738-740
+  s_89c701a292eeab::t_2b85ac0f64768a 715-718,738-740
 src/maxtext/common/gcp_workload_monitor.py
-  s_fad41e35eca43d::t_809bf92fabe3ac 76-78,135-136,178-179
+  s_fad41e35eca43d::t_7c85044df50760 76-78,135-136,178-179
 src/maxtext/deploy/hf_conversion/ais_commit.py
-  s_89c701a292eeab::t_1fcc70201dea82 861-862
+  s_89c701a292eeab::t_8dc31a65818726 861-862
 src/maxtext/deploy/hf_conversion/watcher.py
-  s_fad41e35eca43d::t_51e50e4946d953 36-37,49,316-331,362,440-444,479-504
+  s_fad41e35eca43d::t_7b971ad51a30dd 36-37,49,316-331,362,440-444,479-504
 src/maxtext/deploy/mtc_backup_merger.py
-  s_fad41e35eca43d::t_be8295be0d66cb 654-663,673-677
+  s_fad41e35eca43d::t_f18924a1b521ad 654-663,673-677
 tests/unit/checkpoint_retention_test.py
-  s_fad41e35eca43d::t_31c2e903529f84 1-256
+  s_fad41e35eca43d::t_1ed78a774590a5 1-256
 tests/unit/checkpointing_test.py
-  s_fad41e35eca43d::t_8c098bf6e1b19e 41,2477-2492
+  s_fad41e35eca43d::t_884bf1f9e7f203 41,2477-2492
 tests/unit/deploy/hf_conversion/ais_commit_test.py
-  s_89c701a292eeab::t_3f7faa9dc7c41e 1100-1123
+  s_89c701a292eeab::t_71f2de7f886f8f 1100-1123
 tests/unit/deploy/hf_conversion/watcher_test.py
-  s_fad41e35eca43d::t_6494f3f204eab4 28-29,35-49,95,135,155,175,197,219,239,272,386-387,544,573,593,617,694-696,740,757-759,812,879-1053
+  s_fad41e35eca43d::t_f076521319aa06 28-29,35-49,95,135,155,175,197,219,239,272,386-387,544,573,593,617,694-696,740,757-759,812,879-1053
 tests/unit/mtc_backup_merger_test.py
-  s_fad41e35eca43d::t_5caa494bb53539 23,891-917
+  s_fad41e35eca43d::t_e91b80e5919d5b 23,891-917
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "9c6002d387ed363b1f35407ebbf0a29f3ad2bd62",
   "prompts": {},
   "humans": {

@@ -1,13 +1,13 @@
 tests/unit/plus_vl_256k_ci_test.py
-  h_44a71ae2c427b5 91-92,218-306,634-635,654,665-667,707-712,771,839-850
+  h_44a71ae2c427b5 91-92,218-306,634-635,654,665-667,707-712,771,839-850,851-852
   h_44a71ae2c427b5 851-852
   s_373ee26b3c9709::t_05fa9c829532e7 851-852
 scripts/ci/ling3_aot_suite.py
-  h_44a71ae2c427b5 348
+  h_44a71ae2c427b5 121,348
   h_44a71ae2c427b5 121
   s_328d9f0c74549c::t_2059f35bacc7af 121
 src/maxtext/tools/hlo/hook.py
-  h_44a71ae2c427b5 143,191,218,221-222,623,701,762,814,863,923,976
+  h_44a71ae2c427b5 143,191,218,220,221-222,623,701,762,814,863,923,976,1096,1202,1237,1246,1250,1380
   h_44a71ae2c427b5 220,1096,1202,1237,1246,1250,1380
   s_9128c46ba57206::t_521ac27a0a465f 220,1096,1202,1237,1246,1250,1380
 .github/workflows/hlo_ling3_plus_vl_256k_validation.yml
@@ -21,7 +21,7 @@ tests/unit/pyconfig_test.py
 .github/workflows/hlo_loss_validation_ling3_plus_256chips_reusable.yml
   h_44a71ae2c427b5 6-9,131,157
 src/maxtext/tools/hlo/passes/memory_optimization/model.py
-  h_44a71ae2c427b5 3,9-17
+  h_44a71ae2c427b5 3,9-17,18-19
   h_44a71ae2c427b5 18-19
   s_9128c46ba57206::t_a524f6b133c917 18-19
 .github/actionlint.yaml
@@ -31,7 +31,7 @@ src/maxtext/configs/base.yml
 .github/workflows/ling3-plus-vl-256k-reusable.yml
   h_44a71ae2c427b5 6-23,139-142,150,175-178,254,470-476,494,507-508,534,542-550,577,736-738,741-743,746,834-838,842
 tests/unit/hlo_loss_validation_workflow_test.py
-  h_44a71ae2c427b5 35,47-48,51,53,58,72,95-109,111-131,138,162,294-295,432,442,456
+  h_44a71ae2c427b5 35,47-48,51,53,58,72,95-109,110,111-131,132,138,162,294-295,432,442,456
   h_44a71ae2c427b5 110,132
   s_373ee26b3c9709::t_c871ba28c978f0 110,132
 src/maxtext/configs/types.py
@@ -57,11 +57,11 @@ tests/unit/hlo/hlo_memory_optimization_test.py
 docs/guides/plus_vl_256k_loss_guard.md
   h_44a71ae2c427b5 25-35
 tests/unit/ling3_aot_suite_test.py
-  h_44a71ae2c427b5 50,136,143,844
+  h_44a71ae2c427b5 50,136,140-141,143,844
   h_44a71ae2c427b5 140-141
   s_373ee26b3c9709::t_11fddd15a5b564 140-141
 .github/workflows/hlo_loss_validation_ling3.yml
-  h_44a71ae2c427b5 5,13-16,38-43,51,56-59,79-84,140,155,185,225,264,293-314,318,330,338
+  h_44a71ae2c427b5 5,13-16,38-43,44-45,51,56-59,79-84,85-86,140,155,185,225,264,293-314,315,318,330,338
   h_44a71ae2c427b5 44-45,85-86,315
   s_373ee26b3c9709::t_ffdc069bb190fd 44-45,85-86,315
 .github/workflows/hlo_ling3_plus_vl_validation.yml

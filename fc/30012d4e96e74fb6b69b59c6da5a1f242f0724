@@ -3,28 +3,51 @@ src/maxtext/tools/hlo/passes/README.md
   s_0e9fa4c8cce281::t_25fc62ad711804 27-44,54-58
 src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
   s_fad41e35eca43d::t_032cf367135ff4 59-86
+  s_0e9fa4c8cce281::t_9d6d67c0918e41 59-86
 src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
   s_fad41e35eca43d::t_b02ab819a06aa7 63-64
+  s_0e9fa4c8cce281::t_9d6d67c0918e41 63
+  s_0e9fa4c8cce281::t_67b22fccb29570 64
 src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
   s_fad41e35eca43d::t_50c1ea0a709dad 132-144
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 132-135
+  s_0e9fa4c8cce281::t_d10f492abe78e4 136-144
 src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.h
   s_fad41e35eca43d::t_35fbe829c7d99f 19-20
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 19-20
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_partition.cc
   s_fad41e35eca43d::t_4d5c9c67a57d6d 168
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 168
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
   s_fad41e35eca43d::t_3e5137abd7b675 262
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 262
 src/maxtext/tools/hlo/passes/collective_placement/pre_scheduler/collective_placement_candidates.cc
   s_fad41e35eca43d::t_beaa6e0830ba54 255
+  s_0e9fa4c8cce281::t_e1e35d0ec7dbc1 255
 tests/unit/hlo/fixtures/pipeline.py
   s_fad41e35eca43d::t_93dea9c83fe1be 1077-1202
+  s_0e9fa4c8cce281::t_7e5b2abb631f5f 1179
+  s_0e9fa4c8cce281::t_67b22fccb29570 1105-1107,1124-1126,1147-1149,1168-1170
+  s_0e9fa4c8cce281::t_2035fd4e104ad9 1077-1104,1108-1123,1127-1138
+  s_0e9fa4c8cce281::t_3d9a5635523720 1139-1146,1150-1167,1171-1178,1180-1202
 tests/unit/hlo/hlo_collective_candidate_discovery_test.py
   s_fad41e35eca43d::t_1ac4e40f0d88f4 11,42-49
+  s_0e9fa4c8cce281::t_3d9a5635523720 11,42-48
+  s_2481f479ce0cf9::t_f38c7609c91d8d 49
 tests/unit/hlo/hlo_forward_dcn_hoist_test.py
   s_fad41e35eca43d::t_1d2bb75cfb3fa6 16,41-98
+  s_0e9fa4c8cce281::t_6c5cde677df9e3 57-70,74-97
+  s_0e9fa4c8cce281::t_3d9a5635523720 16,41-56
+  s_0e9fa4c8cce281::t_67b22fccb29570 71-73
+  s_2481f479ce0cf9::t_ee3541ab3821e2 98
 tests/unit/hlo/hlo_forward_statistics_analysis_test.py
   s_fad41e35eca43d::t_78775eb5f822d3 12,191-247
+  s_0e9fa4c8cce281::t_6c5cde677df9e3 12,191-245
+  s_2481f479ce0cf9::t_6bc4c3d2b4a4c0 246-247
 tests/unit/hlo/hlo_placement_partition_test.py
   s_fad41e35eca43d::t_b66e0f6e39b9f5 21-22,96,104,112,120,125,188-197
+  s_0e9fa4c8cce281::t_3d9a5635523720 21-22,96,104,112,120,125,188-196
+  s_0e9fa4c8cce281::t_b63e1d16b9cd25 197
 src/maxtext/configs/types.py
   s_373ee26b3c9709::t_701782f8230ab2 3471
 src/maxtext/input_pipeline/vl_data_processing.py
@@ -71,6 +94,14 @@ src/maxtext/common/data_loader.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_4197abad8766a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_4522460500d7f9": {
       "agent_id": {
         "tool": "codex",
@@ -94,6 +125,14 @@ src/maxtext/common/data_loader.py
         "model": "gpt-6.1-sol"
       },
       "human_author": null
+    },
+    "s_c1de493c2e1b85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c1de493c2e1b85",
+        "model": "unknown"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
     "s_c671aa0765c6e0": {
       "agent_id": {

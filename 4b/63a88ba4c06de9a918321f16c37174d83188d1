@@ -1,19 +1,19 @@
 src/maxtext/input_pipeline/antvl/materialize.py
-  s_89c701a292eeab::t_fc21e38a185814 5,398,415,573,599-601,614-616,653,655-661,669,713,731,922-938,959-961,1017-1018
+  s_89c701a292eeab::t_6b959be9abd362 5,398,415,573,599-601,614-616,653,655-661,669,713,731,922-938,959-961,1017-1018
 src/maxtext/input_pipeline/antvl/processors.py
-  s_89c701a292eeab::t_3f32072eaadb28 900-901,961-964
+  s_89c701a292eeab::t_3e0c7cf3beb24b 900-901,961-964
 src/maxtext/input_pipeline/vl_data_processing.py
-  s_89c701a292eeab::t_65403f78e9c68c 1223,1786-1790
+  s_89c701a292eeab::t_b4676bde603828 1223,1786-1790
 src/maxtext/input_pipeline/vl_global_batch.py
-  s_89c701a292eeab::t_704008b0995299 699-718,784-787,830-832,914,939-953,957,974,981,1020-1027
+  s_89c701a292eeab::t_32f982b244ce99 699-718,784-787,830-832,914,939-953,957,974,981,1020-1027
 tests/unit/antvl/native_processing_test.py
-  s_89c701a292eeab::t_5042fdab1641de 958-1021
+  s_89c701a292eeab::t_ce29fdfbb10eef 958-1021
 tests/unit/vl_global_batch_test.py
-  s_fad41e35eca43d::t_396958a4e27142 538-605
+  s_fad41e35eca43d::t_a70c4eb8181234 538-605
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "4b63a88ba4c06de9a918321f16c37174d83188d1",
   "prompts": {},
   "sessions": {

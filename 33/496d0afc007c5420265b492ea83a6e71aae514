@@ -1,0 +1,19 @@
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_1087f843131e43::t_ec6ede9d92284b 1240-1244,1246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "33496d0afc007c5420265b492ea83a6e71aae514",
+  "prompts": {},
+  "sessions": {
+    "s_1087f843131e43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24200-bab9-7703-bbdd-95344c91871b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

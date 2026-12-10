@@ -1,0 +1,22 @@
+docs/performance/vit-tiers-partial-offload.md
+  h_4eaa2209a71a46 13,19
+src/maxtext/layers/quantizations.py
+  h_4eaa2209a71a46 835-854
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 1738-1739
+tests/unit/fp8_replica_local_test.py
+  h_4eaa2209a71a46 150-165
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 497,931,934-937,957-959
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b8a2bb490d86ea448d0736b2ca5a3cc6f36c0567",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

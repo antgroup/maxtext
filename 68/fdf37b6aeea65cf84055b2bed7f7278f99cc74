@@ -1,0 +1,19 @@
+.github/workflows/tpu_loss_validation_16chips.yml
+  s_45ff2d5bba8e50::t_74a19ef3a75234 223,468
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "68fdf37b6aeea65cf84055b2bed7f7278f99cc74",
+  "prompts": {},
+  "sessions": {
+    "s_45ff2d5bba8e50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25940-e971-7490-a759-8920f5904cc9",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

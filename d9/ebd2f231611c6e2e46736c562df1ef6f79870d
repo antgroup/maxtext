@@ -4,6 +4,7 @@ tools/antvl/DUMP_AND_PARITY.md
   s_9884f58158fb21::t_b5598d74f3af62 729-730
   s_9884f58158fb21::t_cec22421989d24 693-718
   s_89c701a292eeab::t_26c5f214257378 693-736
+  s_89c701a292eeab::t_b0999e817b06fe 693-736
 tests/unit/antvl/sft_dataset_test.py
   s_9884f58158fb21::t_d3de1a2303d395 301-302,318,325-326,331-343
   s_9884f58158fb21::t_c31deba280aba8 344-345
@@ -37,6 +38,7 @@ tools/antvl/antmmf_config.py
   s_9884f58158fb21::t_0e8dbf7763322b 111
   s_9884f58158fb21::t_5274601cf6f0ca 186-188
   s_fad41e35eca43d::t_f14cac6d91819d 111,186-188
+  s_89c701a292eeab::t_abde5c6a6f9057 111,186-188
 src/maxtext/configs/types.py
   s_9884f58158fb21::t_d2411a2fbe41c0 1573-1582,1869-1877
   s_9884f58158fb21::t_ebe64964387ad7 1869-1877
@@ -44,6 +46,7 @@ src/maxtext/configs/types.py
   s_9884f58158fb21::t_4f68e60d9a7275 1573-1577,1580-1582
   s_9884f58158fb21::t_52fedaae52e033 1578
   s_89c701a292eeab::t_f9aef20d75cca5 1573-1582,1869-1877
+  s_89c701a292eeab::t_c5418f6aa3e7d9 1573-1582,1869-1877
 src/maxtext/input_pipeline/antsft/distributed.py
   s_9884f58158fb21::t_e64c41e521ffa7 56-57,62,65,71
   s_9884f58158fb21::t_4f68e60d9a7275 56-57,65,71
@@ -53,6 +56,7 @@ src/maxtext/input_pipeline/antvl/config.py
   s_9884f58158fb21::t_ebe64964387ad7 63-64,66-67,183,203
   s_9884f58158fb21::t_4f68e60d9a7275 65,68-73
   s_89c701a292eeab::t_5edcf802e25a3f 63-73,183,203
+  s_89c701a292eeab::t_7d53502ede7065 63-73,183,203
 src/maxtext/input_pipeline/antvl/media_processor.py
   s_9884f58158fb21::t_aea35d777561ec 67,97-103
   s_9884f58158fb21::t_89796bbd5c16d8 67
@@ -63,6 +67,7 @@ src/maxtext/input_pipeline/antvl/nlp_dataset.py
   s_9884f58158fb21::t_ebe64964387ad7 156,172
   s_9884f58158fb21::t_4f68e60d9a7275 171
   s_89c701a292eeab::t_d2c915b71583b1 156,171-172
+  s_89c701a292eeab::t_f2a6b2d570045a 156,171-172
 src/maxtext/input_pipeline/antvl/sft_dataset.py
   s_9884f58158fb21::t_8c197d721ec33a 57,70-73,97,102,117,129
   s_9884f58158fb21::t_ebe64964387ad7 57,73

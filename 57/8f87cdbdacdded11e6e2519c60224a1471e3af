@@ -11,11 +11,11 @@ docs/guides/optimization/two_stage_reduce_scatter.md
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
   h_44a71ae2c427b5 325-331
 tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
-  h_44a71ae2c427b5 31,53-83
+  h_44a71ae2c427b5 31,53-83,84
   h_44a71ae2c427b5 84
   s_9128c46ba57206::t_2286e106080dc2 84
 tests/unit/hlo/hlo_two_stage_plan_test.py
-  h_44a71ae2c427b5 18,35-89
+  h_44a71ae2c427b5 18,35-89,90
   h_44a71ae2c427b5 90
   s_9128c46ba57206::t_74e82d31064794 90
 src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
