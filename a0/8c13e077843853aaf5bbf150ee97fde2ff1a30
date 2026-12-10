@@ -1,0 +1,26 @@
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_86541acb3813ec::t_6f5dc05e3b9e56 457,469-471
+tests/unit/hlo_ci/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_6f5dc05e3b9e56 739
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_6f5dc05e3b9e56 1084,1128,1221
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a08c13e077843853aaf5bbf150ee97fde2ff1a30",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6f5dc05e3b9e56": 1
+  }
+}
