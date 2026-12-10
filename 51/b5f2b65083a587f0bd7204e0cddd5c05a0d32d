@@ -1,0 +1,21 @@
+.github/workflows/loss_validation_ling3_tiny_vl_e768_64chips_manual.yml
+  s_3a83805c06aab2::t_812711cfd0cdbe 1,12
+.github/workflows/loss_validation_ling3_tiny_vl_e768_64chips_nightly.yml
+  s_3a83805c06aab2::t_fd7fb2866b87ee 4,18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "51b5f2b65083a587f0bd7204e0cddd5c05a0d32d",
+  "prompts": {},
+  "sessions": {
+    "s_3a83805c06aab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e01-8e60-7443-b22b-7cc31863553c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

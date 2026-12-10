@@ -1,0 +1,36 @@
+scripts/ckpt_to_orbax.sh
+  s_12089791d427a3::t_0c5a88deed537b 6,19
+  s_12089791d427a3::t_a539c5a6770fbc 244,444-445,458-460,529-530,604-606,610-617,619,629-631,639-640,654
+scripts/orbax_to_ckpt.sh
+  s_12089791d427a3::t_a539c5a6770fbc 5,37,607,642-643
+docs/guides/checkpointing_solutions/ling3_csa_conversion.md
+  s_12089791d427a3::t_a539c5a6770fbc 72-102
+tests/unit/ling3_csa_shell_test.py
+  s_12089791d427a3::t_eabc483fbd7342 46-47,50-51
+  s_12089791d427a3::t_a539c5a6770fbc 1-31,37-39,55-58,60-62,68-70,93,98-100,127
+  s_12089791d427a3::t_a88e58b783c366 32-36,40-45,48-49,52-54,59,63-67,71-92,94-97,101-126,128-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "64eb786ca7743092448e91a2f16fcc2c677faf38",
+  "prompts": {},
+  "sessions": {
+    "s_12089791d427a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df4-ecdc-76a3-8a78-5b8972811723",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_041c67fce3bfc3": 3,
+    "t_0c5a88deed537b": 3,
+    "t_611e4f63f3e212": 3,
+    "t_a539c5a6770fbc": 3,
+    "t_a88e58b783c366": 3,
+    "t_eabc483fbd7342": 3
+  }
+}
