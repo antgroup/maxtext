@@ -1,8 +1,7 @@
 .agents/skills/manage-ling-training-issue/SKILL.md
-  s_e02c28248b9b11::t_a3e43e43ba1ab8 28-34
-  s_e02c28248b9b11::t_e7647f83d90b4d 1-27,35-51
+  s_13192641ef8bbc::t_047fd5a274179e 1-51
 .claude/skills/manage-ling-training-issue
-  s_e02c28248b9b11::t_a92995d8d21525 1
+  s_e02c28248b9b11::t_d7d9c9490be2fb 1
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -15,6 +14,14 @@
     }
   },
   "sessions": {
+    "s_13192641ef8bbc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24526-c2c4-71f3-b24c-693b6733247b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    },
     "s_e02c28248b9b11": {
       "agent_id": {
         "tool": "codex",
