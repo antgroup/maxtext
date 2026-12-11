@@ -1,0 +1,27 @@
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_7f5f80297caf1d 1602-1603,1613-1619
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_87860762c66ba0 806-807
+  s_86541acb3813ec::t_a0ff362c03ab3e 802-805,808-841
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dcc3f2b4eaa4e93872f31e1381089da37c1da59c",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7f5f80297caf1d": 7,
+    "t_87860762c66ba0": 7,
+    "t_a0ff362c03ab3e": 7
+  }
+}
