@@ -1,0 +1,38 @@
+scripts/submit/v2/cli.py
+  s_86541acb3813ec::t_7444130b4fa6cd 5,26,96-99,103-104,108-119,161-167,246-247
+scripts/submit/v2/ling_loss_validation.py
+  s_86541acb3813ec::t_7444130b4fa6cd 240-241
+tests/unit/submit_v2_test.py
+  s_86541acb3813ec::t_45e871a495ff6c 62-75
+tests/unit/loss_validation_worker_follow_test.py
+  s_86541acb3813ec::t_45e871a495ff6c 75,95,127,148-153
+  s_86541acb3813ec::t_97a82d2c36c3a2 154
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_7444130b4fa6cd 77-80,843,855-856,924-925,933-934,979-988,1571,1575-1577
+scripts/submit/v2/maxtext_runtime_env.sh
+  s_86541acb3813ec::t_7444130b4fa6cd 39-48
+tests/unit/cp_loss_validation_config_test.py
+  s_86541acb3813ec::t_45e871a495ff6c 911-933
+.github/workflows/ling3-plus-vl-fp8-validation.yml
+  s_86541acb3813ec::t_7444130b4fa6cd 524-525
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7b711606ebedba92f1137ea45015550ff2ba360b",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_45e871a495ff6c": 7,
+    "t_7444130b4fa6cd": 7
+  }
+}
