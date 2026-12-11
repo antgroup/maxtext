@@ -1,0 +1,19 @@
+.github/workflows/ling3-tiny-vl-csa.yml
+  s_ec16fdda0cb88d::t_a3d616e349bd02 203,225-226,244-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d10052ea22fee32def2b0bf4e5d1ebd9907ce52a",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

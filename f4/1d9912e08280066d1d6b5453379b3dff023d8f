@@ -1,0 +1,14 @@
+.github/ci/tpu_loss_validation_ling_jobset.yaml
+  h_e95c01fb1609aa 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f41d9912e08280066d1d6b5453379b3dff023d8f",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

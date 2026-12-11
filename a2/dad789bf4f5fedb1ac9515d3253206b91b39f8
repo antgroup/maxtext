@@ -1,25 +1,27 @@
+.agents/skills/manage-ling-training-issue/SKILL.md
+  s_e02c28248b9b11::t_a3e43e43ba1ab8 28-34
+  s_e02c28248b9b11::t_e7647f83d90b4d 1-27,35-51
+.claude/skills/manage-ling-training-issue
+  s_e02c28248b9b11::t_a92995d8d21525 1
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "a2dad789bf4f5fedb1ac9515d3253206b91b39f8",
   "prompts": {},
+  "humans": {
+    "h_2210e1c7d72f1d": {
+      "author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
   "sessions": {
-    "s_373ee26b3c9709": {
+    "s_e02c28248b9b11": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "id": "01a1fe1c-94df-7e70-b973-68af4983d118",
         "model": "gpt-6.2-sol"
       },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_6684784ea9efbc": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a2167e-5df1-7562-b41f-7d458d28e974",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
     }
   }
 }

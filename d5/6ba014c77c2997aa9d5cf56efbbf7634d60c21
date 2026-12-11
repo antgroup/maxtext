@@ -1,0 +1,43 @@
+.github/ci/tpu-loss-validation-ling3-flash-128chips-256k-ag-jobset.yaml
+  s_12089791d427a3::t_c7b1b88423644e 17-20
+.github/ci/experiments/ling3_flash_256k_a2a_loss_validation.yaml
+  s_12089791d427a3::t_c7b1b88423644e 1-114
+.agents/skills/loss-validation-workflow/SKILL.md
+  s_12089791d427a3::t_c7b1b88423644e 17,28
+tests/unit/cp_loss_validation_config_test.py
+  s_12089791d427a3::t_c7b1b88423644e 90,247-335
+  s_12089791d427a3::t_33cd43a997032a 336-337
+tests/unit/to_megatron_dcp_test.py
+  s_12089791d427a3::t_c7b1b88423644e 18,23,32,1119-1177,1179-1192
+  s_12089791d427a3::t_4ffd99ef683e71 1178
+  s_12089791d427a3::t_d16e21c2fc34e7 1193-1194
+scripts/reference_losses_ling3_flash_256k.json
+  s_12089791d427a3::t_c7b1b88423644e 3
+.github/workflows/loss_validation_ling3_flash_128chips_256k_nightly.yaml
+  s_12089791d427a3::t_c7b1b88423644e 36,40-48,59-77,79-169,174-178,180-182,186,189-191,195,197
+.github/ci/unit-tests-jobset.yaml
+  s_12089791d427a3::t_c7b1b88423644e 18
+.github/workflows/README.md
+  s_12089791d427a3::t_c7b1b88423644e 26-27,54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d56ba014c77c2997aa9d5cf56efbbf7634d60c21",
+  "prompts": {},
+  "sessions": {
+    "s_12089791d427a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df4-ecdc-76a3-8a78-5b8972811723",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4ffd99ef683e71": 5,
+    "t_6887da6b0a06c7": 5,
+    "t_c7b1b88423644e": 5
+  }
+}
