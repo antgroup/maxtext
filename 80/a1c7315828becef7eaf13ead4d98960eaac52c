@@ -1,0 +1,55 @@
+tests/unit/nan_monitor_test.py
+  s_ec16fdda0cb88d::t_4d712cfda71277 74-75,79-108,110,112-120
+  s_ec16fdda0cb88d::t_eb1e43fc6627e9 76-78,109,111
+  s_ec16fdda0cb88d::t_110f671c0d30fc 1-73,121-122
+src/maxtext/common/metric_logger.py
+  s_ec16fdda0cb88d::t_25e5d843507221 31,159,173-177
+src/maxtext/common/nan_monitor.py
+  s_ec16fdda0cb88d::t_ec330b8641e55e 1-160
+src/maxtext/configs/base.yml
+  s_ec16fdda0cb88d::t_1557c47a55a485 1222
+src/maxtext/configs/types.py
+  s_ec16fdda0cb88d::t_42f7e4b3a14bcd 3664-3667
+src/maxtext/kernels/megablox/ops.py
+  s_ec16fdda0cb88d::t_db47d326257451 25,74-76,110,131-158,545-548,623-630,672-673,767-773
+src/maxtext/layers/attention_kda.py
+  s_ec16fdda0cb88d::t_84b64e41e92107 37,152-154,180-182,485,571,576-579,582,896,901,928-930,970
+src/maxtext/layers/attention_mla.py
+  s_ec16fdda0cb88d::t_08e5f7dd763457 1097-1098,1281-1283
+src/maxtext/layers/dsa_production.py
+  s_ec16fdda0cb88d::t_f03391b10bab43 24-25,1301,1317,1358-1359,1361-1362,1365-1367,1464,1522,1544
+src/maxtext/layers/linears.py
+  s_ec16fdda0cb88d::t_3ff2b7cd11e220 32,241-249,288,305-306,309-316
+src/maxtext/layers/moe.py
+  s_ec16fdda0cb88d::t_36dbaa3e419992 32,1517,1540-1543,1598-1600,1636-1638,1796,1805,2041-2042,2091,2109,2123,2158-2160,2178,2351
+src/maxtext/layers/quantizations.py
+  s_ec16fdda0cb88d::t_150485b62120e9 42,778-780,787-793,795,803,823,829,832,840,842
+src/maxtext/trainers/pre_train/train.py
+  s_ec16fdda0cb88d::t_2dcf02ca214170 83,965,998,1014-1016,1275-1276
+src/maxtext/utils/gradient_accumulation.py
+  s_ec16fdda0cb88d::t_4d2f091cf06164 21,107,180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "80a1c7315828becef7eaf13ead4d98960eaac52c",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_110f671c0d30fc": 3,
+    "t_3723a65012d8a4": 3,
+    "t_4d712cfda71277": 3,
+    "t_bdae97ab35e030": 3,
+    "t_e19a5aa646efce": 3,
+    "t_eb1e43fc6627e9": 3
+  }
+}
