@@ -1,0 +1,178 @@
+tests/unit/antvl/record_pipeline_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 134-194
+scripts/ckpt_to_orbax.sh
+  s_1c1b258ab6af2d::t_aa586ea261befd 6,19,244,444-445,458-460,529-534,608-610,614-621,623,628-629,635-637,645-646,660
+tests/unit/cp_loss_validation_config_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 90,247-335
+  s_1c1b258ab6af2d::t_f3a2a2975ee545 336-337
+tests/unit/ling3_plus_loss_validation_workflow_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 745,750
+.github/ci/experiments/ling3_flash_256k_a2a_loss_validation.yaml
+  s_1c1b258ab6af2d::t_aa586ea261befd 1-114
+scripts/alignment/vldata_schema.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 159
+tests/unit/loss_validation_cluster_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 162
+tests/unit/vl_post_processor_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 57-97
+.github/workflows/loss_validation_ling3_flash_128chips_256k_nightly.yaml
+  s_1c1b258ab6af2d::t_aa586ea261befd 36,40-48,59-77,79-169,174-178,180-182,186,189-191,195,197
+tools/antvl/antmmf_config.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 138
+tests/unit/hlo_ci/ling3_plus_loss_validation_workflow_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 759
+tests/unit/antvl/offline_pack_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 16,100-103,105,178-180
+scripts/submit_compile_ling3_job.sh
+  s_1c1b258ab6af2d::t_aa586ea261befd 235,238
+scripts/pretrain_ling3_tiny.sh
+  s_1c1b258ab6af2d::t_aa586ea261befd 20
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 194,196,227
+tests/unit/ling3_csa_hf_source_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 26-27,114-209
+  s_1c1b258ab6af2d::t_4f997d23a9fcbc 210-211
+docs/guides/ling3_aot_suite.md
+  s_1c1b258ab6af2d::t_aa586ea261befd 168
+scripts/pretrain_multi_dataset_ling2.sh
+  s_1c1b258ab6af2d::t_aa586ea261befd 19
+docs/guides/ling3_plus_vl_sft.md
+  s_1c1b258ab6af2d::t_aa586ea261befd 30-54
+scripts/pretrain_ling2.sh
+  s_1c1b258ab6af2d::t_aa586ea261befd 19
+scripts/submit/v2/cpu_aot.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 80
+tests/unit/aot_cpu_placement_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 47,56,65,74,83
+scripts/pretrain_ling3_plus_vl.sh
+  s_1c1b258ab6af2d::t_aa586ea261befd 36
+tests/unit/ling3_csa_shell_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 1-175
+tests/unit/antvl/sft_aot_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 16-24
+tests/unit/loss_validation_target_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 48
+scripts/pretrain_ling3_flash.sh
+  s_1c1b258ab6af2d::t_aa586ea261befd 20
+scripts/orbax_to_ckpt.sh
+  s_1c1b258ab6af2d::t_aa586ea261befd 5,37,607,642-643
+scripts/reference_losses_ling3_flash_256k.json
+  s_1c1b258ab6af2d::t_aa586ea261befd 3
+tests/unit/ling3_csa_dcp_export_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 1-165
+.agents/skills/loss-validation-workflow/SKILL.md
+  s_1c1b258ab6af2d::t_aa586ea261befd 17,28
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 175-179,186-227
+tests/unit/antvl/vldata_config_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 336,1049-1080
+scripts/pretrain_ling3_plus.sh
+  s_1c1b258ab6af2d::t_aa586ea261befd 33
+tests/unit/ci_resource_cleanup_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 122,124
+tests/unit/antvl/nlp_attention_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 12,17-18,48-57,69-142
+.github/ci/tpu-loss-validation-ling3-flash-128chips-256k-ag-jobset.yaml
+  s_1c1b258ab6af2d::t_aa586ea261befd 17-20
+.github/workflows/ci_resource_cleanup.yml
+  s_1c1b258ab6af2d::t_aa586ea261befd 9,149,283
+scripts/submit/k8s_templates.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 1249,1265-1267
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_1c1b258ab6af2d::t_36d01eb0c85a05 139-140
+  s_1c1b258ab6af2d::t_270bc239cc4045 133-138,141
+tests/unit/antvl/sft_dataset_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 103-110,149-151,156-159,162,205,208-209,219-272,584,596,605-626
+  s_1c1b258ab6af2d::t_2513fecd551153 627-628
+tests/unit/to_megatron_dcp_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 18,23,32,1119-1192
+  s_1c1b258ab6af2d::t_0ac06f6f098dc0 1193-1194
+tests/unit/vldata_config_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 102-109
+.github/workflows/README.md
+  s_1c1b258ab6af2d::t_aa586ea261befd 26-27,54
+tests/unit/hlo_ci/loss_validation_cluster_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 162
+.github/workflows/tpu_pretrain_smoke_test.yml
+  s_1c1b258ab6af2d::t_aa586ea261befd 23,27,57,131-132,138-139,257,294,301,308,312
+.github/ci/unit-tests-jobset.yaml
+  s_1c1b258ab6af2d::t_aa586ea261befd 18
+.github/ci/tpu-4chips-docker-test-job.yaml
+  s_1c1b258ab6af2d::t_aa586ea261befd 91
+tests/unit/antvl/checkpoint_contract_test.py
+  s_1c1b258ab6af2d::t_aa586ea261befd 14-46
+docs/guides/checkpointing_solutions/ling3_csa_conversion.md
+  s_1c1b258ab6af2d::t_aa586ea261befd 1-102
+src/maxtext/checkpoint_conversion/fullstate/ling3_hf_source.py
+  s_1c1b258ab6af2d::t_f4b8580c115dbc 15,22-23,32,38-76,93-120,128-154,171-175,180-185,194,196-201,247,254-255,267,271-272,359-365
+src/maxtext/checkpoint_conversion/fullstate/orbax_frontend.py
+  s_1c1b258ab6af2d::t_fbb3b999920b41 59,65,79-80,183-188,194,197,204-206,350,362,372-382,578-597
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  s_1c1b258ab6af2d::t_337615ded63912 1066-1068,1400-1403,1507-1508,1510-1511,1620,1622-1625
+src/maxtext/checkpoint_conversion/to_megatron_dcp.py
+  s_1c1b258ab6af2d::t_3fbcb1cd677677 67,81,83,110,136-141,180-181,219,225,233,252-261,318-364,684,689,699-707,732-736,740,757-759,784-792,822
+src/maxtext/checkpoint_conversion/utils/ling3_csa.py
+  s_1c1b258ab6af2d::t_737dbe6add4c9e 121-143,148
+src/maxtext/common/ling3_csa.py
+  s_1c1b258ab6af2d::t_dfcce6863e5c54 35-39
+src/maxtext/configs/types.py
+  s_1c1b258ab6af2d::t_f5c0a23a2597fc 2055-2057,2147-2155,2290-2296,2302-2303
+src/maxtext/input_pipeline/antvl/chat_content.py
+  s_1c1b258ab6af2d::t_181804f4635269 52,72,520-521,537-539,583,587-588
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_1c1b258ab6af2d::t_219d0ac843f0ca 5-6,76-77,82-85,109-328
+src/maxtext/input_pipeline/antvl/config.py
+  s_1c1b258ab6af2d::t_aff5f74a2b3043 222-225,227-230
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_1c1b258ab6af2d::t_b312e5feef184c 20,767-771
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_1c1b258ab6af2d::t_ee5670e0a81687 18,496-500
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_1c1b258ab6af2d::t_dbdc17967b2a00 73,190,193-199,204
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_1c1b258ab6af2d::t_b5dd8f3d517f99 115-117,181,201
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_1c1b258ab6af2d::t_a2258f613fb241 64-78,297,484-491,503,528
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_1c1b258ab6af2d::t_5576021b452af5 10,337-341
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_1c1b258ab6af2d::t_01e946d3a8bc20 264,294
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_1c1b258ab6af2d::t_6d4d25c4554670 18-24,614-616,675-679
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_1c1b258ab6af2d::t_78c09d82799bc5 13,41-42,45,54,58,60,63,100-102,290-292,310-312,355-357
+src/maxtext/input_pipeline/antvl/types.py
+  s_1c1b258ab6af2d::t_6cf9314cf2bf23 205-206
+src/maxtext/input_pipeline/legacy_mla_row_plan.py
+  s_1c1b258ab6af2d::t_5af9d19194feb9 79,85
+src/maxtext/input_pipeline/mla_row_plan.py
+  s_1c1b258ab6af2d::t_eabeafe4542bc2 81,87
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_1c1b258ab6af2d::t_9c212ce57f9e7e 37,39,209,218-222,603,626,667-669,1495-1497,2076
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_1c1b258ab6af2d::t_4286030b165bbf 807-815
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_1c1b258ab6af2d::t_97dc69af8e3d39 33-40,216-223,238,520-522,562
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c42965e03c8963d6ae997491388f287d1254d625",
+  "prompts": {},
+  "sessions": {
+    "s_1c1b258ab6af2d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26495-e68d-78a3-bde4-29fde43edf13",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_20e2d59ef064a0": 2,
+    "t_270bc239cc4045": 2,
+    "t_36d01eb0c85a05": 2,
+    "t_aa586ea261befd": 2
+  }
+}
