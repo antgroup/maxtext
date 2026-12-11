@@ -1,0 +1,27 @@
+scripts/submit/v2/loss_validation_tpu_worker.sh
+  s_3a83805c06aab2::t_f4175b438b16ea 28
+  s_3a83805c06aab2::t_21531d61c37037 27,29-32
+scripts/submit/v2/cpu_aot_worker.sh
+  s_3a83805c06aab2::t_21531d61c37037 20-21
+  s_3a83805c06aab2::t_f4175b438b16ea 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "27aafadc5de36a9425932504766e31c6d7298d1f",
+  "prompts": {},
+  "sessions": {
+    "s_3a83805c06aab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e01-8e60-7443-b22b-7cc31863553c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_21531d61c37037": 17,
+    "t_f4175b438b16ea": 17
+  }
+}

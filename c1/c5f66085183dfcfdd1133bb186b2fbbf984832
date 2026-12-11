@@ -1,0 +1,14 @@
+.github/ci/experiments/ling3_tiny_vl_csa_256k_central_sft.yaml
+  h_e95c01fb1609aa 172
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c1c5f66085183dfcfdd1133bb186b2fbbf984832",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}
