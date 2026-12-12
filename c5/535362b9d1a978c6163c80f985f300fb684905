@@ -1,0 +1,31 @@
+scripts/ci/central_vl_sft/render.py
+  s_7629514d3dd574::t_51678188a5e1d2 35-37
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_7629514d3dd574::t_38aa4adad33199 124
+.github/ci/central-vl-256k-sft/aot-job.yaml
+  s_7629514d3dd574::t_38aa4adad33199 8
+scripts/ci/baselines/central-vl-256k-sft/ling3-tiny-vl-csa.yaml
+  s_7629514d3dd574::t_51678188a5e1d2 57-70,80-81
+.github/ci/central-vl-256k-sft/prepare.sh
+  s_7629514d3dd574::t_51678188a5e1d2 21-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c5535362b9d1a978c6163c80f985f300fb684905",
+  "prompts": {},
+  "sessions": {
+    "s_7629514d3dd574": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2304b-e075-7063-ab2e-8350bbf1d768",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_38aa4adad33199": 2,
+    "t_51678188a5e1d2": 2
+  }
+}
