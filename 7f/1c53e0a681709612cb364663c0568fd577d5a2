@@ -1,0 +1,42 @@
+docs/guides/monitoring_and_debugging.md
+  h_4eaa2209a71a46 84-89,96
+docs/guides/non_retryable_training_errors.md
+  h_4eaa2209a71a46 1-82
+scripts/submit/examples/TEMPLATE.yaml
+  h_4eaa2209a71a46 172-176
+scripts/submit/k8s_templates.py
+  h_4eaa2209a71a46 1029-1054,1056,1061,1063-1067,1069-1070,1085
+scripts/submit/k8s_templates_test.py
+  h_4eaa2209a71a46 239-240,244,246,249-252,256,258-347,357-358,363-365,386
+src/maxtext/configs/pyconfig.py
+  h_4eaa2209a71a46 31,43,91,120-123,160,175-176,179,232,308,422,440,445,461-465,467
+src/maxtext/input_pipeline/antvl/builder.py
+  h_4eaa2209a71a46 4,12,55,134,136,138,140,142,144,146,148,150,152,179,220-223,225,228,253,315,324,393,438,453,464,499-502,570
+src/maxtext/input_pipeline/antvl/config.py
+  h_4eaa2209a71a46 4,11,21,31,54,70,74,98,101,103,106-110,112,123,131,133,136,139,141,146,148,153,161,163,167,169,171,173,177,179,184,186,188,199,205,207,209,213,218,221,225,237,255,258,261,264,282,288,298,303,308,376,378,381
+src/maxtext/input_pipeline/sft_epoch.py
+  h_4eaa2209a71a46 14,29,55,57,61,75,77,84,113,115,118,143,147,164,184-186,196,543,550
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1866,1870,1981-1984,1989-1990
+src/maxtext/utils/exceptions.py
+  h_4eaa2209a71a46 39-60,62-85
+src/maxtext/utils/fail_fast.py
+  h_4eaa2209a71a46 20-21,32,35,76-85
+src/maxtext/utils/train_utils.py
+  h_4eaa2209a71a46 30,360-361,366-367,369-370
+tests/unit/pyconfig_test.py
+  h_4eaa2209a71a46 34-50
+tests/unit/training_failure_policy_test.py
+  h_4eaa2209a71a46 1-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7f1c53e0a681709612cb364663c0568fd577d5a2",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

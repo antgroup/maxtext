@@ -1,0 +1,22 @@
+docs/guides/flash_replay.md
+  h_4eaa2209a71a46 85-91
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1734
+src/maxtext/utils/flash_replay.py
+  h_4eaa2209a71a46 37-41,158,185-188,235,324,407-409
+tests/unit/flash_replay_test.py
+  h_4eaa2209a71a46 108,111,119-157
+tests/unit/fp8_replay_schedule_test.py
+  h_4eaa2209a71a46 86-90,104-105,161-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b09363d16c747cdc1b1704bcc4df017ba1030f62",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

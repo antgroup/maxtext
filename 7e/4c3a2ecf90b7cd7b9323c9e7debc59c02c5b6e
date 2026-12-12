@@ -1,0 +1,14 @@
+docs/guides.md
+  h_4eaa2209a71a46 24,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7e4c3a2ecf90b7cd7b9323c9e7debc59c02c5b6e",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
