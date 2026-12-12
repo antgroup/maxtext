@@ -1,0 +1,22 @@
+src/dependencies/requirements/requirements_audio.txt
+  s_b85bfe9b522366::t_e4d5f44effef5f 8-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f3eb7103a19afe6f9dc0f262f53c3ecd90ba7f01",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e4d5f44effef5f": 77
+  }
+}
