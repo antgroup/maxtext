@@ -1,0 +1,19 @@
+src/maxtext/trainers/pre_train/mtp_alignment_probe.py
+  s_3acc833b37012b::t_f46e2f7d02117c 155-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "09818dfaae99c72de21502195d83665005a71395",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

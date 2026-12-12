@@ -1,0 +1,24 @@
+tests/unit/dsa_mla_tops_test.py
+  s_0b89b0728eb8e8::t_d94c75542a24b3 208-214
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f171a092a31caecf8ef753fd1f29f0e93b749d28",
+  "prompts": {},
+  "sessions": {
+    "s_0b89b0728eb8e8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253a1-e356-7362-b128-9affd9171d4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3c045e02d45fa9": 21,
+    "t_d2a5c3afa6320d": 21,
+    "t_d94c75542a24b3": 21
+  }
+}

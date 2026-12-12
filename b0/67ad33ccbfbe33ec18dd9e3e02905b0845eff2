@@ -1,0 +1,31 @@
+src/maxtext/layers/linears.py
+  h_4eaa2209a71a46 295
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1418-1420,1622-1623
+src/maxtext/layers/vit_tier_offload.py
+  h_4eaa2209a71a46 1-54
+docs/performance/vit-tiers-partial-offload.md
+  h_4eaa2209a71a46 1-21
+tests/unit/fp8_replica_local_test.py
+  h_4eaa2209a71a46 39,45-46,72,91,95,150-181
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 548-550,3763-3764,3815,3817,5538-5550
+src/maxtext/layers/quantizations.py
+  h_4eaa2209a71a46 773,777,779-782,828-834,1017-1018
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 583,585-587,621-625,1719-1722,1729-1730,1736-1750,1779-1780,1802-1812,1828-1852,1854-1861,1888-1889,1900-1905,1916-1920,1922-1924,1928-1933,1935-1944,1961-1973
+  h_4eaa2209a71a46 1886-1887,1890-1891,1897-1899,1906-1915,1921,1925-1927,1934
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 20,473-500,877-984
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b067ad33ccbfbe33ec18dd9e3e02905b0845eff2",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

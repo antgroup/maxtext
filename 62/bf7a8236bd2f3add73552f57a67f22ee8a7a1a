@@ -1,0 +1,19 @@
+.github/ci/tiny-vl-csa-1m/prepare.sh
+  s_5701b95c35c394::t_6fd25e08e72d2f 25-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "62bf7a8236bd2f3add73552f57a67f22ee8a7a1a",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

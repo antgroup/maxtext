@@ -1,0 +1,1262 @@
+third_party/tops_rc10/tops/cpu/ops/common/chunk_o.py
+  h_4eaa2209a71a46 1-259
+third_party/tops751/tops/ops/kda/cp_compact.py
+  h_4eaa2209a71a46 1-264
+third_party/tops_rc10/tops/ops/kda/gate.py
+  h_4eaa2209a71a46 1-253
+third_party/tops_rc10/tops/cpu/ops/simple_gla/fused_chunk.py
+  h_4eaa2209a71a46 1-47
+third_party/tops_canon_r4/tops/ops/dsa/backward.py
+  h_4eaa2209a71a46 1-5481
+third_party/tops_canon_r4/tops/ops/dsa/tensor_core.py
+  h_4eaa2209a71a46 1-378
+third_party/tops751/tops/cpu/ops/kda/chunk_bwd.py
+  h_4eaa2209a71a46 1-681
+third_party/tops_canon_r4/tops/switch.py
+  h_4eaa2209a71a46 1-54
+third_party/tops747/tops/ops/kda/fused_recurrent.py
+  h_4eaa2209a71a46 1-351
+third_party/tops_rc10/tops/ops/dsa/_gather_ref.py
+  h_4eaa2209a71a46 1-320
+third_party/tops_rc10/tops/cpu/ops/kda/__init__.py
+  h_4eaa2209a71a46 1-46
+third_party/tops751/tops/cpu/ops/kda/chunk.py
+  h_4eaa2209a71a46 1-786
+third_party/tops_rc10/tops/ops/dsa/utils.py
+  h_4eaa2209a71a46 1-347
+third_party/tops_rc10/tops/switch.py
+  h_4eaa2209a71a46 1-54
+third_party/tops747/tops/ops/dsa/radix_topk.py
+  h_4eaa2209a71a46 1-1842
+third_party/tops747/tops/ops/kda/naive.py
+  h_4eaa2209a71a46 1-5
+third_party/tops_canon_r4/tops/ops/kda/chunk.py
+  h_4eaa2209a71a46 1-1177
+third_party/tops747/tops/env.py
+  h_4eaa2209a71a46 1-3
+third_party/tops_rc10/tops/ops/dsa/hadamard.py
+  h_4eaa2209a71a46 1-79
+src/maxtext/kernels/attention/vit_tile_bridge.py
+  h_4eaa2209a71a46 1-211
+third_party/tops_rc10/tops/ops/kda/chunk_intra_fwd_fused.py
+  h_4eaa2209a71a46 1-1095
+third_party/tops_canon_r4/README.md
+  h_4eaa2209a71a46 1-25
+third_party/tops_canon_r4/tops/ops/kda/chunk_intra.py
+  h_4eaa2209a71a46 1-710
+third_party/tops751/README.md
+  h_4eaa2209a71a46 1-14
+third_party/tops_canon_r4/tops/ops/common/fused_chunk.py
+  h_4eaa2209a71a46 1-360
+third_party/tops_canon_r4/tops/cpu/ops/common/chunk_delta_h.py
+  h_4eaa2209a71a46 1-311
+src/maxtext/layers/vit_cp_local.py
+  h_4eaa2209a71a46 75-77
+third_party/tops_rc10/tops/cpu/ops/common/utils.py
+  h_4eaa2209a71a46 1-222
+third_party/tops_rc10/tops/ops/common/estimate.py
+  h_4eaa2209a71a46 1-49
+third_party/tops_canon_r4/tops/cpu/ops/kda/wy_fast.py
+  h_4eaa2209a71a46 1-232
+.github/workflows/ling3-tiny-vl-csa-256k-a5.yml
+  h_4eaa2209a71a46 1-164
+third_party/tops_rc10/tops/cpu/ops/kda/chunk.py
+  h_4eaa2209a71a46 1-786
+third_party/tops_rc10/tops/ops/dsa/forward.py
+  h_4eaa2209a71a46 1-2911
+third_party/tops747/tops/cpu/ops/common/chunk_h.py
+  h_4eaa2209a71a46 1-427
+third_party/tops_canon_r4/tops/cpu/ops/kda/__init__.py
+  h_4eaa2209a71a46 1-46
+third_party/tops_rc10/tops/cpu/ops/gla/__init__.py
+  h_4eaa2209a71a46 1-35
+third_party/tops_rc10/tops/ops/common/fused_chunk.py
+  h_4eaa2209a71a46 1-360
+third_party/tops747/tops/cpu/ops/kda/fused_recurrent.py
+  h_4eaa2209a71a46 1-565
+third_party/tops747/tops/ops/dsa/forward.py
+  h_4eaa2209a71a46 1-2915
+third_party/tops_canon_r4/tops/ops/kda/chunk_intra_fwd.py
+  h_4eaa2209a71a46 1-833
+third_party/tops_rc10/tops/ops/common/cp_utils.py
+  h_4eaa2209a71a46 1-457
+.github/ci/tiny-vl-csa-256k/a9.yaml
+  h_4eaa2209a71a46 1-52
+third_party/tops_rc10/tops/cpu/ops/mla/__init__.py
+  h_4eaa2209a71a46 1-21
+.github/ci/tiny-vl-csa-256k/a6.yaml
+  h_4eaa2209a71a46 1-37
+third_party/tops_rc10/tops/ops/dsa/radix_topk.py
+  h_4eaa2209a71a46 1-1841
+third_party/tops747/tops/ops/kda/wy_fast.py
+  h_4eaa2209a71a46 1-423
+third_party/tops747/tops/ops/matmul/__init__.py
+  h_4eaa2209a71a46 1-5
+third_party/tops747/tops/ops/matmul/matmul.py
+  h_4eaa2209a71a46 1-1577
+third_party/tops_canon_r4/tops/ops/kda/head_groups.py
+  h_4eaa2209a71a46 1-95
+third_party/tops_rc10/tops/ops/simple_gla/__init__.py
+  h_4eaa2209a71a46 1-239
+third_party/tops747/tops/cpu/ops/common/chunk_delta_h.py
+  h_4eaa2209a71a46 1-311
+third_party/tops_rc10/tops/utils.py
+  h_4eaa2209a71a46 1-749
+third_party/tops_rc10/tops/modules/layernorm.py
+  h_4eaa2209a71a46 1-35
+third_party/tops751/tops/ops/dsa/pipeline.py
+  h_4eaa2209a71a46 1-104
+third_party/tops747/tops/ops/simple_gla/fused_chunk.py
+  h_4eaa2209a71a46 1-547
+tests/unit/dsa_standalone/scatter_indexer_test.py
+  h_4eaa2209a71a46 1-131
+third_party/tops_canon_r4/tops/ops/dsa/_gather_ref.py
+  h_4eaa2209a71a46 1-320
+third_party/tops751/tops/cpu/ops/common/chunk_delta_h.py
+  h_4eaa2209a71a46 1-311
+third_party/tops_rc10/tops/ops/common/chunk_h.py
+  h_4eaa2209a71a46 1-1153
+third_party/tops747/tops/ops/dsa/_forward_indexer.py
+  h_4eaa2209a71a46 1-236
+third_party/tops_canon_r4/tops/ops/dsa/_forward_indexer.py
+  h_4eaa2209a71a46 1-237
+third_party/tops_rc10/tops/ops/kda/forward_inference_kernel.py
+  h_4eaa2209a71a46 1-2127
+third_party/tops_rc10/tops/ops/dsa/__init__.py
+  h_4eaa2209a71a46 1-43
+third_party/tops747/tops/tools/xprof_analyze.py
+  h_4eaa2209a71a46 1-347
+third_party/tops747/tops/ops/simple_gla/__init__.py
+  h_4eaa2209a71a46 1-239
+src/maxtext/trainers/pre_train/train_compile.py
+  h_4eaa2209a71a46 386-389
+tests/unit/dsa_mla_tops_test.py
+  h_4eaa2209a71a46 440-478
+.github/ci/tiny-vl-csa-256k/a7.yaml
+  h_4eaa2209a71a46 1-45
+third_party/tops751/tops/ops/matmul/_tuned_configs.py
+  h_4eaa2209a71a46 1-169
+third_party/tops751/tops/ops/dsa/index_score.py
+  h_4eaa2209a71a46 1-1219
+third_party/tops_rc10/tops/ops/gla/fused_chunk.py
+  h_4eaa2209a71a46 1-30
+third_party/tops747/tops/ops/kda/chunk_intra.py
+  h_4eaa2209a71a46 1-710
+tests/unit/segment_splash_test.py
+  h_4eaa2209a71a46 522,524
+third_party/tops751/tops/modules/layernorm.py
+  h_4eaa2209a71a46 1-35
+third_party/tops_canon_r4/LICENSE
+  h_4eaa2209a71a46 1-201
+third_party/tops_rc10/tops/ops/dsa/mega_tuning.py
+  h_4eaa2209a71a46 1-347
+third_party/tops747/tops/__init__.py
+  h_4eaa2209a71a46 1-11
+third_party/tops747/tops/ops/dsa/tensor_core.py
+  h_4eaa2209a71a46 1-378
+third_party/tops_canon_r4/tops/cpu/ops/simple_gla/naive.py
+  h_4eaa2209a71a46 1-144
+third_party/tops_rc10/tops/cpu/ops/dsa/__init__.py
+  h_4eaa2209a71a46 1-40
+third_party/tops_canon_r4/tops/cpu/ops/kda/naive.py
+  h_4eaa2209a71a46 1-313
+tests/unit/dsa_standalone/production_adapter_test.py
+  h_4eaa2209a71a46 286-287,874-902
+third_party/tops_canon_r4/tops/ops/kda/packed_segmented.py
+  h_4eaa2209a71a46 1-467
+third_party/tops751/LOCAL_PATCH_SHA256.json
+  h_4eaa2209a71a46 1-3
+third_party/tops_rc10/tops/ops/simple_gla/chunk.py
+  h_4eaa2209a71a46 1-1008
+third_party/tops_canon_r4/tops/ops/dsa/_mega_window.py
+  h_4eaa2209a71a46 1-552
+third_party/tops747/tops/ops/kda/cp_compact.py
+  h_4eaa2209a71a46 1-264
+third_party/tops_canon_r4/tops/ops/common/estimate.py
+  h_4eaa2209a71a46 1-49
+third_party/tops747/tops/ops/dsa/_gather_pairs.py
+  h_4eaa2209a71a46 1-410
+third_party/tops751/tops/ops/kda/fused_recurrent.py
+  h_4eaa2209a71a46 1-351
+third_party/tops747/tops/ops/matmul/_tuned_configs.py
+  h_4eaa2209a71a46 1-169
+third_party/tops747/tops/ops/kda/gate.py
+  h_4eaa2209a71a46 1-253
+third_party/tops_canon_r4/tops/ops/common/cp_utils.py
+  h_4eaa2209a71a46 1-457
+third_party/tops751/tops/cpu/ops/kda/__init__.py
+  h_4eaa2209a71a46 1-46
+third_party/tops747/tops/ops/dsa/dsa.py
+  h_4eaa2209a71a46 1-2273
+third_party/tops751/tops/ops/__init__.py
+  h_4eaa2209a71a46 1-84
+third_party/tops_canon_r4/UPSTREAM_SHA256.json
+  h_4eaa2209a71a46 1-138
+third_party/tops_rc10/tops/ops/dsa/_gather_pairs.py
+  h_4eaa2209a71a46 1-410
+third_party/tops751/tops/ops/dsa/dsa.py
+  h_4eaa2209a71a46 1-2273
+third_party/tops747/tops/ops/simple_gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-240
+third_party/tops751/tops/ops/dsa/__init__.py
+  h_4eaa2209a71a46 1-43
+third_party/tops751/tops/ops/kda/packed_chunk_plan.py
+  h_4eaa2209a71a46 1-128
+third_party/tops751/tops/ops/common/estimate.py
+  h_4eaa2209a71a46 1-49
+third_party/tops_canon_r4/tops/ops/dsa/_forward_block_attention.py
+  h_4eaa2209a71a46 1-561
+third_party/tops_canon_r4/tops/cpu/ops/gla/chunk.py
+  h_4eaa2209a71a46 1-712
+third_party/tops_canon_r4/tops/ops/kda/gate.py
+  h_4eaa2209a71a46 1-253
+third_party/tops_canon_r4/tops/ops/kda/fused_recurrent.py
+  h_4eaa2209a71a46 1-351
+third_party/tops747/tops/ops/dsa/fwd_mega_kernel.py
+  h_4eaa2209a71a46 1-4690
+third_party/tops751/tops/ops/matmul/matmul.py
+  h_4eaa2209a71a46 1-1577
+third_party/tops_canon_r4/LOCAL_PATCH_SHA256.json
+  h_4eaa2209a71a46 1-4
+third_party/tops751/tops/ops/dsa/_gather_ref.py
+  h_4eaa2209a71a46 1-320
+third_party/tops_canon_r4/tops/cpu/ops/dsa/backward.py
+  h_4eaa2209a71a46 1-733
+third_party/tops_rc10/tops/ops/kda/chunk.py
+  h_4eaa2209a71a46 1-1177
+third_party/tops_canon_r4/tops/ops/kda/chunk_fwd_h_o.py
+  h_4eaa2209a71a46 1-596
+third_party/tops_rc10/tops/__init__.py
+  h_4eaa2209a71a46 1-11
+third_party/tops751/tops/ops/dsa/_must_fuse.py
+  h_4eaa2209a71a46 1-44
+third_party/tops_rc10/tops/ops/dsa/_pair_packets.py
+  h_4eaa2209a71a46 1-868
+third_party/tops_canon_r4/tops/ops/kda/naive.py
+  h_4eaa2209a71a46 1-5
+third_party/tops751/tops/ops/dsa/mega_attention.py
+  h_4eaa2209a71a46 1-290
+third_party/tops751/tops/cpu/ops/simple_gla/__init__.py
+  h_4eaa2209a71a46 1-31
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 548-550,978,1018,1565-1572,1644-1647,2760-2775,3792-3799,3850-3852,3855,4948,4966,5012-5024,5591-5608
+third_party/tops_canon_r4/tops/cpu/ops/gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-422
+third_party/tops751/tops/cpu/ops/gla/chunk.py
+  h_4eaa2209a71a46 1-712
+third_party/tops747/tops/ops/common/chunk_o.py
+  h_4eaa2209a71a46 1-901
+third_party/tops751/tops/cpu/ops/kda/chunk_fwd.py
+  h_4eaa2209a71a46 1-183
+third_party/tops747/tops/cpu/ops/gla/naive.py
+  h_4eaa2209a71a46 1-105
+third_party/tops747/tops/cpu/ops/kda/gate.py
+  h_4eaa2209a71a46 1-214
+tests/unit/segment_splash_overflow_vjp_test.py
+  h_4eaa2209a71a46 176
+third_party/tops_canon_r4/tops/modules/fused_norm_gate.py
+  h_4eaa2209a71a46 1-37
+third_party/tops_canon_r4/tops/ops/gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-958
+third_party/tops_canon_r4/tops/ops/dsa/pipeline.py
+  h_4eaa2209a71a46 1-104
+third_party/tops_canon_r4/tops/ops/simple_gla/fused_chunk.py
+  h_4eaa2209a71a46 1-547
+third_party/tops747/tops/ops/common/all_gather.py
+  h_4eaa2209a71a46 1-152
+third_party/tops_canon_r4/tops/ops/dsa/index_score.py
+  h_4eaa2209a71a46 1-1261
+third_party/tops747/README.md
+  h_4eaa2209a71a46 1-8
+src/maxtext/utils/ga_pipeline.py
+  h_4eaa2209a71a46 1-78
+third_party/tops747/tops/cpu/ops/kda/wy_fast.py
+  h_4eaa2209a71a46 1-232
+third_party/tops747/tops/ops/__init__.py
+  h_4eaa2209a71a46 1-86
+third_party/tops747/tops/ops/common/l2norm.py
+  h_4eaa2209a71a46 1-70
+src/maxtext/layers/quantizations.py
+  h_4eaa2209a71a46 773,777,779-782,828-836,1020
+third_party/tops751/tops/ops/dsa/_block4_reuse.py
+  h_4eaa2209a71a46 1-350
+third_party/tops_canon_r4/tops/ops/kda/chunk_bwd.py
+  h_4eaa2209a71a46 1-1400
+third_party/tops_canon_r4/tops/cpu/ops/common/l2norm.py
+  h_4eaa2209a71a46 1-89
+third_party/tops_canon_r4/tops/ops/dsa/utils.py
+  h_4eaa2209a71a46 1-347
+third_party/tops_rc10/tops/tools/xprof_analyze.py
+  h_4eaa2209a71a46 1-347
+third_party/tops_canon_r4/tops/ops/common/cumsum.py
+  h_4eaa2209a71a46 1-556
+third_party/tops_canon_r4/tops/ops/common/chunk_h.py
+  h_4eaa2209a71a46 1-1153
+third_party/tops747/tops/ops/common/cost.py
+  h_4eaa2209a71a46 1-319
+third_party/tops751/tops/ops/kda/chunk_fwd.py
+  h_4eaa2209a71a46 1-670
+third_party/tops_rc10/tops/cpu/ops/kda/naive.py
+  h_4eaa2209a71a46 1-313
+third_party/tops751/tops/ops/dsa/_mega_loss.py
+  h_4eaa2209a71a46 1-191
+third_party/tops751/tops/ops/kda/varlen.py
+  h_4eaa2209a71a46 1-393
+third_party/tops_canon_r4/tops/ops/kda/packed_chunk_plan.py
+  h_4eaa2209a71a46 1-128
+third_party/tops_rc10/tops/cpu/ops/dsa/indexer_pooling.py
+  h_4eaa2209a71a46 1-179
+third_party/tops_canon_r4/tops/ops/kda/chunk_bwd_mega.py
+  h_4eaa2209a71a46 1-3186
+.github/ci/tiny-vl-csa-256k/b1.yaml
+  h_4eaa2209a71a46 1-61
+third_party/tops747/tops/ops/kda/chunk_bwd.py
+  h_4eaa2209a71a46 1-1400
+third_party/tops_canon_r4/tops/ops/simple_gla/chunk.py
+  h_4eaa2209a71a46 1-1008
+.github/workflows/ling3-tiny-vl-csa-256k-h200.yml
+  h_4eaa2209a71a46 1-157
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1818-1820
+third_party/tops_canon_r4/tops/ops/common/__init__.py
+  h_4eaa2209a71a46 1
+third_party/tops747/tops/ops/common/estimate.py
+  h_4eaa2209a71a46 1-49
+src/maxtext/layers/normalizations.py
+  h_4eaa2209a71a46 83-90
+third_party/tops_rc10/tops/ops/simple_gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-240
+third_party/tops_canon_r4/tops/ops/dsa/_indexer_band.py
+  h_4eaa2209a71a46 1-746
+third_party/tops_rc10/tops/ops/kda/naive.py
+  h_4eaa2209a71a46 1-5
+third_party/tops751/tops/cpu/ops/__init__.py
+  h_4eaa2209a71a46 1-70
+.github/workflows/ling3-tiny-vl-csa-256k-b2.yml
+  h_4eaa2209a71a46 1-140,142-166
+  h_4eaa2209a71a46 141
+third_party/tops_canon_r4/tops/cpu/ops/simple_gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-162
+third_party/tops_rc10/tops/ops/dsa/_forward_block_attention.py
+  h_4eaa2209a71a46 1-561
+third_party/tops_canon_r4/tops/ops/dsa/_gather_pairs.py
+  h_4eaa2209a71a46 1-410
+third_party/tops_rc10/tops/ops/dsa/_forward_indexer.py
+  h_4eaa2209a71a46 1-237
+third_party/tops747/tops/cpu/ops/dsa/hadamard.py
+  h_4eaa2209a71a46 1-60
+third_party/tops_rc10/tops/ops/kda/cp_compact.py
+  h_4eaa2209a71a46 1-264
+third_party/tops747/tops/ops/dsa/_forward_protocol.py
+  h_4eaa2209a71a46 1-160
+third_party/tops751/tops/ops/simple_gla/chunk.py
+  h_4eaa2209a71a46 1-1008
+third_party/tops747/tops/ops/dsa/_indexer_chunks.py
+  h_4eaa2209a71a46 1-257
+third_party/tops751/tops/cpu/ops/simple_gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-162
+third_party/tops_rc10/tops/cpu/ops/gla/fused_chunk.py
+  h_4eaa2209a71a46 1-44
+third_party/tops_rc10/tops/ops/kda/chunk_bwd_mega.py
+  h_4eaa2209a71a46 1-3186
+third_party/tops751/tops/ops/common/chunk_o.py
+  h_4eaa2209a71a46 1-901
+third_party/tops747/tops/ops/kda/chunk_fwd_mega.py
+  h_4eaa2209a71a46 1-2788
+third_party/tops_canon_r4/tops/env.py
+  h_4eaa2209a71a46 1-3
+third_party/tops_canon_r4/tops/cpu/ops/common/__init__.py
+  h_4eaa2209a71a46 1-34
+third_party/tops_rc10/tops/cpu/ops/kda/chunk_intra.py
+  h_4eaa2209a71a46 1-554
+third_party/tops751/tops/ops/common/cost.py
+  h_4eaa2209a71a46 1-319
+.github/ci/tiny-vl-csa-256k/a10.yaml
+  h_4eaa2209a71a46 1-54
+third_party/tops747/tops/ops/dsa/mega_tuning.py
+  h_4eaa2209a71a46 1-263
+third_party/tops751/tops/ops/kda/chunk_bwd.py
+  h_4eaa2209a71a46 1-1400
+third_party/tops_canon_r4/tops/cpu/ops/mla/mla.py
+  h_4eaa2209a71a46 1-751
+third_party/tops747/tops/ops/dsa/mega_attention.py
+  h_4eaa2209a71a46 1-290
+third_party/tops747/tops/cpu/ops/common/l2norm.py
+  h_4eaa2209a71a46 1-89
+.github/ci/tiny-vl-csa-256k/a5.yaml
+  h_4eaa2209a71a46 1-35
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1094-1096,1108,1150,1152,1175,1185,1187,1220
+third_party/tops_rc10/tops/ops/matmul/matmul.py
+  h_4eaa2209a71a46 1-1577
+third_party/tops747/tops/cpu/ops/kda/__init__.py
+  h_4eaa2209a71a46 1-46
+third_party/tops751/tops/utils.py
+  h_4eaa2209a71a46 1-749
+third_party/tops751/tops/ops/dsa/_indexer_physical.py
+  h_4eaa2209a71a46 1-397
+third_party/tops_rc10/LICENSE
+  h_4eaa2209a71a46 1-201
+third_party/tops751/tops/ops/dsa/forward.py
+  h_4eaa2209a71a46 1-2901
+third_party/tops_canon_r4/tops/ops/kda/forward_inference.py
+  h_4eaa2209a71a46 1-209
+third_party/tops_rc10/tops/modules/convolution.py
+  h_4eaa2209a71a46 1-173
+third_party/tops747/tops/ops/kda/chunk_intra_fwd.py
+  h_4eaa2209a71a46 1-833
+tests/unit/ga_pipeline_test.py
+  h_4eaa2209a71a46 1-133
+third_party/tops751/tops/cpu/ops/gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-422
+third_party/tops747/tops/ops/dsa/_indexer_physical.py
+  h_4eaa2209a71a46 1-397
+third_party/tops747/tops/ops/dsa/_block4_reuse.py
+  h_4eaa2209a71a46 1-350
+.github/workflows/ling3-tiny-vl-256k-csa-perf.yml
+  h_4eaa2209a71a46 2-75,77-228,230-235
+  h_4eaa2209a71a46 1,76,229
+third_party/tops_rc10/tops/cpu/ops/common/l2norm.py
+  h_4eaa2209a71a46 1-89
+third_party/tops747/tops/ops/dsa/backward_indexer.py
+  h_4eaa2209a71a46 1-133
+third_party/tops751/tops/cpu/ops/kda/wy_fast.py
+  h_4eaa2209a71a46 1-232
+third_party/tops_canon_r4/tops/cpu/ops/gla/__init__.py
+  h_4eaa2209a71a46 1-35
+third_party/tops751/tops/ops/dsa/mega_tuning.py
+  h_4eaa2209a71a46 1-263
+third_party/tops_canon_r4/tops/cpu/ops/kda/chunk_intra.py
+  h_4eaa2209a71a46 1-554
+third_party/tops_canon_r4/tops/ops/dsa/mega_attention.py
+  h_4eaa2209a71a46 1-290
+third_party/tops751/tops/ops/kda/chunk_intra_fwd.py
+  h_4eaa2209a71a46 1-833
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  h_4eaa2209a71a46 350
+third_party/tops_rc10/tops/cpu/ops/kda/chunk_fwd.py
+  h_4eaa2209a71a46 1-183
+third_party/tops751/tops/ops/dsa/_pair_packets.py
+  h_4eaa2209a71a46 1-868
+third_party/tops747/tops/ops/common/chunk_h.py
+  h_4eaa2209a71a46 1-1153
+docs/performance/vit-tiers-partial-offload.md
+  h_4eaa2209a71a46 1-97
+third_party/tops_canon_r4/tops/ops/dsa/radix_topk.py
+  h_4eaa2209a71a46 1-1841
+third_party/tops_canon_r4/tops/ops/matmul/matmul.py
+  h_4eaa2209a71a46 1-1577
+third_party/tops_rc10/tops/ops/kda/short_conv.py
+  h_4eaa2209a71a46 1-1490
+third_party/tops751/tops/ops/dsa/_forward_block_attention.py
+  h_4eaa2209a71a46 1-563
+third_party/tops747/tops/ops/kda/__init__.py
+  h_4eaa2209a71a46 1-31
+third_party/tops_rc10/tops/ops/dsa/_forward_select.py
+  h_4eaa2209a71a46 1-543
+third_party/tops751/tops/ops/dsa/_forward_select.py
+  h_4eaa2209a71a46 1-542
+third_party/tops_rc10/tops/ops/dsa/_mega_window.py
+  h_4eaa2209a71a46 1-552
+third_party/tops747/tops/modules/fused_norm_gate.py
+  h_4eaa2209a71a46 1-37
+third_party/tops_canon_r4/tops/cpu/ops/common/chunk_h.py
+  h_4eaa2209a71a46 1-427
+third_party/tops_canon_r4/tops/ops/simple_gla/naive.py
+  h_4eaa2209a71a46 1-101
+third_party/tops_canon_r4/tops/__init__.py
+  h_4eaa2209a71a46 1-11
+third_party/tops751/tops/ops/gla/chunk.py
+  h_4eaa2209a71a46 1-1783
+third_party/tops747/tops/ops/gla/fused_chunk.py
+  h_4eaa2209a71a46 1-30
+third_party/tops751/tops/ops/common/cumsum.py
+  h_4eaa2209a71a46 1-556
+third_party/tops_rc10/tops/ops/dsa/_indexer_physical.py
+  h_4eaa2209a71a46 1-397
+third_party/tops751/tops/ops/dsa/_forward_indexer.py
+  h_4eaa2209a71a46 1-236
+third_party/tops_canon_r4/tops/ops/common/chunk_delta_h.py
+  h_4eaa2209a71a46 1-1807
+src/maxtext/layers/segment_splash.py
+  h_4eaa2209a71a46 14,16,119,134-139,162-163,489,509,526,574-576,608,801,804-812,959-960,966-974,977,987-988,992,994,1132,1167,1171,1184,1203
+third_party/tops751/tops/ops/dsa/radix_topk.py
+  h_4eaa2209a71a46 1-1842
+third_party/tops_rc10/tops/ops/common/cumsum.py
+  h_4eaa2209a71a46 1-556
+third_party/tops_canon_r4/tops/ops/utils.py
+  h_4eaa2209a71a46 1-21
+third_party/tops747/tops/ops/dsa/__init__.py
+  h_4eaa2209a71a46 1-45
+third_party/tops_rc10/tops/ops/kda/chunk_intra.py
+  h_4eaa2209a71a46 1-710
+third_party/tops_rc10/tops/ops/dsa/backward_attention.py
+  h_4eaa2209a71a46 1-209
+third_party/tops747/tops/modules/layernorm.py
+  h_4eaa2209a71a46 1-35
+src/maxtext/layers/attention_op.py
+  h_4eaa2209a71a46 701-702,2171
+third_party/tops_canon_r4/tops/cpu/ops/mla/__init__.py
+  h_4eaa2209a71a46 1-21
+third_party/tops_canon_r4/tops/cpu/ops/dsa/forward.py
+  h_4eaa2209a71a46 1-794
+third_party/tops_rc10/tops/ops/kda/packed_chunk_plan.py
+  h_4eaa2209a71a46 1-128
+third_party/tops_rc10/tops/ops/matmul/_tuned_configs.py
+  h_4eaa2209a71a46 1-169
+third_party/tops_rc10/tops/cpu/ops/simple_gla/chunk.py
+  h_4eaa2209a71a46 1-992
+third_party/tops_canon_r4/tops/ops/dsa/_pallas_compat.py
+  h_4eaa2209a71a46 1-93
+third_party/tops751/tops/ops/simple_gla/__init__.py
+  h_4eaa2209a71a46 1-239
+third_party/tops747/tops/ops/gla/chunk.py
+  h_4eaa2209a71a46 1-1783
+third_party/tops747/tops/ops/kda/forward_inference_kernel.py
+  h_4eaa2209a71a46 1-2127
+.github/ci/tiny-vl-csa-256k/b0.yaml
+  h_4eaa2209a71a46 1-58
+third_party/tops_rc10/tops/ops/kda/chunk_fwd_mega.py
+  h_4eaa2209a71a46 1-2788
+third_party/tops_canon_r4/tops/utils.py
+  h_4eaa2209a71a46 1-749
+third_party/tops_canon_r4/tops/ops/dsa/forward.py
+  h_4eaa2209a71a46 1-2925
+third_party/tops751/tops/ops/kda/wy_fast.py
+  h_4eaa2209a71a46 1-423
+third_party/tops747/tops/cpu/ops/dsa/forward.py
+  h_4eaa2209a71a46 1-794
+third_party/tops_canon_r4/tops/ops/gla/fused_chunk.py
+  h_4eaa2209a71a46 1-30
+third_party/tops_rc10/tops/ops/dsa/_block4_reuse.py
+  h_4eaa2209a71a46 1-350
+.github/ci/tiny-vl-csa-256k/b3.yaml
+  h_4eaa2209a71a46 1-63
+third_party/tops_canon_r4/tops/ops/dsa/_forward_protocol.py
+  h_4eaa2209a71a46 1-160
+third_party/tops_rc10/tops/ops/matmul/__init__.py
+  h_4eaa2209a71a46 1-5
+third_party/tops747/tops/ops/kda/chunk_bwd_fusion.py
+  h_4eaa2209a71a46 1-3030
+third_party/tops_canon_r4/tops/ops/dsa/_pair_packets.py
+  h_4eaa2209a71a46 1-850
+third_party/tops747/tops/layers/gla.py
+  h_4eaa2209a71a46 1-350
+.github/workflows/ling3-tiny-vl-csa-256k-b1.yml
+  h_4eaa2209a71a46 1-166
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 12,50,63,66-75,91-92,170-184,454-468,531-556,623-624,655,715,899-910,920,1209-1211,1429-1441,1471
+third_party/tops747/tops/cpu/ops/kda/chunk.py
+  h_4eaa2209a71a46 1-786
+third_party/tops_rc10/tops/hardware.py
+  h_4eaa2209a71a46 1-252
+third_party/tops_rc10/tops/ops/gla/__init__.py
+  h_4eaa2209a71a46 1-34
+third_party/tops_rc10/tops/ops/simple_gla/naive.py
+  h_4eaa2209a71a46 1-101
+third_party/tops747/tops/cpu/ops/simple_gla/naive.py
+  h_4eaa2209a71a46 1-144
+third_party/tops_rc10/tops/ops/dsa/_block4.py
+  h_4eaa2209a71a46 1-285
+third_party/tops751/tops/ops/kda/chunk_intra_fwd_fused.py
+  h_4eaa2209a71a46 1-1095
+third_party/tops_rc10/tops/ops/gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-958
+third_party/tops747/tops/ops/dsa/_forward_block_attention.py
+  h_4eaa2209a71a46 1-563
+third_party/tops747/tops/ops/kda/varlen.py
+  h_4eaa2209a71a46 1-393
+third_party/tops_rc10/tops/ops/dsa/_must_fuse.py
+  h_4eaa2209a71a46 1-44
+third_party/tops747/tops/ops/dsa/_block_reduce.py
+  h_4eaa2209a71a46 1-1083
+.github/workflows/ling3-tiny-vl-csa-256k-b0.yml
+  h_4eaa2209a71a46 1-166
+third_party/tops747/tops/ops/dsa/_gather_blocks.py
+  h_4eaa2209a71a46 1-142
+src/maxtext/layers/remat_utils.py
+  h_4eaa2209a71a46 118-124
+.github/ci/tiny-vl-csa-256k/README.md
+  h_4eaa2209a71a46 1-116
+third_party/tops_canon_r4/tops/ops/dsa/_indexer_physical.py
+  h_4eaa2209a71a46 1-397
+third_party/tops751/LICENSE
+  h_4eaa2209a71a46 1-201
+third_party/tops751/tops/cpu/ops/mla/mla.py
+  h_4eaa2209a71a46 1-751
+third_party/tops751/tops/ops/kda/chunk_bwd_fusion.py
+  h_4eaa2209a71a46 1-3030
+third_party/tops751/tops/ops/dsa/_block_reduce.py
+  h_4eaa2209a71a46 1-1138
+third_party/tops747/tops/ops/common/cumsum.py
+  h_4eaa2209a71a46 1-556
+docs/guides/ling3_vl_vision_attention.md
+  h_4eaa2209a71a46 202-242
+third_party/tops_rc10/tops/cpu/ops/dsa/naive.py
+  h_4eaa2209a71a46 1-875
+third_party/tops751/tops/cpu/ops/common/chunk_h.py
+  h_4eaa2209a71a46 1-427
+.github/ci/tiny-vl-csa-256k/ais-baseline.yaml
+  h_4eaa2209a71a46 1-523
+third_party/tops_rc10/tops/ops/dsa/pipeline.py
+  h_4eaa2209a71a46 1-104
+third_party/tops747/tops/ops/dsa/utils.py
+  h_4eaa2209a71a46 1-347
+third_party/tops747/tops/ops/dsa/_mega_window.py
+  h_4eaa2209a71a46 1-552
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 1-13,15-20,31-33,35,37-38,40-211,213-264,266-279,281-329
+  h_4eaa2209a71a46 14,21-30,34,36,39,212,265,280
+third_party/tops747/tops/cpu/ops/kda/naive.py
+  h_4eaa2209a71a46 1-313
+third_party/tops747/tops/ops/gla/__init__.py
+  h_4eaa2209a71a46 1-34
+third_party/tops_rc10/tops/cpu/ops/gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-422
+third_party/tops747/tops/modules/convolution.py
+  h_4eaa2209a71a46 1-173
+third_party/tops751/tops/cpu/ops/kda/fused_recurrent.py
+  h_4eaa2209a71a46 1-565
+third_party/tops_rc10/tops/ops/dsa/_indexer_band.py
+  h_4eaa2209a71a46 1-746
+third_party/tops747/tops/ops/dsa/_forward_select.py
+  h_4eaa2209a71a46 1-542
+third_party/tops_canon_r4/tops/ops/kda/forward_inference_kernel.py
+  h_4eaa2209a71a46 1-2127
+third_party/tops_canon_r4/tops/ops/__init__.py
+  h_4eaa2209a71a46 1-86
+scripts/ci/tiny_vl_csa_256k_snapshot.py
+  h_4eaa2209a71a46 1-15
+third_party/tops_rc10/tops/ops/gla/naive.py
+  h_4eaa2209a71a46 1-100
+third_party/tops747/LICENSE
+  h_4eaa2209a71a46 1-201
+scripts/ci/tiny_vl_csa_256k_metrics.py
+  h_4eaa2209a71a46 1-10
+third_party/tops751/tops/ops/kda/gate.py
+  h_4eaa2209a71a46 1-253
+third_party/tops_rc10/tops/cpu/ops/dsa/forward.py
+  h_4eaa2209a71a46 1-794
+third_party/tops751/tops/ops/simple_gla/fused_chunk.py
+  h_4eaa2209a71a46 1-547
+third_party/tops751/tops/ops/matmul/__init__.py
+  h_4eaa2209a71a46 1-5
+third_party/tops747/tops/cpu/ops/common/__init__.py
+  h_4eaa2209a71a46 1-34
+third_party/tops747/tops/cpu/ops/simple_gla/__init__.py
+  h_4eaa2209a71a46 1-31
+third_party/tops751/tops/ops/kda/chunk_intra.py
+  h_4eaa2209a71a46 1-710
+third_party/tops751/tops/ops/gla/fused_chunk.py
+  h_4eaa2209a71a46 1-30
+third_party/tops_rc10/tops/cpu/ops/gla/chunk.py
+  h_4eaa2209a71a46 1-712
+third_party/tops751/tops/ops/gla/__init__.py
+  h_4eaa2209a71a46 1-34
+third_party/tops751/tops/ops/dsa/varlen.py
+  h_4eaa2209a71a46 1-412
+third_party/tops751/tops/modules/fused_norm_gate.py
+  h_4eaa2209a71a46 1-37
+third_party/tops_canon_r4/tops/_version.py
+  h_4eaa2209a71a46 1
+third_party/tops_canon_r4/tops/ops/dsa/_gather_blocks.py
+  h_4eaa2209a71a46 1-142
+.github/workflows/ling3-tiny-vl-csa-256k-a8.yml
+  h_4eaa2209a71a46 1-166
+third_party/tops_rc10/tops/ops/dsa/dsa.py
+  h_4eaa2209a71a46 1-2272
+tests/unit/dsa_standalone/kda_cp_preprocess_remat_test.py
+  h_4eaa2209a71a46 1-192
+third_party/tops_canon_r4/tops/ops/simple_gla/__init__.py
+  h_4eaa2209a71a46 1-239
+third_party/tops_canon_r4/tops/ops/common/l2norm.py
+  h_4eaa2209a71a46 1-70
+third_party/tops_canon_r4/tops/modules/layernorm.py
+  h_4eaa2209a71a46 1-35
+third_party/tops751/tops/cpu/ops/gla/__init__.py
+  h_4eaa2209a71a46 1-35
+third_party/tops747/tops/ops/kda/chunk_bwd_mega.py
+  h_4eaa2209a71a46 1-3186
+third_party/tops_rc10/tops/cpu/ops/mla/mla.py
+  h_4eaa2209a71a46 1-751
+third_party/tops747/tops/cpu/ops/common/utils.py
+  h_4eaa2209a71a46 1-222
+third_party/tops747/tops/ops/dsa/hadamard.py
+  h_4eaa2209a71a46 1-79
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 47-67,143-144,171,330-334,373-374,390-401,477-486,631,633-635,662-663,669-670,681-683,697,700-701,719,724,1003,1214-1254,1805-1810,1817-1818,1824-1838,1867-1868,1890-1900,1916-1946,1970-2009,2011-2075,2087-2101,2107-2121
+third_party/tops747/tops/ops/kda/chunk.py
+  h_4eaa2209a71a46 1-1177
+third_party/tops_canon_r4/tops/cpu/ops/kda/chunk_bwd.py
+  h_4eaa2209a71a46 1-681
+third_party/tops747/tops/ops/dsa/_mega_loss.py
+  h_4eaa2209a71a46 1-191
+third_party/tops751/tops/cpu/ops/kda/chunk_intra.py
+  h_4eaa2209a71a46 1-554
+third_party/tops_rc10/tops/ops/dsa/_mega_loss.py
+  h_4eaa2209a71a46 1-206
+tools/reproducers/vit_query_chunk_hlo.py
+  h_4eaa2209a71a46 1-116
+third_party/tops751/tops/ops/dsa/backward_indexer.py
+  h_4eaa2209a71a46 1-133
+third_party/tops751/tops/cpu/ops/simple_gla/naive.py
+  h_4eaa2209a71a46 1-144
+third_party/tops751/tops/tools/xprof_analyze.py
+  h_4eaa2209a71a46 1-347
+third_party/tops_rc10/tops/ops/kda/varlen.py
+  h_4eaa2209a71a46 1-393
+third_party/tops_canon_r4/tops/ops/dsa/fwd_mega_kernel.py
+  h_4eaa2209a71a46 1-4783
+third_party/tops751/tops/ops/gla/naive.py
+  h_4eaa2209a71a46 1-100
+third_party/tops_rc10/tops/cpu/ops/__init__.py
+  h_4eaa2209a71a46 1-70
+third_party/tops_canon_r4/tops/ops/kda/workspace.py
+  h_4eaa2209a71a46 1-201
+scripts/ci/tiny_vl_csa_256k.py
+  h_4eaa2209a71a46 1-169
+third_party/tops751/tops/cpu/ops/kda/gate.py
+  h_4eaa2209a71a46 1-214
+third_party/tops_rc10/tops/ops/dsa/varlen.py
+  h_4eaa2209a71a46 1-433
+third_party/tops751/tops/layers/gla.py
+  h_4eaa2209a71a46 1-350
+third_party/tops_canon_r4/tops/cpu/ops/dsa/__init__.py
+  h_4eaa2209a71a46 1-40
+third_party/tops_canon_r4/tops/ops/dsa/indexer_pooling.py
+  h_4eaa2209a71a46 1-446
+third_party/tops_canon_r4/tops/ops/dsa/__init__.py
+  h_4eaa2209a71a46 1-45
+third_party/tops747/tops/ops/common/fused_chunk.py
+  h_4eaa2209a71a46 1-360
+docs/perf/tiny-vl-csa-256k-b4.md
+  h_4eaa2209a71a46 1-50
+third_party/tops_rc10/tops/ops/kda/head_groups.py
+  h_4eaa2209a71a46 1-95
+.github/workflows/ling3-tiny-vl-csa-256k-a6.yml
+  h_4eaa2209a71a46 1-164
+third_party/tops747/tops/cpu/ops/kda/chunk_fwd.py
+  h_4eaa2209a71a46 1-183
+third_party/tops751/tops/cpu/ops/simple_gla/chunk.py
+  h_4eaa2209a71a46 1-992
+third_party/tops747/tops/cpu/ops/mla/mla.py
+  h_4eaa2209a71a46 1-751
+third_party/tops_rc10/tops/ops/dsa/_indexer_chunks.py
+  h_4eaa2209a71a46 1-257
+.github/ci/tiny-vl-csa-256k/b2.yaml
+  h_4eaa2209a71a46 1-64
+third_party/tops_canon_r4/tops/ops/kda/chunk_bwd_fusion.py
+  h_4eaa2209a71a46 1-3030
+.github/workflows/ling3-tiny-vl-csa-256k-a7.yml
+  h_4eaa2209a71a46 1-164
+third_party/tops_rc10/tops/cpu/ops/common/chunk_h.py
+  h_4eaa2209a71a46 1-427
+third_party/tops747/tops/ops/dsa/_attention_io.py
+  h_4eaa2209a71a46 1-309
+third_party/tops_rc10/tops/cpu/ops/kda/wy_fast.py
+  h_4eaa2209a71a46 1-232
+third_party/tops_canon_r4/tops/tools/xprof_analyze.py
+  h_4eaa2209a71a46 1-347
+third_party/tops_canon_r4/tops/ops/kda/chunk_fwd.py
+  h_4eaa2209a71a46 1-670
+third_party/tops747/tops/cpu/ops/__init__.py
+  h_4eaa2209a71a46 1-70
+third_party/tops751/tops/ops/dsa/_attention_io.py
+  h_4eaa2209a71a46 1-309
+third_party/tops747/tops/cpu/ops/kda/short_conv.py
+  h_4eaa2209a71a46 1-110
+third_party/tops751/tops/ops/dsa/_platform.py
+  h_4eaa2209a71a46 1-12
+third_party/tops_canon_r4/tops/ops/kda/chunk_fwd_mega.py
+  h_4eaa2209a71a46 1-2788
+third_party/tops747/tops/utils.py
+  h_4eaa2209a71a46 1-749
+third_party/tops751/tops/cpu/ops/gla/naive.py
+  h_4eaa2209a71a46 1-105
+third_party/tops_canon_r4/tops/hardware.py
+  h_4eaa2209a71a46 1-252
+.github/ci/tiny-vl-csa-256k/a8.yaml
+  h_4eaa2209a71a46 1-52
+third_party/tops_rc10/tops/cpu/ops/gla/naive.py
+  h_4eaa2209a71a46 1-105
+third_party/tops_rc10/tops/cpu/ops/simple_gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-162
+.github/workflows/ling3-tiny-vl-csa-256k-b3.yml
+  h_4eaa2209a71a46 1-166
+third_party/tops_rc10/tops/ops/dsa/_forward_protocol.py
+  h_4eaa2209a71a46 1-160
+third_party/tops_rc10/tops/_version.py
+  h_4eaa2209a71a46 1
+third_party/tops747/tops/ops/gla/naive.py
+  h_4eaa2209a71a46 1-100
+third_party/tops751/tops/ops/kda/chunk_bwd_mega.py
+  h_4eaa2209a71a46 1-3186
+third_party/tops751/tops/env.py
+  h_4eaa2209a71a46 1-3
+third_party/tops751/tops/ops/dsa/_indexer_chunks.py
+  h_4eaa2209a71a46 1-257
+.github/ci/tiny-vl-csa-256k/EXPERIMENTS.md
+  h_4eaa2209a71a46 1-84
+src/maxtext/layers/linears.py
+  h_4eaa2209a71a46 275-286,307
+third_party/tops751/tops/ops/common/fused_chunk.py
+  h_4eaa2209a71a46 1-360
+third_party/tops751/tops/ops/kda/forward_inference_kernel.py
+  h_4eaa2209a71a46 1-2127
+third_party/tops_rc10/tops/ops/gla/chunk.py
+  h_4eaa2209a71a46 1-1783
+src/maxtext/utils/ga_mla_reduction.py
+  h_4eaa2209a71a46 1-192
+third_party/tops_canon_r4/tops/ops/gla/chunk.py
+  h_4eaa2209a71a46 1-1783
+third_party/tops751/tops/ops/simple_gla/naive.py
+  h_4eaa2209a71a46 1-101
+third_party/tops751/tops/ops/kda/workspace.py
+  h_4eaa2209a71a46 1-201
+third_party/tops_rc10/tops/cpu/ops/kda/short_conv.py
+  h_4eaa2209a71a46 1-110
+third_party/tops_rc10/tops/ops/dsa/backward.py
+  h_4eaa2209a71a46 1-5485
+third_party/tops747/tops/ops/dsa/_platform.py
+  h_4eaa2209a71a46 1-12
+src/maxtext/layers/vit_tier_residuals.py
+  h_4eaa2209a71a46 1-81
+third_party/tops751/tops/__init__.py
+  h_4eaa2209a71a46 1-11
+third_party/tops747/tops/ops/dsa/indexer_pooling.py
+  h_4eaa2209a71a46 1-446
+tests/unit/vit_attention_residuals_test.py
+  h_4eaa2209a71a46 1-91
+third_party/tops751/tops/ops/dsa/hadamard.py
+  h_4eaa2209a71a46 1-79
+third_party/tops_canon_r4/tops/ops/dsa/backward_indexer.py
+  h_4eaa2209a71a46 1-134
+.github/ci/tiny-vl-csa-256k/b4.yaml
+  h_4eaa2209a71a46 1-81
+third_party/tops747/tops/cpu/ops/gla/chunk.py
+  h_4eaa2209a71a46 1-712
+tests/unit/dsa_standalone/canon_r4_preset_test.py
+  h_4eaa2209a71a46 1-171
+  h_4eaa2209a71a46 172-184
+tests/unit/moreopt_adaptation_test.py
+  h_4eaa2209a71a46 1-114
+third_party/tops751/tops/ops/common/l2norm.py
+  h_4eaa2209a71a46 1-70
+third_party/tops747/tops/ops/kda/packed_chunk_plan.py
+  h_4eaa2209a71a46 1-128
+third_party/tops_canon_r4/tops/ops/kda/wy_fast.py
+  h_4eaa2209a71a46 1-423
+third_party/tops751/tops/hardware.py
+  h_4eaa2209a71a46 1-244
+third_party/tops_rc10/LOCAL_PATCH_SHA256.json
+  h_4eaa2209a71a46 1-4
+third_party/tops747/tops/ops/kda/chunk_fwd_h_o.py
+  h_4eaa2209a71a46 1-596
+third_party/tops_canon_r4/tops/cpu/ops/kda/short_conv.py
+  h_4eaa2209a71a46 1-110
+third_party/tops751/tops/_version.py
+  h_4eaa2209a71a46 1
+third_party/tops751/tops/ops/kda/chunk_fwd_mega.py
+  h_4eaa2209a71a46 1-2788
+third_party/tops747/tops/hardware.py
+  h_4eaa2209a71a46 1-244
+third_party/tops_rc10/tops/ops/kda/chunk_fwd_h_o.py
+  h_4eaa2209a71a46 1-596
+third_party/tops747/tops/ops/kda/forward_inference.py
+  h_4eaa2209a71a46 1-209
+third_party/tops751/tops/ops/kda/head_groups.py
+  h_4eaa2209a71a46 1-95
+third_party/tops747/tops/cpu/ops/simple_gla/fused_chunk.py
+  h_4eaa2209a71a46 1-47
+third_party/tops_canon_r4/tops/cpu/ops/gla/naive.py
+  h_4eaa2209a71a46 1-105
+.github/workflows/ling3-tiny-vl-csa-256k-a9.yml
+  h_4eaa2209a71a46 1-166
+third_party/tops_canon_r4/tops/ops/kda/cp_compact.py
+  h_4eaa2209a71a46 1-264
+third_party/tops747/tops/ops/dsa/_block4.py
+  h_4eaa2209a71a46 1-285
+third_party/tops751/tops/ops/common/chunk_delta_h.py
+  h_4eaa2209a71a46 1-1807
+third_party/tops747/tops/_version.py
+  h_4eaa2209a71a46 1
+third_party/tops747/tops/switch.py
+  h_4eaa2209a71a46 1-54
+third_party/tops_canon_r4/tops/ops/kda/__init__.py
+  h_4eaa2209a71a46 1-31
+third_party/tops751/tops/ops/simple_gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-240
+third_party/tops_rc10/tops/cpu/ops/kda/chunk_bwd.py
+  h_4eaa2209a71a46 1-681
+third_party/tops751/tops/ops/dsa/backward_attention.py
+  h_4eaa2209a71a46 1-208
+src/maxtext/layers/vit_tier_offload.py
+  h_4eaa2209a71a46 1-62
+.github/workflows/ling3-tiny-vl-csa-256k-b4.yml
+  h_4eaa2209a71a46 1-166
+third_party/tops747/tops/ops/dsa/_indexer_band.py
+  h_4eaa2209a71a46 1-746
+third_party/tops_rc10/tops/cpu/ops/dsa/hadamard.py
+  h_4eaa2209a71a46 1-60
+third_party/tops747/tops/cpu/ops/kda/chunk_bwd.py
+  h_4eaa2209a71a46 1-681
+third_party/tops_rc10/tops/cpu/ops/simple_gla/naive.py
+  h_4eaa2209a71a46 1-144
+third_party/tops751/tops/cpu/ops/common/utils.py
+  h_4eaa2209a71a46 1-222
+third_party/tops_canon_r4/tops/modules/convolution.py
+  h_4eaa2209a71a46 1-173
+third_party/tops_rc10/tops/cpu/ops/dsa/backward.py
+  h_4eaa2209a71a46 1-733
+third_party/tops_rc10/tops/ops/kda/chunk_fwd.py
+  h_4eaa2209a71a46 1-668
+third_party/tops_rc10/tops/ops/common/l2norm.py
+  h_4eaa2209a71a46 1-70
+third_party/tops_canon_r4/tops/layers/gla.py
+  h_4eaa2209a71a46 1-350
+third_party/tops747/tops/ops/gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-958
+third_party/tops751/UPSTREAM_SHA256.json
+  h_4eaa2209a71a46 1-138
+third_party/tops747/tops/ops/dsa/index_score.py
+  h_4eaa2209a71a46 1-1219
+third_party/tops_rc10/tops/ops/kda/forward_inference.py
+  h_4eaa2209a71a46 1-209
+third_party/tops751/tops/ops/kda/chunk_fwd_h_o.py
+  h_4eaa2209a71a46 1-596
+third_party/tops_rc10/tops/ops/dsa/fwd_mega_kernel.py
+  h_4eaa2209a71a46 1-4783
+third_party/tops751/tops/ops/dsa/utils.py
+  h_4eaa2209a71a46 1-347
+third_party/tops751/tops/cpu/ops/dsa/indexer_pooling.py
+  h_4eaa2209a71a46 1-179
+third_party/tops751/tops/cpu/ops/dsa/naive.py
+  h_4eaa2209a71a46 1-875
+third_party/tops_canon_r4/tops/cpu/ops/dsa/naive.py
+  h_4eaa2209a71a46 1-875
+third_party/tops_canon_r4/tops/ops/dsa/_block4_reuse.py
+  h_4eaa2209a71a46 1-350
+third_party/tops_rc10/tops/ops/simple_gla/fused_chunk.py
+  h_4eaa2209a71a46 1-547
+third_party/tops747/tops/cpu/ops/gla/__init__.py
+  h_4eaa2209a71a46 1-35
+third_party/tops_rc10/tops/ops/kda/fused_recurrent.py
+  h_4eaa2209a71a46 1-351
+third_party/tops_canon_r4/tops/ops/kda/varlen.py
+  h_4eaa2209a71a46 1-393
+third_party/tops_canon_r4/tops/ops/dsa/backward_attention.py
+  h_4eaa2209a71a46 1-209
+third_party/tops_canon_r4/tops/ops/common/all_gather.py
+  h_4eaa2209a71a46 1-152
+third_party/tops_rc10/tops/ops/common/chunk_delta_h.py
+  h_4eaa2209a71a46 1-1807
+third_party/tops_rc10/tops/ops/dsa/_block_reduce.py
+  h_4eaa2209a71a46 1-1138
+third_party/tops747/tops/cpu/ops/kda/chunk_intra.py
+  h_4eaa2209a71a46 1-554
+third_party/tops_canon_r4/tops/ops/dsa/_forward_select.py
+  h_4eaa2209a71a46 1-543
+third_party/tops751/tops/modules/convolution.py
+  h_4eaa2209a71a46 1-173
+third_party/tops_canon_r4/tops/ops/matmul/_tuned_configs.py
+  h_4eaa2209a71a46 1-169
+scripts/ci/tiny_vl_csa_1m_aot.py
+  h_4eaa2209a71a46 46-47
+  h_4eaa2209a71a46 48
+third_party/tops751/tops/ops/dsa/_block4.py
+  h_4eaa2209a71a46 1-285
+third_party/tops_rc10/tops/ops/dsa/indexer_pooling.py
+  h_4eaa2209a71a46 1-446
+third_party/tops_rc10/UPSTREAM_SHA256.json
+  h_4eaa2209a71a46 1-137
+third_party/tops_rc10/tops/cpu/ops/kda/gate.py
+  h_4eaa2209a71a46 1-214
+third_party/tops747/tops/cpu/ops/dsa/indexer_pooling.py
+  h_4eaa2209a71a46 1-179
+third_party/tops_rc10/tops/ops/kda/chunk_intra_fwd.py
+  h_4eaa2209a71a46 1-833
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 405,427,489,1100-1101,1422-1425,1617-1623,1633-1636
+third_party/tops747/tops/cpu/ops/dsa/__init__.py
+  h_4eaa2209a71a46 1-40
+third_party/tops747/tops/cpu/ops/dsa/naive.py
+  h_4eaa2209a71a46 1-875
+third_party/tops751/tops/cpu/ops/dsa/forward.py
+  h_4eaa2209a71a46 1-794
+src/maxtext/layers/attention_kda.py
+  h_4eaa2209a71a46 41,976-978
+third_party/tops747/tops/ops/kda/chunk_intra_fwd_fused.py
+  h_4eaa2209a71a46 1-1095
+third_party/tops_rc10/tops/ops/dsa/index_score.py
+  h_4eaa2209a71a46 1-1244
+third_party/tops_rc10/tops/ops/kda/__init__.py
+  h_4eaa2209a71a46 1-31
+third_party/tops751/tops/ops/dsa/_mega_window.py
+  h_4eaa2209a71a46 1-552
+third_party/tops751/tops/cpu/ops/common/chunk_o.py
+  h_4eaa2209a71a46 1-259
+third_party/tops751/tops/cpu/ops/dsa/__init__.py
+  h_4eaa2209a71a46 1-40
+third_party/tops_canon_r4/tops/ops/gla/__init__.py
+  h_4eaa2209a71a46 1-34
+third_party/tops_rc10/tops/modules/fused_norm_gate.py
+  h_4eaa2209a71a46 1-37
+third_party/tops_rc10/tops/cpu/ops/kda/fused_recurrent.py
+  h_4eaa2209a71a46 1-565
+third_party/tops_rc10/tops/ops/utils.py
+  h_4eaa2209a71a46 1-21
+tests/unit/ga_mla_reduction_test.py
+  h_4eaa2209a71a46 1-241
+third_party/tops751/tops/ops/kda/__init__.py
+  h_4eaa2209a71a46 1-31
+third_party/tops751/tops/cpu/ops/kda/short_conv.py
+  h_4eaa2209a71a46 1-110
+third_party/tops_canon_r4/tops/cpu/ops/kda/chunk_fwd.py
+  h_4eaa2209a71a46 1-183
+third_party/tops747/tops/ops/dsa/_gather_ref.py
+  h_4eaa2209a71a46 1-320
+third_party/tops751/tops/ops/gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-958
+third_party/tops_canon_r4/tops/cpu/ops/simple_gla/__init__.py
+  h_4eaa2209a71a46 1-31
+third_party/tops751/tops/ops/dsa/_gather_pairs.py
+  h_4eaa2209a71a46 1-410
+third_party/tops751/tops/cpu/ops/common/l2norm.py
+  h_4eaa2209a71a46 1-89
+third_party/tops751/tops/ops/dsa/_pallas_compat.py
+  h_4eaa2209a71a46 1-93
+third_party/tops_rc10/tops/ops/common/chunk_o.py
+  h_4eaa2209a71a46 1-901
+third_party/tops_rc10/tops/ops/kda/packed_segmented.py
+  h_4eaa2209a71a46 1-467
+third_party/tops747/tops/cpu/ops/gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-422
+scripts/ci/tiny_vl_csa_256k_subset.py
+  h_4eaa2209a71a46 1-51
+third_party/tops747/tops/ops/common/chunk_delta_h.py
+  h_4eaa2209a71a46 1-1807
+tests/unit/vit_tile_bridge_test.py
+  h_4eaa2209a71a46 1-102
+docs/perf/tiny-vl-csa-256k-b2.md
+  h_4eaa2209a71a46 6-34
+  h_4eaa2209a71a46 1-5
+third_party/tops_rc10/tops/ops/dsa/_pallas_compat.py
+  h_4eaa2209a71a46 1-93
+third_party/tops747/tops/cpu/ops/simple_gla/chunk.py
+  h_4eaa2209a71a46 1-992
+third_party/tops751/tops/ops/kda/forward_inference.py
+  h_4eaa2209a71a46 1-209
+third_party/tops_canon_r4/tops/ops/common/cost.py
+  h_4eaa2209a71a46 1-319
+third_party/tops_canon_r4/tops/ops/dsa/_indexer_chunks.py
+  h_4eaa2209a71a46 1-257
+third_party/tops751/tops/ops/dsa/fwd_mega_kernel.py
+  h_4eaa2209a71a46 1-4682
+.github/workflows/ling3-tiny-vl-csa-256k-a10.yml
+  h_4eaa2209a71a46 1-166
+third_party/tops_canon_r4/tops/ops/dsa/_block4.py
+  h_4eaa2209a71a46 1-285
+third_party/tops751/tops/ops/utils.py
+  h_4eaa2209a71a46 1-21
+third_party/tops751/tops/ops/kda/naive.py
+  h_4eaa2209a71a46 1-5
+third_party/tops747/tops/ops/simple_gla/naive.py
+  h_4eaa2209a71a46 1-101
+third_party/tops751/tops/cpu/ops/simple_gla/fused_chunk.py
+  h_4eaa2209a71a46 1-47
+third_party/tops_rc10/tops/cpu/ops/common/__init__.py
+  h_4eaa2209a71a46 1-34
+third_party/tops_rc10/tops/ops/common/all_gather.py
+  h_4eaa2209a71a46 1-152
+third_party/tops747/tops/ops/simple_gla/chunk.py
+  h_4eaa2209a71a46 1-1008
+src/maxtext/trainers/pre_train/aot_diagnostics.py
+  h_4eaa2209a71a46 1-114
+third_party/tops751/tops/ops/dsa/indexer_pooling.py
+  h_4eaa2209a71a46 1-446
+third_party/tops_canon_r4/tops/ops/kda/chunk_intra_fwd_fused.py
+  h_4eaa2209a71a46 1-1095
+tests/unit/remat_utils_test.py
+  h_4eaa2209a71a46 23,58-151
+third_party/tops747/tops/ops/dsa/_must_fuse.py
+  h_4eaa2209a71a46 1-44
+third_party/tops747/tops/ops/dsa/backward_attention.py
+  h_4eaa2209a71a46 1-208
+third_party/tops_canon_r4/tops/ops/dsa/hadamard.py
+  h_4eaa2209a71a46 1-79
+third_party/tops_canon_r4/tops/cpu/ops/dsa/hadamard.py
+  h_4eaa2209a71a46 1-60
+third_party/tops747/tops/ops/dsa/pipeline.py
+  h_4eaa2209a71a46 1-104
+third_party/tops751/tops/ops/common/__init__.py
+  h_4eaa2209a71a46 1
+third_party/tops_canon_r4/tops/ops/dsa/varlen.py
+  h_4eaa2209a71a46 1-433
+third_party/tops_rc10/tops/cpu/ops/simple_gla/__init__.py
+  h_4eaa2209a71a46 1-31
+third_party/tops747/tops/ops/kda/chunk_fwd.py
+  h_4eaa2209a71a46 1-663
+third_party/tops_rc10/tops/ops/kda/workspace.py
+  h_4eaa2209a71a46 1-201
+docs/guides/ga_microbatch_pipeline.md
+  h_4eaa2209a71a46 1-126
+third_party/tops_canon_r4/tops/cpu/ops/kda/chunk.py
+  h_4eaa2209a71a46 1-786
+third_party/tops747/tops/ops/dsa/_pair_packets.py
+  h_4eaa2209a71a46 1-850
+third_party/tops_canon_r4/tops/ops/simple_gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-240
+third_party/tops751/tops/cpu/ops/mla/__init__.py
+  h_4eaa2209a71a46 1-21
+third_party/tops_rc10/tops/ops/dsa/_gather_blocks.py
+  h_4eaa2209a71a46 1-142
+third_party/tops_rc10/tops/layers/gla.py
+  h_4eaa2209a71a46 1-350
+third_party/tops_canon_r4/tops/ops/dsa/_attention_io.py
+  h_4eaa2209a71a46 1-309
+third_party/tops_rc10/tops/env.py
+  h_4eaa2209a71a46 1-3
+third_party/tops_canon_r4/tops/ops/kda/short_conv.py
+  h_4eaa2209a71a46 1-1490
+third_party/tops_rc10/tops/ops/kda/wy_fast.py
+  h_4eaa2209a71a46 1-423
+third_party/tops_rc10/tops/cpu/ops/common/chunk_delta_h.py
+  h_4eaa2209a71a46 1-311
+third_party/tops_canon_r4/tops/ops/common/chunk_o.py
+  h_4eaa2209a71a46 1-901
+third_party/tops_canon_r4/tops/ops/dsa/mega_tuning.py
+  h_4eaa2209a71a46 1-356
+third_party/tops751/tops/cpu/ops/gla/fused_chunk.py
+  h_4eaa2209a71a46 1-44
+third_party/tops_canon_r4/tops/cpu/ops/kda/fused_recurrent.py
+  h_4eaa2209a71a46 1-565
+third_party/tops_canon_r4/tops/ops/dsa/dsa.py
+  h_4eaa2209a71a46 1-2272
+third_party/tops_rc10/tops/ops/__init__.py
+  h_4eaa2209a71a46 1-84
+tests/unit/fp8_replica_local_test.py
+  h_4eaa2209a71a46 39,46,72,91,95,150-181
+third_party/tops751/tops/cpu/ops/kda/naive.py
+  h_4eaa2209a71a46 1-313
+third_party/tops751/tops/cpu/ops/dsa/backward.py
+  h_4eaa2209a71a46 1-733
+third_party/tops751/tops/ops/dsa/backward.py
+  h_4eaa2209a71a46 1-5486
+third_party/tops747/tops/ops/kda/workspace.py
+  h_4eaa2209a71a46 1-201
+third_party/tops747/tops/ops/utils.py
+  h_4eaa2209a71a46 1-21
+third_party/tops_rc10/tops/ops/common/__init__.py
+  h_4eaa2209a71a46 1
+third_party/tops_canon_r4/tops/ops/dsa/_must_fuse.py
+  h_4eaa2209a71a46 1-44
+third_party/tops_canon_r4/tops/ops/dsa/_mega_loss.py
+  h_4eaa2209a71a46 1-206
+third_party/tops751/tops/ops/common/cp_utils.py
+  h_4eaa2209a71a46 1-457
+third_party/tops751/tops/ops/dsa/_gather_blocks.py
+  h_4eaa2209a71a46 1-142
+third_party/tops_rc10/tops/ops/dsa/mega_attention.py
+  h_4eaa2209a71a46 1-290
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 361-376,449-451,490-525,528-533,908-1064
+third_party/tops_canon_r4/tops/ops/dsa/_block_reduce.py
+  h_4eaa2209a71a46 1-1083
+.github/ci/tiny-vl-csa-256k/prepare.sh
+  h_4eaa2209a71a46 1-34
+tests/unit/antvl/nlp_attention_test.py
+  h_4eaa2209a71a46 37,49-53,84-86,102
+third_party/tops_rc10/tops/ops/common/cost.py
+  h_4eaa2209a71a46 1-319
+third_party/tops_canon_r4/tops/cpu/ops/common/chunk_o.py
+  h_4eaa2209a71a46 1-259
+src/maxtext/utils/gradient_accumulation.py
+  h_4eaa2209a71a46 171-184,241-257,281-282
+third_party/tops747/tops/ops/common/__init__.py
+  h_4eaa2209a71a46 1
+third_party/tops747/tops/cpu/ops/dsa/backward.py
+  h_4eaa2209a71a46 1-733
+third_party/tops_canon_r4/tops/cpu/ops/simple_gla/fused_chunk.py
+  h_4eaa2209a71a46 1-47
+third_party/tops_canon_r4/tops/cpu/ops/__init__.py
+  h_4eaa2209a71a46 1-70
+third_party/tops747/tops/cpu/ops/mla/__init__.py
+  h_4eaa2209a71a46 1-21
+third_party/tops751/tops/switch.py
+  h_4eaa2209a71a46 1-54
+third_party/tops747/tops/ops/kda/short_conv.py
+  h_4eaa2209a71a46 1-1490
+third_party/tops751/tops/ops/dsa/_indexer_band.py
+  h_4eaa2209a71a46 1-746
+third_party/tops751/tops/ops/kda/packed_segmented.py
+  h_4eaa2209a71a46 1-467
+third_party/tops751/tops/ops/dsa/_forward_protocol.py
+  h_4eaa2209a71a46 1-160
+third_party/tops747/tops/ops/dsa/backward.py
+  h_4eaa2209a71a46 1-5477
+third_party/tops_canon_r4/tops/cpu/ops/kda/gate.py
+  h_4eaa2209a71a46 1-214
+third_party/tops_canon_r4/tops/ops/matmul/__init__.py
+  h_4eaa2209a71a46 1-5
+third_party/tops747/tops/ops/common/cp_utils.py
+  h_4eaa2209a71a46 1-457
+third_party/tops_canon_r4/tops/cpu/ops/common/utils.py
+  h_4eaa2209a71a46 1-222
+third_party/tops747/tops/ops/kda/head_groups.py
+  h_4eaa2209a71a46 1-95
+third_party/tops751/tops/cpu/ops/dsa/hadamard.py
+  h_4eaa2209a71a46 1-60
+third_party/tops747/tops/ops/kda/packed_segmented.py
+  h_4eaa2209a71a46 1-467
+third_party/tops747/tops/ops/dsa/_pallas_compat.py
+  h_4eaa2209a71a46 1-93
+third_party/tops_canon_r4/tops/cpu/ops/dsa/indexer_pooling.py
+  h_4eaa2209a71a46 1-179
+third_party/tops751/tops/cpu/ops/common/__init__.py
+  h_4eaa2209a71a46 1-34
+third_party/tops_rc10/tops/ops/dsa/backward_indexer.py
+  h_4eaa2209a71a46 1-134
+third_party/tops_canon_r4/tops/cpu/ops/simple_gla/chunk.py
+  h_4eaa2209a71a46 1-992
+third_party/tops747/tops/ops/dsa/varlen.py
+  h_4eaa2209a71a46 1-412
+third_party/tops_rc10/tops/ops/kda/chunk_bwd_fusion.py
+  h_4eaa2209a71a46 1-3030
+third_party/tops751/tops/ops/kda/short_conv.py
+  h_4eaa2209a71a46 1-1490
+third_party/tops_rc10/tops/ops/dsa/_attention_io.py
+  h_4eaa2209a71a46 1-309
+third_party/tops747/tops/cpu/ops/common/chunk_o.py
+  h_4eaa2209a71a46 1-259
+third_party/tops_rc10/tops/ops/kda/chunk_bwd.py
+  h_4eaa2209a71a46 1-1400
+third_party/tops_canon_r4/tops/ops/gla/naive.py
+  h_4eaa2209a71a46 1-100
+third_party/tops_rc10/README.md
+  h_4eaa2209a71a46 1-17
+third_party/tops747/tops/cpu/ops/gla/fused_chunk.py
+  h_4eaa2209a71a46 1-44
+third_party/tops751/tops/ops/common/chunk_h.py
+  h_4eaa2209a71a46 1-1153
+third_party/tops747/tops/cpu/ops/simple_gla/fused_recurrent.py
+  h_4eaa2209a71a46 1-162
+third_party/tops751/tops/ops/common/all_gather.py
+  h_4eaa2209a71a46 1-152
+third_party/tops751/tops/ops/kda/chunk.py
+  h_4eaa2209a71a46 1-1177
+third_party/tops_canon_r4/tops/cpu/ops/gla/fused_chunk.py
+  h_4eaa2209a71a46 1-44
+docs/guides/tiny_vl_256k_csa_ci.md
+  h_4eaa2209a71a46 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4efe24450af7ec6e3607f03a0446ecc31bf6dbc7",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

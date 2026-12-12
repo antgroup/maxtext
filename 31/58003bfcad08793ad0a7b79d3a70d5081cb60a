@@ -1,0 +1,19 @@
+.github/ci/pr2227-small/run_shell_validation.py
+  s_12089791d427a3::t_cbfbd79e8c06f4 26,98,110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3158003bfcad08793ad0a7b79d3a70d5081cb60a",
+  "prompts": {},
+  "sessions": {
+    "s_12089791d427a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df4-ecdc-76a3-8a78-5b8972811723",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+tests/unit/attention_replay_format_test.py
+  s_ec16fdda0cb88d::t_f759a143a80e80 17-18,64-127
+  s_ec16fdda0cb88d::t_8b9f9146a4de8f 1-16,19-63,128-131
+src/maxtext/common/attention_replay.py
+  s_ec16fdda0cb88d::t_aa352b2c63e48f 1-210
+src/maxtext/common/attention_replay_format.py
+  s_ec16fdda0cb88d::t_16ae449cd5ee55 1-179
+src/maxtext/common/nonfinite_diagnostics.py
+  s_ec16fdda0cb88d::t_bc3212bee994bd 26-27,220-223,226-227,429,434,439-441,449
+src/maxtext/configs/base.yml
+  s_ec16fdda0cb88d::t_101f14ac1368e0 1226
+src/maxtext/configs/types.py
+  s_ec16fdda0cb88d::t_10fc10d351584c 3676-3681,5509-5511,5513-5514
+src/maxtext/layers/dsa_production.py
+  s_ec16fdda0cb88d::t_f5eae28708c7f1 21,154,157-158,161,164-166,169,198-220,223,1402-1403,1426,1467-1471,1578,1638-1640,1664
+src/maxtext/tools/replay_attention_nan.py
+  s_ec16fdda0cb88d::t_497310e7c01a24 1-117
+src/maxtext/trainers/pre_train/train.py
+  s_ec16fdda0cb88d::t_642732e5263488 95,965-966,999,1020,1262-1263,1624-1631,1636-1637
+src/maxtext/utils/gradient_accumulation.py
+  s_ec16fdda0cb88d::t_42e1ccb234c625 107,178,197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5694fb953e243c298ae93ed79c0aab3f83f86f70",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4bc0d3602e964d": 11,
+    "t_5a731c56662d9d": 6,
+    "t_76911e9c8d3d87": 6,
+    "t_8b9f9146a4de8f": 6,
+    "t_9b815e4808dd4f": 6,
+    "t_bd75b14be783f9": 6,
+    "t_f759a143a80e80": 6
+  }
+}

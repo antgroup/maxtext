@@ -1,0 +1,24 @@
+scripts/pretrain_ling3_tiny_vl.sh
+  s_eec0cd42af5112::t_e3d67a9a1580b7 348-350
+tests/unit/ling3_vl_launch_test.py
+  s_eec0cd42af5112::t_3e8ea9aa950d71 176
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "546c378b19733d9034176bb04b811acdf48865d4",
+  "prompts": {},
+  "sessions": {
+    "s_eec0cd42af5112": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b06b-ab70-79b3-aa17-26f7a0921af7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3e8ea9aa950d71": 5
+  }
+}

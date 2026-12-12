@@ -1,0 +1,33 @@
+tests/unit/attention_replay_format_test.py
+  s_ec16fdda0cb88d::t_4b3a6e21e90964 65,78,123-177
+  s_ec16fdda0cb88d::t_d69568054222df 178
+src/maxtext/common/attention_replay.py
+  s_ec16fdda0cb88d::t_5cdd9f5ae48344 183-194,196-201,214,227,232,237,252,268,271,342,344,353,375,499
+src/maxtext/common/operator_replay_format.py
+  s_ec16fdda0cb88d::t_73c6db14af9b59 54-56,99,109
+src/maxtext/configs/base.yml
+  s_ec16fdda0cb88d::t_fbe42cfdc6e451 1225
+src/maxtext/configs/types.py
+  s_ec16fdda0cb88d::t_aabd731ab5a6df 3685
+src/maxtext/layers/moe.py
+  s_ec16fdda0cb88d::t_7ffc3d841b165b 92,112,2211
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2296ffa10a48fd01af664f3bda32c896a241753e",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4b3a6e21e90964": 8
+  }
+}

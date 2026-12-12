@@ -1,0 +1,30 @@
+docs/guides/flash_replay.md
+  h_4eaa2209a71a46 1-128
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 979-982
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 3199-3201
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1397-1398,1463-1467,1533,1565-1572,1584,1717
+src/maxtext/utils/dump_config.py
+  h_4eaa2209a71a46 117-119
+src/maxtext/utils/dump_manager.py
+  h_4eaa2209a71a46 25,172,191-199,237-240,281-313,320
+src/maxtext/utils/flash_replay.py
+  h_4eaa2209a71a46 1-578
+tests/unit/flash_replay_test.py
+  h_4eaa2209a71a46 1-263
+tools/flash_replay.py
+  h_4eaa2209a71a46 1-177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a6d35beed20962e3adf4f66a9fa8a62ede48538d",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

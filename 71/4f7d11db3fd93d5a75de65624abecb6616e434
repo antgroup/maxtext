@@ -1,0 +1,27 @@
+src/maxtext/layers/attention_mla.py
+  s_3acc833b37012b::t_97155e9527e33c 1112-1118,1122
+  s_3acc833b37012b::t_03e020fa8262d3 1119-1121
+src/maxtext/layers/quantizations.py
+  s_3acc833b37012b::t_5e275181989008 1085,1112-1113,1115-1122,1125,1127
+src/maxtext/trainers/pre_train/mtp_alignment_probe.py
+  s_3acc833b37012b::t_02edacc7362f3d 11,133,185,197,201-203,208-210
+  s_3acc833b37012b::t_3fa0755dbe6801 17,122,124-132,134-138,174
+  s_3acc833b37012b::t_7a3fdd20205202 73-75
+  s_3acc833b37012b::t_f8f2aa8a002a29 191-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "714f7d11db3fd93d5a75de65624abecb6616e434",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

@@ -1,0 +1,27 @@
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_89c701a292eeab::t_d83cf46f468d43 1140,1142,1151-1176
+  s_89c701a292eeab::t_6ec8c63ce4687c 1177
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_89c701a292eeab::t_7637b0c733e749 1048-1065
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4d58dae7eb42ed983125e0feb9a5a3610f454d06",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5644a155747b74": 603,
+    "t_ce40e84722b2b3": 603,
+    "t_d83cf46f468d43": 603
+  }
+}

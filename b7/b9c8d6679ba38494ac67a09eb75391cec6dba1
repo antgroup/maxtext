@@ -5,15 +5,15 @@ src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
 tests/unit/hlo/scheduling_graph_probe.cc
   h_44a71ae2c427b5 157-182
 src/maxtext/tools/hlo/scheduling/runtime_order.h
-  h_44a71ae2c427b5 20-22,50
+  h_44a71ae2c427b5 20-22,26,50,51-53
   h_44a71ae2c427b5 26,51-53
   s_9128c46ba57206::t_c6418b43c1ba0c 26,51-53
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.h
-  h_44a71ae2c427b5 54-56,112-115
+  h_44a71ae2c427b5 54-56,112-115,116,158
   h_44a71ae2c427b5 116,158
   s_328d9f0c74549c::t_9d9cd9edaf2da7 116,158
 src/maxtext/tools/hlo/scheduling/runtime_order.cc
-  h_44a71ae2c427b5 6,151-152,393
+  h_44a71ae2c427b5 6,151-152,153-154,333-392,393,397-402
   h_44a71ae2c427b5 153-154,333-392,397-402
   s_9128c46ba57206::t_a48064c7e8b2d2 153-154,333-392,397-402
 src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.cc
@@ -21,7 +21,7 @@ src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_program.cc
 src/maxtext/tools/hlo/analysis/communication_analysis.h
   h_44a71ae2c427b5 12-32
 tests/unit/hlo/hlo_scheduling_graph_test.py
-  h_44a71ae2c427b5 769,1057-1134
+  h_44a71ae2c427b5 303,436,769,1057-1134,1135-1152
   h_44a71ae2c427b5 303,436,1135-1152
   s_328d9f0c74549c::t_f60c1269a4cde3 303,436,1135-1152
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc

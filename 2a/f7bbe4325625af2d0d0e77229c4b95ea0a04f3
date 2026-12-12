@@ -1,0 +1,33 @@
+.github/ci/cpu-compile-ling3-job.yaml
+  s_b8e851ade63f5e::t_2e096aaebf402f 151-154
+.github/workflows/aot_compile_ling3_suite.yml
+  s_b8e851ade63f5e::t_2e096aaebf402f 87,216
+tests/unit/aot_image_environment_test.py
+  s_b8e851ade63f5e::t_f6c0dc50692c20 158-163
+docs/guides/ling3_aot_suite.md
+  s_b8e851ade63f5e::t_f6c0dc50692c20 302-307,316-320
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_b8e851ade63f5e::t_f6c0dc50692c20 304-305
+tests/unit/hlo_ci/aot_image_environment_test.py
+  s_b8e851ade63f5e::t_f6c0dc50692c20 158-163
+.github/workflows/hlo_aot_compile_ling3_suite.yml
+  s_b8e851ade63f5e::t_2e096aaebf402f 87
+tests/unit/hlo_loss_validation_workflow_test.py
+  s_b8e851ade63f5e::t_2e096aaebf402f 254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2af7bbe4325625af2d0d0e77229c4b95ea0a04f3",
+  "prompts": {},
+  "sessions": {
+    "s_b8e851ade63f5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25030-ae9a-7d32-9d37-81365b9da1f4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

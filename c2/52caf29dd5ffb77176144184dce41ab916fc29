@@ -1,5 +1,7 @@
 .github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
   h_44a71ae2c427b5 39,67
+  s_fad41e35eca43d::t_98a527927d4032 39,67
+  s_fad41e35eca43d::t_a1b8bcb1000543 39,67
 .github/workflows/hlo_loss_validation_ling3.yml
   s_993e07f3de1ed2::t_6c9edec50ee801 5,39,43,80,84,309,311
 ---
@@ -19,6 +21,14 @@
         "tool": "codex",
         "id": "01a1d4de-0c76-7101-9e86-51a0a3666180",
         "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fad41e35eca43d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

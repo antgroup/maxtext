@@ -1,0 +1,35 @@
+tests/unit/retained_jobsets_test.py
+  s_86541acb3813ec::t_d63ea91722a499 44-56
+tests/unit/loss_validation_worker_follow_test.py
+  s_86541acb3813ec::t_d63ea91722a499 151,154
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_171d13f2a98408 489,493,989,1649-1651,1656-1662
+  s_86541acb3813ec::t_7421b0d9ea7b2c 1217,1228-1251,1279,1636
+scripts/ci/retained_jobsets.py
+  s_86541acb3813ec::t_171d13f2a98408 50-53,55-60
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_61407201698378 767-769
+  s_86541acb3813ec::t_d63ea91722a499 762-766,770-801
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d01add1957909e0b59c9f364169421252868e0e7",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_171d13f2a98408": 7,
+    "t_61407201698378": 7,
+    "t_7421b0d9ea7b2c": 7,
+    "t_d63ea91722a499": 7
+  }
+}

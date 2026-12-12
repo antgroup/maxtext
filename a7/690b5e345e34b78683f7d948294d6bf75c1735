@@ -1,5 +1,5 @@
 tests/unit/hlo/hlo_collective_handoff_test.py
-  h_44a71ae2c427b5 5,10-11,92-222
+  h_44a71ae2c427b5 5,10-11,92-222,223
   h_44a71ae2c427b5 223
   s_9128c46ba57206::t_8d05e3ccb008be 223
 src/maxtext/tools/hlo/analysis/hlo_ordering.cc
@@ -7,11 +7,11 @@ src/maxtext/tools/hlo/analysis/hlo_ordering.cc
 tests/unit/hlo/hlo_closed_dcn_parallel_test.py
   h_44a71ae2c427b5 161-202
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
-  h_44a71ae2c427b5 1848-1854
+  h_44a71ae2c427b5 1848-1854,1855-1857
   h_44a71ae2c427b5 1855-1857
   s_328d9f0c74549c::t_84e77fb29dbf28 1855-1857
 src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
-  h_44a71ae2c427b5 24-25,428-437,502,513-575,601,664-675
+  h_44a71ae2c427b5 24-25,428-437,438,502,503,513-575,576,601,602,664-675,676
   h_44a71ae2c427b5 438,503,576,602,676
   s_328d9f0c74549c::t_6b2bb8761d2831 438,503,576,602,676
 src/maxtext/tools/hlo/analysis/control_frontier.h

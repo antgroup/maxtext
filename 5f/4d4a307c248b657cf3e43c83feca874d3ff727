@@ -1,0 +1,28 @@
+.github/ci/tiny-vl-csa-256k/b51.yaml
+  h_4eaa2209a71a46 3,34,53-55,66
+.github/workflows/ling3-tiny-vl-csa-256k-b51.yml
+  h_4eaa2209a71a46 65,176
+docs/perf/tiny-vl-csa-256k-b51.md
+  h_4eaa2209a71a46 15,20,24,28,38-42
+src/maxtext/common/profiler.py
+  h_4eaa2209a71a46 44-46,89-94,115-118,122,160
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 955
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 3252-3254
+tests/unit/profiler_test.py
+  h_4eaa2209a71a46 175-200
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 364,371-375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5f4d4a307c248b657cf3e43c83feca874d3ff727",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

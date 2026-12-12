@@ -1,0 +1,19 @@
+docs/guides/vit-execution-flow.drawio
+  s_40fd27a1db5d5b::t_c20089f3083c6a 1-4,8-1743
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e91bd7189d974930cd3deb5a6805b4800a2d2628",
+  "prompts": {},
+  "sessions": {
+    "s_40fd27a1db5d5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24f38-e60e-7ea2-ad38-6304bdad8b5c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

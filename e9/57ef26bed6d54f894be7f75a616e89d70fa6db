@@ -1,0 +1,14 @@
+docs/guides/vit-execution-flow.drawio
+  h_4eaa2209a71a46 1,4,9,12,33,36,296-548,2000
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e957ef26bed6d54f894be7f75a616e89d70fa6db",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

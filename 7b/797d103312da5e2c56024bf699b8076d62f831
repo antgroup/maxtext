@@ -1,0 +1,19 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_733bc7b720b38a::t_fd97dbdf9ac2e4 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7b797d103312da5e2c56024bf699b8076d62f831",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

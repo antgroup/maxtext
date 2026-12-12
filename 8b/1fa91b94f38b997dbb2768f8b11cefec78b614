@@ -7,11 +7,11 @@ tests/unit/hlo/dcn_conflicts_probe.cc
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_context.cc
   h_44a71ae2c427b5 8,37-38
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/combine_dcn_all_reduce.cc
-  h_44a71ae2c427b5 10-11,226-229,231,244,250,256,265-274,579-580
+  h_44a71ae2c427b5 10-11,226-229,231,244,250,256,265-274,275,579-580
   h_44a71ae2c427b5 275
   s_328d9f0c74549c::t_c18c9186ba3b6c 275
 tests/unit/hlo/pipeline_construction_probe.cc
-  h_44a71ae2c427b5 4,76-109,203-253
+  h_44a71ae2c427b5 4,76-109,203-253,254-255,354-365
   h_44a71ae2c427b5 254-255,354-365
   s_9128c46ba57206::t_473690963a5d07 254-255,354-365
 tests/unit/hlo/hlo_dcn_writeback_test.py
@@ -21,11 +21,11 @@ src/maxtext/tools/hlo/ir/hlo_instruction.h
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_conflicts.h
   h_44a71ae2c427b5 1-43
 src/maxtext/tools/hlo/ir/hlo_module.cc
-  h_44a71ae2c427b5 323,328,341,468-471
+  h_44a71ae2c427b5 323,328,341,468-471,472
   h_44a71ae2c427b5 472
   s_9128c46ba57206::t_89c443c1140b98 472
 tests/unit/hlo/hlo_dcn_combine_plan_test.py
-  h_44a71ae2c427b5 13,23,30-33,96-145
+  h_44a71ae2c427b5 13,23,30-33,88,96-145,146
   h_44a71ae2c427b5 88,146
   s_328d9f0c74549c::t_29ba00e782c6cc 88,146
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_conflicts.cc
@@ -33,21 +33,21 @@ src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_conflicts.cc
 tests/unit/hlo/support/pipeline.py
   h_44a71ae2c427b5 20-24
 tests/unit/hlo/hlo_pipeline_construction_test.py
-  h_44a71ae2c427b5 10,13,85-109,127,130,162-197,199-265
+  h_44a71ae2c427b5 10,13,85-109,127,130,135,138,162-197,198,199-265
   h_44a71ae2c427b5 135,138,198
   s_9128c46ba57206::t_a09ec050806758 135,138,198
 src/maxtext/tools/hlo/pipeline/construction.cc
-  h_44a71ae2c427b5 4,12,845,847,850-852,854,862-866,869,872-892,894-897,899-919,921,929-944,946-947,949-963,965-966,968-986
+  h_44a71ae2c427b5 4,12,845,847,850-852,854,862-866,867-868,869,872-892,893,894-897,898,899-919,920,921,922,924,929-944,945,946-947,949-963,964,965-966,968-986,987-989
   h_44a71ae2c427b5 867-868,893,898,920,922,924,945,964,987-989
   s_9128c46ba57206::t_2ef40ca365933a 867-868,893,898,920,922,924,945,964,987-989
 src/maxtext/tools/hlo/ir/hlo_computation.h
   h_44a71ae2c427b5 44-45
 src/maxtext/tools/hlo/README.md
-  h_44a71ae2c427b5 144-161
+  h_44a71ae2c427b5 105-113,143,144-161
   h_44a71ae2c427b5 105-113,143
   s_9128c46ba57206::t_b6659c9e0737c7 105-113,143
 src/maxtext/tools/hlo/ir/hlo_instruction.cc
-  h_44a71ae2c427b5 111-114
+  h_44a71ae2c427b5 111-114,115
   h_44a71ae2c427b5 115
   s_9128c46ba57206::t_33d79b7a83ddc0 115
 tests/unit/hlo/hlo_collective_pre_stage_test.py

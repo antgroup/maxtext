@@ -1,0 +1,32 @@
+tests/unit/nonfinite_diagnostics_test.py
+  s_ec16fdda0cb88d::t_20bd797f56c9f6 123,128,135-139
+  s_ec16fdda0cb88d::t_4b93305b35ac3c 96,103-104,111
+src/maxtext/common/nonfinite_diagnostics.py
+  s_ec16fdda0cb88d::t_e060d1244348a3 205-208,211-214,261,274-275,284,292,296-319,350-353,401
+src/maxtext/configs/base.yml
+  s_ec16fdda0cb88d::t_4351da92f4fecb 1225
+src/maxtext/configs/types.py
+  s_ec16fdda0cb88d::t_3b5cc9b2628824 3675
+src/maxtext/layers/dsa_production.py
+  s_ec16fdda0cb88d::t_eb902620a30251 190-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c7087a8a00105b9c0370c940d77e06ffbd1f985f",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_20bd797f56c9f6": 5,
+    "t_4818b60d8cf5a9": 2
+  }
+}

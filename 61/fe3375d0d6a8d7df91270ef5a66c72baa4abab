@@ -1,0 +1,29 @@
+.github/ci/air-vl-csa-1m/recipe.yaml
+  s_c1c7248eba6f6e::t_4b5ee3d28648c2 120,138
+.github/workflows/ling3-air-vl-csa-1m-adpaf.yml
+  s_c1c7248eba6f6e::t_f481a57c5c3bdf 1,6,20,32
+scripts/ci/tiny_vl_csa_1m.py
+  s_c1c7248eba6f6e::t_e820b2064358f4 230-231
+src/maxtext/configs/base.yml
+  s_c1c7248eba6f6e::t_ec3031ebfe3156 434
+src/maxtext/configs/types.py
+  s_c1c7248eba6f6e::t_b7259550151afc 1679
+src/maxtext/trainers/pre_train/train.py
+  s_c1c7248eba6f6e::t_3efcc1aa7b7f1f 1046-1074
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "61fe3375d0d6a8d7df91270ef5a66c72baa4abab",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
