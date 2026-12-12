@@ -1,0 +1,22 @@
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1629-1631
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1038
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1182
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 62-63,65-71,164-174
+tests/unit/dsa_standalone/b2_mega_preset_test.py
+  h_4eaa2209a71a46 1-162
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5ba112d4b08b2ad332dc3e9c9490df61991d8655",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

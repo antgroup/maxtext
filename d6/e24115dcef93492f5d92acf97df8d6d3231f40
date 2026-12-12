@@ -1,0 +1,24 @@
+docs/guides/dsa_prepared_training_bridge.md
+  h_4eaa2209a71a46 1054-1075
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 487
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1017-1019
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1182
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 62-63,65-71,164-174
+tests/unit/dsa_standalone/mega_preset_test.py
+  h_4eaa2209a71a46 1-178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d6e24115dcef93492f5d92acf97df8d6d3231f40",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
