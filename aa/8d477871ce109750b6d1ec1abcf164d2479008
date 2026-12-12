@@ -1,0 +1,21 @@
+src/maxtext/layers/linears.py
+  s_7b070d4275915e::t_0cb5c89c76dbf8 531,534
+src/maxtext/layers/moe.py
+  s_7b070d4275915e::t_7239c44d4a5313 877,881
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aa8d477871ce109750b6d1ec1abcf164d2479008",
+  "prompts": {},
+  "sessions": {
+    "s_7b070d4275915e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2274d-1d8c-7b00-b355-faa75bc49935",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+src/maxtext/layers/initializers.py
+  s_960d78d5289c5c::t_68a5c847707499 143-147
+tests/unit/ling3_initialization_test.py
+  s_960d78d5289c5c::t_e4f58af5cb8c23 186-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8944d735c4c211d53bbb9c8e56419407efa6c0de",
+  "prompts": {},
+  "sessions": {
+    "s_960d78d5289c5c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259af-31ac-7600-b50a-2c4d6dafdbcc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

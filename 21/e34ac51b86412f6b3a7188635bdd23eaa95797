@@ -1,0 +1,23 @@
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_250979b790662a 2321-2324
+src/maxtext/optimizers/elr.py
+  s_0e509c30b922a5::t_250979b790662a 345-346,349-350
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_250979b790662a 1039-1040
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "21e34ac51b86412f6b3a7188635bdd23eaa95797",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}

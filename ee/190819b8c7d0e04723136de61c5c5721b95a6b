@@ -1,0 +1,21 @@
+src/maxtext/input_pipeline/antsft/converter.py
+  s_aa99e0bf61a2b9::t_7e2fa7ec6004f3 66,69-70,89
+tests/unit/sft/antsft_conversion_test.py
+  s_aa99e0bf61a2b9::t_465c558cd29b18 58-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ee190819b8c7d0e04723136de61c5c5721b95a6b",
+  "prompts": {},
+  "sessions": {
+    "s_aa99e0bf61a2b9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1bef6-d1b3-7281-81ae-2f5ad7a87244",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "chengyao.wcy <wenchengyao.wcy@antgroup.com>"
+    }
+  }
+}

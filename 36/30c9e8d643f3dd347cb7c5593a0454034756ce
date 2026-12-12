@@ -1,0 +1,23 @@
+src/maxtext/configs/types.py
+  s_7b070d4275915e::t_1a6f473650249a 2212-2214
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_7b070d4275915e::t_f08dde08852390 817,819
+src/maxtext/layers/moe.py
+  s_7b070d4275915e::t_24482bdd0a04e4 3078,3082,3084,3098,3101-3111,3117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3630c9e8d643f3dd347cb7c5593a0454034756ce",
+  "prompts": {},
+  "sessions": {
+    "s_7b070d4275915e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2274d-1d8c-7b00-b355-faa75bc49935",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

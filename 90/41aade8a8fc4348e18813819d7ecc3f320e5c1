@@ -1,0 +1,24 @@
+src/maxtext/input_pipeline/antvl/external_state.py
+  s_07c3c808748ee0::t_00dbe0edddfb67 409,416-417,421
+tests/unit/antvl/audio_external_restore_test.py
+  s_07c3c808748ee0::t_00dbe0edddfb67 93,108-127
+  s_07c3c808748ee0::t_e903bc25286f47 21,26-40,128-129
+docs/guides/ling3_whisper_audio_training.md
+  s_07c3c808748ee0::t_00dbe0edddfb67 247,250-252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9041aade8a8fc4348e18813819d7ecc3f320e5c1",
+  "prompts": {},
+  "sessions": {
+    "s_07c3c808748ee0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18bd1-c5a6-7770-85d1-7ffc6ae6d68e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhaohailin.zhl <zhaohailin.zhl@antgroup.com>"
+    }
+  }
+}
