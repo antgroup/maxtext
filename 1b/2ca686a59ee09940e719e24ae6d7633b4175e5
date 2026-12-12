@@ -1,0 +1,26 @@
+.agents/skills/cpu-dataloader-replay/references/restart-state.md
+  h_4eaa2209a71a46 13-14
+.agents/skills/gke-partial-training-data-sync/SKILL.md
+  h_4eaa2209a71a46 3,18,20-22,36
+.agents/skills/gke-partial-training-data-sync/references/implementation.md
+  h_4eaa2209a71a46 18,61,68,78,80-84,88,92
+.agents/skills/gke-partial-training-data-sync/references/partial-data-usage.md
+  h_4eaa2209a71a46 21-22,32,42,46-56
+.agents/skills/gke-partial-training-data-sync/references/window-selection.md
+  h_4eaa2209a71a46 1-86
+.agents/skills/gke-partial-training-data-sync/scripts/plan_window.py
+  h_4eaa2209a71a46 1-91
+.agents/skills/gke-partial-training-data-sync/scripts/plan_window_test.py
+  h_4eaa2209a71a46 1-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1b2ca686a59ee09940e719e24ae6d7633b4175e5",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
