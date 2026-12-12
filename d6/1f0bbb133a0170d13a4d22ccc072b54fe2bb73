@@ -1,0 +1,28 @@
+src/maxtext/configs/pyconfig.py
+  h_4eaa2209a71a46 413-416
+src/maxtext/input_pipeline/antvl/config.py
+  h_4eaa2209a71a46 155-168,235,237,240
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1474,1867-1871,1959,1978,1981,1985,1994
+tests/unit/antvl/vldata_config_test.py
+  h_4eaa2209a71a46 28,1070,1080
+tests/unit/multihost_test.py
+  h_4eaa2209a71a46 8,109
+tests/unit/pyconfig_test.py
+  h_4eaa2209a71a46 25-26,29,45-49,51
+tests/unit/sft/sft_epoch_overlap_test.py
+  h_4eaa2209a71a46 6,169-170
+tests/unit/training_failure_policy_test.py
+  h_4eaa2209a71a46 4,10,14-15,17-18,23,114-126,145-153,174-175,188-189,236-238,245,250,257-310,312-313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d61f0bbb133a0170d13a4d22ccc072b54fe2bb73",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
