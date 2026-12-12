@@ -1,17 +1,17 @@
 .github/workflows/hlo_loss_validation_ling3.yml
-  s_89c701a292eeab::t_66fe1f38b3e468 5,39,43,80,84,309,311
+  s_4197abad8766a3::t_39c9656875d659 5,39,43,80,84,309,311
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "b9fc9cc3f836e809e41d3945ced2b29418fee2df",
   "prompts": {},
   "sessions": {
-    "s_89c701a292eeab": {
+    "s_4197abad8766a3": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-astra"
+        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

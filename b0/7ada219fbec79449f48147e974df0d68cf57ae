@@ -1,0 +1,27 @@
+docs/guides/ling3_vl_vision_attention.md
+  s_eec0cd42af5112::t_6f67b27dac52fe 159-162
+src/maxtext/layers/attention_op.py
+  s_eec0cd42af5112::t_4a4f571122a128 2365-2366,2492-2493
+tests/unit/vit_splash_residuals_test.py
+  s_eec0cd42af5112::t_5f7c115631d88a 83-84,90-91,100,111-113,122-125,273-281,283,294,301-302,321-322,331-339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b07ada219fbec79449f48147e974df0d68cf57ae",
+  "prompts": {},
+  "sessions": {
+    "s_eec0cd42af5112": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b06b-ab70-79b3-aa17-26f7a0921af7",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_44517984f2275f": 14,
+    "t_4d2817f51cf430": 6
+  }
+}

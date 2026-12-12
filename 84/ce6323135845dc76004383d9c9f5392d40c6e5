@@ -1,0 +1,30 @@
+src/maxtext/configs/types.py
+  s_b45be735f17d1c::t_84710dd15ea584 2144-2146
+tests/unit/vl_post_processor_test.py
+  s_b45be735f17d1c::t_93180844cf7a4f 74-81,93-94
+  s_b45be735f17d1c::t_84710dd15ea584 57-73,82-92,95-97
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_b45be735f17d1c::t_84710dd15ea584 73,190,193-199,204
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_b45be735f17d1c::t_84710dd15ea584 197
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "84ce6323135845dc76004383d9c9f5392d40c6e5",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_84710dd15ea584": 386,
+    "t_93180844cf7a4f": 386
+  }
+}

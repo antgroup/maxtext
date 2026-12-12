@@ -1,0 +1,24 @@
+tests/unit/plus_vl_128chips_workflow_test.py
+  s_c7a22396dad715::t_19de78f6161a50 17,51-54,57
+.github/ci/experiments/ling3_plus_vl_8k_128chips_loss_validation.yaml
+  s_c7a22396dad715::t_19de78f6161a50 70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c1b24257056c92d4da3d5688b1adabafb235f857",
+  "prompts": {},
+  "sessions": {
+    "s_c7a22396dad715": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2654c-233b-7711-bbab-78040277f5dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_19de78f6161a50": 29
+  }
+}

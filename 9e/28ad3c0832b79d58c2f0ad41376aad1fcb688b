@@ -1,0 +1,21 @@
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_8b422c7b5ec691::t_56937e5cd0bd1f 434-435
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_8b422c7b5ec691::t_1c3a15660c3ac0 475-477,483,511-512
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9e28ad3c0832b79d58c2f0ad41376aad1fcb688b",
+  "prompts": {},
+  "sessions": {
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

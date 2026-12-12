@@ -1,0 +1,40 @@
+tests/unit/attention_replay_format_test.py
+  s_ec16fdda0cb88d::t_9058ff4e0f8ed0 65-89
+src/maxtext/common/attention_replay.py
+  s_ec16fdda0cb88d::t_c16b4a5ef94b28 226-228,239,263,266,382-383,385
+src/maxtext/common/nonfinite_diagnostics.py
+  s_ec16fdda0cb88d::t_8740ca60dee59b 28,530,536
+src/maxtext/common/operator_replay_format.py
+  s_ec16fdda0cb88d::t_8dca53e9b96add 31-40,50-60,63-68
+src/maxtext/configs/types.py
+  s_ec16fdda0cb88d::t_0a66468c1540e4 37,3674-3675,5523-5529
+src/maxtext/kernels/megablox/ops.py
+  s_ec16fdda0cb88d::t_7eda5baaa6d5c3 79,138-139,394,396,420-454,602,626-629,632,634,669,672,682-697,699-718,765,793
+src/maxtext/layers/moe.py
+  s_ec16fdda0cb88d::t_9e9b428c18ed5e 33,63-119,1243,1650-1655,1836-1837,1843,2208-2213,2215-2220
+src/maxtext/tools/replay_attention_nan.py
+  s_ec16fdda0cb88d::t_39c9b4ebf5510a 86-124,247-249,270-272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "37fa274e27821b6874d6adfcaa4694189942dad2",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_57fc998f53a1c3": 8,
+    "t_59b4dcc940ac88": 8,
+    "t_9058ff4e0f8ed0": 8,
+    "t_d55daf65b8c3f0": 8,
+    "t_de2bf04019ca6b": 8
+  }
+}

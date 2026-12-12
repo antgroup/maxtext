@@ -1,0 +1,32 @@
+tests/unit/tiny_vl_ci_review_test.py
+  s_733bc7b720b38a::t_5b37b573ab86d7 150-151
+docs/guides/loss_validation_submit_v2_design.md
+  s_733bc7b720b38a::t_82b400f1bf6d6a 11-12,17-19
+  s_733bc7b720b38a::t_b89e6a56715de8 13-16
+.github/ci/experiments/README.md
+  s_733bc7b720b38a::t_82b400f1bf6d6a 7-11,17
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_733bc7b720b38a::t_d87fcc80e5c43a 128-130,397,403-404
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  s_733bc7b720b38a::t_5b37b573ab86d7 375,540,562,568,592-594
+.github/workflows/README.md
+  s_733bc7b720b38a::t_82b400f1bf6d6a 13-18
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_733bc7b720b38a::t_5b37b573ab86d7 90-110,222,398
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e0a36cc734e118218283fe5720700dac72e7966d",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+docs/aot_compile_ling3.md
+  h_4eaa2209a71a46 549-570
+src/maxtext/common/ga_pixels.py
+  h_4eaa2209a71a46 1-55
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1436
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 3923-3925
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  h_4eaa2209a71a46 27,236,239,293-297,302-306,350-359,364,367,373-375
+src/maxtext/multimodal/ling3_vl_inputs.py
+  h_4eaa2209a71a46 334-338
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1470,1658
+src/maxtext/trainers/pre_train/train_compile.py
+  h_4eaa2209a71a46 221,304
+src/maxtext/utils/gradient_accumulation.py
+  h_4eaa2209a71a46 21,27,46-56,157-160,276,295-301
+src/maxtext/utils/maxtext_utils.py
+  h_4eaa2209a71a46 156,161-165
+src/maxtext/utils/sharding.py
+  h_4eaa2209a71a46 45-54,60-61,85,161-184
+src/maxtext/utils/train_utils.py
+  h_4eaa2209a71a46 180
+tests/unit/ga_pixels_test.py
+  h_4eaa2209a71a46 1-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "172a1e6de163c3742c6f50ad6f2b9c0bbbc7d441",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_3136a0ba676df2::t_bd77b0a36e5cf8 51-52,86,101-105,130-131,134-139,153,160-162
+  s_3136a0ba676df2::t_fb82ced5e4f945 42,45-46,48,50,66-68,70,73-74,76-77,82-85,87,89-90,92-96,98-100,106-111,115-129,132-133,140,144-152,154-159,163-179
+.github/ci/experiments/ling3_tiny_vl_csa_1m_loss_validation.yaml
+  s_3136a0ba676df2::t_fb82ced5e4f945 1-216
+scripts/submit/v2/ling_loss_validation.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 106-109,131-141,143,159-160,184-197,200,246-256,281-284,291-294
+scripts/ci/tiny_vl_csa_1m_subset.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 6
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_3136a0ba676df2::t_fb82ced5e4f945 61-64,1019,1070-1091
+scripts/submit/v2/cpu_aot.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 73,76,81-84,102
+scripts/submit/v2/launch_maxtext.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 4-7,18-30,87-98,129-130
+scripts/ci/tiny_vl_csa_1m.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 1,14-15,24-25,29-31,72,86-87,89-104,106,111
+  s_3136a0ba676df2::t_bd77b0a36e5cf8 18,74-75,82-83
+scripts/submit/v2/maxtext_runtime_env.sh
+  s_3136a0ba676df2::t_fb82ced5e4f945 14-23
+scripts/submit/aot_contract.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 80-86,89-90
+scripts/submit/v2/cli.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 60-61,96-98,132,143-153,184-187,197
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 12-13,40,42,57-77,136-144,146-168,170-172,182,198,246,248-254
+scripts/ci/ling_loss_validation_preflight.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 42,207-223
+.github/ci/tiny-vl-csa-1m/README.md
+  s_3136a0ba676df2::t_fb82ced5e4f945 8-14,21-38
+scripts/submit/v2/tpu_jobset.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 91-98
+.github/ci/tiny-vl-csa-1m/gpu-reference.json
+  s_3136a0ba676df2::t_fb82ced5e4f945 1-6
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 23-49,70,73,120,131,135,185,205-212
+tests/unit/submit_v2_test.py
+  s_3136a0ba676df2::t_fb82ced5e4f945 318-360
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d2e952a426177f7162beb9e1932849eacda3b0ee",
+  "prompts": {},
+  "sessions": {
+    "s_3136a0ba676df2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e78-6efb-7910-a14b-b2eaf00ec628",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bd77b0a36e5cf8": 3,
+    "t_fb82ced5e4f945": 3
+  }
+}

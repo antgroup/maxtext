@@ -1,0 +1,23 @@
+.github/ci/air-vl-csa-1m/README.md
+  s_5701b95c35c394::t_004e99149f9f3b 3
+.github/workflows/ling3-air-vl-csa-1m.yml
+  s_5701b95c35c394::t_40fe3bfa7889d2 25-26
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_5701b95c35c394::t_40fe3bfa7889d2 314-315,317,324-326,364
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "89cb46639f93fe712e5187b5bb52e788c2f99e68",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

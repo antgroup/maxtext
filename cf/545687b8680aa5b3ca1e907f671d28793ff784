@@ -1,0 +1,45 @@
+.github/ci/experiments/ling3_tiny_vl_csa_1m_loss_validation.yaml
+  s_3136a0ba676df2::t_77e42374a41c2f 86,193-194
+.github/ci/tiny-vl-csa-1m/README.md
+  s_3136a0ba676df2::t_0642cebd12ca32 16-23,27-28,33,42-44
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_3136a0ba676df2::t_d0d6125ca98606 100,107-108
+scripts/ci/ling_loss_validation_preflight.py
+  s_3136a0ba676df2::t_29ba68e8ad3204 42,207-214
+scripts/ci/tiny_vl_csa_1m.py
+  s_3136a0ba676df2::t_6948a52872deed 10,13,74-75,77-81,85-90,92,94-96
+scripts/ci/tiny_vl_csa_1m_storage.py
+  s_3136a0ba676df2::t_9c30f7d0a539b6 8,75-76,78-95
+scripts/ci/tiny_vl_csa_1m_subset.py
+  s_3136a0ba676df2::t_ea30e5c257eecf 3,7,28,34
+scripts/submit/aot_contract.py
+  s_3136a0ba676df2::t_4c7fae66f69bf7 80-88
+scripts/submit/v2/cli.py
+  s_3136a0ba676df2::t_3460c6d5d4a55b 60,128,169
+scripts/submit/v2/cpu_aot.py
+  s_3136a0ba676df2::t_e51d6cbb85d4ca 75,80,98
+scripts/submit/v2/ling_loss_validation.py
+  s_3136a0ba676df2::t_c24c3d8629a824 127,129,170,246
+src/maxtext/configs/models/ling3-tiny-vl-csa.yml
+  s_3136a0ba676df2::t_c147d5765ed98b 3-4
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_3136a0ba676df2::t_8e9f26ab3b690a 5,16,40,66,76,156,159,161-163,165,168-169,195,210,214-223
+tests/unit/tiny_vl_csa_1m_storage_test.py
+  s_3136a0ba676df2::t_a40874366e8378 37,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cf545687b8680aa5b3ca1e907f671d28793ff784",
+  "prompts": {},
+  "sessions": {
+    "s_3136a0ba676df2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e78-6efb-7910-a14b-b2eaf00ec628",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

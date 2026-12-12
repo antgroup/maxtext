@@ -1,65 +1,31 @@
 src/maxtext/input_pipeline/load_sharding.py
-  s_fad41e35eca43d::t_71b16028f2c1f2 127-131
+  s_fad41e35eca43d::t_43c8b1cfb3e73c 127-131
   s_0e9fa4c8cce281::t_a1b754f984404b 127-131
+  s_fad41e35eca43d::t_71b16028f2c1f2 127-131
 src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
-  s_fad41e35eca43d::t_486731cd1e82f2 78,84,109
+  s_fad41e35eca43d::t_fa4602800f7770 78,84,109
   s_0e9fa4c8cce281::t_cc4286df4b3e60 78,84,109
+  s_fad41e35eca43d::t_486731cd1e82f2 78,84,109
 src/maxtext/trainers/pre_train/train.py
-  s_89c701a292eeab::t_34ed117e8ee7bf 1339-1340,1358,1434
+  s_4197abad8766a3::t_6cdb8309e59962 1339-1340,1358,1434
   s_0e9fa4c8cce281::t_484c6607302ce7 1339-1340,1358,1434
+  s_89c701a292eeab::t_34ed117e8ee7bf 1339-1340,1358,1434
 src/maxtext/trainers/pre_train/train_compile.py
-  s_fad41e35eca43d::t_dab886db59ea18 32,37,99,122,216,296
+  s_fad41e35eca43d::t_0c5ad0998251b2 32,37,99,122,216,296
   s_0e9fa4c8cce281::t_1dc1d9ac017fa0 32,37,99,122,216,296
+  s_fad41e35eca43d::t_dab886db59ea18 32,37,99,122,216,296
 src/maxtext/utils/maxtext_utils.py
-  s_89c701a292eeab::t_34217d1b3b6aed 130-140,323,333-337
+  s_89c701a292eeab::t_70265e2dbb8f2c 130-140,323,333-337
   s_0e9fa4c8cce281::t_e42ea50fe7695e 130-140,333-337
+  s_89c701a292eeab::t_34217d1b3b6aed 130-140,333-337
 src/maxtext/utils/train_utils.py
-  s_89c701a292eeab::t_c4b0ddaf054f0f 99-101,138-151,173
+  s_89c701a292eeab::t_f9ab9e8014da5a 99-101,138-151,173
   s_0e9fa4c8cce281::t_e56477b4948707 99-101,138-151,173
+  s_89c701a292eeab::t_c4b0ddaf054f0f 99-101,138-151,173
 tests/unit/train_compile_test.py
-  s_fad41e35eca43d::t_21f9bd61032f47 41,80-82
+  s_fad41e35eca43d::t_5f697d1a3e6b65 41,80-82
   s_0e9fa4c8cce281::t_048c791a401258 41,80-82
-src/maxtext/tools/hlo/serialization/patch.cc
-  h_44a71ae2c427b5 43-44,403-404
-  h_44a71ae2c427b5 405
-src/maxtext/tools/hlo/ir/hlo_editor.h
-  h_44a71ae2c427b5 31
-src/maxtext/tools/hlo/pipeline/construction.h
-  h_44a71ae2c427b5 11-18,102-103
-tests/unit/hlo/hlo_pipeline_construction_test.py
-  h_44a71ae2c427b5 135,138
-  h_44a71ae2c427b5 201-220
-src/maxtext/tools/hlo/bindings/patch_bridge.py
-  h_44a71ae2c427b5 64
-tests/unit/hlo/hlo_memory_optimization_test.py
-  h_44a71ae2c427b5 131,140-141,154-155
-src/maxtext/tools/hlo/runtime/loader.py
-  h_44a71ae2c427b5 48
-src/maxtext/tools/hlo/analysis/hlo_ordering.cc
-  h_44a71ae2c427b5 292-314
-  h_44a71ae2c427b5 315
-tests/unit/hlo/pipeline_construction_probe.cc
-  h_44a71ae2c427b5 203
-  h_44a71ae2c427b5 198-202
-src/maxtext/tools/hlo/ir/hlo_editor.cc
-  h_44a71ae2c427b5 418-419
-src/maxtext/tools/hlo/passes/execution/pre_stage.cc
-  h_44a71ae2c427b5 9,17-20,38-41
-  h_44a71ae2c427b5 227,236-238
-src/maxtext/tools/hlo/pipeline/compiler.cc
-  h_44a71ae2c427b5 776-790,793-794,796,798-799,802,807-810,814-815,821-837,839-876
-  h_44a71ae2c427b5 791-792,838
-src/maxtext/tools/hlo/serialization/patch.h
-  h_44a71ae2c427b5 7,41
-tests/unit/hlo/hlo_memory_region_constraints_test.py
-  h_44a71ae2c427b5 1-89,91,93-121,123-131
-src/maxtext/tools/hlo/analysis/control_frontier.h
-  h_44a71ae2c427b5 44-48
-src/maxtext/tools/hlo/pipeline/construction.cc
-  h_44a71ae2c427b5 15-38,487-498,797-798
-  h_44a71ae2c427b5 499,973-975
-tests/unit/hlo/hlo_pipeline_loop_test.py
-  h_44a71ae2c427b5 327-380
+  s_fad41e35eca43d::t_21f9bd61032f47 41,80-82
 src/maxtext/configs/types.py
   s_373ee26b3c9709::t_701782f8230ab2 3570
 src/maxtext/input_pipeline/vl_data_processing.py
@@ -70,6 +36,47 @@ src/maxtext/common/data_loader.py
   s_373ee26b3c9709::t_ad39eb0781c1d6 370
 .github/ci/hlo/ling3-plus-vl-256chips-256k.yml
   s_373ee26b3c9709::t_337da6a23f0e1f 54
+src/maxtext/tools/hlo/serialization/patch.cc
+  h_44a71ae2c427b5 43-44,403-404,405
+  h_44a71ae2c427b5 405
+src/maxtext/tools/hlo/ir/hlo_editor.h
+  h_44a71ae2c427b5 31
+src/maxtext/tools/hlo/pipeline/construction.h
+  h_44a71ae2c427b5 11-18,102-103
+tests/unit/hlo/hlo_pipeline_construction_test.py
+  h_44a71ae2c427b5 135,138,201-220
+  h_44a71ae2c427b5 201-220
+src/maxtext/tools/hlo/bindings/patch_bridge.py
+  h_44a71ae2c427b5 64
+tests/unit/hlo/hlo_memory_optimization_test.py
+  h_44a71ae2c427b5 131,140-141,154-155
+src/maxtext/tools/hlo/runtime/loader.py
+  h_44a71ae2c427b5 48
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  h_44a71ae2c427b5 292-314,315
+  h_44a71ae2c427b5 315
+tests/unit/hlo/pipeline_construction_probe.cc
+  h_44a71ae2c427b5 198-202,203
+  h_44a71ae2c427b5 198-202
+src/maxtext/tools/hlo/ir/hlo_editor.cc
+  h_44a71ae2c427b5 418-419
+src/maxtext/tools/hlo/passes/execution/pre_stage.cc
+  h_44a71ae2c427b5 9,17-20,38-41,227,236-238
+  h_44a71ae2c427b5 227,236-238
+src/maxtext/tools/hlo/pipeline/compiler.cc
+  h_44a71ae2c427b5 776-790,791-792,793-794,796,798-799,802,807-810,814-815,821-837,838,839-876
+  h_44a71ae2c427b5 791-792,838
+src/maxtext/tools/hlo/serialization/patch.h
+  h_44a71ae2c427b5 7,41
+tests/unit/hlo/hlo_memory_region_constraints_test.py
+  h_44a71ae2c427b5 1-89,91,93-121,123-131
+src/maxtext/tools/hlo/analysis/control_frontier.h
+  h_44a71ae2c427b5 44-48
+src/maxtext/tools/hlo/pipeline/construction.cc
+  h_44a71ae2c427b5 15-38,487-498,499,797-798,973-975
+  h_44a71ae2c427b5 499,973-975
+tests/unit/hlo/hlo_pipeline_loop_test.py
+  h_44a71ae2c427b5 327-380
 tests/unit/vl_global_placement_test.py
   s_373ee26b3c9709::t_bf4ed767130d23 405
   s_373ee26b3c9709::t_290a0633735e11 405
@@ -79,7 +86,7 @@ src/maxtext/input_pipeline/vl_row_placement.py
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "7a88d1a47a0e0c025cb4708e776c32de302a6b36",
   "prompts": {},
   "humans": {
@@ -109,6 +116,14 @@ src/maxtext/input_pipeline/vl_row_placement.py
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4197abad8766a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
@@ -159,6 +174,14 @@ src/maxtext/input_pipeline/vl_row_placement.py
         "model": "gpt-6.1-sol"
       },
       "human_author": null
+    },
+    "s_c1de493c2e1b85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c1de493c2e1b85",
+        "model": "unknown"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
     "s_c671aa0765c6e0": {
       "agent_id": {

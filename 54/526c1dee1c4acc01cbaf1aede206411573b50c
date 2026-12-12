@@ -1,0 +1,19 @@
+.github/ci/experiments/ling3_tiny_vl_csa_256k_central_sft.yaml
+  s_3a83805c06aab2::t_6623b0d182115b 21-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "54526c1dee1c4acc01cbaf1aede206411573b50c",
+  "prompts": {},
+  "sessions": {
+    "s_3a83805c06aab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e01-8e60-7443-b22b-7cc31863553c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

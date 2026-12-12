@@ -1,0 +1,51 @@
+src/maxtext/input_pipeline/antvl/processors.py
+  s_b85bfe9b522366::t_156380782cc37d 102-104
+tests/unit/antvl/vldata_config_test.py
+  s_b85bfe9b522366::t_156380782cc37d 353-375
+src/dependencies/requirements/requirements_audio.txt
+  s_b85bfe9b522366::t_156380782cc37d 1-6
+pyproject.toml
+  s_b85bfe9b522366::t_156380782cc37d 51
+src/maxtext/input_pipeline/antvl/tokenizer.py
+  s_b85bfe9b522366::t_156380782cc37d 219,241-242,263,343-345,363,368-370
+src/maxtext/input_pipeline/antvl/chunk_shards.py
+  s_b85bfe9b522366::t_156380782cc37d 10,36-37
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_b85bfe9b522366::t_14a069658f5623 1075
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_b85bfe9b522366::t_156380782cc37d 280,477
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_b85bfe9b522366::t_156380782cc37d 141-144,169-170,193-197,211-213
+src/maxtext/input_pipeline/antvl/types.py
+  s_b85bfe9b522366::t_156380782cc37d 146-147,207
+scripts/alignment/vldata_schema.py
+  s_b85bfe9b522366::t_156380782cc37d 103-114,373
+tests/unit/antvl/audio_test.py
+  s_b85bfe9b522366::t_156380782cc37d 1-181
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_b85bfe9b522366::t_156380782cc37d 715-717
+src/maxtext/input_pipeline/antvl/audio.py
+  s_b85bfe9b522366::t_156380782cc37d 1-142
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_b85bfe9b522366::t_156380782cc37d 135-136,155,157,159,189-194
+tests/unit/antvl/compare_samples_test.py
+  s_b85bfe9b522366::t_156380782cc37d 54-61,73-90
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_b85bfe9b522366::t_156380782cc37d 167,173-177,221,336-337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a70ab12b0d2e97dc50589d99a977b4a3a8734ad3",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

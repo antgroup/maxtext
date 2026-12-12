@@ -1,19 +1,19 @@
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
   s_0e9fa4c8cce281::t_ee59d13f761245 593-594
   s_0e9fa4c8cce281::t_4dbfbf83429f95 588-592
-tests/unit/hlo/hlo_placement_analysis_test.py
-  s_0e9fa4c8cce281::t_4dbfbf83429f95 800-801
-  s_0e9fa4c8cce281::t_e7063d4d6cc2cd 2328-2356
-  s_fad41e35eca43d::t_e722676f8ee052 2357
 tests/unit/hlo/placement_rebinding_probe.cc
-  s_0e9fa4c8cce281::t_aae969918c3164 798
   s_0e9fa4c8cce281::t_e7063d4d6cc2cd 797,799-809,2403-2404
+  s_0e9fa4c8cce281::t_aae969918c3164 798
+tests/unit/hlo/hlo_placement_analysis_test.py
+  s_0e9fa4c8cce281::t_e7063d4d6cc2cd 2328-2356
+  s_0e9fa4c8cce281::t_4dbfbf83429f95 800-801
+  s_fad41e35eca43d::t_98149612923361 2357
 src/maxtext/tools/hlo/passes/collective_placement/hlo_pass.py
-  s_89c701a292eeab::t_78361042300a6f 321
+  s_89c701a292eeab::t_679c05b12c2942 321
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.7",
   "base_commit_sha": "d8369ee26364d6ba282a5feaa78f2675da405cf8",
   "prompts": {},
   "sessions": {
@@ -29,7 +29,7 @@ src/maxtext/tools/hlo/passes/collective_placement/hlo_pass.py
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-astra"
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

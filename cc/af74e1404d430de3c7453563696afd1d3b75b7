@@ -1,0 +1,24 @@
+.github/workflows/loss_validation_ling3_plus_bf16_pdb3_256chips.yml
+  s_c7a22396dad715::t_6553b257db67f1 3,8-16,36,50-51,66-70,75-96,98,130,155-157,183-184,197
+tests/unit/plus_vl_128chips_workflow_test.py
+  s_c7a22396dad715::t_b5ab6792b43f54 17-27,45-46,62-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ccaf74e1404d430de3c7453563696afd1d3b75b7",
+  "prompts": {},
+  "sessions": {
+    "s_c7a22396dad715": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2654c-233b-7711-bbab-78040277f5dc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6553b257db67f1": 36
+  }
+}

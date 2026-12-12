@@ -1,0 +1,27 @@
+.github/ci/experiments/ling3_tiny_vl_e768_8chips_loss_validation.yaml
+  s_3a83805c06aab2::t_fab155f7dc9184 108
+scripts/ci/loss_validation_cluster.py
+  s_3a83805c06aab2::t_fab155f7dc9184 81-82,88-120
+  s_3a83805c06aab2::t_3821e94ed1b753 121-122
+.github/workflows/loss_validation_ling3_tiny_vl_e768_reusable.yml
+  s_3a83805c06aab2::t_fab155f7dc9184 28,105-106,137,159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3fb8b085a2e2856db5c440c00b44fe9170615c17",
+  "prompts": {},
+  "sessions": {
+    "s_3a83805c06aab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e01-8e60-7443-b22b-7cc31863553c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fab155f7dc9184": 14
+  }
+}

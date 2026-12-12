@@ -1,0 +1,59 @@
+scripts/ci/central_vl_sft/compare.py
+  s_3a83805c06aab2::t_a28bd658dd74c1 34,36,62,64-65,74,79
+.github/workflows/ling3-tiny-vl-csa.yml
+  s_3a83805c06aab2::t_e50bd1efc14e4a 191-192,249
+  s_3a83805c06aab2::t_b0fac43e6d5191 16-20,39-49,51-190,193-248,250-259,261,264-267
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_3a83805c06aab2::t_a28bd658dd74c1 23-25,166,172,188-189
+scripts/submit/v2/tpu_jobset.py
+  s_3a83805c06aab2::t_c801b5d76ab4f3 40-41,74-75,81-88
+scripts/submit/v2/cpu_aot_worker.sh
+  s_3a83805c06aab2::t_c801b5d76ab4f3 36-46
+scripts/submit/v2/cpu_aot.py
+  s_3a83805c06aab2::t_c801b5d76ab4f3 81-86,88-90,107-110
+scripts/submit/v2/loss_validation_tpu_worker.sh
+  s_3a83805c06aab2::t_c801b5d76ab4f3 42-50
+.github/ci/central-vl-256k-sft/prepare_submit_v2.sh
+  s_3a83805c06aab2::t_a28bd658dd74c1 1-38
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_3a83805c06aab2::t_a28bd658dd74c1 324-331,336-337,1016,1568
+scripts/submit/aot_contract.py
+  s_3a83805c06aab2::t_a46a8c814288df 77-99
+scripts/submit/v2/cli.py
+  s_3a83805c06aab2::t_c801b5d76ab4f3 18,83,86,221,225-227,234-235
+  s_3a83805c06aab2::t_f5729c5a1d99ce 82,84-85
+  s_3a83805c06aab2::t_09dfdb1ac5ddf0 222-224
+scripts/submit/v2/maxtext_runtime_env.sh
+  s_3a83805c06aab2::t_c801b5d76ab4f3 14-18
+.github/ci/experiments/ling3_tiny_vl_csa_256k_central_sft.yaml
+  s_3a83805c06aab2::t_a28bd658dd74c1 1-248
+scripts/submit/v2/ling_loss_validation.py
+  s_3a83805c06aab2::t_c801b5d76ab4f3 3,150-157,175-176,205,225-226,230-233,259-260,265-271
+scripts/submit/v2/launch_maxtext.py
+  s_3a83805c06aab2::t_c801b5d76ab4f3 4,65-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "677de67bf60248881d92d2c07f6123245289aa3f",
+  "prompts": {},
+  "sessions": {
+    "s_3a83805c06aab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e01-8e60-7443-b22b-7cc31863553c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_09dfdb1ac5ddf0": 17,
+    "t_a28bd658dd74c1": 17,
+    "t_a46a8c814288df": 17,
+    "t_b0fac43e6d5191": 17,
+    "t_c801b5d76ab4f3": 17,
+    "t_e50bd1efc14e4a": 17,
+    "t_f5729c5a1d99ce": 17
+  }
+}

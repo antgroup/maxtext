@@ -1,0 +1,43 @@
+src/maxtext/tools/hlo/verification/theorem_registry.py
+  s_89c701a292eeab::t_2af766a1206f67 169
+src/maxtext/tools/hlo/verification/values.py
+  s_89c701a292eeab::t_532878a3db9ac6 730-736,752-756,760-770,772-774
+  s_89c701a292eeab::t_437139a0e775e1 5,185-202,721-729,737-751,757-759,771,784-786
+  s_89c701a292eeab::t_6a8e47b40ba73f 775
+src/maxtext/tools/hlo/verification/engine.py
+  s_89c701a292eeab::t_2af766a1206f67 4,76,455,457-458
+  s_89c701a292eeab::t_4dc33eececae07 456
+src/maxtext/tools/hlo/verification/theorems.py
+  s_89c701a292eeab::t_2af766a1206f67 5,11,20,579-608,615-636,640-662,667-679,1283-1286
+  s_89c701a292eeab::t_532878a3db9ac6 609-614,637-639,663-666,1282
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_89c701a292eeab::t_bdaa580f7a77a6 948-969
+  s_89c701a292eeab::t_532878a3db9ac6 906-907,912-915,920-921,929-930,934-937,942-943,972-976,980-981,997-998,1002-1005,1010-1011
+  s_89c701a292eeab::t_b05ec7d1481fb3 905,908-911,916-919,922-928,931-933,938-941,944-947,970-971,977-979,982-996,999-1001,1006-1009,1012-1016
+src/maxtext/tools/hlo/verification/README.md
+  s_89c701a292eeab::t_5854e624777a29 81-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "114e87ee56287f2c3070b4d88c06b0df6ddcc914",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2af766a1206f67": 595,
+    "t_437139a0e775e1": 595,
+    "t_4dc33eececae07": 595,
+    "t_532878a3db9ac6": 595,
+    "t_b05ec7d1481fb3": 595,
+    "t_bdaa580f7a77a6": 595
+  }
+}
