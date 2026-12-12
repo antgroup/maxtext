@@ -1,0 +1,21 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_733bc7b720b38a::t_daef65aee4f693 291,337-338,340
+tests/unit/central2_storage_migration_test.py
+  s_733bc7b720b38a::t_daef65aee4f693 140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bb9bf6b7b9aff2b5fef1318c9c8e372dab59ee91",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

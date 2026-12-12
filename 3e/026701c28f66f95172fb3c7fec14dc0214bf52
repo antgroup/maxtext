@@ -1,0 +1,24 @@
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_b85bfe9b522366::t_fa2b1b0dba0372 557-564
+tests/unit/vl_post_processor_test.py
+  s_b85bfe9b522366::t_fa2b1b0dba0372 538,559
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3e026701c28f66f95172fb3c7fec14dc0214bf52",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fa2b1b0dba0372": 25
+  }
+}

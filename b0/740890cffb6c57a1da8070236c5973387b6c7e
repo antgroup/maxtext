@@ -1,0 +1,25 @@
+tests/unit/hlo/hlo_rs_template_verifier_test.py
+  s_89c701a292eeab::t_c1a0cdec5c6826 636,638-689,765-768
+src/maxtext/tools/hlo/scripts/verify_dcn_payload.py
+  s_89c701a292eeab::t_aa0f7eed1f872e 51-66
+src/maxtext/tools/hlo/scripts/verify_two_stage_templates.py
+  s_89c701a292eeab::t_704f122a4a41ae 62-66
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_3d7ce9d2fca36a 13-20,182,189,525,527-530,595,597,879-881
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b0740890cffb6c57a1da8070236c5973387b6c7e",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

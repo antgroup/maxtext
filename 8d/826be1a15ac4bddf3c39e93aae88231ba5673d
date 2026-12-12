@@ -1,0 +1,80 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  h_4eaa2209a71a46 2,29-36,131-138,241-242,254-260,326-327,419-425,488,543,1044,1051
+docs/reference/core_concepts/tiling.md
+  h_4eaa2209a71a46 47,72-86,96,98
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  h_4eaa2209a71a46 11,31-32,149-157,164-173,184-185,187-192,197-203,209-212,329-332,339,345,472-478,490-491
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 617,627,749-751,1411,1417-1418
+src/maxtext/configs/experiments/ling3-tiny-vl-32k-perf.yml
+  h_4eaa2209a71a46 1-94
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 2081-2097,3680,3704-3724,5364-5377
+src/maxtext/input_pipeline/antvl/global_planner.py
+  h_4eaa2209a71a46 434
+src/maxtext/input_pipeline/vit_tile_balance.py
+  h_4eaa2209a71a46 17,24-32,55-153,310-314,335
+src/maxtext/input_pipeline/vit_tile_cost.py
+  h_4eaa2209a71a46 11,205-279
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_4eaa2209a71a46 145-185,1053-1075,1690-1697,1723-1731,1905-1910,1915-1927,1930,1941,1949
+src/maxtext/input_pipeline/vl_global_batch.py
+  h_4eaa2209a71a46 281,285-291,396-416,1315-1323
+src/maxtext/input_pipeline/vl_row_placement.py
+  h_4eaa2209a71a46 47-57,132-139,184-197,216-220,322-323,338-339,1216,1230-1232,1238,1242-1268,1275-1279,1282-1295,1326-1329,1334-1338,1341-1343,1349-1351,1354,1356,1361-1367,1389,1416-1423,1447,1449-1452,1471-1504
+src/maxtext/input_pipeline/vl_synthetic_data_processing.py
+  h_4eaa2209a71a46 34,317,369-372,400-401
+src/maxtext/layers/vit_cp_local.py
+  h_4eaa2209a71a46 1-81
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 25,42,223-231,431-432,469-548,600-615,639-641,644-646,870-875,879-886,895,900,908-923,1001,1014,1017-1019,1054,1071-1072,1090-1093,1110-1150,1391-1613,1633-1638,1640-1641,1649-1669,1672-1676,1681-1698,1703-1704,1714-1717
+src/maxtext/multimodal/training.py
+  h_4eaa2209a71a46 124-130
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1401-1406
+src/maxtext/utils/maxtext_utils.py
+  h_4eaa2209a71a46 144-149,153,156-163
+src/maxtext/utils/sharding.py
+  h_4eaa2209a71a46 119-124
+src/maxtext/utils/spike_monitor.py
+  h_4eaa2209a71a46 151-164
+src/maxtext/utils/train_utils.py
+  h_4eaa2209a71a46 36,224-228
+src/maxtext/utils/vocabulary_tiling.py
+  h_4eaa2209a71a46 18,24,35-153,208-211,214,216,242-244,280,296,358,391-392,396,405-408,410-415,417,423-424,445-447,452-454,457,472-474,476-477,481
+tests/unit/antvl/global_placement_simulation_test.py
+  h_4eaa2209a71a46 87-91,97,101-104,106,113-118,120,164-165,180,219-229,244-246
+tests/unit/antvl/media_read_reuse_test.py
+  h_4eaa2209a71a46 453
+tests/unit/aot_shaped_batch_type_test.py
+  h_4eaa2209a71a46 1-59
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  h_4eaa2209a71a46 67-129
+tests/unit/ling3_tiny_vl_32k_perf_config_test.py
+  h_4eaa2209a71a46 1-71
+tests/unit/ling3_vl_cpu_validation_test.py
+  h_4eaa2209a71a46 1021-1072,1226,1285-1352
+tests/unit/ling3_vl_synthetic_test.py
+  h_4eaa2209a71a46 459-460,462-463,469-563
+tests/unit/spike_monitor_test.py
+  h_4eaa2209a71a46 282-299
+tests/unit/tiny_vl_compact_workflow_test.py
+  h_4eaa2209a71a46 182-185,250,260-297
+tests/unit/vl_cost_balanced_placement_test.py
+  h_4eaa2209a71a46 704-730
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 1-863
+tests/unit/vocabulary_tiling_cp_test.py
+  h_4eaa2209a71a46 1-245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "8d826be1a15ac4bddf3c39e93aae88231ba5673d",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+tests/unit/tiny_vl_ci_review_test.py
+  s_733bc7b720b38a::t_c4f50e370d69fc 261-271,590
+scripts/ci/ling_loss_validation_preflight.py
+  s_733bc7b720b38a::t_c4f50e370d69fc 22,25
+scripts/alignment/vl_config.py
+  s_733bc7b720b38a::t_c4f50e370d69fc 10-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f3d8b6d894399e5ab1648978ce00508b6ab0b17e",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

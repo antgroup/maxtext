@@ -1,0 +1,19 @@
+tests/unit/hlo/hlo_dcn_writeback_test.py
+  s_89c701a292eeab::t_fb9312cc283516 169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "14f201e22224333dff2edb2fe7dfe3d4bccb0765",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

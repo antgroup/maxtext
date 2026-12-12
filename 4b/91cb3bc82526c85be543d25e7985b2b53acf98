@@ -1,0 +1,30 @@
+tests/unit/vertex_tensorboard_test.py
+  s_3785c0319cfcf6::t_ac995c2f8c2447 76-79,546,619,647,679,808,857
+  s_3785c0319cfcf6::t_ef1caade07fd7d 620,809,858
+  s_3785c0319cfcf6::t_02d6312e340b96 20,555-558,611,648-649,667-678,680-726
+  s_3785c0319cfcf6::t_4afd624134908b 727
+src/maxtext/common/vertex_tensorboard.py
+  s_3785c0319cfcf6::t_ac995c2f8c2447 449,480
+  s_3785c0319cfcf6::t_9cab2d13bfcb2e 23,25,27,75-76,434-448,450-479,481-500,510-511,513-514,528,531,543-545,548-553,555-559,644-647,649-654
+  s_3785c0319cfcf6::t_ef1caade07fd7d 501,515,518,554
+  s_3785c0319cfcf6::t_955084e71e56b6 35,407,409,516-517,519-527,529,536-538
+  s_3785c0319cfcf6::t_ddbef78bfb7dbe 539-540
+  s_3785c0319cfcf6::t_8e3527bdc8afa1 512,648
+  s_3785c0319cfcf6::t_d43eb275606a2b 542
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4b91cb3bc82526c85be543d25e7985b2b53acf98",
+  "prompts": {},
+  "sessions": {
+    "s_3785c0319cfcf6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2179e-5bf5-70a1-9056-412e9986c710",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

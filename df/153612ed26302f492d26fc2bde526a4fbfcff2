@@ -1,0 +1,40 @@
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_b85bfe9b522366::t_658057dff46862 558-562
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_b85bfe9b522366::t_658057dff46862 749-753
+tests/unit/antvl/native_processing_test.py
+  s_b85bfe9b522366::t_81da40d38e39d8 29,32,1237-1246
+  s_b85bfe9b522366::t_39493b30b01a33 1247-1248
+tools/antvl/README.md
+  s_b85bfe9b522366::t_9344e6f43e8798 491-496
+tests/unit/vl_post_processor_test.py
+  s_b85bfe9b522366::t_81da40d38e39d8 197-201,203-206,209-213,215-216,582
+  s_b85bfe9b522366::t_d001f8f1a06966 195-196,202,207-208,214
+src/maxtext/input_pipeline/antvl/chunk_shards.py
+  s_b85bfe9b522366::t_9344e6f43e8798 7,11,37-39
+tests/unit/antvl/chunk_shards_test.py
+  s_b85bfe9b522366::t_9344e6f43e8798 10,39-58
+  s_b85bfe9b522366::t_d33009891cd1da 59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "df153612ed26302f492d26fc2bde526a4fbfcff2",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_658057dff46862": 28,
+    "t_81da40d38e39d8": 28,
+    "t_9344e6f43e8798": 30,
+    "t_d001f8f1a06966": 28
+  }
+}

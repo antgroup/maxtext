@@ -1,0 +1,22 @@
+.github/ci/experiments/ling3_tiny_vl_e768_64chips_loss_validation.yaml
+  s_3a83805c06aab2::t_a141b921588a41 6-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ab842434843e03dfd0b7aa0b50d87e8b8c6f4d02",
+  "prompts": {},
+  "sessions": {
+    "s_3a83805c06aab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e01-8e60-7443-b22b-7cc31863553c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a141b921588a41": 2
+  }
+}

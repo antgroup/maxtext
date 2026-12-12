@@ -1,0 +1,31 @@
+src/dependencies/requirements/generated_requirements/tpu-requirements.txt
+  s_373ee26b3c9709::t_5b53efc2674e17 82
+src/dependencies/requirements/requirements.txt
+  s_373ee26b3c9709::t_5b53efc2674e17 14
+tools/sft_mask_e2e/requirements.txt
+  s_373ee26b3c9709::t_5b53efc2674e17 3
+src/dependencies/requirements/generated_requirements/tpu-post-train-requirements.txt
+  s_373ee26b3c9709::t_5b53efc2674e17 107
+src/dependencies/requirements/generated_requirements/cuda12-requirements.txt
+  s_373ee26b3c9709::t_5b53efc2674e17 80
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_373ee26b3c9709::t_5b53efc2674e17 16
+tools/antvl/requirements.txt
+  s_373ee26b3c9709::t_5b53efc2674e17 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ea511eee7e92da6e3ac193ea7a6d25de85f8e1f4",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

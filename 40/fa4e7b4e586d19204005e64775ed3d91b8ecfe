@@ -1,0 +1,17 @@
+src/maxtext/layers/attention_mla.py
+  h_b573521424b178 231-232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "40fa4e7b4e586d19204005e64775ed3d91b8ecfe",
+  "prompts": {},
+  "humans": {
+    "h_b573521424b178": {
+      "author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_72f42cabdc13df": 14
+  }
+}

@@ -1,0 +1,22 @@
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_ec16fdda0cb88d::t_a2efaff6e8c816 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d22629744f2f7a0cbd51acf9a078179fb8db440c",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2965653dcbb492": 11
+  }
+}

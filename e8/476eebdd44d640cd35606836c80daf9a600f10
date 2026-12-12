@@ -1,0 +1,21 @@
+.github/ci/pr2227-small/probe.py
+  s_12089791d427a3::t_7452e44b34af07 20,36
+.github/workflows/build_tpu_pretrain_image.yml
+  s_12089791d427a3::t_a276a34e9e7e6c 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e8476eebdd44d640cd35606836c80daf9a600f10",
+  "prompts": {},
+  "sessions": {
+    "s_12089791d427a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df4-ecdc-76a3-8a78-5b8972811723",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

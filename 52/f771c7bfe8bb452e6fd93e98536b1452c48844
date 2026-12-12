@@ -1,0 +1,60 @@
+docs/guides/ga_microbatch_pipeline.md
+  h_4eaa2209a71a46 1-126
+docs/guides/ling3_vl_vision_attention.md
+  h_4eaa2209a71a46 202-242
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1091-1092,1604-1609
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 973,2665-2680,3699
+src/maxtext/kernels/attention/vit_tile_bridge.py
+  h_4eaa2209a71a46 1-211
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1054-1056,1076,1093,1105,1129
+src/maxtext/layers/attention_op.py
+  h_4eaa2209a71a46 701-702,2152
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 46,76-77,373-398,1039
+src/maxtext/layers/linears.py
+  h_4eaa2209a71a46 274-285
+src/maxtext/layers/normalizations.py
+  h_4eaa2209a71a46 83-90
+src/maxtext/layers/segment_splash.py
+  h_4eaa2209a71a46 13,15,108,123-128,151-152,398,419,445-447,479,672,675-683,803-804,810-818,821,831-832,836,838,869,895,897,910
+src/maxtext/layers/vit_tier_residuals.py
+  h_4eaa2209a71a46 1-81
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 122-123,150,441-450,1471-1474,1487-1488,1560-1564,1592-1593,1599-1605,1620-1634,1646-1650
+src/maxtext/utils/ga_mla_reduction.py
+  h_4eaa2209a71a46 1-192
+src/maxtext/utils/ga_pipeline.py
+  h_4eaa2209a71a46 1-78
+src/maxtext/utils/gradient_accumulation.py
+  h_4eaa2209a71a46 167-180,226-242,266-267
+tests/unit/ga_mla_reduction_test.py
+  h_4eaa2209a71a46 1-241
+tests/unit/ga_pipeline_test.py
+  h_4eaa2209a71a46 1-133
+tests/unit/moreopt_adaptation_test.py
+  h_4eaa2209a71a46 1-114
+tests/unit/segment_splash_overflow_vjp_test.py
+  h_4eaa2209a71a46 176
+tests/unit/vit_attention_residuals_test.py
+  h_4eaa2209a71a46 1-91
+tests/unit/vit_tile_bridge_test.py
+  h_4eaa2209a71a46 1-102
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 887-888,892-893
+tools/reproducers/vit_query_chunk_hlo.py
+  h_4eaa2209a71a46 1-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "52f771c7bfe8bb452e6fd93e98536b1452c48844",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

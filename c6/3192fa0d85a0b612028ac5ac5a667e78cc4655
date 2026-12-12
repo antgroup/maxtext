@@ -1,0 +1,14 @@
+.github/workflows/air-1m-gbs80-adpaf-p0.yml
+  h_01352290bced36 5,32-34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c63192fa0d85a0b612028ac5ac5a667e78cc4655",
+  "prompts": {},
+  "humans": {
+    "h_01352290bced36": {
+      "author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

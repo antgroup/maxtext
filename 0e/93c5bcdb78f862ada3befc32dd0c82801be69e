@@ -1,0 +1,73 @@
+tests/unit/hlo/hlo_calibrated_fusion_cost_test.py
+  s_89c701a292eeab::t_e64c1688ddd601 157-161
+src/maxtext/tools/hlo/scripts/tc_fallback_microbench.py
+  s_89c701a292eeab::t_01d9f247584c93 172-174,184-192,637
+tests/unit/hlo/hlo_collective_placement_test.py
+  s_89c701a292eeab::t_17a7f7db5261ec 29-39
+tests/unit/hlo/hlo_node_cost_cache_test.py
+  s_89c701a292eeab::t_c4311b582bd7f6 7,35-39
+  s_89c701a292eeab::t_855ede2b13b102 20-30
+  s_89c701a292eeab::t_205653e7d7e281 33,40-41
+tests/unit/hlo/node_cost_cache_probe.cc
+  s_89c701a292eeab::t_855ede2b13b102 49-50,52-53,56-59,62-63
+  s_89c701a292eeab::t_c4311b582bd7f6 43-44,46-48,51,54-55,60-61,64
+  s_89c701a292eeab::t_50845d92d64d38 45
+src/maxtext/tools/hlo/cost/calibrated_costs.cc
+  s_89c701a292eeab::t_8bd901055fe572 803-805,985-986
+  s_89c701a292eeab::t_eaa2368518afd9 1144-1149
+  s_89c701a292eeab::t_cb0cebd502ffc7 150,909-910,1708,1837
+  s_89c701a292eeab::t_407dca72bffd68 746-750,796,798-802,806-807,905,958-965,968,971-976,979-981,983-984,987-992,994,1998
+tests/unit/hlo/hlo_optimization_verifier_test.py
+  s_89c701a292eeab::t_9b5c06fde3fec4 3-8,10,14,220,224-229,239-240,258-261
+  s_89c701a292eeab::t_bcd194da37e30e 71-72
+  s_89c701a292eeab::t_1e076792b9f3aa 133-152,154-157
+  s_89c701a292eeab::t_58d6b8b9143b12 230-238,252
+  s_89c701a292eeab::t_032822d12776c6 13,18-19,61-70,73-78
+  s_89c701a292eeab::t_57c40cb6f1ea2b 24-56,58-60,79
+  s_89c701a292eeab::t_efa781fb8b97c8 57
+  s_89c701a292eeab::t_4b5f25c4bb8e39 241-251,253-257
+  s_89c701a292eeab::t_2e9121f730fe7e 153
+  s_89c701a292eeab::t_f19f10829670ac 262
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_e7f46c22b20a43 63,70,100,233
+  s_89c701a292eeab::t_9da3087d86c99d 490,627-629
+  s_89c701a292eeab::t_4e0786e86895aa 51-55,57,59-60,69,78,86-87,89-92,94,98
+  s_89c701a292eeab::t_9aa1f51dd961ad 121-122,124,132-133,136,148,251-252,255-260,263-270
+  s_89c701a292eeab::t_8684ae91e6adb5 77,93,95-97
+  s_89c701a292eeab::t_22bd53a13ae380 209
+  s_89c701a292eeab::t_b93ba09fe93f13 56,58,61-62,64-68,71-76,79-85,88,99,101-108
+tests/unit/hlo/hlo_cost_model_test.py
+  s_89c701a292eeab::t_09e1379a42ae3f 1347,1351-1380,1383-1388
+  s_89c701a292eeab::t_fa8ff52d0f2938 2000-2002,2004-2008,2013-2014,2017-2018
+  s_89c701a292eeab::t_8bd901055fe572 2012,2015-2016
+  s_89c701a292eeab::t_119398ad2c6f8c 1348-1350,1381-1382
+  s_89c701a292eeab::t_2ae590163ba789 2019
+src/maxtext/tools/hlo/analysis/fusion.cc
+  s_89c701a292eeab::t_13977678ec1205 602-603,605-606
+  s_89c701a292eeab::t_cb0cebd502ffc7 577,587,590-594,596-597,601,604,607-640
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_89c701a292eeab::t_d72002509ee614 188
+  s_89c701a292eeab::t_63b9d4b33c2173 180-181,183,187,189-197,199,208,214
+src/maxtext/tools/hlo/analysis/backend_config.h
+  s_89c701a292eeab::t_cb0cebd502ffc7 8-11
+src/maxtext/tools/hlo/analysis/fusion_analysis.h
+  s_89c701a292eeab::t_cb0cebd502ffc7 127,157-158,175
+src/maxtext/tools/hlo/passes/collective_placement/hlo_pass.py
+  s_89c701a292eeab::t_9da3087d86c99d 465,468,470
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0e93c5bcdb78f862ada3befc32dd0c82801be69e",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

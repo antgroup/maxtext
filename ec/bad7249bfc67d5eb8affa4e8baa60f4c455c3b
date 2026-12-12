@@ -1,0 +1,14 @@
+DELIVERY_RL_RC21_BUCKET_PERF_20261203.md
+  h_6883ea9fa624e7 41-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ecbad7249bfc67d5eb8affa4e8baa60f4c455c3b",
+  "prompts": {},
+  "humans": {
+    "h_6883ea9fa624e7": {
+      "author": "问樵 <wenqiao.hys@antgroup.com>"
+    }
+  }
+}

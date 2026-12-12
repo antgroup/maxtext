@@ -1,0 +1,32 @@
+docs/guides/monitoring_and_debugging/algorithm_metrics.md
+  s_08cd5f40b59e6a::t_3e4005547dc0af 96-109,120-135
+tests/unit/router_algorithm_metrics_test.py
+  s_08cd5f40b59e6a::t_8f46c62cd243a6 880
+  s_08cd5f40b59e6a::t_9c36e38a52487e 233,577,603,697,708
+  s_08cd5f40b59e6a::t_3e4005547dc0af 961
+  s_08cd5f40b59e6a::t_061108982d5d40 22,24,28,40-41,48,881-960,962-967
+src/maxtext/layers/moe.py
+  s_08cd5f40b59e6a::t_4d3096843442e6 771-776,1053-1063,1073-1074,1086-1088,1154-1156,1161,1169,1177-1179,1231,1818,3139,3210
+src/maxtext/trainers/pre_train/router_metrics.py
+  s_08cd5f40b59e6a::t_01c886c022e2f6 27,132-134,146-147
+src/maxtext/utils/gradient_accumulation.py
+  s_08cd5f40b59e6a::t_3420f1454d3fee 29-35,166
+tests/unit/moe_test.py
+  s_08cd5f40b59e6a::t_c32e163222957f 493-496,522-524,544-547,554-556,564-566,575
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "30581c45d31d55ea45d4a9d003b2d1005bd325f2",
+  "prompts": {},
+  "sessions": {
+    "s_08cd5f40b59e6a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2311a-0595-7972-8fa9-24892e346d79",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

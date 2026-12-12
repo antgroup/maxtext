@@ -1,0 +1,22 @@
+tests/unit/nonfinite_diagnostics_test.py
+  s_ec16fdda0cb88d::t_df85e7520d5e41 81-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "67a7a15896c640df0449f77af77899e2de43a94b",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_340bd4f98806f9": 8
+  }
+}

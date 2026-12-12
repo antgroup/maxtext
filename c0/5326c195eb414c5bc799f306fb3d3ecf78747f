@@ -1,0 +1,18 @@
+.github/ci/tiny-vl-csa-256k/README.md
+  h_4eaa2209a71a46 11-12,88-104
+scripts/ci/tiny_vl_csa_256k.py
+  h_4eaa2209a71a46 21,47-49
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 8,30-31,108-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c05326c195eb414c5bc799f306fb3d3ecf78747f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

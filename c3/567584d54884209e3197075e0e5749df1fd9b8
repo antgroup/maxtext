@@ -1,0 +1,21 @@
+.github/ci/air-vl-csa-1m/ais_reduced_runtime.sh
+  s_c1c7248eba6f6e::t_e5e7236a59254e 1-27
+scripts/comm/xla_flags_common.sh
+  s_c1c7248eba6f6e::t_176a3b4c33824c 11-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c3567584d54884209e3197075e0e5749df1fd9b8",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

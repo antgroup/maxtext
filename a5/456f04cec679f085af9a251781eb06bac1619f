@@ -1,0 +1,16 @@
+.github/ci/tiny-vl-csa-256k/b51.yaml
+  h_4eaa2209a71a46 12
+docs/perf/tiny-vl-csa-256k-b51.md
+  h_4eaa2209a71a46 43-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a5456f04cec679f085af9a251781eb06bac1619f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

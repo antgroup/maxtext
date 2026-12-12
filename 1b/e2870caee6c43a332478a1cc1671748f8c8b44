@@ -1,0 +1,25 @@
+tests/unit/submit_dynamic_slicing_test.py
+  s_3b92ab9695b27e::t_1ad0b520cb5519 7,33-35
+scripts/submit/k8s_templates.py
+  s_3b92ab9695b27e::t_1ad0b520cb5519 1169
+tests/unit/retained_jobsets_test.py
+  s_3b92ab9695b27e::t_1ad0b520cb5519 194,206,212,222
+scripts/ci/retained_jobsets.py
+  s_3b92ab9695b27e::t_1ad0b520cb5519 24,152,159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1be2870caee6c43a332478a1cc1671748f8c8b44",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+.github/ci/pr2227-small/probe.py
+  s_12089791d427a3::t_6507ef8ad275c2 1-54
+.github/ci/pr2227-small/run_validation.py
+  s_12089791d427a3::t_ca5c5c8c07db86 1-339
+.github/workflows/build_tpu_pretrain_image.yml
+  s_12089791d427a3::t_e6a296255e57b6 1,6,8,11-13,19,21,23-25,27,30-40,45-46,48-49,51-56,59-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cbd1b20280a3a03fb52eb2886083746a73f0b8fa",
+  "prompts": {},
+  "sessions": {
+    "s_12089791d427a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df4-ecdc-76a3-8a78-5b8972811723",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

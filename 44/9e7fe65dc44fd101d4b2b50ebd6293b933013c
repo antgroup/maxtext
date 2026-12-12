@@ -1,0 +1,159 @@
+tests/unit/antvl/build_nlp_source_lengths_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-53
+tools/antvl/DUMP_AND_PARITY.md
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 688-720
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-145
+tools/antvl/build_nlp_source_lengths.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-92
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-131
+.github/ci/tiny-vl-csa-1m/vldata.yaml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-126
+tests/unit/fail_fast_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 91-92,101,104-111,113-114,116-122,129-135
+.github/ci/tiny-vl-csa-1m/prepare-tokamax.sh
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-17
+scripts/submit/runtime_contracts.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 33
+docs/guides/sft_pack_dataloader.md
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 546-570,580-583
+tests/unit/plus_vl_mdata_keys_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-150
+scripts/submit/submit.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 61,272-273,824-826
+.github/ci/ling3-plus-vl-256k-enhance-256chips-fp8-ag-aot.yaml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-420
+scripts/ci/loss_validation_cluster.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 79-86,88-89
+tests/unit/sft/sft_epoch_overlap_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-194
+tests/unit/tiny_vl_csa_1m_loss_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-60
+scripts/ci/plus_vl_enhance_loss.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-237
+.github/ci/tiny-vl-csa-1m/recipe.yaml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-124
+.github/ci/unit-tests-jobset.yaml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 93
+.github/ci/tiny-vl-csa-1m/gpu-loss-358501096.csv
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-7294
+.github/ci/tiny-vl-csa-1m/jobset.yaml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-74
+tests/unit/antvl/jsonl_reader_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 8,35-51,330-347
+.github/ci/ling3-plus-vl-256k-enhance-256chips-fp8-a2a-aot.yaml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-421
+tests/unit/hlo_ci/ling3_aot_suite_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 329
+tests/unit/sft/sft_parallel_count_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-526
+.github/ci/tiny-vl-csa-1m/gpu-loss-358874281.csv
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-1432
+tests/unit/training_window_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-109
+.github/ci/unit-tests-cpu-jobset.yaml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 88
+tests/unit/antvl/native_processing_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 543-556
+scripts/ci/tiny_vl_csa_1m.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-120
+tests/unit/antvl/helpers.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 84-99
+.github/ci/ling3-plus-vl-256k-enhance-loss-reference-4120114.json
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-2035
+tests/unit/antvl/nlp_sharing_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 14-15,28,56-238,434-472
+tests/unit/optimizers_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1216-1242
+scripts/ci/central_vl_sft/render.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 34-35
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-83
+tests/unit/plus_vl_enhance_loss_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-168
+scripts/ci/plus_vl_loss_check.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 62-66,175
+tests/unit/ling3_aot_suite_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 473
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-255
+tests/unit/plus_vl_enhance_ci_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-1053
+scripts/ci/plus_vl_enhance_ci.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-870
+scripts/ci/plus_vl_mdata_keys.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-239
+.github/ci/tiny-vl-csa-1m/cursor-162655.json
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-142
+tests/unit/sft/sft_auto_ratio_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 389-417
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 96-116
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-a2a.yml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-45
+.github/workflows/ling3-plus-vl-256k-enhance-reusable.yml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-400
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-45
+.github/ci/ling3-plus-vl-256k-enhance-resolved-datasets.yaml
+  s_21b7ac1d6df6f2::t_e48630c2d39d44 1-2182
+src/maxtext/common/training_window.py
+  s_21b7ac1d6df6f2::t_e2edf18ba6eb3c 1-29
+src/maxtext/configs/base.yml
+  s_21b7ac1d6df6f2::t_287849fd9fc8f0 475,885
+src/maxtext/configs/types.py
+  s_21b7ac1d6df6f2::t_b5c1d2c4802b08 977,1805-1814,1853-1858,2098-2100,2614-2617,4460-4464
+src/maxtext/input_pipeline/_lazy_datasource.py
+  s_21b7ac1d6df6f2::t_24749ffa9dd08c 706-770,800,822,882-896,898-905,940-952,1049-1050,1107,1118
+src/maxtext/input_pipeline/antvl/builder.py
+  s_21b7ac1d6df6f2::t_9195aa048ad513 495-496,518-526
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_21b7ac1d6df6f2::t_ae0035b4d22fee 75,80-82
+src/maxtext/input_pipeline/antvl/count_media.py
+  s_21b7ac1d6df6f2::t_a7a2197381cea3 1-162
+src/maxtext/input_pipeline/antvl/count_resources.py
+  s_21b7ac1d6df6f2::t_fb256c861d9dbe 1-73
+src/maxtext/input_pipeline/antvl/jsonl_reader.py
+  s_21b7ac1d6df6f2::t_af6c0129121a59 4-6,29-66,258-271,447-466,484-493
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_21b7ac1d6df6f2::t_4d950ba9dfb001 98-106,126
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_21b7ac1d6df6f2::t_098ac38d86b952 6,11,91-93,140,150-229,309-368
+src/maxtext/input_pipeline/antvl/object_store.py
+  s_21b7ac1d6df6f2::t_f01522464da3b7 390-400
+src/maxtext/input_pipeline/antvl/parallel_count.py
+  s_21b7ac1d6df6f2::t_006340920da214 1-286
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_21b7ac1d6df6f2::t_b6715155e4db00 13,27-34,84-87,89-95,371
+src/maxtext/input_pipeline/antvl/types.py
+  s_21b7ac1d6df6f2::t_046a356b263c6a 108-111
+src/maxtext/input_pipeline/sft_auto_ratio.py
+  s_21b7ac1d6df6f2::t_eebbd908aeb586 67-99,108,135,144-145,153-162,164,172-174,176-177
+src/maxtext/input_pipeline/sft_epoch.py
+  s_21b7ac1d6df6f2::t_caa0e58691ea54 3-4,6,14,183,203,212-215,250,260-340,345,363,367,452
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_21b7ac1d6df6f2::t_904f79616bdc98 1445-1446
+src/maxtext/optimizers/optimizers.py
+  s_21b7ac1d6df6f2::t_c5501dc57b12b5 318-335,346-347,349-353,368-371
+src/maxtext/trainers/pre_train/train.py
+  s_21b7ac1d6df6f2::t_39b416b19bf608 85,1398-1400,1428-1429,1431-1437
+src/maxtext/utils/multihost.py
+  s_21b7ac1d6df6f2::t_c74a21ede513a9 3-5,66-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "449e7fe65dc44fd101d4b2b50ebd6293b933013c",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

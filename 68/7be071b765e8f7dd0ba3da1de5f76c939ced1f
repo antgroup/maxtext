@@ -1,0 +1,24 @@
+src/maxtext/common/nonfinite_diagnostics.py
+  s_ec16fdda0cb88d::t_788dbe4e5408a1 206-210,253,264,266,303,305
+tests/unit/nonfinite_diagnostics_test.py
+  s_ec16fdda0cb88d::t_847ef9a32ba206 156-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "687be071b765e8f7dd0ba3da1de5f76c939ced1f",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3b267799c4f635": 11
+  }
+}

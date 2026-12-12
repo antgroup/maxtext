@@ -1,0 +1,24 @@
+.github/ci/tiny-vl-csa-256k/b0.yaml
+  h_4eaa2209a71a46 6,8-10
+.github/ci/tiny-vl-csa-256k/b1.yaml
+  h_4eaa2209a71a46 1,6-10
+.github/workflows/ling3-tiny-vl-csa-256k-b0.yml
+  h_4eaa2209a71a46 3,141
+.github/workflows/ling3-tiny-vl-csa-256k-b1.yml
+  h_4eaa2209a71a46 3,141
+docs/performance/vit-tiers-partial-offload.md
+  h_4eaa2209a71a46 8-9,84-97
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 184,197-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1d05998cd89d1e4daaafc17141c323af431a5479",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

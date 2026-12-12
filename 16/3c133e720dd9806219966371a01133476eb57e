@@ -1,0 +1,19 @@
+src/maxtext/configs/experiments/ling3-tiny-vl-gbs1024-alignment.yml
+  s_df9c519ba20f27::t_0a4f04ea4a2fb3 29-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "163c133e720dd9806219966371a01133476eb57e",
+  "prompts": {},
+  "sessions": {
+    "s_df9c519ba20f27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20ccd-f3b3-7f73-a757-5994eb4a3796",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+.github/ci/loss_validation_reference/README.md
+  s_45ff2d5bba8e50::t_e2dcebcef11a90 18-41
+.github/ci/loss_validation_reference/ling3-tiny-vl-csa/1m_gpu358501096.csv
+  s_45ff2d5bba8e50::t_573d214f0d49ef 1
+.github/ci/loss_validation_reference/ling3-tiny-vl-csa/1m_gpu358874281.csv
+  s_45ff2d5bba8e50::t_077fde23632f96 1
+.github/ci/tpu-loss-validation-16chips-jobset.yaml
+  s_45ff2d5bba8e50::t_86c75864990e3b 82-84,107
+.github/ci/tpu-loss-validation-64chips-job.yaml
+  s_45ff2d5bba8e50::t_9431f2d8c7798c 86-88
+.github/ci/tpu-loss-validation-ling3-tiny-4chips-jobset.yaml
+  s_45ff2d5bba8e50::t_16526c650042a8 102-103
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_45ff2d5bba8e50::t_6e68448f9d72e0 340,1094
+.github/workflows/loss_validation_ling3_tiny_reusable.yml
+  s_45ff2d5bba8e50::t_95ddb025f8d0f9 292-293
+.github/workflows/tpu_loss_validation_16chips.yml
+  s_45ff2d5bba8e50::t_f355c187a174f5 111-113,205-206,388-389
+.github/workflows/tpu_loss_validation_64chips.yml
+  s_45ff2d5bba8e50::t_493c5d106dd5e3 99-101,199-200
+scripts/ci/gpu_reference.py
+  s_45ff2d5bba8e50::t_a7e04c9c078809 31-32
+scripts/ci/loss_validation_metrics_summary.py
+  s_45ff2d5bba8e50::t_e54808ea0aec93 22,25-28,57-76,226
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_45ff2d5bba8e50::t_9a549251949b6e 55
+scripts/plot_log_diff.py
+  s_45ff2d5bba8e50::t_168fff7a31b437 609
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e092b96877c86159fbe36dc2340d652ed0999ca3",
+  "prompts": {},
+  "sessions": {
+    "s_45ff2d5bba8e50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25940-e971-7490-a759-8920f5904cc9",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e2dcebcef11a90": 9
+  }
+}

@@ -1,0 +1,40 @@
+.github/workflows/README.md
+  s_13192641ef8bbc::t_4f5e96152e2ab6 30-41
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_13192641ef8bbc::t_7bd294db6aacc3 935,948,953,955-956
+  s_13192641ef8bbc::t_073dfaec6fba71 933-934,936-937,939-945,947,954
+.github/ci/experiments/README.md
+  s_13192641ef8bbc::t_9a136518d5d4d0 37
+  s_13192641ef8bbc::t_4f5e96152e2ab6 3-10,32-36,38
+.github/workflows/ling3-tiny-vl-gbs1024-reusable.yml
+  s_13192641ef8bbc::t_13ed330c3a3dba 95
+.github/workflows/aot_compile_ling3_reusable.yml
+  s_13192641ef8bbc::t_073dfaec6fba71 571,586
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_13192641ef8bbc::t_9a136518d5d4d0 270-271,378,387
+  s_13192641ef8bbc::t_073dfaec6fba71 407-409,414-416,426,551-553,555-557,564-565,567-568,584-590,601,603-604
+  s_13192641ef8bbc::t_7bd294db6aacc3 554,577
+  s_13192641ef8bbc::t_4f5e96152e2ab6 607-634
+  s_13192641ef8bbc::t_614303501e0512 605-606
+tests/unit/tiny_vl_ci_review_test.py
+  s_13192641ef8bbc::t_073dfaec6fba71 415-422
+docs/guides/loss_validation_submit_v2_design.md
+  s_13192641ef8bbc::t_4f5e96152e2ab6 86,102-108
+  s_13192641ef8bbc::t_02d68b4bccd4aa 109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c7ed04b0457d6af86413c41591899dac37f30ee8",
+  "prompts": {},
+  "sessions": {
+    "s_13192641ef8bbc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24526-c2c4-71f3-b24c-693b6733247b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

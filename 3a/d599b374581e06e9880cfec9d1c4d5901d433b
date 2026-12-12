@@ -1,0 +1,21 @@
+src/maxtext/tools/hlo/scripts/README.md
+  s_89c701a292eeab::t_9e499cd9ca827c 53
+src/maxtext/tools/hlo/verification/README.md
+  s_89c701a292eeab::t_c6b6031af0adee 1-101
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3ad599b374581e06e9880cfec9d1c4d5901d433b",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
