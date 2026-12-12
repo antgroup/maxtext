@@ -1,0 +1,16 @@
+tests/unit/lazy_bin_index_preparation_test.py
+  h_4eaa2209a71a46 141-142
+tests/unit/antvl/training_entry_test.py
+  h_4eaa2209a71a46 1079-1084
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f3932d8a7d7e4ac98279837e4ad525678d61be96",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

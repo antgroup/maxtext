@@ -1,0 +1,20 @@
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1173
+src/maxtext/utils/dump_manager.py
+  h_4eaa2209a71a46 138-140,142-143
+tests/unit/flash_boundary_dump_test.py
+  h_4eaa2209a71a46 216-312
+tests/unit/moe_routing_dump_test.py
+  h_4eaa2209a71a46 98-99,102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bb8eb105a44a3985783db9aabafc1e6663a25945",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
