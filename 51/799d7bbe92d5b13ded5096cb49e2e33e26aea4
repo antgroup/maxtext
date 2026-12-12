@@ -1,0 +1,28 @@
+docs/guides/loss_spike_diagnostics.md
+  h_4eaa2209a71a46 46-49,206-210,229-230
+src/maxtext/layers/attention_op.py
+  h_4eaa2209a71a46 686-687,1158,2874
+src/maxtext/models/models.py
+  h_4eaa2209a71a46 48,262,609
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1253-1255
+tests/unit/mtc_backup_merger_test.py
+  h_4eaa2209a71a46 554,558,560-561,566,569
+tests/unit/nan_stage_host_offload_test.py
+  h_4eaa2209a71a46 94-95,103-117,129-131,133-136
+tests/unit/router_metrics_eval_test.py
+  h_4eaa2209a71a46 27,29,131-157
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 867-900
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "51799d7bbe92d5b13ded5096cb49e2e33e26aea4",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

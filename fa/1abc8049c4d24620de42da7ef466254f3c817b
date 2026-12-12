@@ -1,0 +1,14 @@
+.github/ci/tiny-vl-csa-1m/recipe.yaml
+  h_4eaa2209a71a46 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fa1abc8049c4d24620de42da7ef466254f3c817b",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
