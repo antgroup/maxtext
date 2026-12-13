@@ -3,7 +3,7 @@ src/maxtext/input_pipeline/vit_tile_balance.py
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "0743d40dfea11c22f8fac6b399f896e51bd75adf",
   "prompts": {},
   "sessions": {
