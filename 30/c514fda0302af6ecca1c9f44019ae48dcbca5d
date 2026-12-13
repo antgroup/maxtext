@@ -1,10 +1,9 @@
 .github/workflows/ling3-tiny-vl-256k-gbs32.yml
   s_373ee26b3c9709::t_8850c50f42c424 13-16,107-110,296,449
-  s_373ee26b3c9709::t_e7dd0c7d34c706 13-16,107-110,296,449
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "30c514fda0302af6ecca1c9f44019ae48dcbca5d",
   "prompts": {},
   "sessions": {
