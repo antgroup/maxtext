@@ -725,7 +725,7 @@ tests/unit/hlo/hlo_forward_dcn_hoist_test.py
   s_9128c46ba57206::t_670989eb7ca30c 20,436-497
   s_328d9f0c74549c::t_aeff86a37aba3e 20,436-497
 tests/unit/vl_256k_nightly_workflow_test.py
-  h_44a71ae2c427b5 4-6,59-61,62,63-90,91-102,103-104
+  h_44a71ae2c427b5 4-6,59-61,62,63-90,91-102,103-104,114,128
   h_44a71ae2c427b5 114,128
 src/maxtext/configs/base.yml
   h_44a71ae2c427b5 1003
