@@ -1,18 +1,13 @@
-tests/unit/data_loader_retention_test.py
-  s_373ee26b3c9709::t_3a99de28e9e222 19-20,29
-  s_7968d449a45b99::t_14e914b7314569 19-20,29
-tests/unit/loss_normalizer_groups_test.py
-  s_373ee26b3c9709::t_53d09519ceb7b6 18,45
-  s_7968d449a45b99::t_14e914b7314569 18,45
 tests/unit/token_exchange_multihop_test.py
   s_373ee26b3c9709::t_c78af98bb72339 47-49,51,65,68,75,80
-  s_7968d449a45b99::t_c283feb25b82e9 47-49,51,65,68,75,80
-tests/unit/vl_global_placement_test.py
-  s_7968d449a45b99::t_b3f58fd003f111 244,248,273,276-278,306
+tests/unit/loss_normalizer_groups_test.py
+  s_373ee26b3c9709::t_53d09519ceb7b6 18,45
+tests/unit/data_loader_retention_test.py
+  s_373ee26b3c9709::t_3a99de28e9e222 19-20,29
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "16631dd8cd9e01f2b0c23481699ed9ec90df6f44",
   "prompts": {},
   "sessions": {
@@ -20,15 +15,7 @@ tests/unit/vl_global_placement_test.py
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_7968d449a45b99": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1f874-db36-7342-a7fb-97b635b1f54e",
-        "model": "gpt-6.2-astra"
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
