@@ -1,0 +1,57 @@
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1419-1421,1624,1625-1627
+src/maxtext/layers/vit_tier_offload.py
+  h_4eaa2209a71a46 1-54
+docs/performance/vit-tiers-partial-offload.md
+  h_4eaa2209a71a46 1-6,11,13-17,19
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1017,1638,3771-3772,3823,3825,4939,5006-5018,5615-5621,5622-5623
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 610,612-614,648-652,1756-1759,1766-1767,1773-1774,1776-1778,1784-1786,1787-1790,1819-1820,1842-1852,1868,1869-1890,1892-1899,1934-1939,1950-1954,1956-1958,1962-1967,1969-1978,1995-1999,2000-2002
+  h_4eaa2209a71a46 1924-1925,1931-1933,1940-1949,1955,1959-1961,1968
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 20,473-496,498-499,876-913,933-943,952-953,954,955-956,957-960,961-979,980-982,983-1002,1005-1007,1009-1013
+.github/ci/tiny-vl-csa-256k/README.md
+  h_4eaa2209a71a46 1-11
+.github/ci/tiny-vl-csa-256k/ais-baseline.yaml
+  h_4eaa2209a71a46 1-513
+.github/ci/tiny-vl-csa-256k/b2.yaml
+  h_4eaa2209a71a46 1-62
+.github/ci/tiny-vl-csa-256k/prepare.sh
+  h_4eaa2209a71a46 1-23
+.github/workflows/ling3-tiny-vl-csa-256k-b2.yml
+  h_4eaa2209a71a46 1-235
+docs/guides/tiny_vl_256k_csa_ci.md
+  h_4eaa2209a71a46 1-38
+scripts/ci/tiny_vl_csa_1m_aot.py
+  h_4eaa2209a71a46 39-45,47
+scripts/ci/tiny_vl_csa_256k.py
+  h_4eaa2209a71a46 1-235
+scripts/ci/tiny_vl_csa_256k_metrics.py
+  h_4eaa2209a71a46 1-10
+scripts/ci/tiny_vl_csa_256k_subset.py
+  h_4eaa2209a71a46 1-51
+scripts/ci/tiny_vl_csa_256k_tops.py
+  h_4eaa2209a71a46 1-63
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1182
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 62-63,65-71,164-174
+tests/unit/dsa_standalone/b2_mega_preset_test.py
+  h_4eaa2209a71a46 1-162
+tests/unit/dsa_standalone/kda_cp_preprocess_remat_test.py
+  h_4eaa2209a71a46 1-214
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 1-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "69b4c06163623d070349cfeacbe099bf5c704a2d",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

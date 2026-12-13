@@ -1,0 +1,16 @@
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1122-1125
+tests/unit/nan_stage_host_offload_test.py
+  h_4eaa2209a71a46 1-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b4523b04582153533995fd3fcd16be139511d13f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
