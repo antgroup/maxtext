@@ -1,0 +1,25 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2ccbb1008f3b03d1a36899467fcc8152e9c0ed57",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2af766a1206f67": 595,
+    "t_437139a0e775e1": 595,
+    "t_4dc33eececae07": 595,
+    "t_532878a3db9ac6": 595,
+    "t_b05ec7d1481fb3": 595,
+    "t_bdaa580f7a77a6": 595
+  }
+}
