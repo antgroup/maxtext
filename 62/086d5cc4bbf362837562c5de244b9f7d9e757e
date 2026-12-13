@@ -1,12 +1,9 @@
 src/maxtext/input_pipeline/vl_global_batch.py
   s_373ee26b3c9709::t_0b58d349020026 807-810
-  s_373ee26b3c9709::t_80ebdabc69e0a6 807-810
-  s_373ee26b3c9709::t_b8106b5ba24624 807-810
-  s_373ee26b3c9709::t_9211cfc16dec6b 807-810
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "62086d5cc4bbf362837562c5de244b9f7d9e757e",
   "prompts": {},
   "sessions": {
