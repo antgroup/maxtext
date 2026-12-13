@@ -1,9 +1,9 @@
 tests/unit/vl_collation_group_placement_test.py
-  s_373ee26b3c9709::t_5c05a702414bcd 5,170-256
+  s_373ee26b3c9709::t_5f0e15ff9e609d 5,170-256
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "7c1690e881a21711b0c9289d02e7059f5e27caeb",
   "prompts": {},
   "sessions": {
