@@ -773,6 +773,14 @@ src/maxtext/configs/base.yml
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_9128c46ba57206": {
       "agent_id": {
         "tool": "codex",
