@@ -23,6 +23,14 @@ tests/unit/ling3_checkpoint_conversion_test.py
   "base_commit_sha": "52ef8cec065073dee0c03d834cc37650d3bab5a5",
   "prompts": {},
   "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
