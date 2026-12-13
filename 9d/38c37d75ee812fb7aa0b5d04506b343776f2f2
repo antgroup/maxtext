@@ -1,8 +1,8 @@
-src/dependencies/requirements/requirements_audio.txt
-  s_b85bfe9b522366::t_20b2aff1be6198 7,10-18
-  s_b85bfe9b522366::t_f9c86ada383397 5-6
 pyproject.toml
   s_b85bfe9b522366::t_e8de13ae9dc1ce 52-55
+src/dependencies/requirements/requirements_audio.txt
+  s_b85bfe9b522366::t_20b2aff1be6198 7,10-18
+  s_b85bfe9b522366::t_eb7f3ba2ace3e2 5-6
 ---
 {
   "schema_version": "authorship/3.0.0",

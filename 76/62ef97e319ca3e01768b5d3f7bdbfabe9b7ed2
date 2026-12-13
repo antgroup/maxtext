@@ -1,10 +1,40 @@
+src/maxtext/checkpoint_conversion/fullstate/ling3_hf_source.py
+  s_89c701a292eeab::t_15c72c602d5057 1-255
+src/maxtext/checkpoint_conversion/megatron/dcp_restore.py
+  s_89c701a292eeab::t_7e1acbff5a1ce2 282,297,638,706
+src/maxtext/checkpoint_conversion/rechunk_checkpoint.py
+  s_89c701a292eeab::t_574d66cfc639c9 75,123,136-141
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  s_89c701a292eeab::t_c77af4eeee8c2e 89,1064-1084,1410-1415,1468-1469,1517-1524,1526-1528,1549,1551-1556,1607-1616,1624,1630-1634,1639-1644,1646-1647,1657
+src/maxtext/checkpoint_conversion/utils/ling3_csa.py
+  s_89c701a292eeab::t_122fbe4dd944e5 64-77,83
+tests/unit/rechunk_checkpoint_test.py
+  s_89c701a292eeab::t_9c0f1099d0ab29 20,165-194
+src/maxtext/checkpoint_conversion/README.md
+  s_321eceb56ba02d::t_8d6f58332dae23 99-117
+src/maxtext/checkpoint_conversion/fullstate/ling3_source.py
+  s_321eceb56ba02d::t_5a0f3817982d98 70-80,84-93,314,370
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  s_321eceb56ba02d::t_e45e0a0472eb17 75,185-217,459,467-468,574-579,581,583-588,954,958-978,987-988,1022-1038,1049
+tests/unit/ling3_csa_hf_source_test.py
+  s_321eceb56ba02d::t_c1866bde59fb2c 1-177
+tests/unit/megatron_dcp_source_test.py
+  s_321eceb56ba02d::t_c087bd58268658 27,988-989,998-1061
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "7662ef97e319ca3e01768b5d3f7bdbfabe9b7ed2",
   "prompts": {},
   "sessions": {
+    "s_321eceb56ba02d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_321eceb56ba02d",
+        "model": "unknown"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",

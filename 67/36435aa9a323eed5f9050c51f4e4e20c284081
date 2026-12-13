@@ -1,13 +1,13 @@
 .github/workflows/ling3-tiny-vl-256k-gbs32.yml
-  s_373ee26b3c9709::t_a3cff2b4a73e62 444
+  s_89c701a292eeab::t_df2d1264f1e2a1 444
 tests/unit/vl_collation_group_placement_test.py
-  s_373ee26b3c9709::t_a327a268be7acf 3-4,11-52
+  s_373ee26b3c9709::t_f4a9bd7e5b32b1 3-4,11-52
 tests/unit/vl_cost_balanced_placement_test.py
-  s_373ee26b3c9709::t_18281f629f2487 101
+  s_89c701a292eeab::t_2d16b01fc3209e 101
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "6736435aa9a323eed5f9050c51f4e4e20c284081",
   "prompts": {},
   "sessions": {
@@ -16,6 +16,14 @@ tests/unit/vl_cost_balanced_placement_test.py
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

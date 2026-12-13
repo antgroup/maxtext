@@ -1,17 +1,17 @@
 src/maxtext/input_pipeline/vl_global_batch.py
-  s_373ee26b3c9709::t_9211cfc16dec6b 800-803
+  s_89c701a292eeab::t_3afe1349b07758 800-803
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "2c1f2f1087c287efe94ae91932edd6f65441fc17",
   "prompts": {},
   "sessions": {
-    "s_373ee26b3c9709": {
+    "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-sol"
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

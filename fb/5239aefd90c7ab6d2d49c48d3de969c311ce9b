@@ -1,11 +1,12 @@
 src/maxtext/common/data_loader.py
-  s_373ee26b3c9709::t_c6dda157551322 110-114,139
+  s_373ee26b3c9709::t_c6dda157551322 110-114
+  s_373ee26b3c9709::t_79c4a43157772a 139
 src/maxtext/input_pipeline/host_cpu_sharding.py
   s_373ee26b3c9709::t_06c398b2e995ea 28,191-196,199-207,209-212
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "fb5239aefd90c7ab6d2d49c48d3de969c311ce9b",
   "prompts": {},
   "sessions": {
