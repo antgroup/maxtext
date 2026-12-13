@@ -17,7 +17,15 @@
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-astra"
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_6684784ea9efbc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2167e-5df1-7562-b41f-7d458d28e974",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
