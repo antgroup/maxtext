@@ -1,11 +1,9 @@
 tools/antvl/package_experiment.py
   s_373ee26b3c9709::t_cb08bc2dd49b3d 18,38
-  s_373ee26b3c9709::t_d0cc4b26f89746 38
-  s_373ee26b3c9709::t_78e2bbbacee37c 18
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "df51bfb7dfc75854a299d72551a1b12f294d9357",
   "prompts": {},
   "sessions": {
@@ -13,7 +11,7 @@ tools/antvl/package_experiment.py
       "agent_id": {
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-astra"
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
