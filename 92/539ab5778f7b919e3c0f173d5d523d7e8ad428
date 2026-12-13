@@ -1,87 +1,87 @@
-tools/antvl/compare_samples.py
-  s_b85bfe9b522366::t_857f016975e03b 32-34,132-135
 src/maxtext/configs/types.py
   s_b85bfe9b522366::t_857f016975e03b 1785-1799,1807,1821,2325
 tests/unit/ling3_processor_config_test.py
   s_b85bfe9b522366::t_4155f53d682730 153
 src/maxtext/input_pipeline/antvl/types.py
-  s_b85bfe9b522366::t_156380782cc37d 146-147
   s_b85bfe9b522366::t_560113c7d0d33f 208
-src/dependencies/requirements/requirements_audio.txt
-  s_b85bfe9b522366::t_156380782cc37d 1,4
-  s_b85bfe9b522366::t_20b2aff1be6198 5-6
-  s_b85bfe9b522366::t_c56039f4d0af7b 2-3
-scripts/alignment/vldata_schema.py
-  s_b85bfe9b522366::t_156380782cc37d 103-114,374
-src/maxtext/input_pipeline/antvl/media_processor.py
-  s_b85bfe9b522366::t_156380782cc37d 138-139,158,160,162,193-198
-src/maxtext/input_pipeline/antvl/nlp_dataset.py
-  s_b85bfe9b522366::t_156380782cc37d 299,505
-src/maxtext/input_pipeline/vl_post_processor.py
-  s_b85bfe9b522366::t_156380782cc37d 175,181-185,237,352-353
-  s_b85bfe9b522366::t_fa2b1b0dba0372 577,583-589
-  s_b85bfe9b522366::t_658057dff46862 578-582
-tests/unit/vl_static_config_test.py
-  s_b85bfe9b522366::t_1035604f7f6c32 123-149
-tools/antvl/provenance.py
-  s_b85bfe9b522366::t_857f016975e03b 31-34
-src/maxtext/input_pipeline/antvl/materialize.py
-  s_b85bfe9b522366::t_857f016975e03b 36-38,68,232-238,663-664
-  s_b85bfe9b522366::t_1151fcf37883ca 1073,1077-1085,1087-1089,1103
-  s_b85bfe9b522366::t_14a069658f5623 1093
-  s_b85bfe9b522366::t_658057dff46862 758-762
-src/maxtext/input_pipeline/antvl/preprocessing.py
-  s_b85bfe9b522366::t_156380782cc37d 141-144,169-170,193-197,211-213
-src/maxtext/input_pipeline/antvl/chunk_shards.py
-  s_b85bfe9b522366::t_9344e6f43e8798 7,37-39
-src/maxtext/input_pipeline/antvl/dataset.py
-  s_b85bfe9b522366::t_1151fcf37883ca 246-247,249,256,258,260,634
-pyproject.toml
-  s_b85bfe9b522366::t_156380782cc37d 51
-tests/unit/antvl/compare_samples_test.py
-  s_b85bfe9b522366::t_156380782cc37d 54-61,73-90
-  s_b85bfe9b522366::t_453a5fdf483e0a 91-92
-src/maxtext/input_pipeline/antvl/audio.py
-  s_b85bfe9b522366::t_1151fcf37883ca 11-12,75-78,86,103,116-120,126,140-142
-  s_b85bfe9b522366::t_156380782cc37d 1-10,13-74,79-85,87-102,104-115,121-125,127-139,143-151
-tests/unit/antvl/audio_test.py
-  s_b85bfe9b522366::t_e02d46628536e2 246
-  s_b85bfe9b522366::t_722c0ed58b8070 39-41,262-265
-  s_b85bfe9b522366::t_9fa31cf3a039a2 179
-  s_b85bfe9b522366::t_c7a861c2ef5c25 255-256
-  s_b85bfe9b522366::t_f41f189581bd6a 16
-  s_b85bfe9b522366::t_b03548a001f9ad 4-6,14-15,19,146-175,177-178,180-245,247-254
-  s_b85bfe9b522366::t_156380782cc37d 1-2,7-12,17,20-38,42-145,257-261,267-292
-  s_b85bfe9b522366::t_dace8159c1d195 176
-  s_b85bfe9b522366::t_c779e7df3297e1 3,13,18,266
+  s_b85bfe9b522366::t_156380782cc37d 146-147
 tests/unit/vl_post_processor_test.py
   s_b85bfe9b522366::t_d001f8f1a06966 236-237,243,248-249,255
   s_b85bfe9b522366::t_fa2b1b0dba0372 601,622
   s_b85bfe9b522366::t_81da40d38e39d8 238-242,244-247,250-254,256-257,623
-tools/antvl/README.md
-  s_b85bfe9b522366::t_9344e6f43e8798 491-496
-src/maxtext/input_pipeline/antvl/processors.py
-  s_b85bfe9b522366::t_156380782cc37d 102-104
-src/maxtext/input_pipeline/vl_global_batch.py
-  s_b85bfe9b522366::t_156380782cc37d 786-788
-tools/antvl/antmmf_config.py
-  s_b85bfe9b522366::t_857f016975e03b 273
-tests/unit/vl_global_batch_test.py
-  s_b85bfe9b522366::t_857f016975e03b 103-118
-src/maxtext/input_pipeline/antvl/tokenizer.py
-  s_b85bfe9b522366::t_156380782cc37d 219,241-242,263,343-345,363,368-370
-tests/unit/antvl/native_processing_test.py
-  s_b85bfe9b522366::t_39493b30b01a33 1247-1248
-  s_b85bfe9b522366::t_81da40d38e39d8 29,32,1237-1246
 tests/unit/antvl/vldata_config_test.py
   s_b85bfe9b522366::t_156380782cc37d 354-376
+tools/antvl/compare_samples.py
+  s_b85bfe9b522366::t_857f016975e03b 32-34,132-135
+tests/unit/antvl/native_processing_test.py
+  s_b85bfe9b522366::t_81da40d38e39d8 29,32,1237-1246
+  s_b85bfe9b522366::t_39493b30b01a33 1247-1248
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_b85bfe9b522366::t_14a069658f5623 1093
+  s_b85bfe9b522366::t_857f016975e03b 36-38,68,232-238,663-664
+  s_b85bfe9b522366::t_1151fcf37883ca 1073,1077-1085,1087-1089,1103
+  s_b85bfe9b522366::t_658057dff46862 758-762
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_b85bfe9b522366::t_156380782cc37d 141-144,169-170,193-197,211-213
+tools/antvl/antmmf_config.py
+  s_b85bfe9b522366::t_857f016975e03b 273
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_b85bfe9b522366::t_156380782cc37d 138-139,158,160,162,193-198
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_b85bfe9b522366::t_1151fcf37883ca 246-247,249,256,258,260,634
+src/maxtext/input_pipeline/antvl/processors.py
+  s_b85bfe9b522366::t_156380782cc37d 102-104
+scripts/alignment/vldata_schema.py
+  s_b85bfe9b522366::t_156380782cc37d 103-114,374
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_b85bfe9b522366::t_658057dff46862 578-582
+  s_b85bfe9b522366::t_fa2b1b0dba0372 577,583-589
+  s_b85bfe9b522366::t_156380782cc37d 175,181-185,237,352-353
 src/maxtext/input_pipeline/vl_static_config.py
   s_b85bfe9b522366::t_ec10262bd06372 22-23,33-42,44-50,136-140
+pyproject.toml
+  s_b85bfe9b522366::t_156380782cc37d 51
+src/dependencies/requirements/requirements_audio.txt
+  s_b85bfe9b522366::t_c56039f4d0af7b 2-3
+  s_b85bfe9b522366::t_156380782cc37d 1,4
+  s_b85bfe9b522366::t_20b2aff1be6198 5-6
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_b85bfe9b522366::t_156380782cc37d 299,505
 tests/unit/antvl/chunk_shards_test.py
-  s_b85bfe9b522366::t_9344e6f43e8798 10,39-58
   s_b85bfe9b522366::t_d33009891cd1da 59-60
+  s_b85bfe9b522366::t_9344e6f43e8798 10,39-58
+tools/antvl/provenance.py
+  s_b85bfe9b522366::t_857f016975e03b 31-34
+tests/unit/antvl/compare_samples_test.py
+  s_b85bfe9b522366::t_156380782cc37d 54-61,73-90
+  s_b85bfe9b522366::t_7dbea863fe0126 91-92
+src/maxtext/input_pipeline/antvl/tokenizer.py
+  s_b85bfe9b522366::t_156380782cc37d 219,241-242,263,343-345,363,368-370
+src/maxtext/input_pipeline/antvl/audio.py
+  s_b85bfe9b522366::t_156380782cc37d 1-10,13-74,79-85,87-102,104-115,121-125,127-139,143-151
+  s_b85bfe9b522366::t_1151fcf37883ca 11-12,75-78,86,103,116-120,126,140-142
+tests/unit/antvl/audio_test.py
+  s_b85bfe9b522366::t_c7a861c2ef5c25 255-256
+  s_b85bfe9b522366::t_722c0ed58b8070 39-41,262-265
+  s_b85bfe9b522366::t_9fa31cf3a039a2 179
+  s_b85bfe9b522366::t_dace8159c1d195 176
+  s_b85bfe9b522366::t_b03548a001f9ad 4-6,14-15,19,146-175,177-178,180-245,247-254
+  s_b85bfe9b522366::t_f41f189581bd6a 16
+  s_b85bfe9b522366::t_e02d46628536e2 246
+  s_b85bfe9b522366::t_156380782cc37d 1-2,7-12,17,20-38,42-145,257-261,267-292
+  s_b85bfe9b522366::t_612c26158dc3fd 3,13,18,266
+tools/antvl/README.md
+  s_b85bfe9b522366::t_9344e6f43e8798 491-496
+tests/unit/vl_static_config_test.py
+  s_b85bfe9b522366::t_1035604f7f6c32 123-149
+tests/unit/vl_global_batch_test.py
+  s_b85bfe9b522366::t_857f016975e03b 103-118
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_b85bfe9b522366::t_156380782cc37d 786-788
+src/maxtext/input_pipeline/antvl/chunk_shards.py
+  s_b85bfe9b522366::t_9344e6f43e8798 7,37-39
 tools/antvl/SAMPLE_DUMP_FORMAT.md
-  s_b85bfe9b522366::t_91c2f6f4c33119 25-29
+  s_b85bfe9b522366::t_caa7f34be5f999 25-29
 ---
 {
   "schema_version": "authorship/3.0.0",
