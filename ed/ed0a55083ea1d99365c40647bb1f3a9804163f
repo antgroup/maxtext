@@ -1,9 +1,16 @@
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1615
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.4",
   "base_commit_sha": "eded0a55083ea1d99365c40647bb1f3a9804163f",
   "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  },
   "sessions": {
     "s_89c701a292eeab": {
       "agent_id": {
