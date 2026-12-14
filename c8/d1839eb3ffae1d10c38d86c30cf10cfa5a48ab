@@ -1,10 +1,10 @@
 tests/unit/tiny_vl_ci_review_test.py
   s_373ee26b3c9709::t_89527c7b47a533 127-128,136,165-167,182
-  s_89c701a292eeab::t_2cf20c61168f31 183-185
+  s_89c701a292eeab::t_06af7b9f77067d 183-185
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "c8d1839eb3ffae1d10c38d86c30cf10cfa5a48ab",
   "prompts": {},
   "sessions": {
