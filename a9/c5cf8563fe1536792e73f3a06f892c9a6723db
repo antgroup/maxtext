@@ -15,6 +15,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_fad41e35eca43d::t_9c321f54f01168 192-194
   s_89c701a292eeab::t_49cc5858a72a88 192-194
   s_89c701a292eeab::t_7192064daef25f 188-191,195-201,309-327,348-349
+  s_89c701a292eeab::t_c0f9e99646da1d 192-194
 tests/unit/tiny_vl_ci_review_test.py
   s_89c701a292eeab::t_d01b8b9f2eff19 4,62-64,92-93,116-119,127,145,190-211,449,458,537-540
   s_fad41e35eca43d::t_fe6aa5dc63ea7e 4,62-64,92-93,116-119,127,145,201
@@ -23,6 +24,7 @@ tests/unit/tiny_vl_ci_review_test.py
 src/maxtext/configs/base.yml
   s_89c701a292eeab::t_09a35c4dc8a460 617,627
   s_89c701a292eeab::t_c37ce8d88b9969 617,627
+  s_89c701a292eeab::t_c5c62a8328f5de 617,627
 tests/unit/vocabulary_tiling_cp_test.py
   s_fad41e35eca43d::t_8e784baa99125c 236-243,245
   s_fad41e35eca43d::t_aae19d942e2ea7 127,129,134,192-235,244
