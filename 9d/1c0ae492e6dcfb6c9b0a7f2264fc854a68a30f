@@ -60,8 +60,10 @@ src/maxtext/configs/pyconfig.py
   s_89c701a292eeab::t_f2ab8f4ee3a158 356-357
 src/maxtext/input_pipeline/host_cpu_sharding.py
   s_373ee26b3c9709::t_0c55cb349e9f68 222,238,242,246,248-249
+  s_89c701a292eeab::t_538419f7e87efe 222,238,242,246,248-249
 src/maxtext/input_pipeline/vl_data_processing.py
   h_44a71ae2c427b5 2342
+  s_d06fb8c0fac291::t_94e82771413b5b 2342
 src/maxtext/input_pipeline/vl_row_placement.py
   h_44a71ae2c427b5 9,238
 tests/unit/vl_collation_group_placement_test.py
@@ -69,6 +71,8 @@ tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_9e67c31150daf1 6-7
   s_373ee26b3c9709::t_e401a06167200c 2
   s_373ee26b3c9709::t_a327a268be7acf 2
+  s_373ee26b3c9709::t_6e54ef5003ec0b 6-7
+  s_373ee26b3c9709::t_7f6a8d975b7d77 2
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -110,6 +114,14 @@ tests/unit/vl_collation_group_placement_test.py
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
