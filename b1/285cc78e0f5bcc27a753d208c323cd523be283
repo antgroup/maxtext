@@ -1,13 +1,13 @@
 .github/workflows/ling3-plus-vl-256k-reusable.yml
-  s_595830e49c05a5::t_4d9d34601d12cc 330
+  s_595830e49c05a5::t_0e35a1adfd737e 330
 tests/unit/plus_vl_256k_ci_test.py
-  s_595830e49c05a5::t_3d7eb172364faa 1268-1293
+  s_595830e49c05a5::t_8e80dc4df454be 1268-1293
 tests/unit/plus_vl_nightly_capacity_test.py
-  s_595830e49c05a5::t_27a4126dd3d7d9 188-193
+  s_595830e49c05a5::t_3de3c10f576cd4 188-193
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "b1285cc78e0f5bcc27a753d208c323cd523be283",
   "prompts": {},
   "sessions": {
