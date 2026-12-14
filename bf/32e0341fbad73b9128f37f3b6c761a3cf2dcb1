@@ -1,21 +1,21 @@
-tests/unit/plus_vl_enhance_ci_test.py
-  s_8b422c7b5ec691::t_552f4fe290ded4 374,390-399,497-499
 .github/workflows/aot_compile_ling3_reusable.yml
-  s_8b422c7b5ec691::t_f41441d2ebeea0 70,73,89,103,166,184,187,190,193,196,391-414,537-540
+  s_8b422c7b5ec691::t_25babd6b67fe2c 70,73,89,103,166,184,187,190,193,196,391-414,537-540
 .github/workflows/ling3-plus-vl-256k-enhance-reusable.yml
-  s_8b422c7b5ec691::t_07315064a8de80 11,13,33,49-51,71,76,81-82,86-87,92-101,103-107,189,213,219,225
+  s_8b422c7b5ec691::t_5d6a0f4adfdcda 11,13,33,49-51,71,76,81-82,86-87,92-101,103-107,189,213,219,225
 .github/workflows/loss_validation_ling3_reusable.yml
-  s_8b422c7b5ec691::t_9a21c3039bb3e9 116-117,336-339,422-433,582,732,1404
+  s_8b422c7b5ec691::t_bfe31ebeebad45 116-117,336-339,422-433,582,732,1404
 tests/unit/cp_loss_validation_config_test.py
-  s_8b422c7b5ec691::t_2f615450de5b86 231
+  s_8b422c7b5ec691::t_3d0e1bc96e1c14 231
 tests/unit/loss_validation_workflow_test.py
-  s_8b422c7b5ec691::t_76b5cfca3a4226 94
+  s_8b422c7b5ec691::t_af133f37bb6615 94
+tests/unit/plus_vl_enhance_ci_test.py
+  s_8b422c7b5ec691::t_0cb5e844a8bea3 374,390-399,497-499
 tests/unit/tiny_vl_gbs1024_loss_check_test.py
-  s_8b422c7b5ec691::t_a6f7c84461dc02 291,465-473,495-503
+  s_8b422c7b5ec691::t_1d866a6b361579 291,465-473,495-503
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "bf32e0341fbad73b9128f37f3b6c761a3cf2dcb1",
   "prompts": {},
   "sessions": {
@@ -27,8 +27,5 @@ tests/unit/tiny_vl_gbs1024_loss_check_test.py
       },
       "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
-  },
-  "trace_turns": {
-    "t_552f4fe290ded4": 7
   }
 }
