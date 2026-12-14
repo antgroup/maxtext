@@ -87,6 +87,14 @@ src/maxtext/tools/hlo/pipeline/loops.cc
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_fad41e35eca43d": {
       "agent_id": {
         "tool": "codex",
