@@ -1,17 +1,19 @@
 src/maxtext/common/data_loader.py
-  s_373ee26b3c9709::t_a2f8bdec02d9d7 110-122
+  s_373ee26b3c9709::t_55251a7bc8f76f 110-122
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_d06fb8c0fac291::t_c871a78df8305f 64,345
 src/maxtext/input_pipeline/host_cpu_sharding.py
-  s_89c701a292eeab::t_bd76ea8aa4efe8 27,29,34-38,71-100,129,257,261-262,278-279,283,286-304,306,308-309,313
+  s_89c701a292eeab::t_cce432a7090510 27,29,34-38,71-100,129,257,261-262,278-279,283,286-304,306,308-309,313
 src/maxtext/input_pipeline/synthetic_data_processing.py
-  s_373ee26b3c9709::t_3b6067ea085629 121,123-124
+  s_373ee26b3c9709::t_c811effcee14d2 121,123-124
 src/maxtext/input_pipeline/vl_data_processing.py
-  s_89c701a292eeab::t_0c8fd35418254b 18,158,181,358,370-371,1342,1479,1495-1499,1716
+  s_d06fb8c0fac291::t_2ecacfe9e4c806 18,158,181,358,370-371,1342,1479,1495-1499,1716
 tests/unit/host_cpu_sharding_test.py
-  s_89c701a292eeab::t_dce6cdccc4fe3a 26-27,89-170
+  s_89c701a292eeab::t_a4e470f0b0315d 26-27,89-170
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "6d00215e1d53f3ef2e81ebd1b9112a86dbdaf61d",
   "prompts": {},
   "sessions": {
@@ -28,6 +30,14 @@ tests/unit/host_cpu_sharding_test.py
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

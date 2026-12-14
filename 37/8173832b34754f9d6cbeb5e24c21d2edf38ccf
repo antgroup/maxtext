@@ -1,19 +1,21 @@
 src/maxtext/input_pipeline/_sft_pack_datasource.py
-  s_89c701a292eeab::t_c48c50fc526984 164-167,181-182,288,295-304
+  s_89c701a292eeab::t_5d37f4a04517e5 164-167,181-182,288,295-304
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_d06fb8c0fac291::t_65677745d52fa7 12,55,58-62,301-320,335-336,340-341
 src/maxtext/input_pipeline/antvl/sample_prefetch.py
-  s_373ee26b3c9709::t_75c83a9fbf6d14 84
+  s_373ee26b3c9709::t_b2cfc05dd8203d 84
 src/maxtext/input_pipeline/antvl/sft_dataset.py
-  s_373ee26b3c9709::t_e9b5d1eb01c6d4 252-267,278
+  s_d06fb8c0fac291::t_a7cf2d090bf309 252-267,278
 src/maxtext/input_pipeline/vl_data_processing.py
-  s_89c701a292eeab::t_a3233c7ee02b00 1470-1472,1928
+  s_d06fb8c0fac291::t_0271d84935c5ed 1470-1472,1928
 tests/unit/antvl/planner_placement_test.py
-  s_373ee26b3c9709::t_6ef72fe5c6a453 1,4,7,131-174
+  s_373ee26b3c9709::t_800a062a7a9a39 1,4,7,131-174
 tests/unit/sft/sft_pack_datasource_test.py
-  s_89c701a292eeab::t_3e5ef940bcf18b 112-128
+  s_89c701a292eeab::t_147fd6209d61d6 112-128
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "378173832b34754f9d6cbeb5e24c21d2edf38ccf",
   "prompts": {},
   "sessions": {
@@ -30,6 +32,14 @@ tests/unit/sft/sft_pack_datasource_test.py
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

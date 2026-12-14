@@ -7,6 +7,14 @@ src/maxtext/input_pipeline/antvl/chunk_shards.py
   "base_commit_sha": "e504737208b42bd4e8b4edc34f982c0705f2481f",
   "prompts": {},
   "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_b85bfe9b522366": {
       "agent_id": {
         "tool": "codex",

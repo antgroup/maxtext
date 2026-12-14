@@ -1,0 +1,22 @@
+.github/workflows/ling3_tiny_vl_4chips_reusable.yml
+  s_03dc5d4b63cbd1::t_687fc331eeda51 124,166,204,255,258,277
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4d03fe026d2b3738252d728f3e3ee47c4f950236",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_687fc331eeda51": 12
+  }
+}

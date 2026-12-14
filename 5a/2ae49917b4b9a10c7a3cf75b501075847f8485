@@ -1,23 +1,23 @@
-src/maxtext/input_pipeline/synthetic_data_processing.py
-  s_373ee26b3c9709::t_502f1322ce1333 121-124
-src/maxtext/configs/base.yml
-  s_89c701a292eeab::t_b22b3aa33b4c1e 1375
 src/maxtext/input_pipeline/host_cpu_sharding.py
   s_373ee26b3c9709::t_318fef4903cba8 1-164
-src/maxtext/configs/types.py
-  s_6684784ea9efbc::t_29e0a2394bab4e 3571-3573
-src/maxtext/utils/train_utils.py
-  s_89c701a292eeab::t_412dd56246e553 145-147
-src/maxtext/input_pipeline/multihost_dataloading.py
-  s_373ee26b3c9709::t_fa1a569ee4e6c3 146-148,194
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  s_373ee26b3c9709::t_502f1322ce1333 121-124
 tests/unit/host_cpu_sharding_test.py
   s_373ee26b3c9709::t_e852c9dc1163f0 1-49
+src/maxtext/utils/train_utils.py
+  s_89c701a292eeab::t_412dd56246e553 145-147
+src/maxtext/configs/types.py
+  s_6684784ea9efbc::t_29e0a2394bab4e 3571-3573
 src/maxtext/common/data_loader.py
   s_373ee26b3c9709::t_804e3b1f668e90 78-87,107-112,210-213
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_b22b3aa33b4c1e 1375
+src/maxtext/input_pipeline/multihost_dataloading.py
+  s_373ee26b3c9709::t_fa1a569ee4e6c3 146-148,194
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "5a2ae49917b4b9a10c7a3cf75b501075847f8485",
   "prompts": {},
   "sessions": {

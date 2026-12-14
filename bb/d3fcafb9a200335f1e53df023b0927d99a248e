@@ -1,37 +1,37 @@
 src/maxtext/input_pipeline/antvl/chunk_codec.py
-  s_373ee26b3c9709::t_4e590341077c79 361
+  s_373ee26b3c9709::t_8a2d0352448b31 361
 src/maxtext/input_pipeline/antvl/materialize.py
-  s_89c701a292eeab::t_b776e20c9c035c 922
+  s_d06fb8c0fac291::t_732f42bd1cf20b 922
 src/maxtext/input_pipeline/antvl/ratio_dataset.py
-  s_89c701a292eeab::t_8eca92d3061f35 259
+  s_d06fb8c0fac291::t_feec39b5cbeba8 259
 src/maxtext/input_pipeline/vit_tile_balance.py
-  s_89c701a292eeab::t_155fb71467d2aa 51,85,120,152,183,200,268-269,271
+  s_89c701a292eeab::t_68ef11a4a130f5 51,85,120,152,183,200,268-269,271
 src/maxtext/input_pipeline/vl_data_processing.py
-  s_89c701a292eeab::t_94c1974b349f98 30,32-34
+  s_d06fb8c0fac291::t_ff4366eaf79c95 30,32-34
 src/maxtext/input_pipeline/vl_global_batch.py
-  s_89c701a292eeab::t_d1c9a8892f34d2 27,30-32,728-730
+  s_d06fb8c0fac291::t_43eb54f9dc1fdc 27,30-32,728-730
 tests/unit/antvl/global_placement_simulation_test.py
-  s_89c701a292eeab::t_e435cd9d5e77d0 155-156
+  s_89c701a292eeab::t_ca7139b991f9f4 155-156
 tests/unit/antvl/planner_placement_test.py
-  s_373ee26b3c9709::t_421dba7fffa748 21,44-46
+  s_373ee26b3c9709::t_39ca3ba86429ac 21,44-46
 tests/unit/antvl/vl_packing_replay_test.py
-  s_373ee26b3c9709::t_5e4e64c9b87c51 28
+  s_373ee26b3c9709::t_44e76b649912bc 28
 tests/unit/ling3_vl_cpu_validation_test.py
-  s_89c701a292eeab::t_5a3c7f3972854a 893-915,928,930,937-938,1050,1052-1053
+  s_89c701a292eeab::t_0ee883f5ad1379 893-915,928,930,937-938,1050,1052-1053
 tests/unit/ling3_vl_failed_frames_test.py
-  s_89c701a292eeab::t_0affbd02377c3a 19
+  s_89c701a292eeab::t_74817cd53473ed 19
 tests/unit/multimodal_training_adapter_test.py
-  s_373ee26b3c9709::t_d121aaf6bc7f75 57,63
+  s_373ee26b3c9709::t_2cb069ec81201d 57,63
 tests/unit/token_exchange_multihop_test.py
-  s_373ee26b3c9709::t_e14d28b9b24889 67,304
+  s_373ee26b3c9709::t_0a6ccd919ad9f4 67,304
 tests/unit/token_exchange_test.py
-  s_373ee26b3c9709::t_4552b66856cf7c 22-24,38,182-184,206-209,261
+  s_373ee26b3c9709::t_0743f431a3272f 22-24,38,182-184,206-209,261
 tests/unit/vit_tile_balance_test.py
-  s_373ee26b3c9709::t_b279e67b5aa823 3-5,18-33,88,128
+  s_373ee26b3c9709::t_96100b22b2c7cd 3-5,18-33,88,128
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "bbd3fcafb9a200335f1e53df023b0927d99a248e",
   "prompts": {},
   "humans": {
@@ -53,6 +53,14 @@ tests/unit/vit_tile_balance_test.py
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
