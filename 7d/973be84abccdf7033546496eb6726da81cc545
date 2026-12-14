@@ -1,5 +1,5 @@
 tests/unit/central2_storage_migration_test.py
-  s_8b422c7b5ec691::t_c1a8ef2d715ec8 270
+  s_8b422c7b5ec691::t_a974cbb39082fa 270
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -15,8 +15,5 @@ tests/unit/central2_storage_migration_test.py
       },
       "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
-  },
-  "trace_turns": {
-    "t_c1a8ef2d715ec8": 10
   }
 }
