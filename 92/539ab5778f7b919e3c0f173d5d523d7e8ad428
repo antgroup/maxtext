@@ -43,7 +43,7 @@ pyproject.toml
   s_b85bfe9b522366::t_156380782cc37d 51
 src/dependencies/requirements/requirements_audio.txt
   s_b85bfe9b522366::t_c56039f4d0af7b 2-3
-  s_b85bfe9b522366::t_156380782cc37d 1,4
+  s_b85bfe9b522366::t_156380782cc37d 1,1-6,4
   s_b85bfe9b522366::t_20b2aff1be6198 5-6
 src/maxtext/input_pipeline/antvl/nlp_dataset.py
   s_b85bfe9b522366::t_156380782cc37d 299,505
@@ -58,7 +58,7 @@ tests/unit/antvl/compare_samples_test.py
 src/maxtext/input_pipeline/antvl/tokenizer.py
   s_b85bfe9b522366::t_156380782cc37d 219,241-242,263,343-345,363,368-370
 src/maxtext/input_pipeline/antvl/audio.py
-  s_b85bfe9b522366::t_156380782cc37d 1-10,13-74,79-85,87-102,104-115,121-125,127-139,143-151
+  s_b85bfe9b522366::t_156380782cc37d 1-10,13-74,13-50,52-65,67-74,79-85,87-102,104-115,121-125,121-122,123-125,127-139,143-151
   s_b85bfe9b522366::t_1151fcf37883ca 11-12,75-78,86,103,116-120,126,140-142
 tests/unit/antvl/audio_test.py
   s_b85bfe9b522366::t_c7a861c2ef5c25 255-256
@@ -68,7 +68,7 @@ tests/unit/antvl/audio_test.py
   s_b85bfe9b522366::t_b03548a001f9ad 4-6,14-15,19,146-175,177-178,180-245,247-254
   s_b85bfe9b522366::t_f41f189581bd6a 16
   s_b85bfe9b522366::t_e02d46628536e2 246
-  s_b85bfe9b522366::t_156380782cc37d 1-2,7-12,17,20-38,42-145,257-261,267-292
+  s_b85bfe9b522366::t_156380782cc37d 1-2,7-12,17,20-38,42-145,42-62,64-83,90-96,97-103,104-138,139-145,257-261,267-292
   s_b85bfe9b522366::t_612c26158dc3fd 3,13,18,266
 tools/antvl/README.md
   s_b85bfe9b522366::t_9344e6f43e8798 491-496
