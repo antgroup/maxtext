@@ -1,0 +1,40 @@
+.github/ci/tiny-vl-csa-1m/README.md
+  s_595830e49c05a5::t_378578a230d1ed 5,28
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_595830e49c05a5::t_3d0b3764c3650b 19,38-39
+scripts/ci/tiny_vl_csa_1m.py
+  s_595830e49c05a5::t_a964c547d4d028 23-24
+scripts/ci/tiny_vl_csa_1m_storage.py
+  s_595830e49c05a5::t_8de070fb2cb08f 12-15
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_8b422c7b5ec691::t_234add44002fc3 86,89-90,193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f9fefeb054619edd4fb521039e70279ec4646af1",
+  "prompts": {},
+  "humans": {
+    "h_2210e1c7d72f1d": {
+      "author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "sessions": {
+    "s_595830e49c05a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bac-a9f9-7a73-b797-362ada5682e3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    },
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
