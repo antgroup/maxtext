@@ -1,0 +1,31 @@
+tests/unit/lazy_bin_index_preparation_test.py
+  s_fd03d83f7e835d::t_f5488fddef7eb8 24-38,40-41,52-53,57,93-102,105-125,128
+  s_fd03d83f7e835d::t_3b737efd91ccf7 103-104,129-131
+  s_fd03d83f7e835d::t_9a8c8acdf648fc 61-92
+  s_fd03d83f7e835d::t_2fa66b0b37479b 126-127,132-133
+docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
+  s_fd03d83f7e835d::t_6850077314a57f 162-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4b5d4a7dc22b6a527f0b9969d7fe771080c4a149",
+  "prompts": {},
+  "sessions": {
+    "s_fd03d83f7e835d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a6-32da-7e70-8e64-52dd5ffcf34b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_305e8c16acb1bf": 16,
+    "t_3b737efd91ccf7": 16,
+    "t_9a8c8acdf648fc": 16,
+    "t_d281c1bb39ec37": 16,
+    "t_f5488fddef7eb8": 16
+  }
+}
