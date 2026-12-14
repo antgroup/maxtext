@@ -1,0 +1,23 @@
+tests/unit/cp_loss_validation_config_test.py
+  s_d512d8f87cfc27::t_794550ced32840 1011-1035
+  s_d512d8f87cfc27::t_d540a92a33d7ab 1036-1037
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "50cf8f432ea9feb259107aef1c4bdb05bd19a31d",
+  "prompts": {},
+  "sessions": {
+    "s_d512d8f87cfc27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c1-afdf-77c1-aaaf-0d2ecb8a926c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_794550ced32840": 8
+  }
+}
