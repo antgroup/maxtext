@@ -1,19 +1,19 @@
 .github/workflows/ling3-plus-vl-256k-kda-all-gather.yml
-  s_595830e49c05a5::t_dd0e600ae615b3 26
+  s_595830e49c05a5::t_5b10d478602fc5 26
 .github/workflows/ling3-plus-vl-256k-reusable.yml
-  s_595830e49c05a5::t_0b68dfba88b290 80
+  s_595830e49c05a5::t_302419c209b7a2 80
 .github/workflows/ling3-plus-vl-256k-validation.yml
-  s_595830e49c05a5::t_efe8dbbadc90e9 59
+  s_595830e49c05a5::t_b7c3a290ba7aeb 59
 docs/guides/plus_vl_bf16_all_gather_tuning.md
-  s_595830e49c05a5::t_f5459573f7d59c 12-16,36,72-73
+  s_595830e49c05a5::t_65a69d0fd90081 12-16,36,72-73
 tests/unit/plus_vl_256k_ci_test.py
-  s_595830e49c05a5::t_7d0d1b11ac5de6 1161-1163
+  s_595830e49c05a5::t_931e4bee200589 1161-1163
 tests/unit/vl_256k_nightly_workflow_test.py
-  s_8b422c7b5ec691::t_fb4a31737d42ba 135
+  s_8b422c7b5ec691::t_9ec12bfe7dd868 135
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "8047fb3a0c3ca8ff8a6d94068b89b6364f035609",
   "prompts": {},
   "sessions": {
