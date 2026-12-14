@@ -1,0 +1,25 @@
+tests/unit/mx_qat_test.py
+  s_f4a73227e9d98b::t_e3745935d3870f 272,302
+  s_f4a73227e9d98b::t_296a9594fbb6d8 19,198,216-217,221
+  s_f4a73227e9d98b::t_7030243d7366af 96-101,206,211,231,237,244-245,312,330,358,366
+tests/unit/moe_test.py
+  s_f4a73227e9d98b::t_a367d290119470 619-621,648
+  s_f4a73227e9d98b::t_13f51e0f95e3d0 518,591,646-647
+  s_f4a73227e9d98b::t_f59115c572dc75 593,623,627,645
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b79a72e4aec3e7df728b35a286df8d27ae56360c",
+  "prompts": {},
+  "sessions": {
+    "s_f4a73227e9d98b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1cedd-b93a-75b0-a83a-8aa86c23761e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  }
+}
