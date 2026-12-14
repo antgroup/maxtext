@@ -1,27 +1,27 @@
 .github/actionlint.yaml
-  s_595830e49c05a5::t_faaaafc75b5fe4 35-40
+  s_595830e49c05a5::t_653c7420a96f05 35-40
 .github/ci/ling3-plus-vl-256chips-256k.yml
-  s_595830e49c05a5::t_9ffbbf0a15d195 66-67,69-70,74-104
+  s_595830e49c05a5::t_5a62ffd101e0cc 66-67,69-70,74-104
 .github/workflows/ling3-plus-vl-256k-kda-all-gather-nightly.yml
-  s_595830e49c05a5::t_bb3918b14ee765 25,29
+  s_595830e49c05a5::t_691dc0a98dedfc 25,29
 .github/workflows/ling3-plus-vl-256k-nightly.yml
-  s_595830e49c05a5::t_75910f673cd9b6 26,30
+  s_595830e49c05a5::t_503adf83e045fc 26,30
 .github/workflows/ling3-plus-vl-256k-reusable.yml
-  s_595830e49c05a5::t_43510dc47eeb1b 413-414
+  s_595830e49c05a5::t_0d43079519cf4e 413-414
 docs/guides/plus_vl_256k_loss_guard.md
-  s_595830e49c05a5::t_99b540e194ab1a 23
+  s_595830e49c05a5::t_17e99cf62f19f8 23
 docs/guides/plus_vl_bf16_all_gather_tuning.md
-  s_595830e49c05a5::t_40d6bd9787723b 1,3-6,8-15,17-23,25-31,33-38,43,52-57,79-84,91
+  s_595830e49c05a5::t_551f42f0ae705a 1,3-6,8-15,17-23,25-31,33-38,43,52-57,79-84,91
 scripts/ci/ling3_plus_vl_256k_validation.py
-  s_595830e49c05a5::t_3dd1e731b1a8f7 253-254
+  s_595830e49c05a5::t_d4f692378e379b 253-254
 tests/unit/plus_vl_256k_ci_test.py
-  s_595830e49c05a5::t_04511034a45cc5 606,647-649,965,981-982,989,1005-1006,1043-1044,1047,1049,1054,1076,1084-1085,1089-1115
+  s_595830e49c05a5::t_85a977c527971a 606,647-649,965,981-982,989,1005-1006,1043-1044,1047,1049,1054,1076,1084-1085,1089-1115
 tests/unit/vl_256k_nightly_workflow_test.py
-  s_8b422c7b5ec691::t_7f1931dc881e31 140
+  s_8b422c7b5ec691::t_23c9dce8b3d1aa 140
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "15cf0d014f10e6d05beffdcb6f438edcab176ef8",
   "prompts": {},
   "sessions": {
