@@ -1,27 +1,33 @@
-.github/workflows/ling3-plus-vl-256k-fp8.yml
-  s_c1f7a0e85bcb92::t_d86734e42ba2da 15
 .github/workflows/ling3-plus-vl-256k-reusable.yml
-  s_c1f7a0e85bcb92::t_9ce5dd46bc33eb 29
+  s_595830e49c05a5::t_d5ee40cb835e09 29
 .github/workflows/ling3-plus-vl-256k-validation.yml
-  s_c1f7a0e85bcb92::t_acda136c40de8a 19
+  s_595830e49c05a5::t_613a104f57c3ae 19
 docs/guides/plus_vl_bf16_all_gather_tuning.md
-  s_c1f7a0e85bcb92::t_2b9e50fa1af7ef 14-18
+  s_595830e49c05a5::t_d2123c7c4e0f3a 14-18
 tests/unit/plus_vl_256k_ci_test.py
-  s_c1f7a0e85bcb92::t_657717aa1cc02c 565-567,572-573,630-631,1174-1176
+  s_595830e49c05a5::t_06f86ef0f71ad0 565-567,572-573,630-631,1174-1176
 tests/unit/vl_256k_nightly_workflow_test.py
-  s_c1f7a0e85bcb92::t_c509f5a144189b 134
+  s_8b422c7b5ec691::t_8fef9870625999 134
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "858723a3179a5bd7bc76573f7fd3f2275359e5ca",
   "prompts": {},
   "sessions": {
-    "s_c1f7a0e85bcb92": {
+    "s_595830e49c05a5": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a19fec-6f0b-74d3-83f8-afc4cfc0eee6",
-        "model": "gpt-6-astra"
+        "id": "01a23bac-a9f9-7a73-b797-362ada5682e3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    },
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
