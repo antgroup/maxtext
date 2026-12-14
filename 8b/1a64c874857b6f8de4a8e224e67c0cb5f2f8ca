@@ -1,19 +1,19 @@
-src/maxtext/layers/segment_splash.py
-  s_373ee26b3c9709::t_54dbfbeac8c315 459,462-464,572,574-575
-src/dependencies/requirements/requirements.txt
-  s_373ee26b3c9709::t_54dbfbeac8c315 43
 src/dependencies/github_deps/pre_train_deps.txt
   s_373ee26b3c9709::t_54dbfbeac8c315 3
-src/dependencies/requirements/base_requirements/requirements.txt
-  s_373ee26b3c9709::t_54dbfbeac8c315 45
-pyproject.toml
-  s_373ee26b3c9709::t_54dbfbeac8c315 46
+src/dependencies/requirements/requirements.txt
+  s_373ee26b3c9709::t_54dbfbeac8c315 43
 src/dependencies/github_deps/post_train_deps.txt
   s_373ee26b3c9709::t_54dbfbeac8c315 4
+src/maxtext/layers/segment_splash.py
+  s_373ee26b3c9709::t_54dbfbeac8c315 459,462-464,572,574-575
+pyproject.toml
+  s_373ee26b3c9709::t_54dbfbeac8c315 46
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_373ee26b3c9709::t_54dbfbeac8c315 45
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "8b1a64c874857b6f8de4a8e224e67c0cb5f2f8ca",
   "prompts": {},
   "sessions": {

@@ -13,6 +13,7 @@ tests/unit/antvl/lazy_segment_cache_test.py
   s_373ee26b3c9709::t_994eaa60458563 5-6,10,22-47,71-73,82-89,97-99,113,116-117
   s_89c701a292eeab::t_c6b55c7cb1dd33 5-6,10,22-47,71-73,82-89,97-99,113,116-117
   s_89c701a292eeab::t_8acad96223f056 5-6,10,22-47,71-73,82-89,97-99,113,116-117
+  s_d06fb8c0fac291::t_141bf61d134894 5-6,10,22-47,71-73,82-89,97-99,113,116-117
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -41,6 +42,14 @@ tests/unit/antvl/lazy_segment_cache_test.py
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

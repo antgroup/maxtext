@@ -1,0 +1,26 @@
+.github/workflows/ling3-tiny-vl-singlehost.yml
+  s_03dc5d4b63cbd1::t_c57925551fe4c1 52-56,142-158,160
+.github/workflows/ling3_tiny_vl_4chips_reusable.yml
+  s_03dc5d4b63cbd1::t_3b1a15be213a18 128,131,138,140,183
+  s_03dc5d4b63cbd1::t_c57925551fe4c1 20-22,84,129-130,132-137,139,141,221,272,275,294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ee583c91ee9deb01750f44e714121fbfd3b84cc9",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3b1a15be213a18": 11,
+    "t_c57925551fe4c1": 11
+  }
+}

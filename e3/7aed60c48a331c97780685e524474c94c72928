@@ -5,7 +5,7 @@ scripts/reference_metrics_ling3_flash_audio_8k_gpu_335264778.csv
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "e37aed60c48a331c97780685e524474c94c72928",
   "prompts": {},
   "humans": {

@@ -1,21 +1,21 @@
 .github/ci/tiny-vl-csa-1m/recipe.yaml
-  s_89c701a292eeab::t_87593eeb0978a0 6
+  s_89c701a292eeab::t_96ef4756b96ec4 6
 src/maxtext/configs/base.yml
-  s_89c701a292eeab::t_6e93e747da81ec 1425
+  s_89c701a292eeab::t_54f767f723a9b0 1425
 src/maxtext/configs/types.py
-  s_89c701a292eeab::t_1384a14d81600f 3861-3863
+  s_d06fb8c0fac291::t_80e309bf7ec0a8 3861-3863
 src/maxtext/input_pipeline/host_cpu_sharding.py
-  s_89c701a292eeab::t_f75d9cb520b42f 33-35,148-154,180-185,219-231,235-238,250-270,276-281,283,344-351
+  s_89c701a292eeab::t_e4397688d7fd4d 33-35,148-154,180-185,219-231,235-238,250-270,276-281,283,344-351
 src/maxtext/input_pipeline/vl_data_processing.py
-  s_89c701a292eeab::t_da2d35ca45ff34 1929-1943,1965
+  s_d06fb8c0fac291::t_203b5c6444181c 1929-1943,1965
 tests/unit/host_cpu_sharding_test.py
-  s_89c701a292eeab::t_0b604bd19f48f0 187-251
+  s_89c701a292eeab::t_6a997f700a547b 187-251
 tests/unit/ling3_vl_cpu_validation_test.py
-  s_89c701a292eeab::t_1d187193003dc2 1213-1218,1237-1239,1269-1274,1437-1445,1464-1466
+  s_89c701a292eeab::t_fb6d31fd2ad353 1213-1218,1237-1239,1269-1274,1437-1445,1464-1466
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "c78ddad5bc48a6af4c0c9caef14e7267bf40b9d7",
   "prompts": {},
   "sessions": {
@@ -24,6 +24,14 @@ tests/unit/ling3_vl_cpu_validation_test.py
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

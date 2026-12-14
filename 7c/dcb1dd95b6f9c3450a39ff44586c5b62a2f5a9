@@ -9,7 +9,7 @@ src/maxtext/configs/base.yml
   s_373ee26b3c9709::t_bf4ed767130d23 1577
   s_373ee26b3c9709::t_5601270f0e1977 1577
 src/maxtext/input_pipeline/vl_row_placement.py
-  s_373ee26b3c9709::t_bf4ed767130d23 5,9,11,18,22,24,30,32,58,60-62,109,110,125,127-129,131-133,142,212,213,217,218,227,232
+  s_373ee26b3c9709::t_bf4ed767130d23 5,9,11,18,22,24,30,32,58,60-62,109,110,125,127-129,131-133,142,201,208,212,213,217,218,227,232
 src/maxtext/configs/types.py
   s_373ee26b3c9709::t_701782f8230ab2 3692
 src/maxtext/input_pipeline/vl_global_batch.py
