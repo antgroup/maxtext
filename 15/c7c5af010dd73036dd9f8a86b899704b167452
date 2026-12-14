@@ -1,0 +1,41 @@
+tests/unit/antvl/record_pipeline_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 122-133
+tests/unit/vl_global_batch_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 28,133-179
+experiment/tiny-vl-1m-h800-alignment/README.md
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 1-27
+tests/unit/antvl/jsonl_reader_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 305
+tests/unit/antvl/native_processing_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 71,346-411
+tests/unit/mla_segment_splash_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 307-319
+tests/unit/antvl/training_entry_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 411-486
+tests/unit/external_trainer_state_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 1-62
+tests/unit/vocabulary_tiling_gradient_barrier_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 1-110
+tests/unit/constant_learning_rate_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 141-163
+experiment/tiny-vl-1m-h800-alignment/alignment.yaml
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 1-134
+tests/unit/jit_train_compiler_options_test.py
+  s_5d71e4a5e224e3::t_c0ecf891bb25b9 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "15c7c5af010dd73036dd9f8a86b899704b167452",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

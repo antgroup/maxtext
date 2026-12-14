@@ -1,0 +1,37 @@
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_89c701a292eeab::t_f3ab6e6653270d 1235,1238-1239,1241-1242
+  s_89c701a292eeab::t_5efd61802f0828 1200-1205
+  s_89c701a292eeab::t_1de419cc68250d 1178-1199,1206-1209
+  s_89c701a292eeab::t_a64ea4926cc3dd 1236-1237,1240
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_89c701a292eeab::t_dc48793c153335 796-803
+  s_89c701a292eeab::t_15c2785fd47eed 1124-1181,1192,1194-1199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8e6e1876d096de1ff9fb5b20fbaf00253d8a6e3e",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1de419cc68250d": 617,
+    "t_41e94e94b1e81b": 614,
+    "t_570a9500ca60f9": 616,
+    "t_5efd61802f0828": 617,
+    "t_900e6624d07994": 617,
+    "t_a64ea4926cc3dd": 616,
+    "t_b37bb7fc8614f6": 614,
+    "t_dc48793c153335": 616,
+    "t_e6dfc9d6b60c84": 614,
+    "t_f3ab6e6653270d": 616
+  }
+}

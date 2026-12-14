@@ -1,0 +1,25 @@
+scripts/ci/ling_loss_validation_preflight.py
+  s_733bc7b720b38a::t_002595b88f9010 11-12,59-65
+  s_733bc7b720b38a::t_75c58b3a2ac3c3 44-50,67,70-71
+tests/unit/tiny_vl_ci_review_test.py
+  s_733bc7b720b38a::t_75c58b3a2ac3c3 221-248,261-265
+  s_733bc7b720b38a::t_002595b88f9010 249-260
+scripts/alignment/vl_config.py
+  s_733bc7b720b38a::t_002595b88f9010 4-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "51fea447b6fcd8af28cbf71ce1253d2b1d8fa3cc",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

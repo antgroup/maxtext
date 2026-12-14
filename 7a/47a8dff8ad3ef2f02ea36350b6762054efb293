@@ -1,0 +1,29 @@
+src/maxtext/experimental/rl/grpo_trainer.py
+  s_0e9fa4c8cce281::t_8a6abf336663b0 692-694,830
+src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
+  s_0e9fa4c8cce281::t_f93ccfaa1bad42 78,84,109
+src/maxtext/trainers/pre_train/train.py
+  s_0e9fa4c8cce281::t_1c77f9499d024e 1339-1340,1358,1434
+src/maxtext/trainers/pre_train/train_compile.py
+  s_0e9fa4c8cce281::t_d24cf574f348bb 33,120,221,301
+src/maxtext/utils/maxtext_utils.py
+  s_0e9fa4c8cce281::t_0ba423d2e96a55 129-139,278,295-299
+src/maxtext/utils/train_utils.py
+  s_0e9fa4c8cce281::t_b8af3cc0ec5126 99-101,138-148,170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7a47a8dff8ad3ef2f02ea36350b6762054efb293",
+  "prompts": {},
+  "sessions": {
+    "s_0e9fa4c8cce281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e88f-3f38-74d3-b2c4-f899efef3c44",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

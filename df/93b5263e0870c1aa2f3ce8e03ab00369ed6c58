@@ -1,0 +1,45 @@
+tools/antsft/VALIDATION.md
+  s_18a3fe0cec2f3a::t_bd5c541f40c3bc 1-22
+tests/unit/sft/antsft_validation_policy_test.py
+  s_18a3fe0cec2f3a::t_bd5c541f40c3bc 58-66,84-91
+  s_18a3fe0cec2f3a::t_b622adbefcb13b 1-4,6-12,14-57,67-75,79-83,92-100,112-139,145-154
+  s_18a3fe0cec2f3a::t_fe37ae5882017d 5,13,101-111,140-144
+  s_18a3fe0cec2f3a::t_f436c211e15ba1 76-78
+tools/antsft/README.md
+  s_18a3fe0cec2f3a::t_d4b73feac6eb54 44,51,59-74
+  s_18a3fe0cec2f3a::t_6270a730c0842e 75
+tools/antsft/prepare_data.py
+  s_18a3fe0cec2f3a::t_d4b73feac6eb54 13,42,63
+src/maxtext/input_pipeline/antsft/config.py
+  s_18a3fe0cec2f3a::t_255e2355db0f4f 5-6,21,38-39
+src/maxtext/input_pipeline/antsft/converter.py
+  s_18a3fe0cec2f3a::t_323f951b61f5b4 6,51-79,93-96,114-115,119-120,128-129
+src/maxtext/input_pipeline/antsft/encoder.py
+  s_18a3fe0cec2f3a::t_34422740ca95de 21,23
+src/maxtext/input_pipeline/antsft/index_builder.py
+  s_18a3fe0cec2f3a::t_69a1ba8f51d40a 178
+src/maxtext/input_pipeline/antsft/indexed.py
+  s_18a3fe0cec2f3a::t_3a55e043a6d815 197-198,258
+src/maxtext/input_pipeline/antsft/normalization.py
+  s_18a3fe0cec2f3a::t_9410ba493de836 30,110
+src/maxtext/input_pipeline/antsft/preprocessing.py
+  s_18a3fe0cec2f3a::t_518b3b7073521e 110
+src/maxtext/input_pipeline/antsft/streaming.py
+  s_18a3fe0cec2f3a::t_538c4194bff7e6 220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "df93b5263e0870c1aa2f3ce8e03ab00369ed6c58",
+  "prompts": {},
+  "sessions": {
+    "s_18a3fe0cec2f3a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a208c8-c3a8-77d2-996e-f41aed4d4b71",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

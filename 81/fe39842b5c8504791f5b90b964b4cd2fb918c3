@@ -1,0 +1,14 @@
+src/maxtext/tools/hlo/analysis/fusion.cc
+  h_44a71ae2c427b5 842-843
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "81fe39842b5c8504791f5b90b964b4cd2fb918c3",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

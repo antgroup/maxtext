@@ -1,0 +1,28 @@
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_373ee26b3c9709::t_c2716da689502a 505-507,516,585
+  h_44a71ae2c427b5 505-507,516,585
+tests/unit/vl_256k_nightly_workflow_test.py
+  h_44a71ae2c427b5 4-6,59-61,63-90,103-104,114,128
+  h_44a71ae2c427b5 114,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e267ca363d458896bde10e0873b2f6abb8cdaddb",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

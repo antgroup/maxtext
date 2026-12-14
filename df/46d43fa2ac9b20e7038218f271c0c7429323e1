@@ -1,0 +1,71 @@
+src/maxtext/common/data_loader.py
+  s_373ee26b3c9709::t_46f8d98bd8bb42 110,112,114,116
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_adad92c3155a23 1410,1416-1417
+src/maxtext/configs/types.py
+  s_89c701a292eeab::t_ca075a1992b681 3687-3691,3733-3735,3742-3743
+src/maxtext/input_pipeline/antvl/cache_lifecycle.py
+  s_373ee26b3c9709::t_aae2f2d2305055 40,48-51
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_89c701a292eeab::t_8e727539e9b458 349-351,353,378-399
+src/maxtext/input_pipeline/antvl/preprocessing_coordinator.py
+  s_89c701a292eeab::t_b8cdc0b46af839 10,29,50-57,61,68-69,121,159-172,179-180,185-187,189-190,222,227-228,235-236,260-265
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_89c701a292eeab::t_e73b3962d32246 260,266,324,327,335-336,423
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_89c701a292eeab::t_471a0c42a3257f 64-70,74-95,254-255,259,275-278,280,283,287,289-298
+src/maxtext/input_pipeline/synthetic_data_processing.py
+  s_373ee26b3c9709::t_f24d0cec3bf02e 121,123-124
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_89c701a292eeab::t_9e31aee175dcb8 34,356,368-374,719-735,737,835,982,993-995,1373,1480,1483-1492,1511-1513,1516-1517,1553-1572,1575-1578,1580-1581,1583,1590,1596,1662,1666-1672,1674-1679,1693,1697-1698,1700,1816,1954,1957,1960-1972,1976,1987,1991-1996,2103-2104,2164-2165,2193,2202-2204,2379,2395-2400,2446-2447
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_89c701a292eeab::t_708158e870ec83 513-532
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_373ee26b3c9709::t_5ebd76230a3f27 144,149-157,202
+tests/unit/antvl/global_placement_simulation_test.py
+  s_89c701a292eeab::t_2e83935bed447f 182-184,187-188,190-192,198-199,202
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_89c701a292eeab::t_b3372f96e7a6ab 1-168
+tests/unit/antvl/offline_pack_test.py
+  s_89c701a292eeab::t_4d17262ecc881a 340
+tests/unit/antvl/planner_placement_test.py
+  s_373ee26b3c9709::t_8671e406c146ba 91-94,96,99,106,110-111,114,125,127,173
+tests/unit/host_cpu_sharding_test.py
+  s_89c701a292eeab::t_3ad38748fa1ad5 90,94-95,101,103-119,122-127
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_89c701a292eeab::t_abe510d0df514c 1084,1108,1224
+tests/unit/vit_tile_balance_test.py
+  s_373ee26b3c9709::t_289043ecd8cf87 341
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_91dfdd8ceb71c0 9-99,127-129,147,172,234-235,259,290-291,293-296
+tests/unit/vl_exchange_table_build_test.py
+  s_373ee26b3c9709::t_d0f83aad54002d 31
+tests/unit/vl_grouped_ga_packing_test.py
+  s_373ee26b3c9709::t_db92969caa5618 70-73
+tests/unit/vl_ratio_dataset_test.py
+  s_373ee26b3c9709::t_45f521a1621f50 149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "df46d43fa2ac9b20e7038218f271c0c7429323e1",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

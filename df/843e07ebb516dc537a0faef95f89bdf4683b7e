@@ -1,0 +1,21 @@
+src/maxtext/configs/base.yml
+  s_373ee26b3c9709::t_e7ce9ca0b153fa 1408,1416
+src/maxtext/configs/types.py
+  s_373ee26b3c9709::t_08a13caaa76601 3677-3678,3729-3730
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "df843e07ebb516dc537a0faef95f89bdf4683b7e",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

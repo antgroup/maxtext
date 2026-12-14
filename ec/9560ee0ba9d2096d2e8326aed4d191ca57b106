@@ -1,0 +1,52 @@
+tests/unit/latent_moe_powlu_test.py
+  s_e12f4bf7a14331::t_601bc62b9218d6 296-307
+tests/unit/conversion_abstract_trace_overrides_test.py
+  s_e12f4bf7a14331::t_601bc62b9218d6 15,19-20,23-24,64-80,88-101
+  s_e12f4bf7a14331::t_cfb3647ac1c4d3 81-87
+tests/unit/dcp_restore_e2e_driver.py
+  s_e12f4bf7a14331::t_601bc62b9218d6 115,122-124,347-348
+  s_e12f4bf7a14331::t_1392e6513594f4 56,148
+src/maxtext/checkpoint_conversion/fullstate/ling3_source.py
+  s_e12f4bf7a14331::t_74ca65f0f94a5d 49,382-383
+src/maxtext/checkpoint_conversion/fullstate/orbax_frontend.py
+  s_e12f4bf7a14331::t_20ab63ca4da2d4 65,359-366
+src/maxtext/checkpoint_conversion/rechunk_checkpoint.py
+  s_e12f4bf7a14331::t_ab6c5c26ac4126 120,138-139
+src/maxtext/checkpoint_conversion/to_maxtext.py
+  s_e12f4bf7a14331::t_690e60a903229f 75,323-324,326-327
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  s_e12f4bf7a14331::t_18cae9593a6da7 80,1550-1551
+src/maxtext/checkpoint_conversion/utils/utils.py
+  s_e12f4bf7a14331::t_3c2dd5ed9c9b9c 115-117
+src/maxtext/common/abstract_gmm.py
+  s_e12f4bf7a14331::t_d95534e8c27bf7 1-29
+src/maxtext/kernels/megablox/ops.py
+  s_e12f4bf7a14331::t_8146f43c9b6e01 25,434-437
+src/maxtext/layers/moe.py
+  s_e12f4bf7a14331::t_3a6577c0092f85 32,1681-1682
+src/maxtext/models/deepseek_batchsplit.py
+  s_e12f4bf7a14331::t_f27f5250a0b83c 26,990-991
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ec9560ee0ba9d2096d2e8326aed4d191ca57b106",
+  "prompts": {},
+  "sessions": {
+    "s_e12f4bf7a14331": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e368-b8d4-7673-a24d-e7279b491b3e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1392e6513594f4": 26,
+    "t_601bc62b9218d6": 26,
+    "t_7eab02881638d4": 26,
+    "t_cfb3647ac1c4d3": 26,
+    "t_ee46fb2553cdfd": 22
+  }
+}

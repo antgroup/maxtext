@@ -1,0 +1,20 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  h_2210e1c7d72f1d 74,124,198-295
+scripts/ci/tiny_vl_capacity_perf.py
+  h_2210e1c7d72f1d 1-489
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  h_2210e1c7d72f1d 408
+tests/unit/tiny_vl_capacity_perf_test.py
+  h_2210e1c7d72f1d 1-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "afb30f11892a6d24792829f5338e1b1d8b4195ca",
+  "prompts": {},
+  "humans": {
+    "h_2210e1c7d72f1d": {
+      "author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

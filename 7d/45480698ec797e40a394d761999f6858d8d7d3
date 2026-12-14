@@ -1,0 +1,82 @@
+tests/unit/hlo/hlo_dcn_combine_plan_test.py
+  h_44a71ae2c427b5 7-8,14,16,213-266,393-432
+  h_44a71ae2c427b5 267,433
+  s_328d9f0c74549c::t_1516d0a6c6614d 267,433
+src/maxtext/tools/hlo/pipeline/dcn_region.h
+  h_44a71ae2c427b5 46
+tests/unit/hlo/hlo_dcn_conflicts_test.py
+  h_44a71ae2c427b5 115-132
+  h_44a71ae2c427b5 35,54-55,57-62,94,133
+  s_9128c46ba57206::t_5593eab84e2e99 35,54-55,57-62,94,133
+src/maxtext/tools/hlo/analysis/hlo_semantics.cc
+  h_44a71ae2c427b5 571-578,580-582,584-592,595-596
+  h_44a71ae2c427b5 550-570
+  s_328d9f0c74549c::t_78530f4eeae60e 550-570
+src/maxtext/tools/hlo/pipeline/storage_analysis.cc
+  h_44a71ae2c427b5 94-114
+tests/unit/hlo/hlo_dcn_writeback_test.py
+  h_44a71ae2c427b5 549-595
+  h_44a71ae2c427b5 596
+  s_9128c46ba57206::t_ec7db2ae3002fa 596
+tests/unit/hlo/hlo_ab_pipeline_policy_test.py
+  h_44a71ae2c427b5 184-303
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_gather_chain.cc
+  h_44a71ae2c427b5 3-4,59
+  h_44a71ae2c427b5 28-34,62-63
+  s_328d9f0c74549c::t_fff17576d313e4 28-34,62-63
+tests/unit/hlo/hlo_dcn_admission_test.py
+  h_44a71ae2c427b5 163,194-207,209-215,217-249
+  h_44a71ae2c427b5 216
+  s_9128c46ba57206::t_bec2e593d02821 216
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_conflicts.cc
+  h_44a71ae2c427b5 37-40,80-82,84,118
+  h_44a71ae2c427b5 32,41,74-75,83,105-109,121,126-130
+  s_9128c46ba57206::t_132da587454bad 32,41,74-75,83,105-109,121,126-130
+tests/unit/hlo/oracles/collectives.py
+  h_44a71ae2c427b5 1,7-8,13,145-146,235
+  h_44a71ae2c427b5 236
+  s_328d9f0c74549c::t_a43e310ac12ae6 236
+src/maxtext/tools/hlo/pipeline/state.h
+  h_44a71ae2c427b5 102-104
+src/maxtext/tools/hlo/pipeline/dcn_region.cc
+  h_44a71ae2c427b5 165-168,170-179,181-184,188,190,192-225,227,264-265,312-314
+src/maxtext/tools/hlo/analysis/hlo_semantics.h
+  h_44a71ae2c427b5 76-77
+  h_44a71ae2c427b5 63-71
+  s_328d9f0c74549c::t_85a75a867c688c 63-71
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
+  h_44a71ae2c427b5 1213-1217,1219-1220
+  s_328d9f0c74549c::t_6ad060bad2df58 1213-1217,1219-1220
+tests/unit/hlo/dcn_conflicts_probe.cc
+  h_44a71ae2c427b5 41-44
+  s_9128c46ba57206::t_d8d9474334f7af 41-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7d45480698ec797e40a394d761999f6858d8d7d3",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

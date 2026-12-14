@@ -1,0 +1,29 @@
+tests/unit/configs_value_test.py
+  s_1902a5d2fa0267::t_6cc780ea0c1dc9 42,102-108
+  s_1902a5d2fa0267::t_14f758f2efd4b3 109
+tests/unit/moe_test.py
+  s_1902a5d2fa0267::t_6cc780ea0c1dc9 544,644,1912,1918,1957
+tests/unit/joint_weight_gradient_scatter_test.py
+  s_1902a5d2fa0267::t_1842dda36d846d 19,139,141
+  s_1902a5d2fa0267::t_158a5603fbf300 17-18,51
+  s_1902a5d2fa0267::t_39c3c8256696c0 61-66,84-86,100-106,115-117,129-134,157,161,165-169,186,189,195-199
+  s_1902a5d2fa0267::t_4c5c5f1f682c94 140
+  s_1902a5d2fa0267::t_6cc780ea0c1dc9 1-16,20-50,52-60,67-83,87-99,107-114,118-128,135-138,142-156,158-160,162-164,170-185,187-188,190-194,200-202,221-223
+  s_1902a5d2fa0267::t_eb348879d13c07 203-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ad28491d0344d36e40f3d3f145f6b5c5e54663df",
+  "prompts": {},
+  "sessions": {
+    "s_1902a5d2fa0267": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a186ee-4cc2-7b23-a7b7-9c65987f62a9",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

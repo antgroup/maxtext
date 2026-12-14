@@ -1,0 +1,19 @@
+src/maxtext/layers/dsa_production.py
+  s_36234cb741fedc::t_9ba9857086db17 409,454,462
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "393e5792ef7ee5c879e4ec626a79974bee8e0b67",
+  "prompts": {},
+  "sessions": {
+    "s_36234cb741fedc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20726-00b5-7fb0-97da-d4a6dbd9c624",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

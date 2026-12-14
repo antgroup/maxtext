@@ -1,0 +1,21 @@
+src/maxtext/models/ling3_vl.py
+  s_89c701a292eeab::t_e38ad44163b230 192-194
+tests/unit/ling3_vl_frame_alignment_test.py
+  s_89c701a292eeab::t_e38ad44163b230 15-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2927c7227698e729297bd9a099b99cf207ac37cb",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

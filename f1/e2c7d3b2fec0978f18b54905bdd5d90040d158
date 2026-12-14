@@ -1,0 +1,31 @@
+tests/unit/plus_vl_256k_ci_test.py
+  s_373ee26b3c9709::t_390c99928040cc 1138
+.github/ci/hlo/ling3-plus-vl-256chips-256k.yml
+  s_373ee26b3c9709::t_d287f1d9810e0c 54
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_89c701a292eeab::t_9026778d860cbf 335
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f1e2c7d3b2fec0978f18b54905bdd5d90040d158",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

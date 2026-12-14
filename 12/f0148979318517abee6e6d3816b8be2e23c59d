@@ -1,0 +1,29 @@
+scripts/submit/hf_watcher.py
+  s_89c701a292eeab::t_07899d0ef1171c 17,159-161,163-164
+scripts/submit/hf_watcher_test.py
+  s_89c701a292eeab::t_f13f132778c835 79-102
+src/maxtext/checkpoint_conversion/utils/hf_publish.py
+  s_89c701a292eeab::t_f06f95adae35bb 423-434
+src/maxtext/checkpoint_conversion/utils/ling3_csa.py
+  s_89c701a292eeab::t_a9c29cc969b32b 20,23-61
+src/maxtext/common/configuration_ling3_vl_csa.py
+  s_89c701a292eeab::t_403a01fe193d9e 1-42
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_89c701a292eeab::t_9cb0c044dcb7b1 267-274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "12f0148979318517abee6e6d3816b8be2e23c59d",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

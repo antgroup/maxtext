@@ -1,0 +1,18 @@
+src/maxtext/input_pipeline/_lazy_datasource.py
+  h_4eaa2209a71a46 731
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  h_4eaa2209a71a46 191
+tests/unit/antvl/nlp_sharing_test.py
+  h_4eaa2209a71a46 192,202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7fba0eda33c0789edb046d06f3a3a075b67fa073",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

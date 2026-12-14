@@ -1,0 +1,19 @@
+scripts/ci/central_vl_sft/render.py
+  s_888208fa793605::t_73db609c399052 34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "391a0d613bcee1adf787c92da6529ae8e7aaa7f6",
+  "prompts": {},
+  "sessions": {
+    "s_888208fa793605": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20cdf-9cf3-7443-94fa-f3efba97117e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

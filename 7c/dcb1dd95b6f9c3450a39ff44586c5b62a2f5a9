@@ -1,0 +1,49 @@
+tests/unit/vl_global_placement_test.py
+  s_373ee26b3c9709::t_bf4ed767130d23 405
+tests/unit/vl_global_batch_test.py
+  s_373ee26b3c9709::t_bf4ed767130d23 1057-1058
+  s_373ee26b3c9709::t_152773a22c4a76 1057-1058
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_373ee26b3c9709::t_bf4ed767130d23 228
+src/maxtext/configs/base.yml
+  s_373ee26b3c9709::t_bf4ed767130d23 1577
+  s_373ee26b3c9709::t_5601270f0e1977 1577
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_bf4ed767130d23 5,9,11,18,22,24,30,32,58,60-62,109,110,125,127-129,131-133,142,212,213,217,218,227,232
+src/maxtext/configs/types.py
+  s_373ee26b3c9709::t_701782f8230ab2 3692
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_0a945d5a803baa 959,984-998,1002,1026,1065-1072
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_4b33c5f41b33b5 1367
+  s_373ee26b3c9709::t_ac95508495fc88 1448,1451-1455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7cdcb1dd95b6f9c3450a39ff44586c5b62a2f5a9",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+.github/ci/air-vl-csa-1m/README.md
+  s_5701b95c35c394::t_492f67f5c2f8a5 13-14
+tests/unit/csa_1m_training_logs_test.py
+  s_5701b95c35c394::t_787ba8105c35ae 1-79
+.github/workflows/ling3-vl-csa-1m-reusable.yml
+  s_5701b95c35c394::t_492f67f5c2f8a5 189-192,197-206
+scripts/ci/wait_for_sft_job.py
+  s_5701b95c35c394::t_492f67f5c2f8a5 5,10-37,44,50-63,66-68,89-96,111,113-115
+  s_5701b95c35c394::t_787ba8105c35ae 38-43,45-49
+scripts/ci/plus_vl_enhance_ci.py
+  s_5701b95c35c394::t_492f67f5c2f8a5 30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "febce7b86147fea218fcdea8fff1facfbd2ea4f4",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_5d71e4a5e224e3::t_d0dcaff63778b1 236-246,249-253,255-259,1062
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_5d71e4a5e224e3::t_d0dcaff63778b1 22,878,897,931,1209,1232-1233,1398
+experiment/tiny-vl-1m-h800-alignment/README.md
+  s_5d71e4a5e224e3::t_d0dcaff63778b1 3,8,17
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_d0dcaff63778b1 1971,1981
+experiment/tiny-vl-1m-h800-alignment/alignment.yaml
+  s_5d71e4a5e224e3::t_d0dcaff63778b1 114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "26c9b7e28f4211db032372fbfb95ddfbf44a9584",
+  "prompts": {},
+  "sessions": {
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

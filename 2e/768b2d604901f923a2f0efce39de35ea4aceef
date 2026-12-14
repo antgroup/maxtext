@@ -1,0 +1,19 @@
+.github/ci/flash-vl-256k-hybrid-fp8-central-r2-train-config.yaml
+  s_2e514483d1d65b::t_5956b4adcee11f 1-2163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2e768b2d604901f923a2f0efce39de35ea4aceef",
+  "prompts": {},
+  "sessions": {
+    "s_2e514483d1d65b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2017f-4642-7c62-9cb7-99601a2b89c9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

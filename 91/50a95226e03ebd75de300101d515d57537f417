@@ -1,0 +1,33 @@
+.github/ci/unit-tests-cpu-jobset.yaml
+  s_36234cb741fedc::t_ab082f27f1f28b 114,129
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_36234cb741fedc::t_667412157aab23 54,78-82,144,167-168,314-333
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_36234cb741fedc::t_c941d37ec880bb 95-96,122,148,157-158,161,164-171,174,186-196,205-230
+src/maxtext/input_pipeline/antvl/offline_pack_indexed_record.py
+  s_36234cb741fedc::t_0a1d6f166a1c01 138,146-148,189-201,251-252,255-257,271-276,367-368,406,408-409,720-721,724
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_36234cb741fedc::t_793379c68dbc38 241-243,255-258
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_36234cb741fedc::t_59be7ae6bc2673 65
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_36234cb741fedc::t_80f37aa3cd1afa 1501,1882,1885-1888,1893,1899,1908,1914-1915,2301-2302,2349-2350
+tests/unit/antvl/offline_pack_test.py
+  s_36234cb741fedc::t_089e4859159595 334-434
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9150a95226e03ebd75de300101d515d57537f417",
+  "prompts": {},
+  "sessions": {
+    "s_36234cb741fedc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20726-00b5-7fb0-97da-d4a6dbd9c624",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

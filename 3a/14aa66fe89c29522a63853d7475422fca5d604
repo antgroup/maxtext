@@ -1,0 +1,63 @@
+pyproject.toml
+  s_268238866b6f5b::t_db942a33641d9a 42-44,48
+tests/unit/mla_segment_splash_test.py
+  s_268238866b6f5b::t_a7a1b559606485 1-555
+src/maxtext/utils/vocabulary_tiling.py
+  s_268238866b6f5b::t_a7a1b559606485 30,41-42,59-60,62-64,120,133-134,173,176,179-180,191,196-197,257,264,271-272,274-401
+src/maxtext/layers/attention_op.py
+  s_268238866b6f5b::t_a7a1b559606485 1129,1340-1341,1514-1517,1525-1535,1571-1581,1699,1937-1938,1940,1945-1950,1961,1990
+tests/unit/segment_splash_test.py
+  s_268238866b6f5b::t_436307bfe6d1f9 3-5,8,26-30,73-79,114-120,149-152,154-160,252-258,275-276,342-347,378-1050
+docs/guides/ling3_vl_vision_attention.md
+  s_268238866b6f5b::t_429263c11de9de 40-54
+docs/guides/mla_segment_tile_skip.md
+  s_268238866b6f5b::t_70eee419363fef 1-52
+src/maxtext/configs/base.yml
+  s_268238866b6f5b::t_6dec9d43ef4024 1325-1328,1337-1338,1450-1452
+src/maxtext/configs/models/ling3-tiny-vl.yml
+  s_268238866b6f5b::t_2edeae540bc050 169-193
+src/maxtext/configs/types.py
+  s_268238866b6f5b::t_4bf6190df926da 752-757,3363,3372-3391,4786-4792,4794-4795,4797-4798,4802,4822
+src/maxtext/layers/decoders.py
+  s_268238866b6f5b::t_2c966c3d368011 1162-1166
+src/maxtext/layers/multi_token_prediction.py
+  s_268238866b6f5b::t_01ee1a9572a761 527-542,551-554,580-581
+src/maxtext/layers/segment_splash.py
+  s_268238866b6f5b::t_59fa60f1d9349f 1,9,22-64,78,88-100,127,138-141,153,171-178,186-252,254,256,258,264,268-313,321-322,332-333,342,362-366,389,398-400,407-427,430,435-439,506-626,628-781,784-795,807-808,815-828
+src/maxtext/models/ling3_vl.py
+  s_268238866b6f5b::t_12514db6366254 122-144,583-634,786-789,959-968,977-979
+src/maxtext/models/models.py
+  s_268238866b6f5b::t_2ba77fd676bb6a 239-248
+src/maxtext/trainers/pre_train/train.py
+  s_268238866b6f5b::t_a1f2a04856e87d 96-134,473-482,484-508,664-667,859
+src/maxtext/utils/gradient_barrier.py
+  s_268238866b6f5b::t_219b79560f1d8b 1-51
+tests/unit/ling3_vl_frame_alignment_test.py
+  s_268238866b6f5b::t_8720d40c2849cc 1-122
+tests/unit/vocabulary_tiling_gradient_barrier_test.py
+  s_268238866b6f5b::t_a29adffd993de4 1-110
+tests/unit/vocabulary_tiling_head_params_test.py
+  s_268238866b6f5b::t_f5fea36960ed8f 1-63
+tests/unit/vocabulary_tiling_mtp_e2e_test.py
+  s_268238866b6f5b::t_174f191b74dbac 1-215
+tests/unit/vocabulary_tiling_mtp_test.py
+  s_268238866b6f5b::t_f60742d448a49d 1-103
+tests/unit/vocabulary_tiling_weights_test.py
+  s_268238866b6f5b::t_9ecc79f658bcf3 4,9,48-51,81-82,93-205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3a14aa66fe89c29522a63853d7475422fca5d604",
+  "prompts": {},
+  "sessions": {
+    "s_268238866b6f5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

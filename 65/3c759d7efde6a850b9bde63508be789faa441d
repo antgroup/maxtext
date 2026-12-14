@@ -1,0 +1,22 @@
+tests/unit/dcp_restore_e2e_driver.py
+  s_e12f4bf7a14331::t_8fab6184943be2 41,50,131,151-161,167-176,182,389-390
+  s_e12f4bf7a14331::t_0ff2e917afd575 179-181
+  s_e12f4bf7a14331::t_25768aadc98374 163
+  s_e12f4bf7a14331::t_13fca631bc74cb 177-178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "653c759d7efde6a850b9bde63508be789faa441d",
+  "prompts": {},
+  "sessions": {
+    "s_e12f4bf7a14331": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e368-b8d4-7673-a24d-e7279b491b3e",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+.github/ci/tiny-vl-csa-256k/a8.yaml
+  h_4eaa2209a71a46 31-44,49
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  h_4eaa2209a71a46 1,29,47,119,150
+src/maxtext/input_pipeline/antvl/config.py
+  h_4eaa2209a71a46 241-244
+src/maxtext/input_pipeline/antvl/materialize.py
+  h_4eaa2209a71a46 73,82-83,192-197
+src/maxtext/input_pipeline/antvl/media_processor.py
+  h_4eaa2209a71a46 197
+tests/unit/antvl/gpu_cp_padding_loss_test.py
+  h_4eaa2209a71a46 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e25fcd4ae4750f046eaba75aa8d74fa0046dfa52",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

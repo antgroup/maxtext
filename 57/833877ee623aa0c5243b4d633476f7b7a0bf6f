@@ -1,0 +1,19 @@
+.github/ci/unit-tests-jobset.yaml
+  s_038f17488c7cc1::t_13746c090336cf 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "57833877ee623aa0c5243b4d633476f7b7a0bf6f",
+  "prompts": {},
+  "sessions": {
+    "s_038f17488c7cc1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e0b-e7fa-7482-9db3-1f21e60520c5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

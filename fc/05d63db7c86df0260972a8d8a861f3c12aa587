@@ -1,0 +1,27 @@
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_cb3a0bb649feda::t_12185427e2ebd1 66-71
+tests/unit/plus_vl_enhance_ci_test.py
+  s_cb3a0bb649feda::t_12185427e2ebd1 4,23-57
+  s_cb3a0bb649feda::t_b5d318a16f3e04 58-68
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_cb3a0bb649feda::t_c6c1e57fbfa8a5 56-60,62,64,69-76,85
+scripts/ci/plus_vl_enhance_ci.py
+  s_cb3a0bb649feda::t_c6c1e57fbfa8a5 193-210,212-216,219-227,229-230,247-248,275-280
+  s_cb3a0bb649feda::t_df4cb5a6c134e0 211,217-218,228
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fc05d63db7c86df0260972a8d8a861f3c12aa587",
+  "prompts": {},
+  "sessions": {
+    "s_cb3a0bb649feda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a99a-a8b5-7aa2-b7e9-ffcce8fa3438",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

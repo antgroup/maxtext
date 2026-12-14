@@ -1,0 +1,26 @@
+docs/performance/vit-tiers-partial-offload.md
+  h_4eaa2209a71a46 1-25,46
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1018-1020,1651-1652,3256-3257,3804,3865
+src/maxtext/layers/quantizations.py
+  h_4eaa2209a71a46 835-854,1030
+src/maxtext/layers/vit_tier_offload.py
+  h_4eaa2209a71a46 17-18,36-38,47
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 669-673,1219-1227,1838-1839,1841-1843,1851,1914,1952-1957,1961-1966,2111-2112,2119-2122,2126-2127,2135,2145-2148,2152
+tests/unit/fp8_replica_local_test.py
+  h_4eaa2209a71a46 45,150-166,176,187
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 20,365-376,503,518,521,528,919,921-923,934,936-941,947,950,952-962,964-965,969,982,984-991,998-1008,1016,1018,1020-1022,1030,1033-1045,1047-1054,1056-1058,1064-1073
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ff6797a964710a155cf30a2118f09e2e22fd057a",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

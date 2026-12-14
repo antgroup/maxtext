@@ -1,0 +1,35 @@
+tests/unit/router_algorithm_metrics_test.py
+  s_aeedad74236bea::t_98ec07fdbd5704 29,919,923-944
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_d06fb8c0fac291::t_af87a1b9fb6935 38,43,262-270,272,274-277,295-297
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b4e6a846e22f9c18f2a20bb14afe92d84b34eff5",
+  "prompts": {},
+  "sessions": {
+    "s_aeedad74236bea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f67-f736-7c52-a5ba-b3aa5be7b561",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_449c35de46bed4": 8,
+    "t_72a13926aa6d02": 849,
+    "t_98ec07fdbd5704": 8,
+    "t_a36c728c842460": 8
+  }
+}

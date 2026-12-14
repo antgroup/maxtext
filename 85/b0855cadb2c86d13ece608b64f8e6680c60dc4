@@ -1,0 +1,16 @@
+src/maxtext/tools/hlo/analysis/fusion.cc
+  h_44a71ae2c427b5 826-845
+tests/unit/hlo/hlo_fusion_slicing_test.py
+  h_44a71ae2c427b5 371-390
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "85b0855cadb2c86d13ece608b64f8e6680c60dc4",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+.github/ci/hlo/ling3-plus-vl-256chips-256k.yml
+  s_9884f58158fb21::t_e3f9bfc5023fa2 54
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_89c701a292eeab::t_0e1fe2f36c83ff 438
+.github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
+  s_373ee26b3c9709::t_c68cd388e86d31 415
+tests/unit/tiny_vl_ci_review_test.py
+  s_89c701a292eeab::t_27bad30f8254b4 92,163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "11e2b2dc5afb091755236448ccc5c7ab6fa571cf",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9884f58158fb21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e459-07ab-7f73-bdcb-8519cec4355c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

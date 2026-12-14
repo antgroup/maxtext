@@ -1,0 +1,20 @@
+docs/guides/loss_spike_diagnostics.md
+  h_4eaa2209a71a46 93,102-103
+src/maxtext/utils/loss_spike_metrics.py
+  h_4eaa2209a71a46 192,262-266
+tests/unit/ling3_tiny_vl_e768_loss_validation_test.py
+  h_4eaa2209a71a46 27-28,66
+tests/unit/loss_spike_metrics_test.py
+  h_4eaa2209a71a46 56-57,84-86,89-125,548-549
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "48fc887922ceb0f3fb3dcffbb86b8da2fb40371f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

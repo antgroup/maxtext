@@ -1,0 +1,28 @@
+docs/guides/ling3_vit_frame_cp.md
+  s_268238866b6f5b::t_5ba9ad010c20a2 22-30
+src/maxtext/multimodal/vision_frame_cp.py
+  s_268238866b6f5b::t_ccee888a20a04f 47-49
+  s_268238866b6f5b::t_462ca4791a1d23 1-46,50-105
+benchmarks/vision_frame_cp_benchmark.py
+  s_268238866b6f5b::t_9baa18f5be39f7 154-166
+  s_268238866b6f5b::t_d2e921072c0e19 1-54,61-77,80-100,131-132,137-138,152-153,168-171,174-196,199-202,206,230-241,243-248,254-255,260-265,271,276-277,280,283-302,304,307-311,315,322-325
+  s_268238866b6f5b::t_ce5a2fcfd2de60 55-60,101-123,128-130,139-146,148,150-151,167,197-198,203-205,207-211,216-229,249-253,256-259,266-270,272-275,278-279,281-282,303,305-306,312-314,316-321
+  s_268238866b6f5b::t_5c12ffd4ee774e 133-136,147,149,172-173,212-215,242
+  s_268238866b6f5b::t_70d6aa14cfc694 78-79,124-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "60c1903e27c488edb182090f05716f2aa1804492",
+  "prompts": {},
+  "sessions": {
+    "s_268238866b6f5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

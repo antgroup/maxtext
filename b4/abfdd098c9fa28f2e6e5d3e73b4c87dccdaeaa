@@ -1,0 +1,31 @@
+third_party/optax_muon/_muon.py
+  s_501e97eb3c7007::t_a7d91458e72c86 1108-1109,1125-1141,1161,1362,1384,1396,1403,1432,1452,1477,1563,1695,1747,1920,2108,2386
+src/maxtext/layers/multi_token_prediction.py
+  s_501e97eb3c7007::t_b4e83ffc202326 260-261,383-384
+src/maxtext/layers/nnx_wrappers.py
+  s_bcba157c7163ca::t_f39bb82442f26a 173-195,261,298-302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b4abfdd098c9fa28f2e6e5d3e73b4c87dccdaeaa",
+  "prompts": {},
+  "sessions": {
+    "s_501e97eb3c7007": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fc14-f061-73d0-ba25-a9b467c26116",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    },
+    "s_bcba157c7163ca": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d406-8d72-73d0-9cd0-19bf6eedaeae",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

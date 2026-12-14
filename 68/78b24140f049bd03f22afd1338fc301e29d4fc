@@ -1,0 +1,31 @@
+src/maxtext/models/ling3_vl.py
+  s_373ee26b3c9709::t_40c9ab86d18374 1188-1189
+  s_89c701a292eeab::t_aafccec3eb264d 1173-1174
+tests/unit/ling3_vl_failed_frames_test.py
+  s_373ee26b3c9709::t_40c9ab86d18374 68
+  s_89c701a292eeab::t_a1a83549b77f7d 46-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6878b24140f049bd03f22afd1338fc301e29d4fc",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

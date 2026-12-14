@@ -1,0 +1,21 @@
+tests/unit/hlo_loss_validation_workflow_test.py
+  s_373ee26b3c9709::t_6dabab5286e949 129
+tests/unit/tiny_vl_ci_review_test.py
+  s_373ee26b3c9709::t_7fa7d487ad4735 33-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "978ef91d5d3b987aa069fdf81bdf1be0760a5d0d",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+src/maxtext/configs/types.py
+  s_89c701a292eeab::t_c5418f6aa3e7d9 1573-1582,1869-1877
+src/maxtext/input_pipeline/antvl/config.py
+  s_89c701a292eeab::t_7d53502ede7065 63-73,183,203
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_89c701a292eeab::t_f2a6b2d570045a 156,171-172
+tools/antvl/DUMP_AND_PARITY.md
+  s_89c701a292eeab::t_b0999e817b06fe 693-736
+tools/antvl/antmmf_config.py
+  s_89c701a292eeab::t_abde5c6a6f9057 111,186-188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4251bd4daab883a1ec8ac2292ef8e86c1237bbe5",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

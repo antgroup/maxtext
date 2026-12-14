@@ -1,0 +1,25 @@
+tests/unit/plus_vl_enhance_ci_test.py
+  s_cb3a0bb649feda::t_b648ff2ffaafeb 527-562
+  s_cb3a0bb649feda::t_c2118b2ce087fa 20,25-55,59-70,74-94,98-121,125-174,178-187,191-199,203-217,221-235,239-243,247-265,270-271,275-282,287-307,309-317,321-329,334-369,374-380,382-468,472-509,513-526,563-588
+scripts/ci/plus_vl_enhance_ci.py
+  s_cb3a0bb649feda::t_cb1a7fce4b7e53 12,40-57,61-65,69-74,78-116,120-122,126-195,199-211,227-250,271-387,391-409,412-423
+  s_cb3a0bb649feda::t_2c40103a04f187 424-465,467-489,493-523,527-555,559-571,573-606,610
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_cb3a0bb649feda::t_94635bf65e80a7 70-74,86-91,100,198-214,305,314-315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d92a76b2b3efc465dc8499a62d934392e30b44e8",
+  "prompts": {},
+  "sessions": {
+    "s_cb3a0bb649feda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a99a-a8b5-7aa2-b7e9-ffcce8fa3438",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

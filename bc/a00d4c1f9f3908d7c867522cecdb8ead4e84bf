@@ -1,0 +1,52 @@
+tests/unit/to_megatron_dcp_test.py
+  s_cb3a0bb649feda::t_8a7c444db0b240 37,204-296
+  s_cb3a0bb649feda::t_7370675e93e41c 297
+tests/unit/antvl/plus_sft_launcher_test.py
+  s_cb3a0bb649feda::t_8a7c444db0b240 85-111
+tests/unit/ling3_vl_launch_test.py
+  s_cb3a0bb649feda::t_8a7c444db0b240 118-119
+tests/unit/max_utils_test.py
+  s_cb3a0bb649feda::t_8a7c444db0b240 643-666
+tests/unit/tiny_vl_ci_review_test.py
+  s_cb3a0bb649feda::t_8a7c444db0b240 507-542
+tests/unit/segment_splash_test.py
+  s_cb3a0bb649feda::t_8a7c444db0b240 3-4,7,344-935
+docs/guides/ling3_vl_vision_attention.md
+  s_cb3a0bb649feda::t_8a7c444db0b240 40-76
+src/maxtext/checkpoint_conversion/README.md
+  s_cb3a0bb649feda::t_3b225fd91c0905 40
+src/maxtext/checkpoint_conversion/to_megatron_dcp.py
+  s_cb3a0bb649feda::t_5ec8069c02ca5e 105-107
+src/maxtext/configs/base.yml
+  s_cb3a0bb649feda::t_f04559aa010e33 1325-1328
+src/maxtext/configs/experiments/ling3-tiny-vl-256k-alignment.yml
+  s_cb3a0bb649feda::t_2301bd703b44f2 61-65,67-68,70-72
+src/maxtext/configs/post_train/ling3_tiny_vl_sft.yml
+  s_cb3a0bb649feda::t_30a95dc9e1aeec 12-27
+src/maxtext/configs/types.py
+  s_cb3a0bb649feda::t_9694441f577f55 3328,4602
+src/maxtext/layers/attention_op.py
+  s_cb3a0bb649feda::t_408580c2cac32d 1514-1517,1926-1927
+src/maxtext/layers/segment_splash.py
+  s_cb3a0bb649feda::t_da819c30a97bf8 1,22-47,61,108-109,111-112,138-144,150-152,154-155,161-207,211,219,221,235,261,272,325,334-336,343-357,360,365-369,436-646,648-657,676-677
+src/maxtext/trainers/pre_train/train.py
+  s_cb3a0bb649feda::t_a48c8d123b1b16 1496-1499
+src/maxtext/utils/max_utils.py
+  s_cb3a0bb649feda::t_fb6bdd30900874 1132-1139,1146-1148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bca00d4c1f9f3908d7c867522cecdb8ead4e84bf",
+  "prompts": {},
+  "sessions": {
+    "s_cb3a0bb649feda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a99a-a8b5-7aa2-b7e9-ffcce8fa3438",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

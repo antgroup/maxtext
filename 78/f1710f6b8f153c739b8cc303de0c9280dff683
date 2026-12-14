@@ -1,0 +1,21 @@
+src/maxtext/configs/models/ling3-tiny-vl.yml
+  s_d6fb1a587abe75::t_5ff097d9da05cf 172-192
+src/maxtext/configs/models/ling3-tiny.yml
+  s_d6fb1a587abe75::t_6dae2e6e1b59c9 114-134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "78f1710f6b8f153c739b8cc303de0c9280dff683",
+  "prompts": {},
+  "sessions": {
+    "s_d6fb1a587abe75": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a63d-c7f9-7273-8951-3c7f342f67f7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

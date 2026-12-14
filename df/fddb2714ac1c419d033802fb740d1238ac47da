@@ -1,0 +1,46 @@
+src/maxtext/tools/hlo/scripts/verify_dcn_payload.py
+  s_89c701a292eeab::t_c8b8af6094ebbd 222-224
+  s_89c701a292eeab::t_ec8d844b58954a 3,5,22-30,72-73,92-93,96-121,143,149-156,204,214,216,218-221,225-227,231-233
+  s_89c701a292eeab::t_eedf966bed38a3 15,82-91,147,175,228
+  s_89c701a292eeab::t_83a43fc19a11b8 18-20
+tests/unit/hlo/hlo_rs_template_verifier_test.py
+  s_89c701a292eeab::t_fad8d5a0d7b0b7 41-42,47,51,404,407,427,442,461,509,550,574,601,629-630,632-634,668
+  s_89c701a292eeab::t_d44aaebb0bc9af 466-468,476-480,553-558,580-585,606-610,613,631,638-642
+  s_89c701a292eeab::t_77b64ec1f794bc 542-549,551-552,559-573,575-579,586-600,602-605,611-612,614-628,635-637,643-651
+  s_89c701a292eeab::t_35676b5f94264a 688-696,706-721
+  s_89c701a292eeab::t_4f8019f0fa8a6a 6,64-75,455-456,463-465,469-475,481-484,487,495-499
+  s_89c701a292eeab::t_caa1755accfb40 722
+src/maxtext/tools/hlo/scripts/verify_tensor_projection.py
+  s_89c701a292eeab::t_040dea952ff967 190-191
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_a797cd12611781 13,169,183-184
+  s_89c701a292eeab::t_bb9f9694b9a2a3 314
+  s_89c701a292eeab::t_10665dbdf4f836 207,214-221,297,302,307-313,317-318,322,327,332,335,341,343-348,350,353,365,373-374,394
+  s_89c701a292eeab::t_737a2c2ff9503e 230,236-238,241-244,246-248,251,254,260-261,268-269,321,323-326,588-589,612,620,635,637,642,674
+  s_89c701a292eeab::t_43ad7dc40c0698 433,435,445-447,453-456,460-470,477,479-486,491-517
+  s_89c701a292eeab::t_c8b8af6094ebbd 366,575-584,613-619,688-690
+  s_89c701a292eeab::t_7bea2e1e8f3738 519-563,567,569-570
+  s_89c701a292eeab::t_8eaf81bfe9414c 574,585,591-592,596,606,631,633,636,644,648,652,657,669,672,675-686,692
+  s_89c701a292eeab::t_72582d89abab6d 385-393,395
+  s_89c701a292eeab::t_b87da4f51a9360 518
+tests/unit/hlo/hlo_dcn_packet_test.py
+  s_89c701a292eeab::t_e9ebffd3c0ec42 328,337,339-343,524,530
+  s_89c701a292eeab::t_d44aaebb0bc9af 525-529
+  s_89c701a292eeab::t_533c47c196a356 338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dffddb2714ac1c419d033802fb740d1238ac47da",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

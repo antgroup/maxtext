@@ -1,0 +1,18 @@
+src/maxtext/input_pipeline/vit_tile_balance.py
+  h_44a71ae2c427b5 1-384
+src/maxtext/input_pipeline/vl_row_placement.py
+  h_44a71ae2c427b5 21-23,54,321,324,328-342,358,369,602-606,668-669
+tests/unit/vit_tile_balance_test.py
+  h_44a71ae2c427b5 1-189
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ab78170b8533b260b4b8fe70179804663cd5c86e",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

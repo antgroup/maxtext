@@ -1,0 +1,49 @@
+scripts/pretrain_ling3_tiny_vl.sh
+  s_373ee26b3c9709::t_e94493ae37604b 708-711
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_373ee26b3c9709::t_b92d967e7e3eb9 52-69,496-498
+tests/unit/tiny_vl_ci_review_test.py
+  s_373ee26b3c9709::t_070164e8461250 33-39,42,61-62,70,87-90,97,99-101,103-104,116-119,122-127,131-137,175,185,191
+scripts/submit/k8s_templates.py
+  s_373ee26b3c9709::t_635211559be36f 1015-1016
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_373ee26b3c9709::t_96571e3ba615db 167-172,188-205
+scripts/submit/tiny_vl_profile.py
+  s_373ee26b3c9709::t_288ab88fda0222 48-55,58-59,66-79,86-96,99
+scripts/submit/presets.py
+  s_373ee26b3c9709::t_bb9471e00e57f8 603
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  s_373ee26b3c9709::t_72cf5933a658a6 152-154
+  s_373ee26b3c9709::t_5489609d250d1d 146-147,155-161,163-171,175-176,252,260-262,265,277-291,297,424-428,431-440
+  s_373ee26b3c9709::t_9ed2b396813d2d 148-151
+tests/unit/submit_dynamic_slicing_test.py
+  s_373ee26b3c9709::t_0bcb4c2e48d5ac 129-138
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_89c701a292eeab::t_161d4eb2a67c9c 854-857
+  s_373ee26b3c9709::t_6e393ae5b83bf6 2,13-36,76,107-130,220-226,233,235-239,280,292,298-302,325,367-370,389,391-395,412,440-446,482-485,487,507-508,514,636-641,645,647-650,653-658,660-669,672-684,686-688,691,694,697-702,704,707-718
+  s_89c701a292eeab::t_fd74844eecaa27 719-722,858-861,978,980
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0679dfbd8918c7605540b3f080ee5c95da7272b8",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

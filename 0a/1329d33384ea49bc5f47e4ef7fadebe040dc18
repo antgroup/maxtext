@@ -1,0 +1,41 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_373ee26b3c9709::t_f044210d46fc31 542-574,663-666,669-673,676
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_373ee26b3c9709::t_ee19684ff971c3 52-57
+tests/unit/tiny_vl_ci_review_test.py
+  s_373ee26b3c9709::t_fc6b1f95b305f9 607-642
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_373ee26b3c9709::t_606873a38b8187 340,353-356,359-390
+src/maxtext/multimodal/training.py
+  s_373ee26b3c9709::t_48c69ac8d8feeb 49,51-52,71
+src/maxtext/configs/types.py
+  s_6684784ea9efbc::t_23e9ef1acee806 3608
+tests/unit/antvl/media_read_reuse_test.py
+  s_373ee26b3c9709::t_edc1c15ed1d881 388-408
+tests/unit/token_exchange_multihop_test.py
+  s_373ee26b3c9709::t_d52acd24d20e90 253-254,271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0a1329d33384ea49bc5f47e4ef7fadebe040dc18",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_6684784ea9efbc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2167e-5df1-7562-b41f-7d458d28e974",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

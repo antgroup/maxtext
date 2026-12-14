@@ -1,0 +1,33 @@
+tests/unit/ling3_vl_cpu_validation_test.py
+  s_987e70a603a113::t_35b5f05ebb20fd 1430
+.github/ci/tiny-vl-csa-1m/recipe.yaml
+  s_987e70a603a113::t_35b5f05ebb20fd 6,136
+tests/unit/host_cpu_sharding_test.py
+  s_987e70a603a113::t_29811de476f2b7 187-244
+src/maxtext/common/data_loader_timing.py
+  s_987e70a603a113::t_4d89da37cd12ab 47-51
+src/maxtext/configs/base.yml
+  s_987e70a603a113::t_3538fe35dd5480 1422
+src/maxtext/configs/types.py
+  s_987e70a603a113::t_8fe2a4d61a58b3 3815-3817
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_987e70a603a113::t_a05b31c6e9df75 33-35,148-154,180-185,219-231,235-236,248-268,274-279,281,342-349
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_987e70a603a113::t_5ac88b9cc92dbb 1929-1943,1965
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a8aa8eea68f665ccae8c68d774d1a23a892da3b6",
+  "prompts": {},
+  "sessions": {
+    "s_987e70a603a113": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f55-0841-79c2-b259-10187d41fcb2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

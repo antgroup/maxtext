@@ -1,0 +1,22 @@
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 404
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1546-1553,4863
+src/maxtext/layers/attention_kda.py
+  h_4eaa2209a71a46 41,976-978
+src/maxtext/layers/remat_utils.py
+  h_4eaa2209a71a46 118-124
+tests/unit/remat_utils_test.py
+  h_4eaa2209a71a46 23,58-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f9d0df99946256bb2c40915d33805cda1184c36f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

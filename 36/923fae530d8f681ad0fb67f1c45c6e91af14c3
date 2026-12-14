@@ -1,0 +1,66 @@
+.github/workflows/aot_compile_ling3_suite.yml
+  s_0e9fa4c8cce281::t_301ddbcb726388 63,65,188,194
+  s_0e9fa4c8cce281::t_ef8960bcdaef0d 63,65,188,194
+docs/guides/ling3_aot_suite.md
+  s_0e9fa4c8cce281::t_f497744090cf19 101-102,112-116,119,143-146,150,153
+  s_7610aabb4dcad8::t_26d5fdba5c453e 143-144
+  s_0e9fa4c8cce281::t_4407d1d19ce8ab 101-102,112-116,119,145-146,150,153
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_0e9fa4c8cce281::t_b586f9b7a6cd58 50-52
+  s_0e9fa4c8cce281::t_4407d1d19ce8ab 50-52
+scripts/ci/ling3_aot_suite.py
+  s_0e9fa4c8cce281::t_de44d5cb99363e 48-52,84,86-88,119,132-133,135,191-192,265,772
+  s_7610aabb4dcad8::t_26d5fdba5c453e 86-88
+  s_0e9fa4c8cce281::t_ef8960bcdaef0d 48-52,84,119,132-133,135,191-192,265,772
+tests/unit/hlo_ci/ling3_aot_suite_test.py
+  s_0e9fa4c8cce281::t_52e799195ca049 773-776
+  s_0e9fa4c8cce281::t_0e9900d5b00a49 773-776
+tests/unit/ling3_aot_suite_test.py
+  s_0e9fa4c8cce281::t_8ce613dbe747d3 54-57,111-113,137-142,162,168-169,178,198,222,241,432-434,581-585,594-595,769-772
+  s_7610aabb4dcad8::t_26d5fdba5c453e 111-113
+  s_7610aabb4dcad8::t_e64e21c77b1d56 142
+  s_0e9fa4c8cce281::t_0e9900d5b00a49 162,769-772
+  s_0e9fa4c8cce281::t_4407d1d19ce8ab 54-57,137-141,168-169,178,198,222,241,432-434,581,584-585,594-595
+  s_0e9fa4c8cce281::t_9957692ca6f54b 582-583
+tests/unit/hlo/hlo_collective_planning_test.py
+  s_0e9fa4c8cce281::t_49681af050fa65 71,75-79
+  s_0e9fa4c8cce281::t_cd184f7e38c4f5 83-87
+  s_0e9fa4c8cce281::t_3065d27a0adcb6 60-70,72-74,80-82,88-91
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.cc
+  s_0e9fa4c8cce281::t_29497f566e0731 398
+  s_0e9fa4c8cce281::t_3065d27a0adcb6 351-352
+tests/unit/hlo/collective_planning_probe.cc
+  s_0e9fa4c8cce281::t_cd184f7e38c4f5 176
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_discovery.cc
+  s_0e9fa4c8cce281::t_29497f566e0731 169,195-222,249
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_candidates.cc
+  s_0e9fa4c8cce281::t_29497f566e0731 197-198
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.h
+  s_0e9fa4c8cce281::t_29497f566e0731 54
+src/maxtext/tools/hlo/passes/collective_pipeline/hlo_pass.py
+  s_0e9fa4c8cce281::t_c52d41f7ae5c64 206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "36923fae530d8f681ad0fb67f1c45c6e91af14c3",
+  "prompts": {},
+  "sessions": {
+    "s_0e9fa4c8cce281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e88f-3f38-74d3-b2c4-f899efef3c44",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_7610aabb4dcad8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed8f-b15e-72d1-90cc-cede7a4e1652",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

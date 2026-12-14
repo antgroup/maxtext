@@ -1,0 +1,36 @@
+scripts/diagnostics/summarize_pack_segments.py
+  s_46328e3cb19eda::t_403bf55161d886 1-47
+tests/unit/pack_segment_stats_test.py
+  s_46328e3cb19eda::t_a81c655bf07bd1 40-73,78-79,83,121,143,333,400,419
+  s_46328e3cb19eda::t_1eef576b7ecfbf 80
+  s_46328e3cb19eda::t_403bf55161d886 1-2,6-31,33-39,74-77,81-82,84-120,122-142,144-196,237-332,334-399,401-418,420-443
+  s_46328e3cb19eda::t_0be60ab8055e69 197-236
+  s_46328e3cb19eda::t_e34a6f8f698148 3-5,32
+docs/guides.md
+  s_46328e3cb19eda::t_0be60ab8055e69 90
+docs/guides/pack_segment_diagnostics.md
+  s_46328e3cb19eda::t_0be60ab8055e69 47-52
+  s_46328e3cb19eda::t_403bf55161d886 1-46,53-105
+src/maxtext/configs/base.yml
+  s_46328e3cb19eda::t_df568f5bb69891 956-962
+src/maxtext/configs/types.py
+  s_46328e3cb19eda::t_e88d8d19f521da 2946-2951
+src/maxtext/trainers/pre_train/train.py
+  s_46328e3cb19eda::t_a5439d904f7376 96,1319-1320,1412
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2939b62ca0b08108c5c5f92fdfca3bdbebe65f43",
+  "prompts": {},
+  "sessions": {
+    "s_46328e3cb19eda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c013-ca88-7221-ba6e-fdcf595ea599",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
