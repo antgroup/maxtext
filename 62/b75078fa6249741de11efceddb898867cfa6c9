@@ -1,21 +1,15 @@
-.github/ci/experiments/ling3_plus_vl_256k_enhance_256chips_fp8_a2a_aot.yaml
-  s_8b422c7b5ec691::t_bd230345020189 1-438
-scripts/ci/plus_vl_enhance_ci.py
-  s_8b422c7b5ec691::t_bd230345020189 33
-.github/ci/experiments/ling3_plus_vl_256k_enhance_256chips_fp8_ag_aot.yaml
-  s_8b422c7b5ec691::t_bd230345020189 1-437
-docs/guides/plus_vl_256k_enhance_ci.md
-  s_8b422c7b5ec691::t_bd230345020189 5,99
 .github/workflows/ling3-plus-vl-256k-enhance-reusable.yml
-  s_8b422c7b5ec691::t_bd230345020189 38
+  s_8b422c7b5ec691::t_b749abeeec7377 38
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_8b422c7b5ec691::t_31e7f70ca4b26a 5,99
 tests/unit/plus_vl_enhance_ci_test.py
-  s_8b422c7b5ec691::t_bd230345020189 53,317,372,413
+  s_8b422c7b5ec691::t_c6a2e7ea17082b 53,317,372,413
 tests/unit/submit_v2_test.py
-  s_8b422c7b5ec691::t_bd230345020189 261
+  s_8b422c7b5ec691::t_0e6a0e802b367e 261
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.8",
   "base_commit_sha": "62b75078fa6249741de11efceddb898867cfa6c9",
   "prompts": {},
   "sessions": {
@@ -27,8 +21,5 @@ tests/unit/submit_v2_test.py
       },
       "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
-  },
-  "trace_turns": {
-    "t_bd230345020189": 3
   }
 }
