@@ -1,12 +1,25 @@
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "696ac0300c0ad262314ffd2417c1817e4854da52",
   "prompts": {},
-  "humans": {
-    "h_4eaa2209a71a46": {
-      "author": "Yitrus <citrusyi@163.com>"
+  "sessions": {
+    "s_9e5326a4901524": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27369-e731-76e2-a901-53e02972896a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   }
 }
