@@ -1,0 +1,26 @@
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  s_63191f702b6357::t_b68dab455ca6a6 1310,1317-1318
+  s_63191f702b6357::t_4f3f4cc36728ea 1311-1316
+src/maxtext/tools/hlo/analysis/communication_analysis.cc
+  s_63191f702b6357::t_5a22899f16bb72 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "129bb1ff3028f7948dddc1cb6197e5fce0da5971",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4f3f4cc36728ea": 27,
+    "t_b68dab455ca6a6": 27
+  }
+}
