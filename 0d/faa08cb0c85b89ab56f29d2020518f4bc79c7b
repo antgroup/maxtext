@@ -5,7 +5,7 @@ tests/unit/ling3_vl_cpu_validation_test.py
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "0dfaa08cb0c85b89ab56f29d2020518f4bc79c7b",
   "prompts": {},
   "sessions": {

@@ -3,7 +3,7 @@ tests/unit/vl_collation_group_placement_test.py
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "6e1b88acb8c7d86d0ef742f11cf14b91b2e93be7",
   "prompts": {},
   "sessions": {

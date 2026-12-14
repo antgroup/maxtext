@@ -22,5 +22,15 @@ tests/unit/lazy_bin_index_preparation_test.py
     "h_4eaa2209a71a46": {
       "author": "Yitrus <citrusyi@163.com>"
     }
+  },
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": null
+    }
   }
 }
