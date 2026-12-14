@@ -1,31 +1,31 @@
 .github/workflows/ling3-plus-vl-256k-enhance-fp8-a2a.yml
-  s_8b422c7b5ec691::t_9baa106687cb00 18,22
+  s_8b422c7b5ec691::t_fdfcf850aa6985 18,22
 .github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
-  s_8b422c7b5ec691::t_712a4c8bf17a07 18,22
+  s_8b422c7b5ec691::t_a95e1848dd8405 18,22
 .github/workflows/ling3-plus-vl-256k-enhance-reusable.yml
-  s_8b422c7b5ec691::t_cb9546f12ac334 19,23,42-43,46-51,58,62,64-65,67-73,77-99,107,110,112-117,120,127-131,134-138,140,142-146,148-163,167-169,171-194,198-233
+  s_8b422c7b5ec691::t_81e18d2d23dacb 19,23,42-43,46-51,58,62,64-65,67-73,77-99,107,110,112-117,120,127-131,134-138,140,142-146,148-163,167-169,171-194,198-233
 .github/workflows/loss_validation_ling3_reusable.yml
-  s_8b422c7b5ec691::t_34b584e69a6055 223-226,336,389,441-442,801-803,1008-1025,1115,1238,1365,1511-1515
+  s_8b422c7b5ec691::t_83044d8b15aeee 223-226,336,389,441-442,801-803,1008-1025,1115,1238,1365,1511-1515
 docs/guides/loss_validation_submit_v2_design.md
-  s_8b422c7b5ec691::t_86b0d9421ed9f4 124-129,135
+  s_8b422c7b5ec691::t_9fa499d4dfc57b 124-129,135
 scripts/ci/plus_vl_mdata_requirements.txt
-  s_8b422c7b5ec691::t_60d991c230ec65 1-4
+  s_8b422c7b5ec691::t_b84f07701be3dc 1-4
 scripts/submit/v2/cli.py
-  s_8b422c7b5ec691::t_a3fdf00b3729bb 57-60,70,124,137-138,174,176-177,219-221
+  s_8b422c7b5ec691::t_39761af713eb97 57-60,70,124,137-138,174,176-177,219-221
 scripts/submit/v2/cpu_aot.py
-  s_8b422c7b5ec691::t_958be7cdd21262 77-78,81-82,86-88
+  s_8b422c7b5ec691::t_2b9116ec11612a 77-78,81-82,86-88
 scripts/submit/v2/launch_maxtext.py
-  s_8b422c7b5ec691::t_fff33c0935eaa0 58-96,109-117
+  s_8b422c7b5ec691::t_9b9ebb7e874fb1 58-96,109-117
 scripts/submit/v2/ling_loss_validation.py
-  s_8b422c7b5ec691::t_dedd6b2a049963 3-4,143-150,154-156,174-194,235-238,277-294,300
+  s_8b422c7b5ec691::t_c8038e48e2348b 3-4,143-150,154-156,174-194,235-238,277-294,300
 tests/unit/plus_vl_enhance_ci_test.py
-  s_8b422c7b5ec691::t_54060f7c43c05d 208,367-368,371-374,376-381,383-430,480-492,1005,1007-1009,1012-1014,1016,1019-1026,1033,1039,1041-1083
+  s_8b422c7b5ec691::t_3f306e5e1b497c 208,367-368,371-374,376-381,383-430,480-492,1005,1007-1009,1012-1014,1016,1019-1026,1033,1039,1041-1083
 tests/unit/submit_v2_test.py
-  s_8b422c7b5ec691::t_79b07ed5dca7a1 256-308
+  s_8b422c7b5ec691::t_40ab5a1e609cdc 256-308
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "2d4bdae9df56098549ddc20a174467dca9aa0bcb",
   "prompts": {},
   "sessions": {
