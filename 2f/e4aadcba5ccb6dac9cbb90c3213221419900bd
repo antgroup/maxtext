@@ -1,0 +1,25 @@
+scripts/pretrain_ling3_tiny_vl.sh
+  s_03dc5d4b63cbd1::t_47e1f51fd88f46 740-745
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2fe4aadcba5ccb6dac9cbb90c3213221419900bd",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_47e1f51fd88f46": 15,
+    "t_867809f77f2594": 15,
+    "t_8f096bb47bac8e": 15,
+    "t_db9714644cfb7e": 15
+  }
+}
