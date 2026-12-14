@@ -1,17 +1,17 @@
 .github/workflows/ling3-plus-vl-256k-reusable.yml
-  s_595830e49c05a5::t_4aa0d9efe4078e 11,78,202-207,292-295
+  s_595830e49c05a5::t_59f089f5b18a7b 11,78,202-207,292-295
 .github/workflows/ling3-plus-vl-256k-validation.yml
-  s_595830e49c05a5::t_bb5949a9c53d21 57
+  s_595830e49c05a5::t_9433847f7b315e 57
 docs/guides/plus_vl_bf16_all_gather_tuning.md
-  s_595830e49c05a5::t_eea81eca6b6f81 25-39
+  s_595830e49c05a5::t_2b17a86742d59f 25-39
 scripts/ci/ling3_plus_vl_256k_validation.py
-  s_595830e49c05a5::t_80444ddd8fb8a5 235-248,420-422,445-447
+  s_595830e49c05a5::t_84d21c65c215c3 235-248,420-422,445-447
 tests/unit/plus_vl_256k_ci_test.py
-  s_595830e49c05a5::t_31143184c71740 729-731,742,745-825
+  s_595830e49c05a5::t_5908b461217f62 729-731,742,745-825
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "c43e3c782f9fb201a08567919483b2c2f1721d56",
   "prompts": {},
   "sessions": {
