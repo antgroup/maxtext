@@ -3,7 +3,7 @@ src/maxtext/input_pipeline/vl_global_batch.py
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "62086d5cc4bbf362837562c5de244b9f7d9e757e",
   "prompts": {},
   "sessions": {
