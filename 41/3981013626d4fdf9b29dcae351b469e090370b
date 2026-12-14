@@ -92,7 +92,7 @@ tests/unit/ling3_vl_failed_frames_test.py
   s_373ee26b3c9709::t_6aaa2cdc868147 17,70,95,103
   s_373ee26b3c9709::t_3356b74225938a 60-66,73-75,81-83,85-87,89
   s_373ee26b3c9709::t_98c00b99c8beaa 1,9,12-13,18-20,45,48-57,59,67,71-72,77,91-94,96,98-102,104-115
-  s_373ee26b3c9709::t_78e61efe1a09a0 69,76
+  s_373ee26b3c9709::t_78e61efe1a09a0 58,69,76
   s_373ee26b3c9709::t_40c9ab86d18374 46-47,68
   s_373ee26b3c9709::t_a35cbe67c3d1c7 97
 src/maxtext/input_pipeline/antvl/ratio_dataset.py
