@@ -1,0 +1,21 @@
+docs/guides/monitoring_and_debugging/fp8_quantization_metrics.md
+  s_6ed008bd318a7c::t_13f53b19d7e9c3 8-16,32
+tests/unit/fp8_metric_aux_test.py
+  s_6ed008bd318a7c::t_13f53b19d7e9c3 467-480
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "56987024a530f98c23e8961875769f5318e4e44e",
+  "prompts": {},
+  "sessions": {
+    "s_6ed008bd318a7c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c993-1e1f-7420-9a30-7446e25f4011",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  }
+}
