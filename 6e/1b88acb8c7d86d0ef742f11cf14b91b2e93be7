@@ -1,9 +1,5 @@
 tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_3cc75d0eb2cea2 78
-  s_373ee26b3c9709::t_dcef4f108c879a 78
-src/maxtext/input_pipeline/vl_row_placement.py
-  s_373ee26b3c9709::t_dcef4f108c879a 473,507
-  s_373ee26b3c9709::t_4c2e80fc253d68 469-472,474
 ---
 {
   "schema_version": "authorship/3.0.0",
