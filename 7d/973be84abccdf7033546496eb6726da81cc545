@@ -1,9 +1,9 @@
 tests/unit/central2_storage_migration_test.py
-  s_8b422c7b5ec691::t_a974cbb39082fa 270
+  s_8b422c7b5ec691::t_854e3a6982d387 270
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "7d973be84abccdf7033546496eb6726da81cc545",
   "prompts": {},
   "sessions": {
