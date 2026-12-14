@@ -1,0 +1,24 @@
+tests/unit/tiny_vl_bf16_submit_test.py
+  s_03dc5d4b63cbd1::t_08ed30a1b421e9 119-120,122,124-125
+.github/ci/experiments/ling3_tiny_vl_8k_4chips_bf16.yaml
+  s_03dc5d4b63cbd1::t_08ed30a1b421e9 12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a5a60803a651bec40f1a1db339b50e8b627264a0",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_08ed30a1b421e9": 12
+  }
+}
