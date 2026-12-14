@@ -1,0 +1,23 @@
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  h_44a71ae2c427b5 114
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  h_44a71ae2c427b5 116,161
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  h_44a71ae2c427b5 16,86-94,97,248,319-358
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 914-917
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ca7f8245330bb549139fd41ff3912dc8701c41f3",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e07eb13c251fc2": 4
+  }
+}

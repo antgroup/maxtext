@@ -1,0 +1,63 @@
+scripts/submit_compile_ling3_job.sh
+  s_63191f702b6357::t_cdf0286c9eea8e 213-214,251-252
+  s_63191f702b6357::t_b927f89fefabba 75-76,78
+  s_63191f702b6357::t_6590eab12b5a4a 41
+  s_63191f702b6357::t_b5c44eb092ff61 215-224,314
+scripts/submit/aot_contract.py
+  s_63191f702b6357::t_cdf0286c9eea8e 103,105
+  s_63191f702b6357::t_6590eab12b5a4a 61-74,94-102
+  s_63191f702b6357::t_fcbd8a80e476ad 57
+tests/unit/hlo_ci/ling3_aot_suite_test.py
+  s_63191f702b6357::t_962d19dcdb492e 1014-1016,1074-1076,1088-1090
+  s_63191f702b6357::t_b5c44eb092ff61 528,534,551,773-776,906,1006-1008,1013
+docs/guides/ling3_aot_suite.md
+  s_63191f702b6357::t_b927f89fefabba 46,51-76,198-199,202-203,412
+.github/workflows/hlo_aot_compile_ling3_suite.yml
+  s_63191f702b6357::t_1f0fbb6fb9d9ba 63
+scripts/compile_ling3.sh
+  s_63191f702b6357::t_b5c44eb092ff61 54
+  s_63191f702b6357::t_6590eab12b5a4a 8,94
+scripts/ci/ling3_aot_suite.py
+  s_63191f702b6357::t_1f0fbb6fb9d9ba 13,29,56-57,142,185-186,229-246,252,264,352-355,358,372,398,403,405,414-415,418,461,494,496,499-516,524-529,540-541,809-818
+  s_63191f702b6357::t_cdf0286c9eea8e 183,191,337,416,477,483,487
+  s_63191f702b6357::t_962d19dcdb492e 247-251,850
+  s_63191f702b6357::t_fcbd8a80e476ad 495,498
+  s_63191f702b6357::t_b5c44eb092ff61 173,253-254,497
+.github/workflows/aot_compile_ling3_suite.yml
+  s_63191f702b6357::t_1f0fbb6fb9d9ba 62-65,67,71,192,200,327
+.github/ci/cpu-compile-ling3-job.yaml
+  s_63191f702b6357::t_b5c44eb092ff61 648-649,652
+tests/unit/ling3_aot_suite_test.py
+  s_63191f702b6357::t_fcbd8a80e476ad 120,134-139
+  s_63191f702b6357::t_b5c44eb092ff61 402,405,885-888,1018,1115
+  s_63191f702b6357::t_f64ccfb7a7f35c 26-78,85-119,121-133,140-153
+  s_63191f702b6357::t_962d19dcdb492e 79-84,1116-1118,1135-1137,1149-1151
+src/maxtext/configs/experiments/ling3-air-vl-csa-256k-aot.yml
+  s_63191f702b6357::t_d9d960af443010 1-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f589ea4b09f878c52eb14192f34bda0b92d3a757",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1f0fbb6fb9d9ba": 36,
+    "t_6590eab12b5a4a": 36,
+    "t_962d19dcdb492e": 36,
+    "t_b5c44eb092ff61": 36,
+    "t_b927f89fefabba": 36,
+    "t_cdf0286c9eea8e": 36,
+    "t_f64ccfb7a7f35c": 36,
+    "t_fcbd8a80e476ad": 36
+  }
+}

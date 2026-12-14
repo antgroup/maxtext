@@ -1,9 +1,9 @@
 src/maxtext/input_pipeline/vl_data_processing.py
-  s_89c701a292eeab::t_4fc40f53061d21 35-39,294-301,305-311,313-318,541-546,746,1834-1835,1860-1861,2447-2470
+  s_89c701a292eeab::t_049f14ee842b17 35-39,294-301,305-311,313-318,541-546,746,1834-1835,1860-1861,2447-2470
 tests/unit/antvl/lazy_segment_cache_test.py
-  s_89c701a292eeab::t_bcf89d8ffe469c 4,170-225
+  s_89c701a292eeab::t_99a58b0291b94a 4,170-225
 tests/unit/host_cpu_sharding_test.py
-  s_89c701a292eeab::t_55ee4404d87124 57-70
+  s_89c701a292eeab::t_6c191195740469 57-70
 ---
 {
   "schema_version": "authorship/3.0.0",
