@@ -1,16 +1,17 @@
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  s_fd03d83f7e835d::t_c781ef102fe538 3-4,249-268
+  s_fd03d83f7e835d::t_17d1602c17eaee 276,301-302,320,324
 tests/unit/lazy_bin_index_preparation_test.py
-  s_fd03d83f7e835d::t_8363bfb1181220 520-521
-  s_fd03d83f7e835d::t_e8b7b74f3fb368 22,24-28,502-519,522-551,560,563-569
-  s_fd03d83f7e835d::t_416bde7aa772a3 23,552-559,561-562
-  s_fd03d83f7e835d::t_161ac88fef69f2 570-571
+  s_fd03d83f7e835d::t_e8b7b74f3fb368 502-514,517-546,555,558-564
+  s_fd03d83f7e835d::t_416bde7aa772a3 547-554,556-557
+  s_fd03d83f7e835d::t_8363bfb1181220 515-516
+  s_fd03d83f7e835d::t_08e9268809a934 22-28,565-571
 docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
   s_fd03d83f7e835d::t_416bde7aa772a3 144,148-158
-src/maxtext/input_pipeline/lazy_bin_index_preparation.py
-  s_fd03d83f7e835d::t_c781ef102fe538 3-4,249-268,276,301-302,320,324
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "c387318ad94ce119305103f84d7d80c6159f2b81",
   "prompts": {},
   "sessions": {
@@ -22,13 +23,5 @@ src/maxtext/input_pipeline/lazy_bin_index_preparation.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
-  },
-  "trace_turns": {
-    "t_416bde7aa772a3": 36,
-    "t_8363bfb1181220": 36,
-    "t_93b03449b1df30": 36,
-    "t_9bd8814d3bc964": 36,
-    "t_a3ae1dc1910227": 31,
-    "t_e8b7b74f3fb368": 36
   }
 }
