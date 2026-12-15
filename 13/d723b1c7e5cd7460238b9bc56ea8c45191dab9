@@ -1,5 +1,5 @@
 tests/unit/antvl/lazy_segment_cache_test.py
-  s_fd03d83f7e835d::t_c9a4cabec71429 222
+  s_fd03d83f7e835d::t_3024b3d3524bed 222
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -15,11 +15,5 @@ tests/unit/antvl/lazy_segment_cache_test.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
-  },
-  "trace_turns": {
-    "t_1f6f09bbbafcdb": 62,
-    "t_73e9b4fbd7a210": 62,
-    "t_c9a4cabec71429": 64,
-    "t_e0cdc0e9836764": 62
   }
 }
