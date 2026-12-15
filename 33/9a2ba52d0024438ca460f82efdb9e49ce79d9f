@@ -1,126 +1,101 @@
-.github/workflows/loss_validation_ling3_flash_64chips_reusable.yml
-  s_13192641ef8bbc::t_300a92a7e69394 42-43,46-49,89-102,105,107,120-123,148-149,151,155
-  s_13192641ef8bbc::t_5db921edc8fb64 128-132
-  s_13192641ef8bbc::t_db1b8fa4913925 37,124-126,133-134,136,147,158-160
-tests/unit/cp_loss_validation_config_test.py
-  s_13192641ef8bbc::t_ac41f98fc8e445 3,7-8,14-15,310,313-315,317-320,371-375,377,380-385,388-393,395,397-409,411-422
-  s_13192641ef8bbc::t_322b16320a451a 396
-  s_13192641ef8bbc::t_184bcda0a90240 394
-  s_13192641ef8bbc::t_7d2fd3a58956b0 410
-  s_13192641ef8bbc::t_98a5939f131d3b 423-852
-.github/workflows/aot_compile_ling3_reusable.yml
-  s_13192641ef8bbc::t_215bde5c0f922a 20-23,27,519
-  s_13192641ef8bbc::t_82deb4d0b5aa69 518
-  s_13192641ef8bbc::t_3a239932c3e199 24-26,28-31,265-267,278,286-288,292-320,370-371,374-379,403-413,419-425,447-452,458,520-526,532-533,538-539,541,545-546,549-551,566,571,579-581,586,595,603,621,625,706
-.github/workflows/loss_validation_ling3_reusable.yml
-  s_13192641ef8bbc::t_faff11841b9a3c 49-52,60,70,75,80,138
-  s_13192641ef8bbc::t_0e4dc6b1c062fa 53-59,61-69,71-74,76-79,139,331-332,336,338,345-350,384-413,431-433,437,507-512,550,554-555,557,563-583,594,597-598,602,628,725-740,752,926-968,975-978,986,992-995,1002-1003,1028,1035,1044,1046,1060,1072-1081,1090,1092-1093,1108-1111,1114,1119-1120,1122-1123,1128,1135,1146-1154,1156,1158,1160,1162-1168,1171,1183,1188,1291-1292,1297-1298,1312-1313,1339,1360,1362,1401-1402,1407,1412,1439,1449-1451,1453,1469-1509,1529,1532,1536,1544-1545
 .github/ci/cpu_aot_ling_jobset.yaml
-  s_13192641ef8bbc::t_8a931a2296d213 1-53
+  s_8b422c7b5ec691::t_50cfdf47eebef7 1-53
 .github/ci/experiments/README.md
-  s_13192641ef8bbc::t_d37244c5d790db 1-38
+  s_8b422c7b5ec691::t_d7803cd2a4ebdb 1-38
 .github/ci/experiments/ling3_flash_8k_loss_validation.yaml
-  s_13192641ef8bbc::t_35e04bfdda4699 1-133
+  s_8b422c7b5ec691::t_0f85a88dae6e19 1-133
 .github/ci/experiments/ling3_tiny_vl_8k_gbs1024_loss_validation.yaml
-  s_13192641ef8bbc::t_7c341231e6959f 1-134
+  s_8b422c7b5ec691::t_b5183645fecc5b 1-134
 .github/ci/tpu_loss_validation_ling_jobset.yaml
-  s_13192641ef8bbc::t_03a2b61f5829f2 1-90
+  s_8b422c7b5ec691::t_68de023c993a7c 1-90
 .github/workflows/README.md
-  s_13192641ef8bbc::t_c179a02755e727 1-47
+  s_8b422c7b5ec691::t_6ecda55f19df2a 1-47
+.github/workflows/aot_compile_ling3_reusable.yml
+  s_8b422c7b5ec691::t_d2ec9d94b243b4 20-31,265-267,278,286-288,292-320,370-371,374-379,403-413,419-425,447-452,458,518-526,532-533,538-539,541,545-546,549-551,566,571,579-581,586,595,603,621,625,706
 .github/workflows/ci_resource_cleanup.yml
-  s_13192641ef8bbc::t_c391e5c44803e2 95-103,218-222
+  s_8b422c7b5ec691::t_4fd12509514a91 95-103,218-222
 .github/workflows/ling3-tiny-vl-gbs1024-nightly.yml
-  s_13192641ef8bbc::t_e05769e43bb163 36
+  s_8b422c7b5ec691::t_2d8e7eaec87228 36
 .github/workflows/ling3-tiny-vl-gbs1024-reusable.yml
-  s_13192641ef8bbc::t_9ced38ff782e56 42-43,47-51,62,86-108,137-138,140-142,145-161,166,172,174-195,197-231
+  s_8b422c7b5ec691::t_4ca807eb8e1e7b 42-43,47-51,62,86-108,137-138,140-142,145-161,166,172,174-195,197-231
 .github/workflows/ling3-tiny-vl-gbs1024.yml
-  s_13192641ef8bbc::t_74d4a333ba9a43 40
+  s_8b422c7b5ec691::t_13959be03d5d6c 40
+.github/workflows/loss_validation_ling3_flash_64chips_reusable.yml
+  s_8b422c7b5ec691::t_c533978f75e5b6 37,42-43,46-49,89-102,105,107,120-126,128-134,136,147-149,151,155,158-160
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_8b422c7b5ec691::t_08425c409ca858 49-80,138-139,331-332,336,338,345-350,384-413,431-433,437,507-512,550,554-555,557,563-583,594,597-598,602,628,725-740,752,926-968,975-978,986,992-995,1002-1003,1028,1035,1044,1046,1060,1072-1081,1090,1092-1093,1108-1111,1114,1119-1120,1122-1123,1128,1135,1146-1154,1156,1158,1160,1162-1168,1171,1183,1188,1291-1292,1297-1298,1312-1313,1339,1360,1362,1401-1402,1407,1412,1439,1449-1451,1453,1469-1509,1529,1532,1536,1544-1545
 docs/guides.md
-  s_13192641ef8bbc::t_7b8a7eac4a7cf4 19-27,29,31-32,48,53
+  s_8b422c7b5ec691::t_a3d47f0758a1f1 19-27,29,31-32,48,53
 docs/guides/loss_validation_ci_workflow.md
-  s_13192641ef8bbc::t_804b6764870803 3-4
+  s_8b422c7b5ec691::t_7fcd6d99ee1ddf 3-4
 docs/guides/loss_validation_submit_v2_design.md
-  s_13192641ef8bbc::t_c8344615f3d7e3 1-129
+  s_8b422c7b5ec691::t_8bede5936008b6 1-129
 scripts/ci/bind_job_token_secret.sh
-  s_13192641ef8bbc::t_3c3af4d0212e2e 1-25
+  s_8b422c7b5ec691::t_441acb9bcfb144 1-25
 scripts/ci/retained_jobsets.py
-  s_13192641ef8bbc::t_9b693c3f1b6aef 24-27,166,209-275,292-293,307,309-310
+  s_8b422c7b5ec691::t_d954803c579bf9 24-27,166,209-275,292-293,307,309-310
 scripts/submit/k8s_templates.py
-  s_13192641ef8bbc::t_0ffdb4a6f5a077 1263,1281,1292,1304,1427
+  s_8b422c7b5ec691::t_561c24efa1143a 1263,1281,1292,1304,1427
 scripts/submit/v2/README.md
-  s_13192641ef8bbc::t_4893bb20ae0d98 1-31
+  s_8b422c7b5ec691::t_77042d88b071a0 1-31
 scripts/submit/v2/__main__.py
-  s_13192641ef8bbc::t_4575dbad4c324f 1-6
+  s_8b422c7b5ec691::t_b1509444603ad2 1-6
 scripts/submit/v2/cli.py
-  s_13192641ef8bbc::t_3e2a0954bbbdf7 1-274
+  s_8b422c7b5ec691::t_eb7dc95217d3ab 1-274
 scripts/submit/v2/cpu_aot.py
-  s_13192641ef8bbc::t_376f2d0c3da5f4 1-102
+  s_8b422c7b5ec691::t_aa9ea6e0beb9f9 1-102
 scripts/submit/v2/cpu_aot_worker.sh
-  s_13192641ef8bbc::t_96fdd6b3ccba2a 1-55
+  s_8b422c7b5ec691::t_2837f0b85ed8ab 1-55
 scripts/submit/v2/launch_maxtext.py
-  s_13192641ef8bbc::t_7f25f99e1dd8b0 1-115
+  s_8b422c7b5ec691::t_8ee09529040435 1-115
 scripts/submit/v2/ling_loss_validation.py
-  s_13192641ef8bbc::t_38baa9bd036298 1-256
+  s_8b422c7b5ec691::t_453702d59d67a1 1-256
 scripts/submit/v2/loss_validation_tpu_worker.sh
-  s_13192641ef8bbc::t_9ad32393be79c6 1-75
+  s_8b422c7b5ec691::t_ba8fcfc2af50bd 1-75
 scripts/submit/v2/maxtext_runtime_env.sh
-  s_13192641ef8bbc::t_398a527f9a1e94 1-44
+  s_8b422c7b5ec691::t_184d9a1f276954 1-44
 scripts/submit/v2/tpu_jobset.py
-  s_13192641ef8bbc::t_7d7a45ef4fe6f7 1-91
+  s_8b422c7b5ec691::t_9354ded4f1600e 1-91
 tests/unit/central2_storage_migration_test.py
-  s_13192641ef8bbc::t_39eb8bca775432 135,160,186,234,241,243,260-269,271,304-305
+  s_8b422c7b5ec691::t_30bd02da786436 135,160,186,234,241,243,260-269,271,304-305
 tests/unit/ci_resource_cleanup_test.py
-  s_13192641ef8bbc::t_1d9366dc614874 103-104,106-109,126-135
+  s_8b422c7b5ec691::t_3f7c880240624d 103-104,106-109,126-135
+tests/unit/cp_loss_validation_config_test.py
+  s_8b422c7b5ec691::t_c0d8a9559bcbba 3,7-8,14-15,310,313-315,317-320,371-375,377,380-385,388-852
 tests/unit/hlo_ci/ling3_plus_loss_validation_workflow_test.py
-  s_13192641ef8bbc::t_509d027eb8d433 297-305
+  s_8b422c7b5ec691::t_8c0c2b58ff744b 297-305
 tests/unit/ling3_plus_loss_validation_workflow_test.py
-  s_13192641ef8bbc::t_5dd9dd270429eb 295-303
+  s_8b422c7b5ec691::t_41d9dd23f952a0 295-303
 tests/unit/ling3_tiny_vl_256k_accuracy_test.py
-  s_733bc7b720b38a::t_f2dc018f493fe1 613-614
+  s_8b422c7b5ec691::t_8893209295a8ed 613-614
 tests/unit/loss_validation_workflow_test.py
-  s_13192641ef8bbc::t_26a148f326ef07 66-69,71-72,85,90,104-105,111-113
+  s_8b422c7b5ec691::t_acc99f6719e5e6 66-69,71-72,85,90,104-105,111-113
 tests/unit/retained_jobsets_test.py
-  s_13192641ef8bbc::t_fff1a56d37d1ed 9,187-297,328-331
+  s_8b422c7b5ec691::t_b70bfdba03c21f 9,187-297,328-331
 tests/unit/shared_storage_test.py
-  s_13192641ef8bbc::t_403b3c0e47d703 81,84-87
+  s_8b422c7b5ec691::t_00b1ab715647ed 81,84-87
 tests/unit/submit_v2_test.py
-  s_13192641ef8bbc::t_9fc552c681aa08 1-255
+  s_8b422c7b5ec691::t_9539ede512c9aa 1-255
 tests/unit/tiny_vl_ci_review_test.py
-  s_733bc7b720b38a::t_330c1fc59fe2ac 233-234,241-245,415-422
+  s_8b422c7b5ec691::t_447dab39d7446d 233-234,241-245,415-422
 tests/unit/tiny_vl_gbs1024_loss_check_test.py
-  s_13192641ef8bbc::t_382750e48e8ac0 7,14-15,18-21,43-51,54-55,58-62,67-74,76-90,94-97,103-106,111-113,117-119,123-125,130-131,134-207,209-211,218-223,239-240,242-243,250-252,254-385,387-398,407-409,414-416,426,428,430,437-661
+  s_8b422c7b5ec691::t_d192143c289d2d 7,14-15,18-21,43-51,54-55,58-62,67-74,76-90,94-97,103-106,111-113,117-119,123-125,130-131,134-207,209-211,218-223,239-240,242-243,250-252,254-385,387-398,407-409,414-416,426,428,430,437-661
 tests/unit/vl_launcher_revision_test.py
-  s_733bc7b720b38a::t_f04dff1ac2239e 147-148
+  s_8b422c7b5ec691::t_0d12c2c9f3a944 147-148
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "339a2ba52d0024438ca460f82efdb9e49ce79d9f",
   "prompts": {},
   "sessions": {
-    "s_13192641ef8bbc": {
+    "s_8b422c7b5ec691": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a24526-c2c4-71f3-b24c-693b6733247b",
-        "model": "gpt-6.2-sol"
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
       },
-      "human_author": "brightcoder01 <bright.gong@outlook.com>"
-    },
-    "s_733bc7b720b38a": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "brightcoder01 <bright.gong@outlook.com>"
-    },
-    "s_89c701a292eeab": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
   }
 }
