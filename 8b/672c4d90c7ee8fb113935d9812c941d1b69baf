@@ -19,6 +19,7 @@ src/maxtext/tools/hlo/utils/executor.cc
   s_9f6e18bc7f5b70::t_fd01e9557b01a1 59-88,120-121,170-235
   s_9f6e18bc7f5b70::t_aefbeae0f081e3 236
   s_89c701a292eeab::t_9fd9356adcf206 236
+  s_89c701a292eeab::t_aab03faf4bd133 236
 src/maxtext/tools/hlo/utils/executor.h
   h_44a71ae2c427b5 5,15,22-23,25-29
   s_9f6e18bc7f5b70::t_68bacd80552edf 15,22-23,25-29
@@ -33,6 +34,7 @@ tests/unit/hlo/hlo_region_parallel_test.py
   s_9f6e18bc7f5b70::t_19611ad5c259cd 119-123
   s_9f6e18bc7f5b70::t_d3be406f210f95 147
   s_89c701a292eeab::t_79226f786ccaaf 147
+  s_89c701a292eeab::t_8e7c4c772ebcaa 147
 ---
 {
   "schema_version": "authorship/3.0.0",
