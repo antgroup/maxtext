@@ -20,6 +20,8 @@ src/maxtext/checkpoint_conversion/megatron/dcp_source.py
   s_954844d5764a83::t_25164cac54ca67 75,185-217,459,467-468,574-579,581,583-588,954,958-978,987-988,1022-1038,1049
 tests/unit/megatron_dcp_source_test.py
   s_954844d5764a83::t_50f7d19172a0d8 27,988-989,998-1061
+src/maxtext/tools/hlo/analysis/async_collective.cc
+  s_89c701a292eeab::t_03ecfc73f03be6 364
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -27,6 +29,22 @@ tests/unit/megatron_dcp_source_test.py
   "base_commit_sha": "7662ef97e319ca3e01768b5d3f7bdbfabe9b7ed2",
   "prompts": {},
   "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_75578c1a49642e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a72-70c8-7f03-aba1-a83e2a82e289",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
