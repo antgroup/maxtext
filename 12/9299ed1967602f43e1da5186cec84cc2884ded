@@ -1,0 +1,16 @@
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  h_4eaa2209a71a46 264-269
+tests/unit/lazy_bin_index_preparation_test.py
+  h_4eaa2209a71a46 130-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "129299ed1967602f43e1da5186cec84cc2884ded",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}
