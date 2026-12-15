@@ -11,6 +11,9 @@ tests/unit/lazy_bin_index_preparation_test.py
   "base_commit_sha": "c62bb3df499618b7e5cb4ca6c56dbe064e55fb43",
   "prompts": {},
   "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "h_4eaa2209a71a46": {
       "author": "Yitrus <citrusyi@163.com>"
     }

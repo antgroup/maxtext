@@ -678,7 +678,7 @@ src/maxtext/tools/hlo/inference/README.md
   s_89c701a292eeab::t_7143b711f890ee 4-5
   s_d06fb8c0fac291::t_b830e048f519b2 654-676
 src/maxtext/tools/hlo/verification/physical_rules.py
-  s_89c701a292eeab::t_1285014d176b35 1854-1863
+  s_89c701a292eeab::t_1285014d176b35 1854-1863,1854-1865
   s_89c701a292eeab::t_34159dc3cd1dec 931-942
   s_89c701a292eeab::t_a6b6104f596597 1864-1865
 src/maxtext/tools/hlo/inference/rules.py
