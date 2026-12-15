@@ -1,0 +1,36 @@
+tests/unit/cp_loss_validation_config_test.py
+  s_d512d8f87cfc27::t_04b7fb61115c41 911-912,915-921,943-944,955-956
+.github/workflows/ling3-tiny-vl-csa.yml
+  s_d512d8f87cfc27::t_04b7fb61115c41 48,81,219-224,248-249,317-319,331
+scripts/ci/central_vl_sft/compare.py
+  s_d512d8f87cfc27::t_04b7fb61115c41 60,73-76,84-88,118
+scripts/submit/v2/maxtext_runtime_env.sh
+  s_d512d8f87cfc27::t_04b7fb61115c41 14-17
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_d512d8f87cfc27::t_04b7fb61115c41 50,439-445
+  s_d512d8f87cfc27::t_00180253407455 446
+.github/workflows/aot_compile_ling3_reusable.yml
+  s_d512d8f87cfc27::t_04b7fb61115c41 21,325-331
+  s_d512d8f87cfc27::t_c9cb3e47515a84 332
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_d512d8f87cfc27::t_04b7fb61115c41 21-22,179,202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ead2ec774b7a8fe61dc74e553ab88d86d81a3c07",
+  "prompts": {},
+  "sessions": {
+    "s_d512d8f87cfc27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c1-afdf-77c1-aaaf-0d2ecb8a926c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04b7fb61115c41": 15
+  }
+}

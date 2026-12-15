@@ -1,0 +1,27 @@
+tests/unit/tiny_vl_ci_review_test.py
+  s_03dc5d4b63cbd1::t_db76e2eab53003 553-556,561-568
+.github/workflows/ling3-tiny-vl-singlehost.yml
+  s_03dc5d4b63cbd1::t_db76e2eab53003 337-341
+scripts/ci/tiny_vl_aot_contract.py
+  s_03dc5d4b63cbd1::t_db76e2eab53003 91-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "08b615be2041e59cffcdc1c6cba569d8859c93a5",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_56989079846677": 15,
+    "t_db76e2eab53003": 15
+  }
+}

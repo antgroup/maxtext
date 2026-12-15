@@ -1,0 +1,56 @@
+scripts/ci/retained_jobsets.py
+  s_86541acb3813ec::t_6ea312ad3ea55a 225-227
+.github/workflows/ling3-plus-vl-fp8-validation.yml
+  s_86541acb3813ec::t_69758fe00ce49e 345,355-357
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_43d57ff810f416 845-868,883-896,903,913-932,952-953,957-966
+  s_86541acb3813ec::t_14cafdad3ed790 668,685,688,705-740,747,766-782,786-800,802-813
+  s_86541acb3813ec::t_c16da92a433241 669,880-882
+  s_86541acb3813ec::t_0221f7c27ccbda 741-746,748-765,783-785,869-879,897-902,904-912,933-951,954-956
+  s_86541acb3813ec::t_41ef7456845a14 801
+tests/unit/loss_validation_worker_follow_test.py
+  s_86541acb3813ec::t_d36bb6ed76b065 104,129-131,151-157
+  s_86541acb3813ec::t_b1e6178f0c9bbe 158
+tests/unit/retained_jobsets_test.py
+  s_86541acb3813ec::t_d36bb6ed76b065 57-77
+.github/ci/experiments/ling3_plus_vl_8k_fp8_loss_validation.yaml
+  s_86541acb3813ec::t_6ea312ad3ea55a 9
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_6ea312ad3ea55a 361,445-451,829-853,898-906,981,1036,1201-1202,1205-1208,1240,1388,1429-1430,1437-1441,1451,1500-1501,1562,1565-1566,1600-1601
+  s_86541acb3813ec::t_69758fe00ce49e 1203-1204
+tests/unit/submit_v2_test.py
+  s_86541acb3813ec::t_d36bb6ed76b065 56-79
+tests/unit/plus_vl_loss_check_test.py
+  s_86541acb3813ec::t_0221f7c27ccbda 53-59,73-82
+  s_86541acb3813ec::t_69758fe00ce49e 6
+  s_86541acb3813ec::t_43d57ff810f416 9-10,13,51-52,60-72,83-97
+  s_86541acb3813ec::t_ac368c9bdb648c 98-99
+scripts/submit/v2/ling_loss_validation.py
+  s_86541acb3813ec::t_6ea312ad3ea55a 126-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5948f9b4a7273df36cde4108a3ea82d0ba480cd5",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0221f7c27ccbda": 9,
+    "t_14cafdad3ed790": 9,
+    "t_41ef7456845a14": 9,
+    "t_43d57ff810f416": 9,
+    "t_69758fe00ce49e": 9,
+    "t_6ea312ad3ea55a": 9,
+    "t_c16da92a433241": 9,
+    "t_d36bb6ed76b065": 9
+  }
+}

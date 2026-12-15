@@ -1,0 +1,58 @@
+tests/unit/deploy/hf_conversion/watcher_test.py
+  s_3ede4e20289463::t_94b8892c02626c 832-833,899-900
+tests/unit/checkpointing_test.py
+  s_3ede4e20289463::t_d1f8ffec33b107 552-558
+  s_3ede4e20289463::t_13de454eba0a14 550-551,559-579
+tests/unit/checkpoint_retention_test.py
+  s_3ede4e20289463::t_9fb4449141752a 30-31,56-62,77-78,86-103,109-119,122-134,136-177,181,184-187,189-191,194-202,207-213,227-228,230-233,235
+  s_3ede4e20289463::t_941ae0d4f04318 178-180,182-183,188,192-193,203,206,216-218,222-223,229,234
+  s_3ede4e20289463::t_63c66567218243 214-215,219-221,224-226,264-265
+  s_3ede4e20289463::t_41881004de941c 204-205,236-238,240-244,253-263,266-268,270-281,285-298
+  s_3ede4e20289463::t_d1f8ffec33b107 104-108,245-252,282-284
+  s_3ede4e20289463::t_e58faa35c3439f 120-121,135,239,269
+  s_3ede4e20289463::t_54fe06c66572b7 299-300
+tests/unit/mtc_backup_merger_test.py
+  s_3ede4e20289463::t_63c66567218243 905
+  s_3ede4e20289463::t_41881004de941c 912
+src/maxtext/common/checkpoint_retention.py
+  s_3ede4e20289463::t_483d572e283dfc 4-6,11,19,23,30-35,52-68,75-77,83-84,88-127,129,132-136,138,144-145,153-155,158,161,192-264,270-273,285,293,314,317,344-346,358-364
+src/maxtext/common/checkpoint_selection.py
+  s_3ede4e20289463::t_7af46b38e64b80 11-32
+src/maxtext/common/checkpointing.py
+  s_3ede4e20289463::t_6fbcb0f1eaebaa 660,719,987-995,1022,1026,1094,2824,2845,2849,2851,2860-2866,2877,2884-2888,2906,2918,2926-2928,2984-2989
+src/maxtext/deploy/hf_conversion/watcher.py
+  s_3ede4e20289463::t_7db91d4cb3e24c 36-40,49-50,421-440,451-455,503-504
+src/maxtext/deploy/mtc_backup_merger.py
+  s_3ede4e20289463::t_b7fecb36008692 38-39,306,335,650-656,663,680,683,685-690
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ffc796e2665b6263be81fdbcc550558b6b9de7fd",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_13de454eba0a14": 11,
+    "t_16abc7ce02ea44": 11,
+    "t_401aaf176fdedd": 11,
+    "t_4067f815d7fe05": 11,
+    "t_41881004de941c": 11,
+    "t_63c66567218243": 11,
+    "t_8eaf9c0b1b8843": 11,
+    "t_941ae0d4f04318": 13,
+    "t_94b8892c02626c": 11,
+    "t_9fb4449141752a": 11,
+    "t_a39a2e97e23536": 14,
+    "t_d1f8ffec33b107": 14,
+    "t_e58faa35c3439f": 13
+  }
+}
