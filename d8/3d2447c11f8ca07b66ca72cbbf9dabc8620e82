@@ -1,0 +1,55 @@
+tests/unit/vl_launcher_revision_test.py
+  s_03dc5d4b63cbd1::t_0d0928dbd44ae4 140
+tests/unit/tiny_vl_bf16_submit_test.py
+  s_03dc5d4b63cbd1::t_58acc88990e255 134
+  s_03dc5d4b63cbd1::t_bf7e938f2c4168 18-23,204-308
+  s_03dc5d4b63cbd1::t_09604f7aa12f04 94
+  s_03dc5d4b63cbd1::t_a51b01792b9780 1-17,24-93,95-133,135-203
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_03dc5d4b63cbd1::t_0d0928dbd44ae4 236-239,1541-1554
+  s_43fc8b9095bd1a::t_cec17ff17de987 1555
+tests/unit/compare_loss_test.py
+  s_03dc5d4b63cbd1::t_0d0928dbd44ae4 136-141
+scripts/compare_loss.py
+  s_03dc5d4b63cbd1::t_0d0928dbd44ae4 138-144,363-368,428,452,454,456,458,480,482,484,486,554,556-557
+.github/workflows/ling3-tiny-vl-singlehost.yml
+  s_03dc5d4b63cbd1::t_0d0928dbd44ae4 11,35,44,64,66,68,92,137-156,158
+.github/workflows/ling3_tiny_vl_4chips_reusable.yml
+  s_03dc5d4b63cbd1::t_0d0928dbd44ae4 1-286
+scripts/submit/v2/ling_loss_validation.py
+  s_03dc5d4b63cbd1::t_0d0928dbd44ae4 177-180,260,262,268
+.github/ci/experiments/ling3_tiny_vl_8k_4chips_bf16.yaml
+  s_03dc5d4b63cbd1::t_0d0928dbd44ae4 1-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d83d2447c11f8ca07b66ca72cbbf9dabc8620e82",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    },
+    "s_43fc8b9095bd1a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23aab-8415-7061-aaf7-fc790345e904",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_09604f7aa12f04": 9,
+    "t_0d0928dbd44ae4": 9,
+    "t_58acc88990e255": 9,
+    "t_a51b01792b9780": 9,
+    "t_b3d9b669bd2bde": 9,
+    "t_bf7e938f2c4168": 9
+  }
+}

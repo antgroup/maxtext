@@ -1,0 +1,30 @@
+.github/workflows/loss_validation_ling3_tiny_vl_csa_pallas_main_nightly.yml
+  s_d512d8f87cfc27::t_9cb4f3dd498cf3 27-28
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_d512d8f87cfc27::t_9cb4f3dd498cf3 26-31,179-180,182,200-201,210-211,213
+.github/workflows/ling3-tiny-vl-csa.yml
+  s_d512d8f87cfc27::t_9cb4f3dd498cf3 14-19,331-332
+scripts/ci/central_vl_sft/compare.py
+  s_d512d8f87cfc27::t_4b8343b7aff30e 63-65
+  s_d512d8f87cfc27::t_9cb4f3dd498cf3 66-68,72-74,89,102-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "44130bf02a5980b74c274ce79b4c62780a3d49e0",
+  "prompts": {},
+  "sessions": {
+    "s_d512d8f87cfc27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c1-afdf-77c1-aaaf-0d2ecb8a926c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4b8343b7aff30e": 4,
+    "t_9cb4f3dd498cf3": 4
+  }
+}

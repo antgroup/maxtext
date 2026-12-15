@@ -1,0 +1,32 @@
+.github/workflows/ling3-tiny-vl-csa.yml
+  s_d512d8f87cfc27::t_783196b76d760e 208,235
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_d512d8f87cfc27::t_783196b76d760e 49-52,663-664,671
+scripts/submit/v2/cpu_aot_worker.sh
+  s_d512d8f87cfc27::t_783196b76d760e 18-19,22-26,32,41
+.github/workflows/aot_compile_ling3_reusable.yml
+  s_d512d8f87cfc27::t_783196b76d760e 20-23,460-461,467
+scripts/submit/v2/loss_validation_tpu_worker.sh
+  s_d512d8f87cfc27::t_783196b76d760e 27-28,31-35,41,50
+tests/unit/router_cp_loss_test.py
+  s_d512d8f87cfc27::t_783196b76d760e 11,209-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "223e49e3e01b810c3399361f460bcbcee513babb",
+  "prompts": {},
+  "sessions": {
+    "s_d512d8f87cfc27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c1-afdf-77c1-aaaf-0d2ecb8a926c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_783196b76d760e": 8
+  }
+}

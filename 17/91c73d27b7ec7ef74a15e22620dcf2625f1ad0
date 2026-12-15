@@ -1,0 +1,24 @@
+.github/workflows/loss_validation_ling3_tiny_vl_csa_pallas_main_nightly.yml
+  s_d512d8f87cfc27::t_109dbcecd3d16c 1-27
+.github/workflows/ling3-tiny-vl-csa.yml
+  s_d512d8f87cfc27::t_109dbcecd3d16c 4-13,99-139,144-145,154,158,179,296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1791c73d27b7ec7ef74a15e22620dcf2625f1ad0",
+  "prompts": {},
+  "sessions": {
+    "s_d512d8f87cfc27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c1-afdf-77c1-aaaf-0d2ecb8a926c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_109dbcecd3d16c": 1
+  }
+}

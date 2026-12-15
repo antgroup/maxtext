@@ -3,7 +3,7 @@ src/maxtext/common/data_loader.py
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "174c23bbd056eca8657e5781f28fb8f746172d4b",
   "prompts": {},
   "sessions": {

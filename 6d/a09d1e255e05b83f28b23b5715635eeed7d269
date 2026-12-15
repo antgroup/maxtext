@@ -3,6 +3,7 @@ src/maxtext/tools/hlo/verification/physical_rules.py
   s_89c701a292eeab::t_7637b0c733e749 1057-1074
   s_89c701a292eeab::t_15c2785fd47eed 1125-1182,1193,1195-1200
   s_89c701a292eeab::t_488906d87bbedd 789
+  s_89c701a292eeab::t_5fe04f33da348c 797-804,1057-1074,1125-1182,1193,1195-1200
 tests/unit/hlo/hlo_mathematical_equivalence_test.py
   s_89c701a292eeab::t_5efd61802f0828 1200-1205
   s_89c701a292eeab::t_f3ab6e6653270d 1235,1238-1239,1241-1242
@@ -10,6 +11,7 @@ tests/unit/hlo/hlo_mathematical_equivalence_test.py
   s_89c701a292eeab::t_1de419cc68250d 1178-1199,1206-1209
   s_89c701a292eeab::t_d83cf46f468d43 1140,1142,1151-1176
   s_89c701a292eeab::t_6ec8c63ce4687c 1177
+  s_89c701a292eeab::t_7c1cf2ca000f0d 1140,1142,1151-1209,1235-1242
 ---
 {
   "schema_version": "authorship/3.0.0",

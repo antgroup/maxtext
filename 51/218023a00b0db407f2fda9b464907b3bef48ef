@@ -6,6 +6,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_fad41e35eca43d::t_521a1e54575491 188-191,195-197,201,309-327,348-349
   s_fad41e35eca43d::t_9c321f54f01168 192-194
   s_89c701a292eeab::t_49cc5858a72a88 192-194
+  s_89c701a292eeab::t_c0f9e99646da1d 192-194
 .github/workflows/ling3-tiny-vl-256k-gbs32.yml
   s_fad41e35eca43d::t_07096dba072582 2,230,251
   s_fad41e35eca43d::t_521a1e54575491 37-40,135-138,250,268-270,316,412,515-521,964,975
@@ -14,6 +15,7 @@ scripts/ci/ling3_tiny_vl_256k_accuracy.py
   s_fad41e35eca43d::t_521a1e54575491 236-239,279,434,461-462,465-466
 src/maxtext/configs/base.yml
   s_89c701a292eeab::t_09a35c4dc8a460 616,626
+  s_89c701a292eeab::t_c37ce8d88b9969 616,626
 ---
 {
   "schema_version": "authorship/3.0.0",

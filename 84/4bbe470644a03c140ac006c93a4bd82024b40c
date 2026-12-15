@@ -1,0 +1,29 @@
+tests/unit/fp8_weight_qdq_partition_test.py
+  s_a852e53f25ff8c::t_2c04ed40b53872 13,174-190
+tests/unit/fp8_weight_qdq_test.py
+  s_a852e53f25ff8c::t_be764bf7624cad 56-57,61,113-143
+  s_a852e53f25ff8c::t_abe51fc85ac501 144-146
+tests/unit/moe_test.py
+  s_a852e53f25ff8c::t_21d8fe564e120d 518,522,531,533,551,625-631,634,637,653-654,656-657,659-661
+  s_a852e53f25ff8c::t_f094f8121a57b3 35,658,662
+docs/guides/optimization/fp8_weight_mxfp4_qdq.md
+  s_a852e53f25ff8c::t_a220e403db6dc7 18-21,40-43
+src/maxtext/layers/quantizations.py
+  s_a852e53f25ff8c::t_a11d6b78dd4296 31-32,809-811,813-815,817,819
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "844bbe470644a03c140ac006c93a4bd82024b40c",
+  "prompts": {},
+  "sessions": {
+    "s_a852e53f25ff8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed4d-e06f-72b0-8183-d5a2f9f86150",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  }
+}
