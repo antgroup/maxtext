@@ -1,29 +1,25 @@
 .github/workflows/ling3-plus-vl-256k-reusable.yml
-  s_7ac14496a0ba93::t_802167da65b4ef 202-207,292-295
-  s_7ac14496a0ba93::t_9e2e003fd50265 11,78
-tests/unit/plus_vl_256k_ci_test.py
-  s_7ac14496a0ba93::t_cba10c1a1fe31d 771,775
-  s_7ac14496a0ba93::t_98161c16789b23 729-731,742,745-770,772-774,776-825
-scripts/ci/ling3_plus_vl_256k_validation.py
-  s_7ac14496a0ba93::t_802167da65b4ef 235-248,420-422,445-447
-.github/workflows/ling3-plus-vl-256k-fp8.yml
-  s_7ac14496a0ba93::t_e1905282876729 50
+  s_595830e49c05a5::t_59f089f5b18a7b 11,78,202-207,292-295
 .github/workflows/ling3-plus-vl-256k-validation.yml
-  s_7ac14496a0ba93::t_475498fad1bd28 57
+  s_595830e49c05a5::t_9433847f7b315e 57
 docs/guides/plus_vl_bf16_all_gather_tuning.md
-  s_7ac14496a0ba93::t_430f82405b8182 25-39
+  s_595830e49c05a5::t_2b17a86742d59f 25-39
+scripts/ci/ling3_plus_vl_256k_validation.py
+  s_595830e49c05a5::t_84d21c65c215c3 235-248,420-422,445-447
+tests/unit/plus_vl_256k_ci_test.py
+  s_595830e49c05a5::t_5908b461217f62 729-731,742,745-825
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "c43e3c782f9fb201a08567919483b2c2f1721d56",
   "prompts": {},
   "sessions": {
-    "s_7ac14496a0ba93": {
+    "s_595830e49c05a5": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a19c5f-4e4e-7f13-bca0-4d899e84cfa4",
-        "model": "gpt-6.1-sol"
+        "id": "01a23bac-a9f9-7a73-b797-362ada5682e3",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
