@@ -1,0 +1,601 @@
+.agents/skills/cpu-dataloader-replay/SKILL.md
+  s_0b89b0728eb8e8::t_39b6ed8471be79 1-36
+.agents/skills/cpu-dataloader-replay/agents/openai.yaml
+  s_0b89b0728eb8e8::t_fd493731bf9a09 1-6
+.agents/skills/cpu-dataloader-replay/references/implementation.md
+  s_0b89b0728eb8e8::t_3393f18bd87bc9 1-32
+.agents/skills/cpu-dataloader-replay/references/long-context-cp-replay.md
+  s_0b89b0728eb8e8::t_a6d705a4579fc1 1-75
+.agents/skills/cpu-dataloader-replay/references/native-gpu-replay.md
+  s_0b89b0728eb8e8::t_5623c3f0742f54 1-33
+.agents/skills/cpu-dataloader-replay/references/restart-state.md
+  s_0b89b0728eb8e8::t_c423b23f943b19 1-42
+.agents/skills/gke-partial-training-data-sync/SKILL.md
+  s_0b89b0728eb8e8::t_9804a70cd6ee66 2-48
+.agents/skills/gke-partial-training-data-sync/references/implementation.md
+  s_0b89b0728eb8e8::t_37992c82a4ab8a 1-136
+.agents/skills/gke-partial-training-data-sync/references/partial-data-usage.md
+  s_0b89b0728eb8e8::t_3992854932aa18 1-99
+.agents/skills/gke-partial-training-data-sync/references/window-selection.md
+  s_0b89b0728eb8e8::t_b0ebc301479893 1-88
+.agents/skills/gke-partial-training-data-sync/scripts/copy_manifest.py
+  s_0b89b0728eb8e8::t_9bc98bbd2a1dae 1-130
+.agents/skills/gke-partial-training-data-sync/scripts/copy_manifest_test.py
+  s_0b89b0728eb8e8::t_a12ca0d06e0651 1-135
+.agents/skills/gke-partial-training-data-sync/scripts/plan_window.py
+  s_0b89b0728eb8e8::t_1abc175d95bb83 1-98
+.agents/skills/gke-partial-training-data-sync/scripts/plan_window_test.py
+  s_0b89b0728eb8e8::t_e90dd9aabad6a5 1-131
+.agents/skills/loss-validation-workflow/SKILL.md
+  s_0b89b0728eb8e8::t_573b7de6349174 1-37
+.github/ci/cpu-compile-ling3-job.yaml
+  s_0b89b0728eb8e8::t_5d15cc97977419 151-154
+.github/ci/experiments/README.md
+  s_0b89b0728eb8e8::t_3a01b831f7dc59 5-15,18-24,55
+.github/ci/experiments/ling3_flash_256k_a2a_loss_validation.yaml
+  s_0b89b0728eb8e8::t_b07a0cd462d3b1 1-114
+.github/ci/experiments/ling3_flash_256k_cp8_ag_loss_validation.yaml
+  s_0b89b0728eb8e8::t_e094aaa3771648 1-114
+.github/ci/experiments/ling3_flash_8k_pallas_main_loss_validation.yaml
+  s_0b89b0728eb8e8::t_ad23fc0ac857e5 1-111
+.github/ci/experiments/ling3_plus_vl_8k_128chips_loss_validation.yaml
+  s_0b89b0728eb8e8::t_41b9081201103d 1-150
+.github/ci/experiments/ling3_tiny_vl_256k_loss_validation.yaml
+  s_0b89b0728eb8e8::t_763397ba2b34c1 1-165
+.github/ci/tpu-4chips-docker-test-job.yaml
+  s_0b89b0728eb8e8::t_dbe02566e94be9 91
+.github/ci/tpu-loss-validation-ling3-flash-64chips-cp4-jobset.yaml
+  s_0b89b0728eb8e8::t_b30a9ade33c20d 101
+.github/ci/tpu-loss-validation-ling3-flash-64chips-cp8-jobset.yaml
+  s_0b89b0728eb8e8::t_fb27bef3d09f55 85
+.github/ci/tpu-loss-validation-ling3-flash-64chips-jobset.yaml
+  s_0b89b0728eb8e8::t_25b820062790a6 83
+.github/ci/tpu-loss-validation-ling3-plus-256chips-jobset.yaml
+  s_0b89b0728eb8e8::t_1fc050a14b76bd 106,112
+.github/ci/tpu-loss-validation-ling3-plus-pdb3-256chips-jobset.yaml
+  s_0b89b0728eb8e8::t_5e1d12de546817 72,78
+.github/ci/tpu_loss_validation_ling_jobset.yaml
+  s_0b89b0728eb8e8::t_8b43e51ca9efd4 6-7,13,46-49,79
+.github/ci/unit-tests-jobset.yaml
+  s_0b89b0728eb8e8::t_2bfbe8edf2fc80 18
+.github/workflows/README.md
+  s_0b89b0728eb8e8::t_a0fdab01e6cac8 13-18,22,26-27,30-35,38,45-49,55,61
+.github/workflows/aot_compile_ling3_suite.yml
+  s_0b89b0728eb8e8::t_7c2e9ff7ce4329 87,216
+.github/workflows/ci_resource_cleanup.yml
+  s_0b89b0728eb8e8::t_f27e1d2522bda1 9,149,283
+.github/workflows/convert_hf_to_maxtext.yml
+  s_0b89b0728eb8e8::t_1b0e134f5b14d1 39-40,327-335
+.github/workflows/hlo_aot_compile_ling3_suite.yml
+  s_0b89b0728eb8e8::t_9166df84619a66 87
+.github/workflows/ling3-tiny-vl-256k-gbs32-nightly.yml
+  s_0b89b0728eb8e8::t_5c5650a4154f2b 7-17,24,29-30,34,40-41,45
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_0b89b0728eb8e8::t_b72b07b459b63c 51,77,80-100,103-108,110-116,121-128,142-144,146,148,156-161,163-165,167-214,227-228,237,242,244-247,250,258,265,269-296,298-302,305-308,314-315,317-320,323,330,335-360,362-400
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_0b89b0728eb8e8::t_d18aecba47f7ad 2,52,124
+.github/workflows/ling3-tiny-vl-fp8-singlehost.yml
+  s_0b89b0728eb8e8::t_1c6d67cc5cc553 18-21,50
+.github/workflows/ling3-tiny-vl-singlehost.yml
+  s_0b89b0728eb8e8::t_dd4eba8719af1b 19-21,152,183-186,264-267,296
+.github/workflows/loss_validation_ling3_flash_128chips_256k_ag_nightly.yaml
+  s_0b89b0728eb8e8::t_36ce46a3002537 115-123,134-152,154-246,251-255,257-259,261,264-266,268-272
+.github/workflows/loss_validation_ling3_flash_128chips_256k_nightly.yaml
+  s_0b89b0728eb8e8::t_22a7bd56e26110 36,40-48,59-77,79-169,174-178,180-182,186,189-191,195,197
+.github/workflows/loss_validation_ling3_flash_64chips_pallas_main_nightly.yml
+  s_0b89b0728eb8e8::t_e64c4473adb220 12,38-46,62,65-66,69-70
+.github/workflows/loss_validation_ling3_flash_64chips_reusable.yml
+  s_0b89b0728eb8e8::t_8cfe1ece2da558 6-9,54-67,71-72,110,113-120,169,181-183,186
+.github/workflows/loss_validation_ling3_plus_vl_bf16_128chips.yml
+  s_0b89b0728eb8e8::t_5977fe1db2ec3c 1-2,5-7,10-15,17-22,28-31,33-34,36-43,47-49,51-53,56-83,85-94,96-98,100-121,123-160,162-177,179-184,187-188,190-194
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_0b89b0728eb8e8::t_4d305cf7b45ed2 48-51,61-68,331-332,346-347,431-456,462,1021,1045,1072,1086,1183,1186,1193,1308,1519,1526-1527,1538
+.github/workflows/tpu_pretrain_smoke_test.yml
+  s_0b89b0728eb8e8::t_fde5fb8a7c0de3 23,27,57,131-132,138-139,257,294,301,308,312
+.gitignore
+  s_0b89b0728eb8e8::t_a25eddb51e2fb0 166-168
+AGENTS.md
+  s_0b89b0728eb8e8::t_2d3e53c67e299b 1-50
+benchmarks/fp8_qag_parallel.py
+  s_0b89b0728eb8e8::t_101bc7415dd3e3 7,15-122,125-132,135-273,276-277
+benchmarks/ming_audio_flash_mock.py
+  s_0b89b0728eb8e8::t_d4a0467355e0b4 1-166
+docs/experiments/ming-audio-flash-8k/README.md
+  s_0b89b0728eb8e8::t_09920d91b80629 1-51
+docs/experiments/ming-audio-flash-8k/acceptance.json
+  s_0b89b0728eb8e8::t_b8f9584ca64148 1-314
+docs/experiments/ming-audio-flash-8k/runtime-source-check.json
+  s_0b89b0728eb8e8::t_0487c456fa9a4a 1-12
+docs/guides/checkpointing_solutions/ling3_csa_conversion.md
+  s_0b89b0728eb8e8::t_09058c998c5744 1-102
+docs/guides/ling3_aot_suite.md
+  s_0b89b0728eb8e8::t_6b95111bb23221 168,302-307,316-320
+docs/guides/ling3_plus_vl_sft.md
+  s_0b89b0728eb8e8::t_6eb2952ce49b56 30-54
+docs/guides/loss_validation_submit_v2_design.md
+  s_0b89b0728eb8e8::t_f730f2a8b497ee 11-25,28-29,32-37,41,54-63,109-110,114,118,158
+docs/guides/ming_audio_flash_8k.md
+  s_0b89b0728eb8e8::t_c982114cad5546 1-99
+docs/guides/ming_audio_vldata_training.md
+  s_0b89b0728eb8e8::t_5bc96604854a71 1-237
+docs/guides/monitoring_and_debugging.md
+  s_0b89b0728eb8e8::t_93f011f55b5de1 64-70,91
+docs/guides/monitoring_and_debugging/fp8_quantization_metrics.md
+  s_0b89b0728eb8e8::t_553af77cd730ac 1-127
+docs/guides/optimization.md
+  s_0b89b0728eb8e8::t_28e52fcb3efc6b 62
+docs/guides/optimization/fp8_qag.md
+  s_0b89b0728eb8e8::t_dc4d6b7218e050 1-105
+docs/guides/sft_pack_dataloader.md
+  s_0b89b0728eb8e8::t_98fd96b9ee32b9 610-613,617,620-675
+pyproject.toml
+  s_0b89b0728eb8e8::t_8cbb260691d5cb 51-55
+scripts/alignment/vl_config.py
+  s_0b89b0728eb8e8::t_05615095e0e38f 1-66
+scripts/alignment/vldata_schema.py
+  s_0b89b0728eb8e8::t_32660506009dbe 103-116,172-176,380
+scripts/ci/ling_loss_validation_preflight.py
+  s_0b89b0728eb8e8::t_280a3de4c3f66c 1-228
+scripts/ci/loss_validation_cluster.py
+  s_0b89b0728eb8e8::t_cfa6199eaebf65 38-39
+scripts/ci/tiny_vl_aot_contract.py
+  s_0b89b0728eb8e8::t_21cc3efede036c 70-74,76,79
+scripts/ci/tiny_vl_csa_1m.py
+  s_0b89b0728eb8e8::t_388df882ddfc68 76-78,83
+scripts/ckpt_to_orbax.sh
+  s_0b89b0728eb8e8::t_f0bdaef44678e1 6,19,244,444-445,458-460,502,529-534,602-610,617-619,623-630,632,637-638,644-646,654-655,669
+scripts/orbax_to_ckpt.sh
+  s_0b89b0728eb8e8::t_538e7545dc7bd7 5,37,607,642-643
+scripts/pretrain_ling2.sh
+  s_0b89b0728eb8e8::t_997c51b3ddb456 19
+scripts/pretrain_ling3_flash.sh
+  s_0b89b0728eb8e8::t_e9f8f62da34315 20
+scripts/pretrain_ling3_plus.sh
+  s_0b89b0728eb8e8::t_4c0e3a6778a989 33
+scripts/pretrain_ling3_plus_vl.sh
+  s_0b89b0728eb8e8::t_c3c22c5e1112c5 36
+scripts/pretrain_ling3_tiny.sh
+  s_0b89b0728eb8e8::t_80086fb9aaf6d2 20
+scripts/pretrain_ming_audio.sh
+  s_0b89b0728eb8e8::t_552273a4413428 1-185
+scripts/pretrain_multi_dataset_ling2.sh
+  s_0b89b0728eb8e8::t_8979593d3cd61f 19
+scripts/reference_losses_ling3_flash_256k.json
+  s_0b89b0728eb8e8::t_7d86f80eb91e9f 3
+scripts/submit/k8s_templates.py
+  s_0b89b0728eb8e8::t_d08cb7da05e458 140-145,358-365,368-370,379-384,479-529,686,800,1317,1333-1335
+scripts/submit/v2/cli.py
+  s_0b89b0728eb8e8::t_bad892b1e27040 18,44-49,78-85,88-89,258
+scripts/submit/v2/cpu_aot.py
+  s_0b89b0728eb8e8::t_c12d59f07db9d3 80
+scripts/submit/v2/ling_loss_validation.py
+  s_0b89b0728eb8e8::t_e174f1b81e4fa6 7,99-100,127-128,166-167,172-176
+scripts/submit/v2/loss_validation_tpu_worker.sh
+  s_0b89b0728eb8e8::t_6901d49445b617 24
+scripts/submit/v2/maxtext_runtime_env.sh
+  s_0b89b0728eb8e8::t_f68b5a74a37b52 14-18
+scripts/submit/v2/tpu_jobset.py
+  s_0b89b0728eb8e8::t_8d959312e339eb 40,44-45,61-72,76-77,87-91
+scripts/submit_compile_ling3_job.sh
+  s_0b89b0728eb8e8::t_3ca5197ca0a744 235,238
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_0b89b0728eb8e8::t_39d6f08a61da99 27-28
+src/dependencies/requirements/generated_requirements/cuda12-requirements.txt
+  s_0b89b0728eb8e8::t_ab14913c8fb5ab 156
+src/dependencies/requirements/generated_requirements/tpu-post-train-requirements.txt
+  s_0b89b0728eb8e8::t_a5b65f786c0852 240
+src/dependencies/requirements/generated_requirements/tpu-requirements.txt
+  s_0b89b0728eb8e8::t_a4b86db965a1b1 151
+src/dependencies/requirements/requirements.txt
+  s_0b89b0728eb8e8::t_c30de86c356906 24-25
+src/dependencies/requirements/requirements_audio.txt
+  s_0b89b0728eb8e8::t_4bab69d04743a5 1-18
+src/dependencies/requirements/requirements_decoupled_jax_0_7.1.txt
+  s_0b89b0728eb8e8::t_7cc95462dc489c 20
+src/maxtext/checkpoint_conversion/fullstate/ling3_hf_source.py
+  s_0b89b0728eb8e8::t_f1522196343ea2 15,22-23,32,38-76,93-120,128-154,171-175,180-185,194,196-201,247,254-255,267,271-272,359-365
+src/maxtext/checkpoint_conversion/fullstate/orbax_frontend.py
+  s_0b89b0728eb8e8::t_98972ba2143eb7 59,65,79-80,183-188,194,197,204-206,350,362,372-382,578-597
+src/maxtext/checkpoint_conversion/megatron/dcp_restore.py
+  s_0b89b0728eb8e8::t_5984cc2e3bacdf 59,708,738,754-756,774
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  s_0b89b0728eb8e8::t_ed1084e1a75f8d 71,296-298,300,461,508-510,1053-1063
+src/maxtext/checkpoint_conversion/megatron/fqn_map.py
+  s_0b89b0728eb8e8::t_0ae8206ca21ff7 81-83,96-100
+src/maxtext/checkpoint_conversion/to_maxtext.py
+  s_0b89b0728eb8e8::t_6aab594918acaa 76,642-646,688-695
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  s_0b89b0728eb8e8::t_9de588613742e4 80,101,1067-1069,1391-1395,1406-1409,1510-1513,1516-1517,1519-1520,1605,1622-1623,1630,1632-1635,1641-1642,1697-1716
+src/maxtext/checkpoint_conversion/to_megatron_dcp.py
+  s_0b89b0728eb8e8::t_e8e3c43c56e2f0 67,81,83,110,136-141,180-181,219,225,233,252-261,318-364,684,689,699-707,732-736,740,757-759,784-792,822
+src/maxtext/checkpoint_conversion/utils/ling3_csa.py
+  s_0b89b0728eb8e8::t_50b49bf8b5aead 121-143,148
+src/maxtext/checkpoint_conversion/utils/param_mapping.py
+  s_0b89b0728eb8e8::t_3dedd4d33accc8 3561-3698,3745-3747,3796-3798,3826-3830
+src/maxtext/common/checkpointing.py
+  s_0b89b0728eb8e8::t_937c4fc9a4836d 958-961
+src/maxtext/common/common_types.py
+  s_0b89b0728eb8e8::t_62f76fe964fa57 75-76,121-129
+src/maxtext/common/data_loader.py
+  s_0b89b0728eb8e8::t_3632cb3efad2ad 35,66
+src/maxtext/common/ling3_csa.py
+  s_0b89b0728eb8e8::t_38c997527dbfbb 35-39
+src/maxtext/configs/base.yml
+  s_0b89b0728eb8e8::t_2b2bc91d8e1d83 173-175,180-184,898,1402
+src/maxtext/configs/experiments/ming-audio-flash-335264778-restore.yml
+  s_0b89b0728eb8e8::t_37a79a19c4317d 1-13
+src/maxtext/configs/models/ming-3.0-audio-flash-vl.yml
+  s_0b89b0728eb8e8::t_fd2be88a9bf07c 1-205
+src/maxtext/configs/models/ming-3.0-audio-flash.yml
+  s_0b89b0728eb8e8::t_475da5df9fafe4 1-169
+src/maxtext/configs/models/ming-3.0-audio-tiny.yml
+  s_0b89b0728eb8e8::t_74c01199702ba5 1-122
+src/maxtext/configs/pyconfig_deprecated.py
+  s_0b89b0728eb8e8::t_7424b5b9f904ed 416-431
+src/maxtext/configs/types.py
+  s_0b89b0728eb8e8::t_62173ad5ce64dd 44,64,306-308,589-590,600-609,642-652,1252-1253,1790-1806,1814,1828,2058-2062,2083-2085,2175-2183,2318-2324,2329-2332,2334-2335,2341,2738-2744,4117-4142,4636-4643,4729-4739,5615
+src/maxtext/inference/decode.py
+  s_0b89b0728eb8e8::t_e110a40c31944d 116-118,153
+src/maxtext/inference/maxengine/maxengine.py
+  s_0b89b0728eb8e8::t_daecc2728b5914 344,473-476,1623
+src/maxtext/input_pipeline/_sft_pack_datasource.py
+  s_0b89b0728eb8e8::t_cbf72d5f68206a 343,381,404-405,417-420,432,441
+src/maxtext/input_pipeline/antvl/audio.py
+  s_0b89b0728eb8e8::t_6c47c4f823c620 1-255
+src/maxtext/input_pipeline/antvl/chat_content.py
+  s_0b89b0728eb8e8::t_890151309c6d35 9,53,73,92,521-522,531-534,542-544,588,592-593
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_0b89b0728eb8e8::t_3e50f045618824 5-6,49-53,81-82,87-90,114-337
+src/maxtext/input_pipeline/antvl/chunk_cache.py
+  s_0b89b0728eb8e8::t_0b5107e7e877e1 148-150
+src/maxtext/input_pipeline/antvl/chunk_codec.py
+  s_0b89b0728eb8e8::t_1062200adbdb3c 226-241,249,251,266-272,323-325,364,371,387-389,395,398,424
+src/maxtext/input_pipeline/antvl/chunk_shards.py
+  s_0b89b0728eb8e8::t_c982cf3286cc6a 10-11,23,38-44,83,95,214,243
+src/maxtext/input_pipeline/antvl/config.py
+  s_0b89b0728eb8e8::t_d70837fd7e81c7 80-86,90-92,231-234,236-239
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_0b89b0728eb8e8::t_bc3ffd3c6f0516 20,153-178,272-273,275,282,284,286,311-335,557-558,614-622,695,830-834
+src/maxtext/input_pipeline/antvl/duplex_chat.py
+  s_0b89b0728eb8e8::t_9642d4a316d329 1-269
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_0b89b0728eb8e8::t_7e971edf052e90 18,496-500
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_0b89b0728eb8e8::t_d96ac001689d57 4,20,23,51-53,68,77-78,89-90,96-99,200,203-209,214,224,239-245,670-671,765-769,1080,1084-1092,1094,1107
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_0b89b0728eb8e8::t_9dad1e85d24f74 170-175
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_0b89b0728eb8e8::t_a105e6fd3638f3 6,116-118,139-142,161,163,165,168-174,182-183,194,199,202-207,209,212-217,226,231-265,361
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_0b89b0728eb8e8::t_ccc147a5865243 64-78,128-131,144,297,299,309-310,484-491,503,505,528
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_0b89b0728eb8e8::t_af6f0fc829d378 10,337-341
+src/maxtext/input_pipeline/antvl/parallel_count.py
+  s_0b89b0728eb8e8::t_1da75189edfe5a 22,121-122,189-203,229-236,275-279,285-287,317-330
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_0b89b0728eb8e8::t_2baf96937ad911 10,141-145,153-155,173-174,197-201,215-217,273-274,282,306-318,320,323,326
+src/maxtext/input_pipeline/antvl/processors.py
+  s_0b89b0728eb8e8::t_c6bc92efc002cf 102-104,110-111
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_0b89b0728eb8e8::t_e68629888d00e6 18-24,614-616,675-679
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_0b89b0728eb8e8::t_99b5a1cfba5d97 13,41-42,45,54,58,60,63,100-102,290-292,310-312,355-357
+src/maxtext/input_pipeline/antvl/tokenizer.py
+  s_0b89b0728eb8e8::t_44c0caa86bff96 35,220,242-243,264,344-346,364,369-371
+src/maxtext/input_pipeline/antvl/types.py
+  s_0b89b0728eb8e8::t_a1b521b785090f 146-147,207-208
+src/maxtext/input_pipeline/legacy_mla_row_plan.py
+  s_0b89b0728eb8e8::t_34008e5247b12a 79,85
+src/maxtext/input_pipeline/ming_audio_mock.py
+  s_0b89b0728eb8e8::t_0de2d334cca2b2 1-32
+src/maxtext/input_pipeline/mla_row_plan.py
+  s_0b89b0728eb8e8::t_abd01fea8b2107 81,87
+src/maxtext/input_pipeline/sft_auto_ratio.py
+  s_0b89b0728eb8e8::t_13b0c557bef32f 19-33,90,107-108,127,167-173,181-189,216-232,237,243,255-262
+src/maxtext/input_pipeline/sft_epoch.py
+  s_0b89b0728eb8e8::t_98a832c2f6e8e7 14-21,184-190,304,352,392-402,436,438-440,503,508-509
+src/maxtext/input_pipeline/sft_pack_data_processing.py
+  s_0b89b0728eb8e8::t_188b725f4bdf1b 286
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_0b89b0728eb8e8::t_c6a91ee34cf49c 37,39,209,218-222,603,626,667-669,672-679,681,1503-1505,1697,2084,2145-2146
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_0b89b0728eb8e8::t_2992fdf5842d8d 62-63,65-75,102-119,125-157,619,621,629-697,699-706,711-713,715-719,724-729,743-746,829-951,996-998,1018-1024,1027-1039,1043-1045,1047-1052,1055-1060,1296-1298,1378,1393-1396,1445-1450,1520,1522,1577-1579,1581-1592,1598-1601
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_0b89b0728eb8e8::t_2182b4b926a642 33-40,175,181-185,188,221-228,237,243,317-320,355-356,411-418,484-486,540-542,558-581,602,607
+src/maxtext/input_pipeline/vl_static_config.py
+  s_0b89b0728eb8e8::t_f92db18678867d 9,11,15-23,28-40,50-60,67-71,75-142,224-230,232-236,249-253,255-256,268-269,277,289,306-361,364-369,392-397,414-416
+src/maxtext/kernels/megablox/__init__.py
+  s_0b89b0728eb8e8::t_d5446163ceab6d 16
+src/maxtext/kernels/megablox/ops.py
+  s_0b89b0728eb8e8::t_f24eedb789a5e9 28,49-124,149-157,177-187,202-269,271-274,276,296-303,305-307,330-337,347-348,352-364,371,382,385,391,394,401,404,411-412,414-437,446,494,627,629-633,658,671,719-723,731-732,735,738-739,741-743,793,796-797,801-805,828,831-832,837-841,843,846-847,852-856,859,862-863,868-872,874,877-878,883-887,982-986,988,996
+src/maxtext/layers/attention_mla.py
+  s_0b89b0728eb8e8::t_74fa62e2aff38f 122,125,127,1132-1138
+src/maxtext/layers/decoders.py
+  s_0b89b0728eb8e8::t_990faf4ee68f10 31-38,44,537,548-550,609,648-652,801,803,821,1007-1012,1286,1332-1334,1341,1343,1347-1349,1397,1414,1431,1465,1482
+src/maxtext/layers/dsa_production.py
+  s_0b89b0728eb8e8::t_b4af3675584f0c 353-362,695-701
+src/maxtext/layers/encoders.py
+  s_0b89b0728eb8e8::t_cbf6c4497e55e2 24,217-224,228,231-239,246-262
+src/maxtext/layers/fp8_metric_aux.py
+  s_0b89b0728eb8e8::t_cc7cfba21bcfb3 1-279
+src/maxtext/layers/fp8_qag.py
+  s_0b89b0728eb8e8::t_27f96be3eab3d0 7,15,17,19-21,24-25,27-78
+src/maxtext/layers/fp8_quantization_metrics.py
+  s_0b89b0728eb8e8::t_a0abf6e3930c27 1-1176
+src/maxtext/layers/moe.py
+  s_0b89b0728eb8e8::t_aac267b33073c7 37,196-247,336,340,351-352,393-404,1276-1278,1284-1286,1320-1331,1597-1602,1627-1634,1680,1690-1698,1728,1735-1743,1779-1781,1819-1820,1823-1843,1846-1848,1850,1852-1858,1888-1923,1939-1940,1947-1948,1951-1965,2041-2085,2087-2111,2113-2136,2144-2147,2265-2270,2272,2277-2279,2316,2326-2330,2348-2352,2366-2370,2377,2383,2409,2412,2423-2427,2543-2551,2553,2592,2604-2632,2634-2659,2856,2869,2872-2876,2891-2892
+src/maxtext/layers/multi_token_prediction.py
+  s_0b89b0728eb8e8::t_46dd9c21c50922 32,214,342,357,372,412-417,426-430,547,552-557,560,627-628
+src/maxtext/layers/nnx_decoders.py
+  s_0b89b0728eb8e8::t_888487177ec281 600,629,836,856
+src/maxtext/layers/nnx_wrappers.py
+  s_0b89b0728eb8e8::t_dddfe42bfdb0bb 37,239,276-277,287-290
+src/maxtext/layers/quantizations.py
+  s_0b89b0728eb8e8::t_e91ac1dee9f215 45,831-833,1116-1121
+src/maxtext/models/ling3.py
+  s_0b89b0728eb8e8::t_5b0e6e89128abd 43,257,265,444-445,450-457
+src/maxtext/models/ling3_vl.py
+  s_0b89b0728eb8e8::t_80041b1147a669 1549,1551-1553
+src/maxtext/models/ming_audio.py
+  s_0b89b0728eb8e8::t_d9d9976a73b32e 1-410
+src/maxtext/models/models.py
+  s_0b89b0728eb8e8::t_7e74d3e5a32371 35,42,116-120,225,283-286,300,321,339-346,350,352-357,374,378,421-429,547,648-651,664,700,719-726,730,732-737,761,782,786,788,840
+src/maxtext/multimodal/ling3_vl_inputs.py
+  s_0b89b0728eb8e8::t_7e56f30f1ff6d0 53,379-381
+src/maxtext/multimodal/processor.py
+  s_0b89b0728eb8e8::t_789bec35ec62c5 17-19,49-52,87-90,95-104,124-127,143-145,164-167,190-202,218-221,263-266
+src/maxtext/multimodal/processor_ming.py
+  s_0b89b0728eb8e8::t_b50e68d53f68b1 1,3-5,7,9-13,15,17-60,64,66-174,177,179-236
+src/maxtext/multimodal/training.py
+  s_0b89b0728eb8e8::t_e987c08c60846e 14-15,96-117,126-147,185
+src/maxtext/multimodal/utils.py
+  s_0b89b0728eb8e8::t_0bb184e6fde18d 221-238,355-358
+src/maxtext/optimizers/optimizers.py
+  s_0b89b0728eb8e8::t_fb8379b01a6683 29,287-290,310-313
+src/maxtext/tools/fp8_inspector/__init__.py
+  s_0b89b0728eb8e8::t_15cde4383501a0 1
+src/maxtext/tools/fp8_inspector/fp8_operand_profile.py
+  s_0b89b0728eb8e8::t_2faf77ddb23b7a 1-175
+src/maxtext/tools/fp8_inspector/fp8_qdq_io.py
+  s_0b89b0728eb8e8::t_9f280cb6b2e09e 1-5,7,9-13,15,17-24,26-28,31-46,49-50,52-100,102-125,127-136,138-177,179-190
+src/maxtext/tools/fp8_inspector/fp8_qdq_log.py
+  s_0b89b0728eb8e8::t_bc01fc5b49ee5f 1,3-5,7-54,56-159
+src/maxtext/tools/fp8_inspector/fp8_qdq_report.py
+  s_0b89b0728eb8e8::t_9a64db81c95814 1-152
+src/maxtext/tools/fp8_inspector/plot_fp8_operand_profile.py
+  s_0b89b0728eb8e8::t_36c0bcc74a517f 1-110
+src/maxtext/tools/fp8_inspector/plot_fp8_qdq_heatmaps.py
+  s_0b89b0728eb8e8::t_cdbe85b31a4ddc 1-267
+src/maxtext/trainers/pre_train/train.py
+  s_0b89b0728eb8e8::t_6b40c2dbeec03b 55,57-58,100,111,320,335-337,346,407-411,415-416,427-429,473-478,509,511-512,596,977-978,1037-1067,1075-1089,1459-1476,1484-1485,1513-1524,1578-1580,1686-1710,1715-1719,1726,1729-1733,1748-1758
+src/maxtext/trainers/pre_train/train_compile.py
+  s_0b89b0728eb8e8::t_b30dffd2507812 188,271
+src/maxtext/utils/globals.py
+  s_0b89b0728eb8e8::t_7c0fd0bf4ede18 23-28,31,48-51
+src/maxtext/utils/gradient_accumulation.py
+  s_0b89b0728eb8e8::t_ea2ed54eed2d2c 100-171,226
+src/maxtext/utils/max_utils.py
+  s_0b89b0728eb8e8::t_fbfcb2ec067da5 1300
+src/maxtext/utils/maxtext_utils.py
+  s_0b89b0728eb8e8::t_afc4f31f145c54 202-206,1663-1668,1671,1697-1702,1705,1947,1979
+src/maxtext/utils/muon_utils.py
+  s_0b89b0728eb8e8::t_2b6ecf18f4e001 106-117
+src/maxtext/utils/sharding.py
+  s_0b89b0728eb8e8::t_33f28de9952548 26,46-53,70-77,90,102,104,114,116,130,136,138-145,167-181,184
+tests/assets/ming_audio_flash/config.json
+  s_0b89b0728eb8e8::t_547304951fa8ca 1-192
+tests/assets/ming_audio_flash/reference.json
+  s_0b89b0728eb8e8::t_373270f6a861d5 1-5
+tests/assets/ming_audio_tiny/audio_tower_shapes.json
+  s_0b89b0728eb8e8::t_83bfaf37e3b714 1-3186
+tests/unit/antvl/audio_test.py
+  s_0b89b0728eb8e8::t_dd50eb69c63b23 1-419
+tests/unit/antvl/checkpoint_contract_test.py
+  s_0b89b0728eb8e8::t_27c9a3f38eb9d8 14-46,150-160
+tests/unit/antvl/chunk_shards_test.py
+  s_0b89b0728eb8e8::t_3329a2ff35cf57 10,39-60,78,92-93
+tests/unit/antvl/compare_samples_test.py
+  s_0b89b0728eb8e8::t_6611edeabf9d64 54-61,73-92
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_0b89b0728eb8e8::t_7580932ef055f3 175-179,186-227,291-308
+tests/unit/antvl/duplex_units_test.py
+  s_0b89b0728eb8e8::t_e31a903afdbf78 1-142
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_0b89b0728eb8e8::t_59cd089f651313 194,196,227
+tests/unit/antvl/local_samples_test.py
+  s_0b89b0728eb8e8::t_79ca60b56ce4dc 694-705
+tests/unit/antvl/native_processing_test.py
+  s_0b89b0728eb8e8::t_44ee39e6706292 29,32,1237-1248
+tests/unit/antvl/nlp_attention_test.py
+  s_0b89b0728eb8e8::t_8736c25288aa25 10,12,16-144
+tests/unit/antvl/offline_pack_test.py
+  s_0b89b0728eb8e8::t_d9d188d3e032dc 16,100-103,105,178-180
+tests/unit/antvl/pregen_index_test.py
+  s_0b89b0728eb8e8::t_63a641f11a0a2b 22,205-218
+tests/unit/antvl/record_pipeline_test.py
+  s_0b89b0728eb8e8::t_b717ff69d14074 134-194
+tests/unit/antvl/record_plan_test.py
+  s_0b89b0728eb8e8::t_aa11f5d255bbee 9,17-18,135,151-152,167-170,277-292
+tests/unit/antvl/sft_aot_test.py
+  s_0b89b0728eb8e8::t_fb7338a6cad911 16-24
+tests/unit/antvl/sft_dataset_test.py
+  s_0b89b0728eb8e8::t_1486657619a96f 103-110,149-151,156-159,162,205,208-209,219-272,584,596,605-628
+tests/unit/antvl/vldata_config_test.py
+  s_0b89b0728eb8e8::t_13e36b6c5d5743 336,354-376,1072-1103
+tests/unit/aot_cpu_placement_test.py
+  s_0b89b0728eb8e8::t_0af6a0ea63cdd6 47,56,65,74,83
+tests/unit/aot_image_environment_test.py
+  s_0b89b0728eb8e8::t_ec65ebd1225efd 158-163
+tests/unit/central2_storage_migration_test.py
+  s_0b89b0728eb8e8::t_9ff0db158256a0 10,17-18,118-140
+tests/unit/ci_resource_cleanup_test.py
+  s_0b89b0728eb8e8::t_8e0f3874815c29 29,39-42,63-64,126,128,138-139
+tests/unit/configs_test.py
+  s_0b89b0728eb8e8::t_074855e72ca197 382-394
+tests/unit/configs_value_test.py
+  s_0b89b0728eb8e8::t_9cfed18bee11a8 271-319
+tests/unit/cp_loss_validation_config_test.py
+  s_0b89b0728eb8e8::t_a0ccf520e552a0 70-98,110,269-359,394-411,487,560,700-703,983-1010
+tests/unit/dsa_mla_tops_test.py
+  s_0b89b0728eb8e8::t_5eac4d9108b2a1 450,452-461,466,469,480-489
+tests/unit/flash_shard_map_dump_test.py
+  s_0b89b0728eb8e8::t_43fdfd3daa4491 306-308
+tests/unit/fp8_absmax_qag_test.py
+  s_0b89b0728eb8e8::t_8fe391247a5a29 82,94,134-142
+tests/unit/fp8_first_microbatch_test.py
+  s_0b89b0728eb8e8::t_7cc5706f92a6c5 1-94
+tests/unit/fp8_metric_aux_test.py
+  s_0b89b0728eb8e8::t_f8290ea6667c96 1-742
+tests/unit/fp8_metrics_mask_routing_test.py
+  s_0b89b0728eb8e8::t_d15a31e7f2a3dd 1-92
+tests/unit/fp8_operand_profile_test.py
+  s_0b89b0728eb8e8::t_e5c97744f3d989 1-153
+tests/unit/fp8_per_expert_group_quant_test.py
+  s_0b89b0728eb8e8::t_d3b9de2139429f 21,35,99-101,120-140,143-157
+tests/unit/fp8_qag_parallel_test.py
+  s_0b89b0728eb8e8::t_9f7cb463f70824 1-527
+tests/unit/fp8_qdq_heatmaps_test.py
+  s_0b89b0728eb8e8::t_deec225811f025 1-98
+tests/unit/fp8_qdq_log_test.py
+  s_0b89b0728eb8e8::t_4a33cc0369183f 1-155
+tests/unit/fp8_qdq_report_test.py
+  s_0b89b0728eb8e8::t_a56fec3c8730d6 1-159
+tests/unit/fp8_quantization_metrics_test.py
+  s_0b89b0728eb8e8::t_750e9e5acf0576 1-621
+tests/unit/fp8_replay_schedule_test.py
+  s_0b89b0728eb8e8::t_bf2bd8e6989722 7,15-56,58-64,66-70,72,74-75,77-141,143-183
+tests/unit/gmm_v2_quantization_metrics_test.py
+  s_0b89b0728eb8e8::t_b3b3b90b19f104 1-316
+tests/unit/hlo_ci/aot_image_environment_test.py
+  s_0b89b0728eb8e8::t_ea84d6c5c163d8 158-163
+tests/unit/hlo_ci/ling3_plus_loss_validation_workflow_test.py
+  s_0b89b0728eb8e8::t_dddbf3bade46cc 759
+tests/unit/hlo_ci/loss_validation_cluster_test.py
+  s_0b89b0728eb8e8::t_d04a14b199d2dc 37,44-46,158,162,215,300,308-313,349-351,434
+tests/unit/hlo_ci/loss_validation_ling3_plus_workflow_test.py
+  s_0b89b0728eb8e8::t_047a742947afd2 31,159
+tests/unit/hlo_loss_validation_workflow_test.py
+  s_0b89b0728eb8e8::t_dc8c466a0225f3 254
+tests/unit/joint_weight_gradient_scatter_test.py
+  s_0b89b0728eb8e8::t_16864340aa0c92 201-202,337,339,381-410
+tests/unit/k8s_templates_test.py
+  s_0b89b0728eb8e8::t_7cc23d6c4ec6ab 27,84,570-677,891-899
+tests/unit/ling3_csa_dcp_export_test.py
+  s_0b89b0728eb8e8::t_9964e5595636ec 1,3-5,7,9-13,15,17-18,20-24,26-29,32-38,41-76,79-165
+tests/unit/ling3_csa_hf_source_test.py
+  s_0b89b0728eb8e8::t_2826c26a338785 26-27,114-211
+tests/unit/ling3_csa_shell_test.py
+  s_0b89b0728eb8e8::t_e837ab8c15acd4 1-175
+tests/unit/ling3_decoder_test.py
+  s_0b89b0728eb8e8::t_162c4d7c099aed 304,309,347-396
+tests/unit/ling3_plus_loss_validation_workflow_test.py
+  s_0b89b0728eb8e8::t_98ff4cc587d0d1 745,750
+tests/unit/ling3_processor_config_test.py
+  s_0b89b0728eb8e8::t_03cc4ba9ecb5bc 153-157
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_0b89b0728eb8e8::t_dc810feaec886c 16-18,26-27,32-33,48-55,106,123-125,127-133,299-302,307-322,329,338-339,341,344-359,368-373,377-394,396-402,408,410-442,445-451,457-458,461,463-465,470-471,479,537-539,624-633,637-639,641-644,649-662,664-665
+tests/unit/ling3_vl_failed_frames_test.py
+  s_0b89b0728eb8e8::t_710b1b48a24eb1 45-51,73
+tests/unit/ling3_vl_inputs_test.py
+  s_0b89b0728eb8e8::t_ca900674e8b668 378-409
+tests/unit/loss_normalizer_groups_test.py
+  s_0b89b0728eb8e8::t_b09adb64f5632a 18,40-47,242,292,297
+tests/unit/loss_validation_cluster_test.py
+  s_0b89b0728eb8e8::t_609e560e62e9ad 37,44-46,158,162,215,300,308-313,349-351,409
+tests/unit/loss_validation_ling3_plus_workflow_test.py
+  s_0b89b0728eb8e8::t_58541e91a3d081 31,182
+tests/unit/loss_validation_target_test.py
+  s_0b89b0728eb8e8::t_c1904f5e3b73c6 48
+tests/unit/loss_weighting_test.py
+  s_0b89b0728eb8e8::t_b719793932f721 280-282,286,309-310,315,343,372-375
+tests/unit/ming_audio_conversion_test.py
+  s_0b89b0728eb8e8::t_905b90064ec82e 1-248
+tests/unit/ming_audio_flash_training_test.py
+  s_0b89b0728eb8e8::t_f46c5924524831 1-4,7-8,10-15,17-82,84-128
+tests/unit/ming_audio_test.py
+  s_0b89b0728eb8e8::t_ba4e34ebd53f79 1-354
+tests/unit/ming_audio_vldata_test.py
+  s_0b89b0728eb8e8::t_a48ff486288d79 1-840
+tests/unit/moe_ring_ag_after_topk_test.py
+  s_0b89b0728eb8e8::t_08b8e9e6c41734 1-440
+tests/unit/moe_routing_dump_test.py
+  s_0b89b0728eb8e8::t_ab0615f24e45e3 68
+tests/unit/moe_test.py
+  s_0b89b0728eb8e8::t_081d23a48da1bb 586-596,616-623,627-639,647-653,655,672-673,698-701,704,715,720-726,729,731,738-739,745,750-758,760-768,775-787,791,793-796,798,809-810,813-829,834-845,851-875
+tests/unit/multi_token_prediction_test.py
+  s_0b89b0728eb8e8::t_b5a99c14d68918 16,18-19,29,44-166,266,316
+tests/unit/muon_hybrid_ns_test.py
+  s_0b89b0728eb8e8::t_4d83fa660c0111 55-78
+tests/unit/optimizers_test.py
+  s_0b89b0728eb8e8::t_5ba7817ae49b46 23,1144-1155
+tests/unit/plus_vl_128chips_workflow_test.py
+  s_0b89b0728eb8e8::t_639bb4c7fb8377 1-119
+tests/unit/pyconfig_deprecated_test.py
+  s_0b89b0728eb8e8::t_8e1c1920b55e53 21,138-172
+tests/unit/router_cp_loss_test.py
+  s_0b89b0728eb8e8::t_d2f8bded10e13e 203-212
+tests/unit/sft/sft_auto_ratio_test.py
+  s_0b89b0728eb8e8::t_8a756af942657a 418-437
+tests/unit/sft/sft_epoch_extension_test.py
+  s_0b89b0728eb8e8::t_17eb54aae0b42b 1-274
+tests/unit/sft/sft_pack_datasource_test.py
+  s_0b89b0728eb8e8::t_81e4cf111d4ee9 6,486-491,500-504,509-535
+tests/unit/shared_storage_test.py
+  s_0b89b0728eb8e8::t_a0c8963c40139c 145-150,152,165-170
+tests/unit/submit_v2_test.py
+  s_0b89b0728eb8e8::t_f4785997659a94 17,21,39,43,46,48,56-80,96,98,100,129,135-138,174-202
+tests/unit/tiny_vl_ci_review_test.py
+  s_0b89b0728eb8e8::t_eda918fad60dbc 17-20,30-105,134,137-225,227-234,236-256,283-286,451-458,471-477,486-488,492,500,522-526,547-548,565,572,574-576,582,588-623,709-713,715-722
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_0b89b0728eb8e8::t_a4a98a0af79aa7 24
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_0b89b0728eb8e8::t_7f0cba8fc7c52e 183,304-305
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_0b89b0728eb8e8::t_61678460fcc1bc 19-24,76-78,162-163,172-174
+tests/unit/to_megatron_dcp_test.py
+  s_0b89b0728eb8e8::t_8298e721396490 18,23,32,107-124,1137-1212
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_0b89b0728eb8e8::t_c6ce0befd15c31 50,58,62,80,85
+tests/unit/vl_global_batch_test.py
+  s_0b89b0728eb8e8::t_d3a4b08b288ef7 103-118,296-299,304-305,901-916,1097-1116,1119-1124,1128-1138,1178-1179,1186-1188,1190
+tests/unit/vl_launcher_revision_test.py
+  s_0b89b0728eb8e8::t_b0ddebaff177fa 154-158
+tests/unit/vl_post_processor_test.py
+  s_0b89b0728eb8e8::t_5fefc4764c88dd 57-97,236-259,524-551,652-653
+tests/unit/vl_resolved_dataset_workflow_test.py
+  s_0b89b0728eb8e8::t_a2c7c1c21f9cb4 13-14,48-49,52,70-71,75,117-118
+tests/unit/vl_static_config_test.py
+  s_0b89b0728eb8e8::t_3e09abc18ea2c1 8,124-161,209-230
+tests/unit/vldata_config_test.py
+  s_0b89b0728eb8e8::t_cc75418f2f1477 102-109
+tests/utils/tiny_vl_256k_legacy_fixture.py
+  s_0b89b0728eb8e8::t_f14bb31ec27388 1,8-9,11,56-65,75,110
+tools/antvl/README.md
+  s_0b89b0728eb8e8::t_ac928a89993c7c 491-496
+tools/antvl/SAMPLE_DUMP_FORMAT.md
+  s_0b89b0728eb8e8::t_740f4287cad758 25-29
+tools/antvl/antmmf_config.py
+  s_0b89b0728eb8e8::t_dc241693378130 135-136,138-139,274,276-281
+tools/antvl/compare_samples.py
+  s_0b89b0728eb8e8::t_2362a9d1f2f5fa 32-34,132-135
+tools/antvl/provenance.py
+  s_0b89b0728eb8e8::t_0911f3f0bd4c46 31-34
+tools/antvl/stage_local_audio_fold.py
+  s_0b89b0728eb8e8::t_7dd3a17cb696f3 1-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f033e8c20cc268f21a8aaf55d7f8278e4e1dbff1",
+  "prompts": {},
+  "sessions": {
+    "s_0b89b0728eb8e8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253a1-e356-7362-b128-9affd9171d4c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}
