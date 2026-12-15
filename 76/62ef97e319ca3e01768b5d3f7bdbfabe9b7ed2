@@ -1,25 +1,25 @@
 src/maxtext/checkpoint_conversion/fullstate/ling3_hf_source.py
-  s_d06fb8c0fac291::t_4dfe79b04a26cd 1-255
+  s_d06fb8c0fac291::t_9454d776a316f8 1-255
 src/maxtext/checkpoint_conversion/megatron/dcp_restore.py
-  s_89c701a292eeab::t_77dec7112a8f0f 282,297,638,706
+  s_89c701a292eeab::t_91262810809b36 282,297,638,706
 src/maxtext/checkpoint_conversion/rechunk_checkpoint.py
-  s_89c701a292eeab::t_4cab59664befec 75,123,136-141
+  s_89c701a292eeab::t_617c55880a2d6f 75,123,136-141
 src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
-  s_d06fb8c0fac291::t_67b72e721f37a1 89,1064-1084,1410-1415,1468-1469,1517-1524,1526-1528,1549,1551-1556,1607-1616,1624,1630-1634,1639-1644,1646-1647,1657
+  s_d06fb8c0fac291::t_84dd1af52470f3 89,1064-1084,1410-1415,1468-1469,1517-1524,1526-1528,1549,1551-1556,1607-1616,1624,1630-1634,1639-1644,1646-1647,1657
 src/maxtext/checkpoint_conversion/utils/ling3_csa.py
-  s_d06fb8c0fac291::t_f02876c7f42be2 64-77,83
+  s_d06fb8c0fac291::t_d894dd09170cff 64-77,83
 tests/unit/ling3_csa_hf_source_test.py
-  s_d06fb8c0fac291::t_1efc85a3256ad0 1-177
+  s_d06fb8c0fac291::t_32fbe87a892232 1-177
 tests/unit/rechunk_checkpoint_test.py
-  s_89c701a292eeab::t_c2879cbd8fa4e5 20,165-194
+  s_89c701a292eeab::t_c2f2fabd4b3a1d 20,165-194
 src/maxtext/checkpoint_conversion/README.md
-  s_5ec04addb8d6a7::t_0c3313d9f65d9d 99-117
+  s_954844d5764a83::t_e3c3dbf2c2ec7f 99-117
 src/maxtext/checkpoint_conversion/fullstate/ling3_source.py
-  s_5ec04addb8d6a7::t_5c12ab01cde9c3 70-80,84-93,314,370
+  s_954844d5764a83::t_5095e6b39a2379 70-80,84-93,314,370
 src/maxtext/checkpoint_conversion/megatron/dcp_source.py
-  s_5ec04addb8d6a7::t_92ce0e8a464c35 75,185-217,459,467-468,574-579,581,583-588,954,958-978,987-988,1022-1038,1049
+  s_954844d5764a83::t_25164cac54ca67 75,185-217,459,467-468,574-579,581,583-588,954,958-978,987-988,1022-1038,1049
 tests/unit/megatron_dcp_source_test.py
-  s_5ec04addb8d6a7::t_de35068281228f 27,988-989,998-1061
+  s_954844d5764a83::t_50f7d19172a0d8 27,988-989,998-1061
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -27,19 +27,19 @@ tests/unit/megatron_dcp_source_test.py
   "base_commit_sha": "7662ef97e319ca3e01768b5d3f7bdbfabe9b7ed2",
   "prompts": {},
   "sessions": {
-    "s_5ec04addb8d6a7": {
-      "agent_id": {
-        "tool": "claude",
-        "id": "s_5ec04addb8d6a7",
-        "model": "unknown"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_954844d5764a83": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_954844d5764a83",
+        "model": "unknown"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

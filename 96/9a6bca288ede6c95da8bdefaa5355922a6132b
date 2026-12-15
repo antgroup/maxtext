@@ -1,0 +1,43 @@
+tests/unit/lazy_bin_index_preparation_test.py
+  s_fd03d83f7e835d::t_956d408c8b7e80 207,225
+  s_fd03d83f7e835d::t_3fdff3329b1d4e 21,23-62
+  s_fd03d83f7e835d::t_5f0b1b0e02f2f0 22,68-69,71-72,74
+  s_fd03d83f7e835d::t_bd1775ea4fd00a 65-67,70,73,93,102
+  s_fd03d83f7e835d::t_675c52a34638e3 63-64
+src/maxtext/configs/base.yml
+  s_fd03d83f7e835d::t_31b473d2060736 847
+src/maxtext/configs/types.py
+  s_fd03d83f7e835d::t_e42550adc5896f 2617-2619
+src/maxtext/input_pipeline/_lazy_bfd_packing.py
+  s_fd03d83f7e835d::t_5a1d0b31473a76 4,11,19-50,104-105,141,154-155,163-165
+src/maxtext/input_pipeline/_sft_loss_mask.py
+  s_fd03d83f7e835d::t_0613e54b9289f9 5,8,257,265-295,313-316
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  s_fd03d83f7e835d::t_4c901deac56aa4 11,62-70,98-99,110-111,190-191,193,197,366
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "969a6bca288ede6c95da8bdefaa5355922a6132b",
+  "prompts": {},
+  "sessions": {
+    "s_fd03d83f7e835d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a6-32da-7e70-8e64-52dd5ffcf34b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0669d18b052e46": 31,
+    "t_28ae6ab735d241": 31,
+    "t_2ae01433547c5d": 31,
+    "t_3fdff3329b1d4e": 31,
+    "t_5f0b1b0e02f2f0": 31,
+    "t_71b39a9f139f11": 31,
+    "t_956d408c8b7e80": 31,
+    "t_bd1775ea4fd00a": 31
+  }
+}
