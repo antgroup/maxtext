@@ -1,0 +1,18 @@
+src/maxtext/checkpoint_conversion/to_huggingface.py
+  h_44a71ae2c427b5 849-866
+src/maxtext/common/inference_assets.py
+  h_44a71ae2c427b5 346
+tests/unit/inference_assets_test.py
+  h_44a71ae2c427b5 28,192-196,198,873-875,888-889,931-948,999,1013-1018
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "06032e3b8fe03fa7b4059c0951a0c0dea5012948",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
