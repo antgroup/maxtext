@@ -1,0 +1,24 @@
+.github/workflows/diagnose_fp8_layout_once.yml
+  s_03dc5d4b63cbd1::t_11a017d8e0b274 1-12,14-20,22-25
+  s_03dc5d4b63cbd1::t_2fc363f8a4a85a 13,21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5fd995d46476726f5b58e6d3aef2675a0d6dd898",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11a017d8e0b274": 15,
+    "t_2fc363f8a4a85a": 15
+  }
+}
