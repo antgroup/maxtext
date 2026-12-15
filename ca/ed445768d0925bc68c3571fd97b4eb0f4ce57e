@@ -1,0 +1,70 @@
+docs/guides/sft_pack_dataloader.md
+  s_3ede4e20289463::t_2ee50d4d3e325d 239-240,274-284,422-425,433-434,450-453
+tests/unit/deploy/hf_conversion/ais_commit_test.py
+  s_3ede4e20289463::t_1982d3e87c813b 340-356
+  s_3ede4e20289463::t_71edb7d4f9f42b 327-339
+  s_3ede4e20289463::t_fa82b22ff18faf 357-359
+tests/unit/deploy/hf_conversion/watcher_test.py
+  s_3ede4e20289463::t_1ea166402f4d19 679-681,727-729,882-898,900,934-936
+  s_3ede4e20289463::t_61cf40c9babaf0 864-881,901-902
+  s_3ede4e20289463::t_d52f4189cada9c 51
+  s_3ede4e20289463::t_3513c3bedecc31 913-914,933
+  s_3ede4e20289463::t_f45344141e8dd8 899
+tests/unit/checkpointing_test.py
+  s_3ede4e20289463::t_d3492de023047b 29,43,552-569
+  s_3ede4e20289463::t_06d83abeb0019e 594
+  s_3ede4e20289463::t_1ea166402f4d19 581-588,602-605
+  s_3ede4e20289463::t_aca32a3aa93316 1129,1131-1144,2447-2451,2456-2458
+  s_3ede4e20289463::t_71edb7d4f9f42b 1130,2452-2455
+  s_3ede4e20289463::t_61cf40c9babaf0 21
+  s_3ede4e20289463::t_0207d2756c12f6 570
+tests/unit/mtc_backup_merger_test.py
+  s_3ede4e20289463::t_3513c3bedecc31 760-761,895,907,910,917,919
+deploy/hf-conversion/README.md
+  s_3ede4e20289463::t_f45344141e8dd8 365-368
+  s_3ede4e20289463::t_2ee50d4d3e325d 9,168,181,322-323,348-359
+tests/unit/mtc_backup_to_orbax_test.py
+  s_3ede4e20289463::t_1982d3e87c813b 229-247
+tests/unit/checkpoint_retention_test.py
+  s_3ede4e20289463::t_f45344141e8dd8 191
+  s_3ede4e20289463::t_06d83abeb0019e 30,129,319,340
+  s_3ede4e20289463::t_d3492de023047b 24,181-183,186-190,192-200
+  s_3ede4e20289463::t_3513c3bedecc31 168-174,176-177,201-232,235-240
+  s_3ede4e20289463::t_aca32a3aa93316 175,178-180,184-185
+  s_3ede4e20289463::t_1982d3e87c813b 233-234
+src/maxtext/deploy/hf_conversion/ais_commit.py
+  s_3ede4e20289463::t_b37c8d14dfa117 66-78,635-650,657-664,734-747
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "caed445768d0925bc68c3571fd97b4eb0f4ce57e",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_06d83abeb0019e": 5,
+    "t_1982d3e87c813b": 5,
+    "t_1ea166402f4d19": 5,
+    "t_2ee50d4d3e325d": 5,
+    "t_3513c3bedecc31": 5,
+    "t_372b9149663f7c": 5,
+    "t_61cf40c9babaf0": 5,
+    "t_71edb7d4f9f42b": 5,
+    "t_aca32a3aa93316": 5,
+    "t_b38485991eeb91": 3,
+    "t_ca4308254ec7d4": 5,
+    "t_cc636361fc77c0": 3,
+    "t_d3492de023047b": 5,
+    "t_d52f4189cada9c": 5,
+    "t_f45344141e8dd8": 5
+  }
+}

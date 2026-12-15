@@ -1,0 +1,44 @@
+.github/workflows/ling3_tiny_vl_4chips_reusable.yml
+  s_03dc5d4b63cbd1::t_1d9fb1a1882298 161-162
+  s_03dc5d4b63cbd1::t_be427a227e304d 165-167
+src/maxtext/layers/attentions.py
+  s_5f0c6cff7b62db::t_739938ce0f08d3 805
+src/maxtext/layers/embeddings.py
+  s_5f0c6cff7b62db::t_ff1219eb1e2eac 1575,1590,1626-1631
+src/maxtext/layers/multi_token_prediction.py
+  s_5f0c6cff7b62db::t_de7f424b0a4dab 707-727
+src/maxtext/trainers/pre_train/tiny_bf16_probe.py
+  s_5f0c6cff7b62db::t_5306bad6b42f4d 13-74,127-129,270
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bfbd8b52038992780007bf67f0929c049b80d881",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    },
+    "s_5f0c6cff7b62db": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26902-801f-76b2-bb26-c9b7aa87d6e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1d9fb1a1882298": 26,
+    "t_24b77c6bdb2c28": 26,
+    "t_44ebb3fa43fa9a": 26,
+    "t_4d082a1cff601a": 26,
+    "t_be427a227e304d": 26,
+    "t_c5e0fe1d69f03d": 26
+  }
+}
