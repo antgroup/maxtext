@@ -12,11 +12,14 @@ tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_efa9cf43006eda 6-7
 src/maxtext/tools/hlo/pipeline/construction.cc
   s_9128c46ba57206::t_ad1288efb245eb 987
+  h_44a71ae2c427b5 987
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
   h_44a71ae2c427b5 1607
   s_328d9f0c74549c::t_c47fe796505413 1607
+  s_328d9f0c74549c::t_22cc49b5f77683 1607
 src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
   s_9128c46ba57206::t_bff11c0d70c7b1 912
+  s_9128c46ba57206::t_ce8e63d462c36f 912
 src/maxtext/tools/hlo/pipeline/loops.cc
   h_44a71ae2c427b5 629
 src/maxtext/input_pipeline/vl_data_processing.py
