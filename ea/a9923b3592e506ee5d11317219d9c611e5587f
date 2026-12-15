@@ -1,0 +1,29 @@
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_c4abca41faa91b 964-969
+  s_86541acb3813ec::t_b35cfea60c28b1 782,786-791,793-800,821-825,827-830,953-959,961-963,972,986-988,999,1006-1009,1014
+  s_86541acb3813ec::t_1e351778db072e 792,826,960
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_f1c1f80166c2c7 1478,1589
+  s_86541acb3813ec::t_c4abca41faa91b 361,1470,1484,1577,1595
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "eaa9923b3592e506ee5d11317219d9c611e5587f",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b35cfea60c28b1": 9,
+    "t_c4abca41faa91b": 9,
+    "t_f1c1f80166c2c7": 9
+  }
+}
