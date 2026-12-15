@@ -1,15 +1,13 @@
 scripts/alignment/vldata_schema.py
-  s_89c701a292eeab::t_e9d36f35a80a96 59,106
+  s_89c701a292eeab::t_3661a2e764b022 59,106
 scripts/datasets/ant_datasets_vl_dev.yml
-  s_fad41e35eca43d::t_4cc19bb08ed7ea 7,12
+  s_fad41e35eca43d::t_a3ea6fcf1a543e 7,12
 tests/unit/antvl/submit_mdata_test.py
-  s_fad41e35eca43d::t_da5295d8968e10 99,115,206,220
-tests/unit/vldata_config_test.py
-  s_89c701a292eeab::t_5ef85a59ef0492 43-72,339,377
+  s_fad41e35eca43d::t_f58ee3e0e95a3e 99,115,206,220
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "af79b4eb83aeaca001e0b8ef3aa5da075fccb324",
   "prompts": {},
   "humans": {

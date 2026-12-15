@@ -1,0 +1,16 @@
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  h_4eaa2209a71a46 36,172-175
+tests/unit/load_sharding_test.py
+  h_4eaa2209a71a46 205,208-214,224
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "51a7cd2ed8d9209dbb3adcd6f1b7914bb4a46449",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

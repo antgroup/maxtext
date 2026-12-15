@@ -15,6 +15,14 @@ tests/unit/hlo/hlo_node_cost_cache_test.py
   "base_commit_sha": "21a1169a7ea1442e88f20e8d2006542aa7ce0efb",
   "prompts": {},
   "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_6b61d2fa0a4398": {
       "agent_id": {
         "tool": "codex",

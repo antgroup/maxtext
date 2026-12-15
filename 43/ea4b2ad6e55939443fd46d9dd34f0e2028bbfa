@@ -1,7 +1,15 @@
 src/maxtext/input_pipeline/host_cpu_sharding.py
   s_373ee26b3c9709::t_0c55cb349e9f68 222,238,242,246,248-249
+  s_89c701a292eeab::t_482cddae162ede 222,238,242,246,248-249
+  s_89c701a292eeab::t_471a0c42a3257f 222,238,242,246,248-249
+  s_89c701a292eeab::t_538419f7e87efe 222,238,242,246,248-249
+  s_89c701a292eeab::t_99aa927d3865a4 222,238,242,246,248-249
 tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_9e67c31150daf1 6-7
+  s_373ee26b3c9709::t_a013622c08eaf9 6-7
+  s_373ee26b3c9709::t_91dfdd8ceb71c0 6-7
+  s_373ee26b3c9709::t_6e54ef5003ec0b 6-7
+  s_373ee26b3c9709::t_efa9cf43006eda 6-7
 src/maxtext/tools/hlo/pipeline/construction.cc
   s_9128c46ba57206::t_ad1288efb245eb 987
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
@@ -11,6 +19,11 @@ src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
   s_9128c46ba57206::t_bff11c0d70c7b1 912
 src/maxtext/tools/hlo/pipeline/loops.cc
   h_44a71ae2c427b5 629
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_89c701a292eeab::t_bd3e978a2ee9d5 2342
+  s_89c701a292eeab::t_9e31aee175dcb8 2342
+  s_d06fb8c0fac291::t_94e82771413b5b 2342
+  s_d06fb8c0fac291::t_e0768a355b149a 2342
 ---
 {
   "schema_version": "authorship/3.0.0",

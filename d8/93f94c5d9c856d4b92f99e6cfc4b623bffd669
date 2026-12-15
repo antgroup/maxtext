@@ -1,0 +1,89 @@
+.github/workflows/tpu_pretrain_smoke_test.yml
+  s_0b89b0728eb8e8::t_aeb410149c9941 355-357,360,363-367,377,381-383
+docs/guides.md
+  s_0b89b0728eb8e8::t_d741a057ee92da 22,45
+docs/guides/flash_tensor_boundaries.md
+  s_0b89b0728eb8e8::t_57c23a04fb695a 1-90
+docs/performance/vit-tiers-partial-offload.md
+  s_0b89b0728eb8e8::t_9bcb7cea9e9058 1-20
+scripts/validate_tensor_dump_request.py
+  s_0b89b0728eb8e8::t_19c71bd2bb0fde 41,52-53,55-57,60,297-301,365
+src/maxtext/common/checkpointing.py
+  s_0b89b0728eb8e8::t_db414c131433c1 2246,2468-2469
+src/maxtext/configs/base.yml
+  s_0b89b0728eb8e8::t_dfddf0e617e596 60,1419-1421
+src/maxtext/configs/types.py
+  s_0b89b0728eb8e8::t_68b0a8e0052d3d 362,3769-3770,3821,3823,5243-5244,5599-5607
+src/maxtext/input_pipeline/antvl/external_state.py
+  s_0b89b0728eb8e8::t_81a1be0854ee66 343-358,372-373,388-391,479,562,572,577
+src/maxtext/layers/attention_kda.py
+  s_0b89b0728eb8e8::t_9a4ffebea83d51 607-622,640,654,665-675,687-694,703-710,950,958,981-1010,1020-1027
+src/maxtext/layers/attention_op.py
+  s_0b89b0728eb8e8::t_69d414a2c41541 84,2446-2469,2493-2496
+src/maxtext/layers/moe.py
+  s_0b89b0728eb8e8::t_7db99dc9018ec9 1244,1254-1257,1850-1867,1876-1877,1912,1914-1916,1964,2002,2104-2109,2240
+src/maxtext/layers/multi_token_prediction.py
+  s_0b89b0728eb8e8::t_f287d56f567a1f 34,380-396,401,417,568-591
+src/maxtext/layers/vit_tier_offload.py
+  s_0b89b0728eb8e8::t_fa0af9914b8600 1-54
+src/maxtext/models/ling3.py
+  s_0b89b0728eb8e8::t_aeadfca4d329c7 375-390,392-399,467-482,484-491
+src/maxtext/models/ling3_vl.py
+  s_0b89b0728eb8e8::t_491e09b7889630 610,612-614,648-652,1756-1759,1766-1767,1773-1790,1819-1820,1842-1852,1868-1890,1892-1899,1924-1925,1931-1978,1995-2002,2067-2071
+src/maxtext/trainers/pre_train/train.py
+  s_0b89b0728eb8e8::t_79519e3706993e 106,929-960,1063-1065,1122,1152,1167-1170,1172-1173,1179-1180,1185,1194,1234,1354
+src/maxtext/utils/backends/pact.py
+  s_0b89b0728eb8e8::t_8f8b8229b7f593 74-77
+src/maxtext/utils/dump_config.py
+  s_0b89b0728eb8e8::t_80069e80c485cd 28-29,141-143
+src/maxtext/utils/dump_manager.py
+  s_0b89b0728eb8e8::t_971fdec20f99c7 121,127,138-140,142-143
+src/maxtext/utils/dump_points.py
+  s_0b89b0728eb8e8::t_96ae20fcfef8bc 75-103
+src/maxtext/utils/pact_layer_dump.py
+  s_0b89b0728eb8e8::t_235c8b46e1d29b 32,91-92,137,155-158,342-356
+src/maxtext/utils/tensor_dump.py
+  s_0b89b0728eb8e8::t_a7705426c0feac 24-26,323-378
+tests/unit/antvl/external_state_test.py
+  s_0b89b0728eb8e8::t_cb2fe521b86abf 826-845
+tests/unit/antvl/periodic_schedule_test.py
+  s_0b89b0728eb8e8::t_e7acc59d6719ec 15-21,838-900
+tests/unit/ci_bootstrap_test.py
+  s_0b89b0728eb8e8::t_9e85e82555440f 49-50,56,73,79-81,83,98
+tests/unit/ci_comment_workflow_test.py
+  s_0b89b0728eb8e8::t_dc2dd0068dd638 71-133
+tests/unit/configs_value_test.py
+  s_0b89b0728eb8e8::t_5d5bff304f7cbb 165-166,168-169,179-196
+tests/unit/flash_boundary_dump_test.py
+  s_0b89b0728eb8e8::t_6a517f2eedb237 1-312
+tests/unit/flash_shard_map_dump_test.py
+  s_0b89b0728eb8e8::t_4734bccc2e804b 1-312
+tests/unit/loss_normalizer_groups_test.py
+  s_0b89b0728eb8e8::t_32f95073a99a78 38-40
+tests/unit/moe_routing_dump_test.py
+  s_0b89b0728eb8e8::t_4d1a6bd3ecd418 1-233
+tests/unit/multi_token_prediction_test.py
+  s_0b89b0728eb8e8::t_85d86ef1d9f5ad 135,141,149-153,165-166,181-185,192,212-213
+tests/unit/validate_tensor_dump_request_test.py
+  s_0b89b0728eb8e8::t_edf538b9a66440 74-76,177-191
+tests/unit/vl_packing_tiers_test.py
+  s_0b89b0728eb8e8::t_da94c871600c57 20,473-499,876-1013
+tools/antvl/README.md
+  s_0b89b0728eb8e8::t_ea1288caf6979b 19,74,1104-1125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d893f94c5d9c856d4b92f99e6cfc4b623bffd669",
+  "prompts": {},
+  "sessions": {
+    "s_0b89b0728eb8e8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253a1-e356-7362-b128-9affd9171d4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

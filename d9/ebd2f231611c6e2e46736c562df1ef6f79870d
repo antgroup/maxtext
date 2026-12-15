@@ -5,6 +5,7 @@ tools/antvl/DUMP_AND_PARITY.md
   s_9884f58158fb21::t_cec22421989d24 693-718
   s_89c701a292eeab::t_26c5f214257378 693-736
   s_89c701a292eeab::t_b0999e817b06fe 693-736
+  s_89c701a292eeab::t_df01d893a35f75 693-736
 tests/unit/antvl/sft_dataset_test.py
   s_9884f58158fb21::t_d3de1a2303d395 301-302,318,325-326,331-343
   s_9884f58158fb21::t_c31deba280aba8 344-345
@@ -39,6 +40,7 @@ tools/antvl/antmmf_config.py
   s_9884f58158fb21::t_5274601cf6f0ca 186-188
   s_fad41e35eca43d::t_f14cac6d91819d 111,186-188
   s_89c701a292eeab::t_abde5c6a6f9057 111,186-188
+  s_89c701a292eeab::t_83ef1491079b87 111,186-188
 src/maxtext/configs/types.py
   s_9884f58158fb21::t_d2411a2fbe41c0 1573-1582,1869-1877
   s_9884f58158fb21::t_ebe64964387ad7 1869-1877
@@ -57,6 +59,7 @@ src/maxtext/input_pipeline/antvl/config.py
   s_9884f58158fb21::t_4f68e60d9a7275 65,68-73
   s_89c701a292eeab::t_5edcf802e25a3f 63-73,183,203
   s_89c701a292eeab::t_7d53502ede7065 63-73,183,203
+  s_89c701a292eeab::t_3f419ce3288bed 63-73,183,203
 src/maxtext/input_pipeline/antvl/media_processor.py
   s_9884f58158fb21::t_aea35d777561ec 67,97-103
   s_9884f58158fb21::t_89796bbd5c16d8 67

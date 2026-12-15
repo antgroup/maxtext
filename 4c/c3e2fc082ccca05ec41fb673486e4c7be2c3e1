@@ -1,0 +1,46 @@
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_d06fb8c0fac291::t_c620a888e0a5cb 318
+src/maxtext/input_pipeline/_lazy_datasource.py
+  s_d06fb8c0fac291::t_21495549974aa3 805,828-830,1047,1049-1050,1053-1058
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  s_d06fb8c0fac291::t_7bf266d46d8314 239-243
+src/maxtext/input_pipeline/_lazy_index_cache.py
+  s_d06fb8c0fac291::t_2526bd31cace20 13,19-20
+src/maxtext/input_pipeline/antsft/dataset_preparation.py
+  s_d06fb8c0fac291::t_ce011336406395 261-262
+docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
+  s_fd03d83f7e835d::t_8576593e388784 153-160,190-192
+tests/unit/lazy_bin_index_preparation_test.py
+  s_fd03d83f7e835d::t_ca122f89683467 284
+  s_fd03d83f7e835d::t_b63665b11b1b03 141-216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4cc3e2fc082ccca05ec41fb673486e4c7be2c3e1",
+  "prompts": {},
+  "sessions": {
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fd03d83f7e835d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a6-32da-7e70-8e64-52dd5ffcf34b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_2d256ddf4d8f47": 2,
+    "t_8576593e388784": 2,
+    "t_b63665b11b1b03": 2,
+    "t_ca122f89683467": 2
+  }
+}

@@ -1,3 +1,11 @@
+src/maxtext/tools/hlo/cost/cost_model.h
+  s_89c701a292eeab::t_4bb12f09d2c43c 36
+tests/unit/hlo/hlo_cost_model_test.py
+  s_89c701a292eeab::t_e3a81bea431452 277
+src/maxtext/tools/hlo/analysis/async_collective.cc
+  s_89c701a292eeab::t_03ecfc73f03be6 364
+tests/unit/hlo/hlo_node_cost_cache_test.py
+  s_89c701a292eeab::t_28f0b29e68aae4 19-20
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -5,6 +13,14 @@
   "base_commit_sha": "dc74b9d03c0b59696f72ac7a635910bfe1bc2c33",
   "prompts": {},
   "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_6b61d2fa0a4398": {
       "agent_id": {
         "tool": "codex",
@@ -13,10 +29,26 @@
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_75578c1a49642e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22a72-70c8-7f03-aba1-a83e2a82e289",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
         "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"

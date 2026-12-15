@@ -1,0 +1,26 @@
+docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
+  h_4eaa2209a71a46 131-159
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 842-847,1624
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 2623-2634
+src/maxtext/input_pipeline/antsft/dataset_preparation.py
+  h_4eaa2209a71a46 39,41,51,76-81,85-86,135,173-182,217,228,232,253,258,260,263,265,272
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  h_4eaa2209a71a46 1-239
+src/maxtext/input_pipeline/lazy_data_processing.py
+  h_4eaa2209a71a46 1099-1113,1118,1154
+tests/unit/lazy_bin_index_preparation_test.py
+  h_4eaa2209a71a46 1-114
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9214de130d7716847c1e5b2c792a9bcdb4fbc47f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

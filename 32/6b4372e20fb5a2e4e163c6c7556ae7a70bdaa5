@@ -1,0 +1,19 @@
+.github/workflows/ling3-tiny-vl-singlehost.yml
+  s_0589afa755253e::t_5da021b34089d5 280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "326b4372e20fb5a2e4e163c6c7556ae7a70bdaa5",
+  "prompts": {},
+  "sessions": {
+    "s_0589afa755253e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27867-51c8-70f3-ba47-94c7977e30ed",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

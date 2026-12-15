@@ -1,0 +1,24 @@
+.github/workflows/ling3_tiny_vl_4chips_reusable.yml
+  s_03dc5d4b63cbd1::t_8778bf2d59284a 162,165
+src/maxtext/layers/multi_token_prediction.py
+  s_03dc5d4b63cbd1::t_cd93073eddd512 707-715
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3d4a332a30332ef93d94c818f912e452cfaec9b0",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8778bf2d59284a": 26
+  }
+}
