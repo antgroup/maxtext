@@ -1,0 +1,18 @@
+docs/guides/flash_replay.md
+  h_4eaa2209a71a46 84-99,138-142
+src/maxtext/utils/flash_replay.py
+  h_4eaa2209a71a46 42-54,172,245-246,252,342,433-435,452-456
+tests/unit/flash_replay_test.py
+  h_4eaa2209a71a46 53,58,111-112,119-121,123,126-129,133-140,150-193,196-199,203,207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "68dd5b3b50dd5748b78d5290daa31e0a5a8caaf9",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

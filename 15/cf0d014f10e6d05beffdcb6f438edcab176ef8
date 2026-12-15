@@ -1,41 +1,43 @@
-.github/workflows/ling3-plus-vl-256k-kda-all-gather-nightly.yml
-  s_7ac14496a0ba93::t_3022747999ef25 25,29
-.github/ci/ling3-plus-vl-256chips-256k.yml
-  s_7ac14496a0ba93::t_3022747999ef25 66-67,69-70,74-104
 .github/actionlint.yaml
-  s_7ac14496a0ba93::t_35a88b02ed46dc 35-40
-scripts/ci/ling3_plus_vl_256k_validation.py
-  s_7ac14496a0ba93::t_3022747999ef25 253-254
-tests/unit/vl_256k_nightly_workflow_test.py
-  s_7ac14496a0ba93::t_3022747999ef25 140
-.github/workflows/ling3-plus-vl-256k-fp8-nightly.yml
-  s_7ac14496a0ba93::t_3022747999ef25 34
+  s_595830e49c05a5::t_653c7420a96f05 35-40
+.github/ci/ling3-plus-vl-256chips-256k.yml
+  s_595830e49c05a5::t_5a62ffd101e0cc 66-67,69-70,74-104
+.github/workflows/ling3-plus-vl-256k-kda-all-gather-nightly.yml
+  s_595830e49c05a5::t_691dc0a98dedfc 25,29
 .github/workflows/ling3-plus-vl-256k-nightly.yml
-  s_7ac14496a0ba93::t_3022747999ef25 26,30
-tests/unit/plus_vl_256k_ci_test.py
-  s_7ac14496a0ba93::t_3022747999ef25 606,965,981-982,1043-1044,1047,1049,1054,1076,1084-1085
-  s_7ac14496a0ba93::t_2b96595cf9f94d 647-649,989,1005-1006,1089-1113
-  s_7ac14496a0ba93::t_5e3c3d5afaabd0 1114-1115
+  s_595830e49c05a5::t_503adf83e045fc 26,30
 .github/workflows/ling3-plus-vl-256k-reusable.yml
-  s_7ac14496a0ba93::t_18a829795daaac 413-414
+  s_595830e49c05a5::t_0d43079519cf4e 413-414
 docs/guides/plus_vl_256k_loss_guard.md
-  s_7ac14496a0ba93::t_11bea9048f0528 23
+  s_595830e49c05a5::t_17e99cf62f19f8 23
 docs/guides/plus_vl_bf16_all_gather_tuning.md
-  s_7ac14496a0ba93::t_6c871c267cdcaf 1,3-6,8-15,17-23,25-31,33-38,43,52-57,79-84,91
-scripts/datasets/ant_datasets_vl_dev_256k.yml
-  s_7ac14496a0ba93::t_805dbe17b4c996 3-5
+  s_595830e49c05a5::t_551f42f0ae705a 1,3-6,8-15,17-23,25-31,33-38,43,52-57,79-84,91
+scripts/ci/ling3_plus_vl_256k_validation.py
+  s_595830e49c05a5::t_d4f692378e379b 253-254
+tests/unit/plus_vl_256k_ci_test.py
+  s_595830e49c05a5::t_85a977c527971a 606,647-649,965,981-982,989,1005-1006,1043-1044,1047,1049,1054,1076,1084-1085,1089-1115
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_8b422c7b5ec691::t_23c9dce8b3d1aa 140
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "15cf0d014f10e6d05beffdcb6f438edcab176ef8",
   "prompts": {},
   "sessions": {
-    "s_7ac14496a0ba93": {
+    "s_595830e49c05a5": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a19c5f-4e4e-7f13-bca0-4d899e84cfa4",
-        "model": "gpt-6.1-sol"
+        "id": "01a23bac-a9f9-7a73-b797-362ada5682e3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    },
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
