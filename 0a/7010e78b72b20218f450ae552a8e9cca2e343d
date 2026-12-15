@@ -30,6 +30,7 @@ tests/unit/tiny_vl_ci_review_test.py
   s_373ee26b3c9709::t_0413d16ba66173 96
   s_373ee26b3c9709::t_53d420371dd65e 93-95
   s_373ee26b3c9709::t_230206a90d0974 160,164
+  s_89c701a292eeab::t_a82010cd59b917 92,163
 tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_f541a7e568e0ba 52-61,64-69,487-489
   s_373ee26b3c9709::t_1592925a87c310 62-63
@@ -54,6 +55,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_390c99928040cc 335
   h_44a71ae2c427b5 120,123-130,182-183,330-332,338-340,542
   s_373ee26b3c9709::t_884d370e60c02a 119,121-122,181,333-334,336-337,341-343
+  s_89c701a292eeab::t_a2f8a898cb3675 335
 .github/workflows/ling3-plus-vl-256k-validation.yml
   s_373ee26b3c9709::t_34219bb91e6b7e 90-101,133-135,161-163
   s_373ee26b3c9709::t_1e7f800aaf1ae5 90-93,133,161
@@ -75,6 +77,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   h_44a71ae2c427b5 14,17-24,52,72,104,107-114,145,214-215,294-295,502-503,509,973
   s_373ee26b3c9709::t_230206a90d0974 437,439-441,631-636,640,642-645,648-653,655-664,667-679,681-683,686,689
   s_373ee26b3c9709::t_bbe1686d667ae7 276,320,411,436,692-697,699,702-717,849-856
+  s_89c701a292eeab::t_2ddd470b6a2cfc 438
 .github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
   s_373ee26b3c9709::t_91dd2e66bfc452 1,4-6,10-14,18,20,22,37,39-40,65-76,65-80,77-80,82,84,119,124,126-127,129-130,137-139,137-140,140,170-177,252,294-299,370-371,412,436-439,436-442,440-442,462,465-470,472-493,495,498-499,503,514-529,548,550,591-618,629-640
   s_373ee26b3c9709::t_1592925a87c310 169
@@ -90,6 +93,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_2cefa067a223c2 412,437
   s_373ee26b3c9709::t_53d420371dd65e 1,20,550
   s_373ee26b3c9709::t_bacb853c214502 18,22,37,39-40,124
+  s_373ee26b3c9709::t_6960475bc81c5f 415
 .github/workflows/ling3-tiny-vl-fp8-singlehost.yml
   s_373ee26b3c9709::t_f446c9d5ee6e7a 11,43
   h_44a71ae2c427b5 11,43
@@ -126,8 +130,10 @@ tests/unit/tiny_vl_queue_wait_test.py
 src/maxtext/input_pipeline/antvl/worker_diagnostics.py
   s_373ee26b3c9709::t_7faf762fd25a7b 2-3,5,9-12
   s_373ee26b3c9709::t_124f03982b9aab 1,4,6-8,13-15
+  s_373ee26b3c9709::t_c8567efcab816e 1,4,6-8,13-15
 .github/ci/hlo/ling3-plus-vl-256chips-256k.yml
   s_373ee26b3c9709::t_337da6a23f0e1f 54
+  s_9884f58158fb21::t_3529a9a5408f2b 54
 tests/unit/ling3_vl_cpu_validation_test.py
   s_373ee26b3c9709::t_d64ea2fc7c6bb4 1180,1182,1189,1236,1243-1244,1248
   s_373ee26b3c9709::t_124f03982b9aab 298
@@ -136,11 +142,14 @@ tests/unit/ling3_vl_cpu_validation_test.py
   s_373ee26b3c9709::t_07188ce909b00d 955-966,968-970,973-992
   s_373ee26b3c9709::t_29fe4d5ebb86c7 972
   s_373ee26b3c9709::t_d916812fb80258 1112-1114,1116-1126,1143,1145,1153-1167
+  s_89c701a292eeab::t_ec13049fdd9891 1180,1182,1189,1236,1243-1244,1248
 src/maxtext/common/data_loader.py
   s_373ee26b3c9709::t_d64ea2fc7c6bb4 138,141-142
   s_373ee26b3c9709::t_124f03982b9aab 39,149,152-153,161,166-168,181-182,285-286
-  s_373ee26b3c9709::t_e28d16aed99e05 87,93-117,119-122
+  s_373ee26b3c9709::t_e28d16aed99e05 87,93-117,93-115,119-122
   s_373ee26b3c9709::t_34f9a6627970d9 20
+  s_373ee26b3c9709::t_ba8bfe4aa7a44f 138,141-142
+  s_373ee26b3c9709::t_269c93463e5858 116-117,119-122,149,152-153
 tests/unit/timing_test.py
   s_373ee26b3c9709::t_e28d16aed99e05 1-20,22-51
   s_373ee26b3c9709::t_410ec2d66b89cf 21
@@ -150,11 +159,12 @@ src/maxtext/utils/timing.py
   s_373ee26b3c9709::t_0053d061c8cb95 52,54
 src/maxtext/input_pipeline/vl_data_processing.py
   s_373ee26b3c9709::t_e28d16aed99e05 14,331,338-341
-  s_373ee26b3c9709::t_66cf0362d44809 333-337,342-359
+  s_373ee26b3c9709::t_66cf0362d44809 333-337,333-359,342-359
   h_44a71ae2c427b5 1526
   s_373ee26b3c9709::t_34f9a6627970d9 319,321,323,376-379,381-384,394-397,1975
   s_373ee26b3c9709::t_07188ce909b00d 1358-1360
   s_373ee26b3c9709::t_bad11df2f03dad 1448-1452,1454,1525-1526,1533-1535
+  s_89c701a292eeab::t_b4676bde603828 1526
 src/maxtext/trainers/pre_train/train.py
   s_373ee26b3c9709::t_55ff8b10eb921f 93,1369-1370
 src/maxtext/input_pipeline/vit_tile_balance.py
@@ -163,6 +173,7 @@ src/maxtext/input_pipeline/vit_tile_balance.py
   s_373ee26b3c9709::t_a74b6c39776dbe 8,269-271,274-319,322-328,335-336,359-360,408-428,437
 src/maxtext/input_pipeline/vl_global_batch.py
   h_44a71ae2c427b5 908,936-950,954,979,1018-1025
+  s_89c701a292eeab::t_32f982b244ce99 908,936-950,954,979,1018-1025
 tests/unit/vit_tile_balance_test.py
   s_373ee26b3c9709::t_a8af16dff9fd22 247-262
   s_993e07f3de1ed2::t_5b0e58189494f3 324-367
@@ -205,11 +216,35 @@ src/maxtext/input_pipeline/vl_row_placement.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9884f58158fb21": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e459-07ab-7f73-bdcb-8519cec4355c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_993e07f3de1ed2": {
       "agent_id": {
         "tool": "codex",
         "id": "01a1d4de-0c76-7101-9e86-51a0a3666180",
         "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fad41e35eca43d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

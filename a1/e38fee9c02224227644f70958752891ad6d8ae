@@ -1,13 +1,13 @@
 src/maxtext/common/data_loader.py
-  s_373ee26b3c9709::t_6f23b9f86d168e 143,146-147
+  s_373ee26b3c9709::t_ba8bfe4aa7a44f 143,146-147
 src/maxtext/trainers/pre_train/train.py
-  s_89c701a292eeab::t_8b9042b55d087a 1368
+  s_89c701a292eeab::t_79e603794f4bf1 1368
 tests/unit/ling3_vl_cpu_validation_test.py
-  s_89c701a292eeab::t_9fdd7c9deb627d 1179,1181,1188,1235,1242-1243,1247
+  s_89c701a292eeab::t_ec13049fdd9891 1179,1181,1188,1235,1242-1243,1247
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "a1e38fee9c02224227644f70958752891ad6d8ae",
   "prompts": {},
   "sessions": {

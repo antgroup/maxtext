@@ -1,0 +1,40 @@
+tests/unit/hlo/hlo_placement_partition_test.py
+  s_63191f702b6357::t_04a44507d8a27e 328-351
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  s_63191f702b6357::t_418bbdb9459a96 1223-1228,1237,1250,1321,1338,1393,1395
+  s_63191f702b6357::t_04a44507d8a27e 1394
+tests/unit/hlo/hlo_placement_analysis_test.py
+  s_63191f702b6357::t_04a44507d8a27e 1377,1412,1427,1432,1443,1445,1454-1467
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/README.md
+  s_63191f702b6357::t_2b15422c3d393e 82-95
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
+  s_63191f702b6357::t_a406e14f53b298 10,12,39-127,275-293,404-416,455
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/program.h
+  s_63191f702b6357::t_e806cdd0cb7761 322
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/search.cc
+  s_63191f702b6357::t_f3579cb72981c5 363-369,374-381,402
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session_region.cc
+  s_63191f702b6357::t_1ba4eda24c9505 614,621,644-646
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fb15d4ed27ec8de7b469607d52c9241d511c2bb1",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_04a44507d8a27e": 53,
+    "t_14f8da8e41944f": 52,
+    "t_418bbdb9459a96": 53,
+    "t_5050eb67fc4c61": 53
+  }
+}

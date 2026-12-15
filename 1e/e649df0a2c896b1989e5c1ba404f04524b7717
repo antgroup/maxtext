@@ -1,0 +1,37 @@
+.github/ci/experiments/ling3_flash_8k_pallas_main_loss_validation.yaml
+  s_a890620f91b134::t_0901421b02ba97 1-111
+.github/workflows/loss_validation_ling3_flash_64chips_pallas_main_nightly.yml
+  s_a890620f91b134::t_5788568eb685db 12,38-46,62,65-66,69-70
+.github/workflows/loss_validation_ling3_flash_64chips_reusable.yml
+  s_a890620f91b134::t_22d8a86eed580b 6-9,54-67,71-72,110,113-120,169,181-183,186
+scripts/submit/v2/cli.py
+  s_a890620f91b134::t_3af51c2355292f 78-85
+scripts/submit/v2/maxtext_runtime_env.sh
+  s_a890620f91b134::t_dafcc18151784d 14-18
+tests/unit/cp_loss_validation_config_test.py
+  s_d2d4ecf2d242f7::t_fc7d9808f1cfb1 394-411,487,983-1010
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1ee649df0a2c896b1989e5c1ba404f04524b7717",
+  "prompts": {},
+  "sessions": {
+    "s_a890620f91b134": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f40-b64a-7b51-8719-f0c0485d723a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    },
+    "s_d2d4ecf2d242f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

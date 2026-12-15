@@ -1,0 +1,71 @@
+tests/unit/hlo/hlo_placement_analysis_test.py
+  s_63191f702b6357::t_34fbbc61f2ffc9 1599-1600,1606-1627
+  s_63191f702b6357::t_c5b968bde727b3 1601-1603,1605,1628
+  s_63191f702b6357::t_a96a445aa8334e 1604
+  s_63191f702b6357::t_3cbb8c1ab6cc51 1323-1324,1331-1339,1341-1345,1347-1350
+  s_63191f702b6357::t_134f18356d6135 1322,1325-1330,1346
+  s_63191f702b6357::t_8e3ea8489ba8e7 1340
+tests/unit/hlo/placement_rebinding_probe.cc
+  s_63191f702b6357::t_2dd4d7802b386b 4366
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  s_63191f702b6357::t_3cbb8c1ab6cc51 1278-1313,1315-1333,1340-1355,1584-1589,1597-1602,1617-1619,1628-1631
+  s_63191f702b6357::t_134f18356d6135 1314,1603-1605,1613-1616,1627
+  s_63191f702b6357::t_8e3ea8489ba8e7 1334-1339,1590-1596,1606-1612,1620-1626
+  s_63191f702b6357::t_3fcbcffc37bc95 1632
+src/maxtext/tools/hlo/analysis/communication_analysis.cc
+  s_63191f702b6357::t_aa91f9c3754928 14-15,20-46,54-55,59-62,67-71,76-83,85
+src/maxtext/tools/hlo/analysis/communication_analysis.h
+  s_63191f702b6357::t_3031eb0956f453 4,17-25,38,44
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/README.md
+  s_63191f702b6357::t_e90159ae00485c 7-17
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/admission.cc
+  s_63191f702b6357::t_4682fc873a494a 9,163-169
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/admission.h
+  s_63191f702b6357::t_7dff9978258a04 90
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  s_63191f702b6357::t_8a7b91981abb9f 521-532
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
+  s_63191f702b6357::t_4e13f856922643 74,163
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.h
+  s_63191f702b6357::t_b5bd101db85715 56
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.cc
+  s_63191f702b6357::t_411e1446a6d3e5 498,516-518,526,534,547
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/schedule.cc
+  s_63191f702b6357::t_76106e04757a83 352,389-390,399-403,478-485
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/search.cc
+  s_63191f702b6357::t_9b5a69a233f5fa 269-271,377-381
+src/maxtext/tools/hlo/scheduling/resource_fences.h
+  s_63191f702b6357::t_e943b9a2673be2 14,16-17,40-44,49,51-52,54,61-68,71-72,88-90,101
+src/maxtext/tools/hlo/scheduling/runtime_order.cc
+  s_63191f702b6357::t_c82ba72f65afaa 155,343-346,356-362
+src/maxtext/tools/hlo/scheduling/runtime_order.h
+  s_63191f702b6357::t_def5b15201ac84 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "930c595d31c371af81c9192b7f8918f0d30adfd2",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_134f18356d6135": 18,
+    "t_1697d18fa0b1bf": 18,
+    "t_24316c71d332d1": 18,
+    "t_2a36f588085795": 18,
+    "t_2dd4d7802b386b": 18,
+    "t_34fbbc61f2ffc9": 18,
+    "t_3cbb8c1ab6cc51": 18,
+    "t_8e3ea8489ba8e7": 18,
+    "t_a96a445aa8334e": 18,
+    "t_c5b968bde727b3": 18
+  }
+}

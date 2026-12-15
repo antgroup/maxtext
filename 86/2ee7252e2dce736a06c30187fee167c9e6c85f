@@ -1,0 +1,29 @@
+src/maxtext/configs/types.py
+  s_b45be735f17d1c::t_3ee3c32b97c3a0 2281-2283
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_b45be735f17d1c::t_18f5d8a8fadaf4 75,80,83-84
+tests/unit/antvl/sft_dataset_test.py
+  s_b45be735f17d1c::t_18f5d8a8fadaf4 103-110,149-151,156-159,162
+tests/unit/vldata_config_test.py
+  s_b45be735f17d1c::t_3ee3c32b97c3a0 102-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "862ee7252e2dce736a06c30187fee167c9e6c85f",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_18f5d8a8fadaf4": 398,
+    "t_3ee3c32b97c3a0": 396
+  }
+}

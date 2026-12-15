@@ -1,0 +1,22 @@
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_b45be735f17d1c::t_7963343e50c0e7 194,196,227
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "edae1a4935d06028f37ff9291bb27d2a77046312",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7963343e50c0e7": 508
+  }
+}

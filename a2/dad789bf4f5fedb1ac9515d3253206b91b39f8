@@ -1,7 +1,7 @@
 .agents/skills/manage-ling-training-issue/SKILL.md
-  s_13192641ef8bbc::t_871e217026004a 1-51
+  s_a890620f91b134::t_e75bc0a9394e4f 1-51
 .claude/skills/manage-ling-training-issue
-  s_e02c28248b9b11::t_e1c5d3ab323042 1
+  s_e02c28248b9b11::t_1d67ec65c92d9d 1
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -14,29 +14,13 @@
     }
   },
   "sessions": {
-    "s_13192641ef8bbc": {
+    "s_a890620f91b134": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a24526-c2c4-71f3-b24c-693b6733247b",
-        "model": "gpt-6.2-sol"
+        "id": "01a26f40-b64a-7b51-8719-f0c0485d723a",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "brightcoder01 <bright.gong@outlook.com>"
-    },
-    "s_373ee26b3c9709": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_89c701a292eeab": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
     "s_e02c28248b9b11": {
       "agent_id": {

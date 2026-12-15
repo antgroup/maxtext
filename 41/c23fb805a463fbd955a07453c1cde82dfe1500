@@ -1,0 +1,33 @@
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_fd03d83f7e835d::t_40f0885568bc64 114
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_fd03d83f7e835d::t_cbb5291680bbe7 116,161
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  s_d06fb8c0fac291::t_733cbd6d953ca2 16,86-94,97,248,319-358
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_fd03d83f7e835d::t_bdbcaa2ccc8a20 914-917
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "41c23fb805a463fbd955a07453c1cde82dfe1500",
+  "prompts": {},
+  "sessions": {
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fd03d83f7e835d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a6-32da-7e70-8e64-52dd5ffcf34b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -5,7 +5,7 @@ tests/unit/vl_global_batch_test.py
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "1f0fc6fbefe988bf1856ec72e027a037e1d52659",
   "prompts": {},
   "sessions": {
