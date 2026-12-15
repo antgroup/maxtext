@@ -1,0 +1,79 @@
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_89c701a292eeab::t_dc48793c153335 799-806
+  s_89c701a292eeab::t_7637b0c733e749 1059-1076
+  s_89c701a292eeab::t_15c2785fd47eed 1127-1184,1195,1197-1202
+  s_89c701a292eeab::t_488906d87bbedd 791
+  s_89c701a292eeab::t_5fe04f33da348c 799-806,1059-1076,1127-1184,1195,1197-1202
+  s_d06fb8c0fac291::t_7aed1f0e1a7471 268-271
+  h_44a71ae2c427b5 268-271
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_89c701a292eeab::t_5efd61802f0828 1200-1205
+  s_89c701a292eeab::t_f3ab6e6653270d 1235,1238-1239,1241-1242
+  s_89c701a292eeab::t_a64ea4926cc3dd 1236-1237,1240
+  s_89c701a292eeab::t_1de419cc68250d 1178-1199,1206-1209
+  s_89c701a292eeab::t_d83cf46f468d43 1140,1142,1151-1176
+  s_89c701a292eeab::t_6ec8c63ce4687c 1177
+  s_89c701a292eeab::t_7c1cf2ca000f0d 1140,1142,1151-1209,1235-1242
+  s_d06fb8c0fac291::t_d4fe0e75056a94 1507,1509-1513,1515-1519,1521-1524,1526-1528,1530,1634-1650,3064-3096,3180-3181,3186-3187,3198-3209,3212
+  s_d06fb8c0fac291::t_b3bc000bb0cfda 1508,1514,1520,1525,1529
+  h_44a71ae2c427b5 1507-1530,1634-1650,3064-3096,3180-3181,3186-3187,3198-3209,3212
+tests/unit/hlo/hlo_ab_planning_test.py
+  s_d06fb8c0fac291::t_d30391e13895f1 580,585,598
+  s_d06fb8c0fac291::t_2e11e1505e8ea8 580,585,598
+src/maxtext/tools/hlo/scripts/sc_collective_calibrate.py
+  s_d06fb8c0fac291::t_d30391e13895f1 31,177,196,198,205,325,372,380,382-383,385,387,407,420
+  s_d06fb8c0fac291::t_fe509c628e08f0 31,177,196,198,205,325,372,380,382-383,385,387,407,420
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_d06fb8c0fac291::t_d30391e13895f1 810,829,834,847-854,922,1251-1280,1282-1283,1306-1307,2127-2130,2132-2133,2624-2625,2627,2642,2668,2670-2678,2732,2735-2736,2760,2882,2885,2888,2890,3293-3298
+  s_d06fb8c0fac291::t_bdd963e0fae1ff 810,829,834,847-854,922,1251-1280,1282-1283,1306-1307,2127-2130,2132-2133,2624-2625,2627,2642,2668,2670-2678,2732,2735-2736,2760,2882,2885,2888,2890,3293-3298
+src/maxtext/tools/hlo/cost/cost_model.cc
+  s_d06fb8c0fac291::t_d30391e13895f1 236
+  s_d06fb8c0fac291::t_433b1003bd6085 236
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_d06fb8c0fac291::t_d30391e13895f1 260,302,476,642,832,965-967,971
+  s_d06fb8c0fac291::t_27b0208c9dd909 260,302,476,642,832,965-967,971
+src/maxtext/models/ling3_vl.py
+  s_d06fb8c0fac291::t_d30391e13895f1 192
+  s_d06fb8c0fac291::t_01f07693d1752e 192
+src/maxtext/tools/hlo/cost/calibrated_costs.cc
+  s_d06fb8c0fac291::t_d30391e13895f1 2058-2060,2197-2198,2265-2266,2641-2642,2843-2846,4919-4921
+  s_d06fb8c0fac291::t_5e9d38773bbf44 2058-2060,2197-2198,2265-2266,2641-2642,2843-2846,4919-4921
+tests/unit/hlo/hlo_cost_model_test.py
+  s_d06fb8c0fac291::t_d30391e13895f1 2795,2798-2799,2815,3353-3354,3368,3554
+  s_d06fb8c0fac291::t_43b0ca7b21f9dc 2795,2798-2799,2815,3353-3354,3368,3554
+src/maxtext/tools/hlo/scripts/README.md
+  s_d06fb8c0fac291::t_f889c987d60e40 54,594
+  s_d06fb8c0fac291::t_07c6d5bfd59e7b 54,594
+src/maxtext/tools/hlo/verification/theorems.py
+  s_d06fb8c0fac291::t_7aed1f0e1a7471 529-541,562-567,1057-1060,1081,1088
+  h_44a71ae2c427b5 529-541,562-567,1057-1060,1081,1088
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "90ab9fdc86861bad86d1029c5e7f95578b14f43c",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
