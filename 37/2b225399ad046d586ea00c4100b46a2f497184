@@ -35,8 +35,9 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   h_44a71ae2c427b5 31-42,72-74,104-106
 .github/workflows/ling3-plus-vl-256k-reusable.yml
   s_373ee26b3c9709::t_0d5ada6a388355 119-138,189-193,339-364,541-543,566
-  h_44a71ae2c427b5 120,123-134,190-192,339-344,347,356-358,541-543,566
+  h_44a71ae2c427b5 120,123-134,190-192,339-344,347,356-358,541-543,541-542,566
   s_373ee26b3c9709::t_884d370e60c02a 119,121-122,135-138,189,193,345-346,348-355,359-364
+  s_89c701a292eeab::t_876711eb615c4f 543
 .github/workflows/ling3-plus-vl-256k-validation.yml
   s_373ee26b3c9709::t_34219bb91e6b7e 90-109,142-146,172-176
   s_373ee26b3c9709::t_1e7f800aaf1ae5 90-93,106-109,142,146,172,176
@@ -104,6 +105,14 @@ tests/unit/tiny_vl_queue_wait_test.py
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

@@ -17,5 +17,23 @@ tests/unit/lazy_bin_index_preparation_test.py
     "h_4eaa2209a71a46": {
       "author": "Yitrus <citrusyi@163.com>"
     }
+  },
+  "sessions": {
+    "s_a890620f91b134": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f40-b64a-7b51-8719-f0c0485d723a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    },
+    "s_d2d4ecf2d242f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
   }
 }

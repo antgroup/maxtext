@@ -1,11 +1,11 @@
 .agents/skills/manage-ling-training-issue/SKILL.md
-  s_a890620f91b134::t_e75bc0a9394e4f 1-51
+  s_a890620f91b134::t_c2903e23d9d8d8 1-51
 .claude/skills/manage-ling-training-issue
-  s_e02c28248b9b11::t_1d67ec65c92d9d 1
+  s_e02c28248b9b11::t_296ce531cf41c6 1
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "a2dad789bf4f5fedb1ac9515d3253206b91b39f8",
   "prompts": {},
   "humans": {

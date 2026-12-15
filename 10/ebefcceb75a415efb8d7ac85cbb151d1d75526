@@ -1,0 +1,34 @@
+scripts/ci/retained_jobsets.py
+  s_86541acb3813ec::t_6d999743d754f6 51-53
+scripts/submit/v2/cli.py
+  s_86541acb3813ec::t_a795035d3ef72c 48-55
+tests/unit/submit_v2_test.py
+  s_86541acb3813ec::t_6d999743d754f6 77,81-86
+  s_86541acb3813ec::t_831b52a9ffea3a 59-62,73-74
+  s_86541acb3813ec::t_a1ff636a6fffba 39,49,56-58,63-72,75-76,78-80
+  s_86541acb3813ec::t_41e3342e0be75e 87-88
+scripts/submit/v2/ling_loss_validation.py
+  s_86541acb3813ec::t_a795035d3ef72c 108-113,134-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "10ebefcceb75a415efb8d7ac85cbb151d1d75526",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6d999743d754f6": 10,
+    "t_831b52a9ffea3a": 9,
+    "t_a1ff636a6fffba": 9,
+    "t_a795035d3ef72c": 9
+  }
+}
