@@ -3,7 +3,7 @@ src/maxtext/utils/train_utils.py
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "d5469291374182a3556ead86c717c0073bbf643b",
   "prompts": {},
   "sessions": {

@@ -3,6 +3,7 @@ tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_f4a9bd7e5b32b1 2
   s_373ee26b3c9709::t_93e40f62088943 2
   s_373ee26b3c9709::t_7f6a8d975b7d77 2
+  s_373ee26b3c9709::t_fc0b48814d606b 2
 ---
 {
   "schema_version": "authorship/3.0.0",
