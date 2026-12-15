@@ -1,0 +1,14 @@
+.claude/skills/manage-ling-training-issue/SKILL.md
+  h_6915aa6bfa6693 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "380cea002b2db943eaa40124c18a3c44cfee939c",
+  "prompts": {},
+  "humans": {
+    "h_6915aa6bfa6693": {
+      "author": "朱纹轩 <zhuw0b@U-9J697XMG-2101.local>"
+    }
+  }
+}
