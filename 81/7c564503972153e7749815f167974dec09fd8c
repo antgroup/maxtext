@@ -1,0 +1,35 @@
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_fd03d83f7e835d::t_e544f568a0522e 9,61-102
+  s_fd03d83f7e835d::t_74e162b2ea68da 106,109,119
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_d06fb8c0fac291::t_8e97d2796b2b99 285-286,288-299,304
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "817c564503972153e7749815f167974dec09fd8c",
+  "prompts": {},
+  "sessions": {
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fd03d83f7e835d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a6-32da-7e70-8e64-52dd5ffcf34b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_6ce741ad95bb6e": 49,
+    "t_74e162b2ea68da": 49,
+    "t_e544f568a0522e": 49
+  }
+}
