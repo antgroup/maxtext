@@ -1,0 +1,54 @@
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_b45be735f17d1c::t_5eb3abb9cfde70 497-499
+  s_b45be735f17d1c::t_a7398d5a3ff725 18,496,500
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_b45be735f17d1c::t_6e195bf8b0d646 5-6,76-77,109-241,245-291,296-297,301-302,305-306,309-317,319-324
+  s_b45be735f17d1c::t_a7398d5a3ff725 292-295,303-304,307-308,318
+  s_b45be735f17d1c::t_5eb3abb9cfde70 242-244,298-300
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_b45be735f17d1c::t_a7398d5a3ff725 20,767-771
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  s_b45be735f17d1c::t_a7398d5a3ff725 18-24,614-616,675-677,679
+  s_b45be735f17d1c::t_c941ec39c808d2 678
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_b45be735f17d1c::t_a7398d5a3ff725 13,355-357
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_b45be735f17d1c::t_5eb3abb9cfde70 220-222
+  s_b45be735f17d1c::t_e557d745d182a3 37,39,209,218-219,603,626,667-669,1495-1497,2076
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_b45be735f17d1c::t_c941ec39c808d2 10,337-341
+tests/unit/antvl/vldata_config_test.py
+  s_b45be735f17d1c::t_c941ec39c808d2 336
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_b45be735f17d1c::t_53fa42dd146194 175-179,186-227
+tests/unit/antvl/checkpoint_contract_test.py
+  s_b45be735f17d1c::t_53fa42dd146194 23-46
+tests/unit/antvl/sft_dataset_test.py
+  s_b45be735f17d1c::t_73c7cae067f8e5 584,596,605-626
+  s_b45be735f17d1c::t_e5db272f48278d 627-628
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4ca689410a55bed42623d33a1d0af6404925785a",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_53fa42dd146194": 457,
+    "t_5eb3abb9cfde70": 457,
+    "t_6e195bf8b0d646": 457,
+    "t_73c7cae067f8e5": 457,
+    "t_a7398d5a3ff725": 457,
+    "t_c941ec39c808d2": 457,
+    "t_e557d745d182a3": 457
+  }
+}

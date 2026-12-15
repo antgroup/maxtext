@@ -16,6 +16,10 @@ src/maxtext/input_pipeline/synthetic_data_processing.py
 tests/unit/host_cpu_sharding_test.py
   s_373ee26b3c9709::t_e852c9dc1163f0 1-49
   s_373ee26b3c9709::t_33501c62552fef 1-49
+src/maxtext/utils/train_utils.py
+  s_89c701a292eeab::t_412dd56246e553 145-147
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_b22b3aa33b4c1e 1375
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -36,6 +40,14 @@ tests/unit/host_cpu_sharding_test.py
         "tool": "codex",
         "id": "01a2167e-5df1-7562-b41f-7d458d28e974",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

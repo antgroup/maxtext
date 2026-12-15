@@ -1,0 +1,43 @@
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_b45be735f17d1c::t_8907e2095c8370 208-215,230
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_b45be735f17d1c::t_8907e2095c8370 80-83
+src/maxtext/configs/types.py
+  s_b45be735f17d1c::t_8907e2095c8370 2147-2149,2287-2288
+tests/unit/antvl/checkpoint_contract_test.py
+  s_b45be735f17d1c::t_fc18da9626b78a 14-21
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_b45be735f17d1c::t_8907e2095c8370 64-78,297-298,485-492,504,529
+tests/unit/antvl/nlp_attention_test.py
+  s_b45be735f17d1c::t_70ded7dd521f30 102-110
+  s_b45be735f17d1c::t_fc18da9626b78a 12,61-101,111-129
+  s_b45be735f17d1c::t_ccc3a09abab893 130-131
+tests/unit/vldata_config_test.py
+  s_b45be735f17d1c::t_fc18da9626b78a 102-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e9703f612adcae270de3256fa7f4afdc965fdfd",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_108ecfb2ddb257": 401,
+    "t_218d75025d20b7": 402,
+    "t_58741cfad4c343": 401,
+    "t_70ded7dd521f30": 416,
+    "t_8907e2095c8370": 415,
+    "t_f038ecaea4cf91": 401,
+    "t_fc18da9626b78a": 416,
+    "t_ff3b27b3216f9c": 401
+  }
+}
