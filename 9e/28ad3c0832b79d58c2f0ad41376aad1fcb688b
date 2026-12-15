@@ -1,7 +1,7 @@
 .github/workflows/loss_validation_ling3_reusable.yml
-  s_8b422c7b5ec691::t_7e957882e33dec 434-435
+  s_8b422c7b5ec691::t_86d37a1a9acddb 434-435
 tests/unit/tiny_vl_gbs1024_loss_check_test.py
-  s_8b422c7b5ec691::t_1bde73e76f4c3e 475-477,483,511-512
+  s_8b422c7b5ec691::t_47931bcd706f8c 475-477,483,511-512
 ---
 {
   "schema_version": "authorship/3.0.0",
