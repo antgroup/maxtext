@@ -1,0 +1,24 @@
+src/dependencies/dockerfiles/maxtext_tpu_pretrain.Dockerfile
+  s_b85bfe9b522366::t_e8de13ae9dc1ce 50
+pyproject.toml
+  s_b85bfe9b522366::t_e8de13ae9dc1ce 52-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3ed01bd74c96271bb2b7cf5fa0d7a9377bc56604",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e8de13ae9dc1ce": 72
+  }
+}

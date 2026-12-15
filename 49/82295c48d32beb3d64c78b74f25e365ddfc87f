@@ -80,6 +80,14 @@ src/maxtext/input_pipeline/host_cpu_sharding.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_fad41e35eca43d": {
       "agent_id": {
         "tool": "codex",

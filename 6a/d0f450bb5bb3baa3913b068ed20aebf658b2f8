@@ -1,0 +1,222 @@
+.github/ci/cpu-compile-ling3-job.yaml
+  h_4eaa2209a71a46 151-154
+.github/ci/tpu-loss-validation-16chips-job.yaml
+  h_4eaa2209a71a46 103,107
+.github/ci/tpu-loss-validation-16chips-jobset.yaml
+  h_4eaa2209a71a46 90,96
+.github/ci/tpu-loss-validation-64chips-job.yaml
+  h_4eaa2209a71a46 98,102
+.github/ci/tpu-loss-validation-64chips-jobset.yaml
+  h_4eaa2209a71a46 82,88
+.github/ci/tpu-loss-validation-ling3-flash-64chips-cp4-jobset.yaml
+  h_4eaa2209a71a46 102
+.github/ci/tpu-loss-validation-ling3-flash-64chips-cp8-jobset.yaml
+  h_4eaa2209a71a46 85
+.github/ci/tpu-loss-validation-ling3-flash-64chips-jobset.yaml
+  h_4eaa2209a71a46 83
+.github/ci/tpu-loss-validation-ling3-flash-64chips-pallas-main-jobset.yaml
+  h_4eaa2209a71a46 11-12,112
+.github/ci/tpu-loss-validation-ling3-plus-256chips-jobset.yaml
+  h_4eaa2209a71a46 106,112
+.github/ci/tpu-loss-validation-ling3-plus-pdb3-256chips-jobset.yaml
+  h_4eaa2209a71a46 72,78
+.github/workflows/aot_compile_ling3_suite.yml
+  h_4eaa2209a71a46 87,216
+.github/workflows/hlo_aot_compile_ling3_suite.yml
+  h_4eaa2209a71a46 87
+.github/workflows/ling3-tiny-vl-fp8-singlehost.yml
+  h_4eaa2209a71a46 18-21,50
+.github/workflows/ling3-tiny-vl-singlehost.yml
+  h_4eaa2209a71a46 19-21,152,183-186,264-267,296
+docs/guides/ling3_aot_suite.md
+  h_4eaa2209a71a46 302-307,316-320
+docs/guides/loss_spike_diagnostics.md
+  h_4eaa2209a71a46 102-104,202-204,219-224
+docs/guides/monitoring_and_debugging.md
+  h_4eaa2209a71a46 64-70,91
+docs/guides/monitoring_and_debugging/fp8_quantization_metrics.md
+  h_4eaa2209a71a46 1-127
+scripts/ci/tiny_vl_aot_contract.py
+  h_4eaa2209a71a46 70-74,76,79
+scripts/submit/v2/loss_validation_tpu_worker.sh
+  h_4eaa2209a71a46 24
+src/dependencies/requirements/base_requirements/requirements.txt
+  h_4eaa2209a71a46 27-28
+src/dependencies/requirements/generated_requirements/cuda12-requirements.txt
+  h_4eaa2209a71a46 156
+src/dependencies/requirements/generated_requirements/tpu-post-train-requirements.txt
+  h_4eaa2209a71a46 240
+src/dependencies/requirements/generated_requirements/tpu-requirements.txt
+  h_4eaa2209a71a46 151
+src/dependencies/requirements/requirements.txt
+  h_4eaa2209a71a46 24-25
+src/dependencies/requirements/requirements_decoupled_jax_0_7.1.txt
+  h_4eaa2209a71a46 20
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 178-182
+src/maxtext/configs/pyconfig_deprecated.py
+  h_4eaa2209a71a46 416-431
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 595-604,637-647,1247-1248,4566-4573,5417-5420
+src/maxtext/input_pipeline/_sft_pack_datasource.py
+  h_4eaa2209a71a46 343,381,404-405,417-420,432,441
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  h_4eaa2209a71a46 113-116,129,293-294
+src/maxtext/input_pipeline/sft_pack_data_processing.py
+  h_4eaa2209a71a46 286
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_4eaa2209a71a46 1716
+src/maxtext/input_pipeline/vl_global_batch.py
+  h_4eaa2209a71a46 62,91-94,560,562,570-618,620-625,630-632,634-635,640-644,658-659,810-815,819-821,823-828,831-836,1166-1167,1216-1218,1344-1346,1348-1349,1355-1356
+src/maxtext/input_pipeline/vl_static_config.py
+  h_4eaa2209a71a46 11,152-153
+src/maxtext/kernels/megablox/__init__.py
+  h_4eaa2209a71a46 16
+src/maxtext/kernels/megablox/ops.py
+  h_4eaa2209a71a46 28,50-125,150-158,178-188,203-264,266-269,271,291-297,299-301,324-330,340-341,345-357,364,375,378,384,387,394,397,404-405,407-422,478,701-705,713-714,717,720-721,723-725,775,778-779,783-787,810,813-814,819-823,825,828-829,834-838,841,844-845,850-854,856,859-860,865-869,978
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 24,122,125,127,1125-1131,1718-1722
+src/maxtext/layers/attention_op.py
+  h_4eaa2209a71a46 92,1155,1161-1162,2868-2872
+src/maxtext/layers/decoders.py
+  h_4eaa2209a71a46 37,530,541-543,796,999-1004,1278,1324-1326,1333,1335,1339-1341,1389,1406,1423,1457,1474
+src/maxtext/layers/dsa_production.py
+  h_4eaa2209a71a46 353-362,695-701
+src/maxtext/layers/fp8_metric_aux.py
+  h_4eaa2209a71a46 1-279
+src/maxtext/layers/fp8_quantization_metrics.py
+  h_4eaa2209a71a46 1-1176
+src/maxtext/layers/moe.py
+  h_4eaa2209a71a46 38,353-364,742,959,1339,1600-1605,1630-1637,1683,1693-1701,1731,1738-1746,1782-1784,1897-1943,1959-1960,1968-1969,1972-1986,2236,2241-2243,2280,2290-2294,2312-2316,2330-2334,2381,2397-2401,2517-2525,2566,2578-2579,2581,2584-2637,2967,3288,3400-3401,3431,3449,3454,3458,3463
+src/maxtext/layers/multi_token_prediction.py
+  h_4eaa2209a71a46 32,214,342,357,372,412-417,426-430,547,552-557,560,627-628
+src/maxtext/layers/nnx_wrappers.py
+  h_4eaa2209a71a46 37,239,276-277,287-290
+src/maxtext/layers/quantizations.py
+  h_4eaa2209a71a46 45,831-833,1115-1120
+src/maxtext/models/ling3.py
+  h_4eaa2209a71a46 43,257,265,444-445,450-457
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 1549,1551-1553
+src/maxtext/models/models.py
+  h_4eaa2209a71a46 41,290,354,397-405,636,743,745,797
+src/maxtext/tools/fp8_inspector/__init__.py
+  h_4eaa2209a71a46 1
+src/maxtext/tools/fp8_inspector/fp8_operand_profile.py
+  h_4eaa2209a71a46 1-175
+src/maxtext/tools/fp8_inspector/fp8_qdq_io.py
+  h_4eaa2209a71a46 1-190
+src/maxtext/tools/fp8_inspector/fp8_qdq_log.py
+  h_4eaa2209a71a46 1-159
+src/maxtext/tools/fp8_inspector/fp8_qdq_report.py
+  h_4eaa2209a71a46 1-152
+src/maxtext/tools/fp8_inspector/plot_fp8_operand_profile.py
+  h_4eaa2209a71a46 1-110
+src/maxtext/tools/fp8_inspector/plot_fp8_qdq_heatmaps.py
+  h_4eaa2209a71a46 1-267
+src/maxtext/trainers/pre_train/router_metrics.py
+  h_4eaa2209a71a46 59-63
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 57,59-60,103,114,323,338-340,349,373,411-415,419-420,431-433,493-495,512,514-515,599,994-995,1055-1085,1093-1107,1259-1260,1275,1520-1537,1545-1546,1574-1585,1639-1641,1747-1771,1776-1780,1787,1790-1794,1809-1819
+src/maxtext/trainers/pre_train/train_compile.py
+  h_4eaa2209a71a46 188,271
+src/maxtext/utils/gradient_accumulation.py
+  h_4eaa2209a71a46 108-179,234
+src/maxtext/utils/loss_spike_attention.py
+  h_4eaa2209a71a46 33
+src/maxtext/utils/loss_spike_metrics.py
+  h_4eaa2209a71a46 22-24,32-60,146-176,179,213,239
+src/maxtext/utils/max_utils.py
+  h_4eaa2209a71a46 1300
+src/maxtext/utils/maxtext_utils.py
+  h_4eaa2209a71a46 202-206
+src/maxtext/utils/sharding.py
+  h_4eaa2209a71a46 63-70
+tests/unit/antvl/nlp_attention_test.py
+  h_4eaa2209a71a46 10,16-60
+tests/unit/aot_image_environment_test.py
+  h_4eaa2209a71a46 158-163
+tests/unit/configs_value_test.py
+  h_4eaa2209a71a46 271-319
+tests/unit/cp_loss_validation_config_test.py
+  h_4eaa2209a71a46 572-575
+tests/unit/dsa_mla_tops_test.py
+  h_4eaa2209a71a46 400,402-411,416,419,430-439
+tests/unit/flash_boundary_dump_test.py
+  h_4eaa2209a71a46 7,10,294
+tests/unit/flash_shard_map_dump_test.py
+  h_4eaa2209a71a46 306-308
+tests/unit/fp8_first_microbatch_test.py
+  h_4eaa2209a71a46 1-94
+tests/unit/fp8_metric_aux_test.py
+  h_4eaa2209a71a46 1-743
+tests/unit/fp8_metrics_mask_routing_test.py
+  h_4eaa2209a71a46 1-92
+tests/unit/fp8_operand_profile_test.py
+  h_4eaa2209a71a46 1-153
+tests/unit/fp8_per_expert_group_quant_test.py
+  h_4eaa2209a71a46 21,35,99-101,120-140,143-157
+tests/unit/fp8_qdq_heatmaps_test.py
+  h_4eaa2209a71a46 1-98
+tests/unit/fp8_qdq_log_test.py
+  h_4eaa2209a71a46 1-155
+tests/unit/fp8_qdq_report_test.py
+  h_4eaa2209a71a46 1-159
+tests/unit/fp8_quantization_metrics_test.py
+  h_4eaa2209a71a46 1-621
+tests/unit/fp8_replay_schedule_test.py
+  h_4eaa2209a71a46 1-183
+tests/unit/gmm_v2_quantization_metrics_test.py
+  h_4eaa2209a71a46 1-273
+tests/unit/hlo_ci/aot_image_environment_test.py
+  h_4eaa2209a71a46 158-163
+tests/unit/hlo_loss_validation_workflow_test.py
+  h_4eaa2209a71a46 254
+tests/unit/joint_weight_gradient_scatter_test.py
+  h_4eaa2209a71a46 201-202,337,339
+tests/unit/ling3_decoder_test.py
+  h_4eaa2209a71a46 304,309,347-394
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  h_4eaa2209a71a46 475-477
+tests/unit/ling3_vl_failed_frames_test.py
+  h_4eaa2209a71a46 45-51,73
+tests/unit/loss_normalizer_groups_test.py
+  h_4eaa2209a71a46 18,40-47,242,292,297
+tests/unit/loss_spike_metrics_test.py
+  h_4eaa2209a71a46 853-910
+tests/unit/loss_weighting_test.py
+  h_4eaa2209a71a46 280-282,286,309-310,315,343,372-375
+tests/unit/moe_routing_dump_test.py
+  h_4eaa2209a71a46 68
+tests/unit/moe_test.py
+  h_4eaa2209a71a46 586-596,616-623,627-639,647-653,655,672-673,698-701,704,715,720-726,729,731,738-739,745,750-758,760-768,775-786,790,792-795,797,808-809,812-828,833-844,850-874
+tests/unit/multi_token_prediction_test.py
+  h_4eaa2209a71a46 16,18-19,29,44-166,266,316
+tests/unit/nan_stage_host_offload_test.py
+  h_4eaa2209a71a46 92-123
+tests/unit/pyconfig_deprecated_test.py
+  h_4eaa2209a71a46 21,138-172
+tests/unit/router_metrics_eval_test.py
+  h_4eaa2209a71a46 21,29,43-44,50-64,89-92,97,102-107,113-115,121-123
+tests/unit/sft/sft_pack_datasource_test.py
+  h_4eaa2209a71a46 6,486-491,500-504,509-535
+tests/unit/submit_v2_test.py
+  h_4eaa2209a71a46 72,107-110
+tests/unit/tiny_vl_ci_review_test.py
+  h_4eaa2209a71a46 482-484,488,496,518-522,543-544,561
+tests/unit/tiny_vl_csa_1m_render_test.py
+  h_4eaa2209a71a46 304-305
+tests/unit/vl_global_batch_test.py
+  h_4eaa2209a71a46 280-283,288-289,885-900,1081-1100,1103-1108,1112-1122,1162-1163,1170-1172,1174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6ad0f450bb5bb3baa3913b068ed20aebf658b2f8",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

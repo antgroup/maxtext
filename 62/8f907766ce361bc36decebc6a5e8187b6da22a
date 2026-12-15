@@ -1,0 +1,25 @@
+src/dependencies/requirements/requirements_audio.txt
+  s_b85bfe9b522366::t_c56039f4d0af7b 2-3
+src/dependencies/dockerfiles/maxtext_tpu_pretrain.Dockerfile
+  s_b85bfe9b522366::t_d40bb0d3a090fd 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "628f907766ce361bc36decebc6a5e8187b6da22a",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c56039f4d0af7b": 59,
+    "t_d40bb0d3a090fd": 65
+  }
+}

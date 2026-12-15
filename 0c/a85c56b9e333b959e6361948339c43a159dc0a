@@ -1,0 +1,51 @@
+src/maxtext/tools/hlo/scripts/verify_tensor_projection.py
+  s_89c701a292eeab::t_7fe135614c048c 347,349-350,609
+  s_89c701a292eeab::t_6767e29c523b7b 348,357,610-616,620-641,648-649
+  s_89c701a292eeab::t_ec85bc35cb5e0e 617-619
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_6955be621cc736 2313
+  s_89c701a292eeab::t_bfed6d59aeb588 1771
+  s_89c701a292eeab::t_c307c136b8690e 1656,1663-1664,1736,1751
+  s_89c701a292eeab::t_9b5b01a42c9749 1857-1859
+  s_89c701a292eeab::t_6767e29c523b7b 1657-1662,1741,1752-1770,1772-1781,1812-1814,1826,1863-1868,1976-1979,1986,1988,2315-2318,2323-2324,2335-2344,2391-2400,2414,2417-2420
+  s_89c701a292eeab::t_f5eac40be364d2 1987,2314
+  s_89c701a292eeab::t_8700ee874dfa80 2319-2322
+  s_89c701a292eeab::t_f40dd0467727be 2312,2325-2326
+.agents/skills/maxtext-hlo-optimization/SKILL.md
+  s_89c701a292eeab::t_1f9654fb29421d 20
+src/maxtext/tools/hlo/scripts/README.md
+  s_89c701a292eeab::t_b861590aec1396 24-35
+  s_89c701a292eeab::t_95f8432bcf1080 21-23
+  s_89c701a292eeab::t_a1306125d41736 855-858
+tests/unit/hlo/hlo_rs_template_verifier_test.py
+  s_89c701a292eeab::t_d8786df703a0e4 265-271
+  s_89c701a292eeab::t_6767e29c523b7b 214,224,247-264,272-304
+tests/unit/hlo/hlo_cost_model_test.py
+  s_89c701a292eeab::t_a1306125d41736 1547-1558
+src/maxtext/tools/hlo/scripts/tc_fallback_inventory.py
+  s_89c701a292eeab::t_a1306125d41736 465,498,500-502
+  s_89c701a292eeab::t_e40438aff1b400 453-461,490,492,495-497
+tests/unit/hlo/hlo_tc_calibration_test.py
+  s_89c701a292eeab::t_0cc1812cea60f5 911-921
+  s_89c701a292eeab::t_9235b57640cb97 867-910,922-948
+src/maxtext/tools/hlo/cost/calibrated_costs.cc
+  s_89c701a292eeab::t_a1306125d41736 6288,6292,6297-6299
+  s_89c701a292eeab::t_0cc1812cea60f5 6285-6286
+  s_89c701a292eeab::t_4fc0ec37676160 6284
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0ca85c56b9e333b959e6361948339c43a159dc0a",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+.github/ci/experiments/ling3_plus_vl_8k_128chips_loss_validation.yaml
+  s_c7a22396dad715::t_e2007cb2b2994f 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bc2cb7f91fa06c5afc9135855c8fdcb53dba8806",
+  "prompts": {},
+  "sessions": {
+    "s_c7a22396dad715": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2654c-233b-7711-bbab-78040277f5dc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e2007cb2b2994f": 23
+  }
+}

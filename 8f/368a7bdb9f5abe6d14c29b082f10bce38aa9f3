@@ -1,0 +1,55 @@
+tests/unit/vl_static_config_test.py
+  s_b85bfe9b522366::t_e97cb154ce58d0 8
+  s_b85bfe9b522366::t_9be8b1c3d246b2 141-151
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_b85bfe9b522366::t_203ac91c064e38 20,23,51-53
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_b85bfe9b522366::t_203ac91c064e38 1295,1297
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_b85bfe9b522366::t_203ac91c064e38 197,307
+src/maxtext/input_pipeline/antvl/processors.py
+  s_b85bfe9b522366::t_203ac91c064e38 102,110-111
+src/maxtext/input_pipeline/antvl/tokenizer.py
+  s_b85bfe9b522366::t_203ac91c064e38 35
+src/maxtext/input_pipeline/antvl/media_io.py
+  s_b85bfe9b522366::t_203ac91c064e38 170-175
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_b85bfe9b522366::t_203ac91c064e38 10,142-143
+tests/unit/antvl/audio_test.py
+  s_b85bfe9b522366::t_49a140a48eb6ac 46
+  s_b85bfe9b522366::t_e97cb154ce58d0 12-13,16,18-19,21-22,24,72-92,181
+  s_b85bfe9b522366::t_ce4fc57817cdf4 44-45,47-71,194,246
+tests/unit/vl_post_processor_test.py
+  s_b85bfe9b522366::t_49a140a48eb6ac 248-250
+  s_b85bfe9b522366::t_5cb60898f1ac98 603,624-625
+src/maxtext/input_pipeline/antvl/audio.py
+  s_b85bfe9b522366::t_6639cacc0e27b7 157-158
+  s_b85bfe9b522366::t_203ac91c064e38 11-32,69,83-84,90,107,116,163-164
+src/maxtext/input_pipeline/antvl/chat_content.py
+  s_b85bfe9b522366::t_203ac91c064e38 9,92
+src/maxtext/input_pipeline/vl_static_config.py
+  s_b85bfe9b522366::t_49a140a48eb6ac 45-47
+  s_b85bfe9b522366::t_203ac91c064e38 41-44,48-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8f368a7bdb9f5abe6d14c29b082f10bce38aa9f3",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_203ac91c064e38": 85,
+    "t_49a140a48eb6ac": 85,
+    "t_6639cacc0e27b7": 85,
+    "t_e97cb154ce58d0": 85
+  }
+}

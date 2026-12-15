@@ -2,15 +2,19 @@ tests/unit/hlo/hlo_fusion_slicing_test.py
   h_44a71ae2c427b5 69-92,224-240,243-244,405-459,480-504,509-574
   h_44a71ae2c427b5 575
   s_9128c46ba57206::t_7f663f74868588 5,292-357
+  s_9128c46ba57206::t_96263c4a82ed1e 5,292-357
 src/maxtext/tools/hlo/pipeline/construction.h
   h_44a71ae2c427b5 158-159
 src/maxtext/tools/hlo/pipeline/loops.h
   h_44a71ae2c427b5 150-151
   s_9128c46ba57206::t_16a5c6f2f7e339 104
+  s_9128c46ba57206::t_a58b2531069daf 104
 src/maxtext/tools/hlo/pipeline/loops.cc
   h_44a71ae2c427b5 318-319,321
   h_44a71ae2c427b5 320,629,661
   s_9128c46ba57206::t_a4dbdc9b3f6ab2 50-51,56,61-65,136-142,647-650
+  s_9128c46ba57206::t_300f2a52a04ecd 50-51,56,61-65,136-142
+  s_9128c46ba57206::t_f4d6d4e461dccc 647-650
 src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
   h_44a71ae2c427b5 22,141-150,219-220,393-395,415-433,901-904
   h_44a71ae2c427b5 151-153,434,899
@@ -33,46 +37,75 @@ src/maxtext/tools/hlo/analysis/fusion.cc
   h_44a71ae2c427b5 906,912-962,964-967,969-979,982-991,994-1022
   h_44a71ae2c427b5 857-866,888-905,907-911,980-981,1023-1034,1368,1496,1522-1532
   s_9128c46ba57206::t_3a7662680f32f8 32-72,963,968,1071,1090
+  s_4522460500d7f9::t_301e70882539d6 32-72,963,968,1071,1090
 tests/unit/hlo/hlo_forward_dcn_hoist_test.py
   h_44a71ae2c427b5 253-286
 src/maxtext/tools/hlo/pipeline/construction.cc
   h_44a71ae2c427b5 1735-1736,1793-1796,1815,1821-1822,1824
 src/maxtext/tools/hlo/analysis/memory_preparation.cc
   s_9128c46ba57206::t_4076c185de4a8b 11,70-239,702,722-726
+  s_9128c46ba57206::t_7dba6370a5a8c3 160
+  s_9128c46ba57206::t_8e94a4a2596e7c 11,70-159,161-239,702,722-723
+  s_9128c46ba57206::t_a95bea6be71a5b 724-726
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
   s_328d9f0c74549c::t_86e9421db759f8 501-502,516-517,526-532
+  s_9128c46ba57206::t_1d47b4cae4ea59 501-502,516-517,526-530
+  s_328d9f0c74549c::t_2389342fea513b 531-532
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.h
   s_9128c46ba57206::t_fcdb0a9282cd06 209-210
+  s_9128c46ba57206::t_49906ead5cbc58 209-210
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine.cc
   s_9128c46ba57206::t_eb349c97842b17 192,305-306
+  s_9128c46ba57206::t_9e7df439e25984 192,305-306
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_builder.h
   s_9128c46ba57206::t_c3e4ec4ad15a02 59,109,117
+  s_9128c46ba57206::t_abe9a5a266c3e5 59,109,117
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_context.cc
   s_328d9f0c74549c::t_d1eb4f85d7fb89 578
+  s_9128c46ba57206::t_8770821cdf0b17 578
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_context.h
   s_9128c46ba57206::t_c370b2d7fc5adb 96
+  s_9128c46ba57206::t_6473ad7764b20b 96
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_packet.cc
   s_9128c46ba57206::t_2af1af2c58ab0b 142,144-145
+  s_9128c46ba57206::t_a0591a9f90fb08 142,144-145
 src/maxtext/tools/hlo/pipeline/dcn_region.cc
   s_9128c46ba57206::t_ffa07a681ae501 6,250,271-272,316-322,493-515,532-534,536,554-557
+  s_9128c46ba57206::t_e14aa3d65d966d 6,250,271-272,316-322,493-511
+  s_9128c46ba57206::t_9019c989edb7c9 512-515,532-534,536,554-557
 src/maxtext/tools/hlo/pipeline/dcn_region.h
   s_9128c46ba57206::t_0bedbba67f8e35 43,74-75
+  s_9128c46ba57206::t_e93a99535a7ae4 43,74-75
 src/maxtext/tools/hlo/pipeline/state.cc
   s_9128c46ba57206::t_37ecfb174b9d03 278-310
+  s_4522460500d7f9::t_03acb84e1748ce 278-288,292,306,310
+  s_9128c46ba57206::t_6947a4aabab1ed 289-291,293-305,307-309
 src/maxtext/tools/hlo/pipeline/state.h
   s_9128c46ba57206::t_2f6ac520ba662e 84-85,88,108-110,134-138,146,205
+  s_4522460500d7f9::t_03acb84e1748ce 84-85,88,108-110,134-137
+  s_9128c46ba57206::t_1aa1190e957374 138,146,205
 src/maxtext/tools/hlo/pipeline/storage_analysis.cc
   s_9128c46ba57206::t_8ea7d92749ea22 236-264
+  s_4522460500d7f9::t_03acb84e1748ce 248-260
+  s_4522460500d7f9::t_2bd755febc6f35 236-247,261-264
 tests/unit/hlo/hlo_dcn_admission_test.py
   s_9128c46ba57206::t_dff7d4d4ac940d 345-363
+  s_9128c46ba57206::t_fd8f2467e49fb7 345-362
+  s_9128c46ba57206::t_c767b097c7f55d 363
 tests/unit/hlo/hlo_dcn_module_test.py
   s_9128c46ba57206::t_6e12c8a085471d 121-132
+  s_9128c46ba57206::t_7090b784392e17 121-132
 tests/unit/hlo/hlo_module_memory_test.py
   s_9128c46ba57206::t_a9856f9532a0a4 65-180
+  s_9128c46ba57206::t_7dba6370a5a8c3 65-180
 tests/unit/hlo/hlo_pipeline_bank_test.py
   s_9128c46ba57206::t_d063e08a97fe7f 219-248
+  s_9128c46ba57206::t_029a042a371cf3 219-248
 tests/unit/hlo/pipeline_bank_probe.cc
   s_9128c46ba57206::t_c06d1199f23e9f 51-55,108-124
+  s_9128c46ba57206::t_2b703d57b90048 52-55,108-118,120-124
+  s_9128c46ba57206::t_644fee61097491 119
+  s_9128c46ba57206::t_d63e93bb343cb2 51
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -90,6 +123,14 @@ tests/unit/hlo/pipeline_bank_probe.cc
         "tool": "codex",
         "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

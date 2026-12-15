@@ -1,0 +1,21 @@
+tests/unit/fp8_qdq_heatmaps_test.py
+  s_ffb073d758c2a9::t_cfd380a56c5dd5 84-98
+docs/guides/monitoring_and_debugging/fp8_quantization_metrics.md
+  s_ffb073d758c2a9::t_cfd380a56c5dd5 85-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "15931ad89e611b2a59d11951666cd1a346031936",
+  "prompts": {},
+  "sessions": {
+    "s_ffb073d758c2a9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-8a7b-7233-bfd3-4b20424cb98d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhiqiu <xianhe.xh@antgroup.com>"
+    }
+  }
+}

@@ -3,9 +3,11 @@ src/maxtext/input_pipeline/vl_row_placement.py
 tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_e401a06167200c 3-4,11-52
   s_373ee26b3c9709::t_a327a268be7acf 3-4,11-52
+  s_373ee26b3c9709::t_7f6a8d975b7d77 3-4,11-52
 tests/unit/vl_cost_balanced_placement_test.py
   s_373ee26b3c9709::t_699115601a1472 101
   s_373ee26b3c9709::t_18281f629f2487 101
+  s_89c701a292eeab::t_c9e7acd9532096 101
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -18,6 +20,14 @@ tests/unit/vl_cost_balanced_placement_test.py
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

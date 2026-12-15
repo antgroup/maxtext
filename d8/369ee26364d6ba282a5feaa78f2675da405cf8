@@ -5,11 +5,12 @@ tests/unit/hlo/placement_rebinding_probe.cc
   s_0e9fa4c8cce281::t_e7063d4d6cc2cd 797,799-809,2403-2404
   s_0e9fa4c8cce281::t_aae969918c3164 798
 tests/unit/hlo/hlo_placement_analysis_test.py
-  s_0e9fa4c8cce281::t_e7063d4d6cc2cd 2328-2356
+  s_0e9fa4c8cce281::t_e7063d4d6cc2cd 2328-2356,2328-2357
   s_0e9fa4c8cce281::t_4dbfbf83429f95 800-801
   s_fad41e35eca43d::t_98149612923361 2357
 src/maxtext/tools/hlo/passes/collective_placement/hlo_pass.py
   s_89c701a292eeab::t_679c05b12c2942 321
+  s_0e9fa4c8cce281::t_4dbfbf83429f95 321
 ---
 {
   "schema_version": "authorship/3.0.0",

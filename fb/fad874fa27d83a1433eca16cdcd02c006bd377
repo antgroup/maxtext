@@ -1,14 +1,18 @@
 src/maxtext/configs/base.yml
   h_44a71ae2c427b5 1419
+  s_89c701a292eeab::t_cf02a86c96cc1f 1419
 src/maxtext/configs/types.py
   h_44a71ae2c427b5 3745-3750
   s_6684784ea9efbc::t_9fd52cd6159e2f 3745-3750
+  s_d06fb8c0fac291::t_a8d442564c48fd 3745-3750
 src/maxtext/input_pipeline/vl_row_placement.py
   h_44a71ae2c427b5 16-18,21,55,73-74,87,355-359,361,379-383,424,435,437,439,444,448-449,456,463-465,467-469,474,476-478,482-485,488,492,494,497-499,518,537,543-545,547,552-559,562-564,567-595,622,624,626-630,644-649,651-657,659-661,668-669,672-680,682,684-685,690-692,698,700-704,708,712-794,815,817,832-837,983-987
 tests/unit/vl_collation_group_placement_test.py
   h_44a71ae2c427b5 1,5-6,82-256
   s_373ee26b3c9709::t_6bf1a0db548e75 1,6,82-169
   s_373ee26b3c9709::t_5c05a702414bcd 5,170-256
+  s_373ee26b3c9709::t_d2e3ff2a761820 1,6,82-169
+  s_373ee26b3c9709::t_9dfd9b0914fcef 5,170-256
 tests/unit/vl_global_placement_test.py
   h_44a71ae2c427b5 92,101-102,104,107-114,159-160,163-166
 tools/antvl/vl_packing_replay.py
@@ -38,6 +42,22 @@ tools/antvl/vl_packing_replay.py
         "tool": "codex",
         "id": "01a2167e-5df1-7562-b41f-7d458d28e974",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

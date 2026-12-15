@@ -1,7 +1,7 @@
 src/maxtext/input_pipeline/vl_post_processor.py
-  s_b85bfe9b522366::t_fa2b1b0dba0372 557-564
+  s_b85bfe9b522366::t_33dd5ee4595c82 557-564
 tests/unit/vl_post_processor_test.py
-  s_b85bfe9b522366::t_fa2b1b0dba0372 538,559
+  s_b85bfe9b522366::t_4e0827b42f9564 538,559
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -17,8 +17,5 @@ tests/unit/vl_post_processor_test.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
-  },
-  "trace_turns": {
-    "t_fa2b1b0dba0372": 25
   }
 }

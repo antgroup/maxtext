@@ -21,10 +21,14 @@ tests/unit/antvl/lazy_segment_cache_test.py
   s_373ee26b3c9709::t_10a6256d9dd4fa 6,25-29,31,36-37,39-45,49-50,96,109,112-113,120,146
   s_373ee26b3c9709::t_994eaa60458563 5-6,11,25-29,31,34-45,47-50,96,98,109,112-113,119-120,132,146,149-150
   s_373ee26b3c9709::t_e5ace80c8203ae 15,30,32-33,67-89,110-111,114,134,138,142
+  s_89c701a292eeab::t_c6b55c7cb1dd33 5-6,11,25-29,31,34-45,47-50,96,98,109,112-113,119-120,132,146,149-150
+  s_89c701a292eeab::t_8acad96223f056 5-6,11,25-29,31,34-45,47-50,96,98,109,112-113,119-120,132,146,149-150
+  s_d06fb8c0fac291::t_141bf61d134894 5-6,11,25-29,31,34-45,47-50,96,98,109,112-113,119-120,132,146,149-150
 .github/workflows/ling3-tiny-vl-256k-gbs32.yml
   s_373ee26b3c9709::t_40478bd79e47bf 444,453-454
   s_deace58525de14::t_b530cf761c886c 453-454
   s_373ee26b3c9709::t_c6aa2d84093364 453-454
+  s_89c701a292eeab::t_a3e01948288dfc 453-454
 scripts/ci/ling3_tiny_vl_256k_accuracy.py
   s_373ee26b3c9709::t_a2104a9dbca1cd 147-150
   s_deace58525de14::t_b530cf761c886c 147-150
@@ -33,6 +37,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_0ae651eb1def4f 71-72
   s_deace58525de14::t_b530cf761c886c 71-72
   s_373ee26b3c9709::t_2d228e44a9ed87 71-72
+  s_89c701a292eeab::t_1cbe67a8a6dc38 71-72
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -53,6 +58,22 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

@@ -1,0 +1,31 @@
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_d512d8f87cfc27::t_a738292eaead64 728-732,734-735,764-766,843,847-848,973,975-976,1153-1155,1157,1160,1187,1190-1210,1212-1238,1300,1336-1338,1465-1467,1501-1503
+scripts/submit/v2/cli.py
+  s_d512d8f87cfc27::t_26cc021c63b02c 90,210-214
+scripts/submit/v2/ling_loss_validation.py
+  s_d512d8f87cfc27::t_0d7d4ddaaa59e1 70,76-84,135-139
+scripts/submit/v2/tpu_jobset.py
+  s_d512d8f87cfc27::t_351af6f0380626 26-33,48-49
+tests/unit/loss_validation_workflow_test.py
+  s_d512d8f87cfc27::t_4ca9472abd3ea2 63-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "42db3a655a161779799f0ec1afdb446bf4225395",
+  "prompts": {},
+  "sessions": {
+    "s_d512d8f87cfc27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c1-afdf-77c1-aaaf-0d2ecb8a926c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0de1aed08ad907": 8,
+    "t_a738292eaead64": 8
+  }
+}

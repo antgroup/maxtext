@@ -1,25 +1,39 @@
-src/maxtext/input_pipeline/token_exchange.py
-  s_373ee26b3c9709::t_ccf5464ac81c36 32
-tests/unit/antvl/local_samples_test.py
-  s_373ee26b3c9709::t_117b861d61d86d 9,831-833,846
-src/maxtext/input_pipeline/antvl/materialize.py
-  s_373ee26b3c9709::t_ccf5464ac81c36 30-31
-src/maxtext/input_pipeline/vl_data_processing.py
-  s_373ee26b3c9709::t_ccf5464ac81c36 1516
-tests/unit/vl_post_processor_test.py
-  s_373ee26b3c9709::t_ccf5464ac81c36 492-493
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_89c701a292eeab::t_31dacfea4d1203 340,353-356,359-390
+tests/unit/antvl/media_read_reuse_test.py
+  s_89c701a292eeab::t_28b11355b65beb 388-408
 tests/unit/ling3_vl_failed_frames_test.py
+  s_89c701a292eeab::t_a1a83549b77f7d 46-47
+  s_89c701a292eeab::t_d66a66737148c8 1,9,12-13,17-41,45,48-57,59-67,69-76,80-82,84-86,88,90-114
   s_373ee26b3c9709::t_de7a3a507397fc 21-41
   s_373ee26b3c9709::t_6aaa2cdc868147 17,69,94,102
   s_373ee26b3c9709::t_3356b74225938a 60-66,72-74,80-82,84-86,88
   s_373ee26b3c9709::t_98c00b99c8beaa 1,9,12-13,18-20,45-57,59,67,70-71,76,90-93,95-101,103-114
   s_373ee26b3c9709::t_78e61efe1a09a0 75
+tests/unit/vl_post_processor_test.py
+  s_89c701a292eeab::t_9f06a92c2ec100 492-493
+  s_373ee26b3c9709::t_ccf5464ac81c36 492-493
+tests/unit/antvl/local_samples_test.py
+  s_373ee26b3c9709::t_84cac61d5ed8c2 9,831-833,846
+  s_373ee26b3c9709::t_117b861d61d86d 9,831-833,846
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_89c701a292eeab::t_51e9ace11410ad 1516
+  s_373ee26b3c9709::t_ccf5464ac81c36 1516
 src/maxtext/models/ling3_vl.py
+  s_89c701a292eeab::t_9d9d605cf4813c 1147,1149-1150,1169-1172,1177-1196
+  s_373ee26b3c9709::t_40c9ab86d18374 1176
+  s_89c701a292eeab::t_aafccec3eb264d 1173-1174
+  s_89c701a292eeab::t_392bbe71ecafe5 1175
   s_373ee26b3c9709::t_ccf5464ac81c36 1147,1149-1150,1169-1196
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_89c701a292eeab::t_4307d83b204af3 30-31
+  s_373ee26b3c9709::t_ccf5464ac81c36 30-31
+src/maxtext/input_pipeline/token_exchange.py
+  s_373ee26b3c9709::t_ccf5464ac81c36 32
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.4",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "bf0acc3065d99cac252ce350041102d9b3eebc06",
   "prompts": {},
   "sessions": {
@@ -28,6 +42,14 @@ src/maxtext/models/ling3_vl.py
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

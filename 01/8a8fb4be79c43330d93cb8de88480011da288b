@@ -1,0 +1,29 @@
+docs/guides/optimization/fp8_weight_mxfp4_qdq.md
+  s_a852e53f25ff8c::t_4bd5ee88447809 23-32,47-48,59-61
+tests/unit/fp8_weight_qdq_partition_test.py
+  s_a852e53f25ff8c::t_37bb0cbca17384 81-94,99
+  s_a852e53f25ff8c::t_fb253b71614f73 100-127
+  s_a852e53f25ff8c::t_7b0ee6e8c2b932 3,5,11,13,128-141,146-157
+  s_a852e53f25ff8c::t_4b415920fcd54c 51-54,95-98
+  s_a852e53f25ff8c::t_07f074e6b07249 158-173
+  s_a852e53f25ff8c::t_d42ccb62c381f0 61-75
+  s_a852e53f25ff8c::t_f0e05c08c68960 1-2,4,6-10,12,14-31,33-50,55-60,76-80
+  s_a852e53f25ff8c::t_16afaa524a5541 142-145
+  s_a852e53f25ff8c::t_8a32a8d0cb4ac1 32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "018a8fb4be79c43330d93cb8de88480011da288b",
+  "prompts": {},
+  "sessions": {
+    "s_a852e53f25ff8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed4d-e06f-72b0-8183-d5a2f9f86150",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  }
+}

@@ -1,9 +1,9 @@
 docs/guides/plus_vl_256k_enhance_ci.md
-  s_8b422c7b5ec691::t_7c6092bbd5eae6 18-19
+  s_8b422c7b5ec691::t_0ae20a271cc962 18-19
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "c652c8ecf02074d4d4712cfff90006ce87c1f75a",
   "prompts": {},
   "sessions": {
@@ -15,8 +15,5 @@ docs/guides/plus_vl_256k_enhance_ci.md
       },
       "human_author": "Insideyyy <jzh2333@outlook.com>"
     }
-  },
-  "trace_turns": {
-    "t_7c6092bbd5eae6": 18
   }
 }

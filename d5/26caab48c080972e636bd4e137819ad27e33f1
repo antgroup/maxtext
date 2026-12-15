@@ -1,0 +1,40 @@
+tests/unit/fp8_operand_profile_test.py
+  s_ffb073d758c2a9::t_1d7848e01fc15f 35-105
+  s_ffb073d758c2a9::t_762bc7f15f4a46 1-34
+docs/guides/monitoring_and_debugging/fp8_quantization_metrics.md
+  s_ffb073d758c2a9::t_d9a9e13f2ed9e6 108,122
+  s_ffb073d758c2a9::t_65eb97bb30530a 104-107,109-121,123-133
+  s_ffb073d758c2a9::t_9f3d8e59fc031a 134-139
+src/maxtext/configs/pyconfig_deprecated.py
+  s_ffb073d758c2a9::t_4c1b830bdfe51f 417-420
+src/maxtext/configs/types.py
+  s_ffb073d758c2a9::t_4e5f9dbb1ff97b 550-551,594-595
+src/maxtext/layers/fp8_metric_aux.py
+  s_ffb073d758c2a9::t_c16bedf03f24c1 42-44,46,50-58,244-252,258
+src/maxtext/layers/fp8_quantization_metrics.py
+  s_ffb073d758c2a9::t_0ef8d77805ed16 34,61-62,91,96,140,288-289,541-559
+src/maxtext/tools/fp8_operand_profile.py
+  s_ffb073d758c2a9::t_66271caf788519 1-166
+src/maxtext/tools/fp8_qdq_io.py
+  s_ffb073d758c2a9::t_80a2f390d21bf6 17,25,36,45-46,83-106
+src/maxtext/tools/plot_fp8_operand_profile.py
+  s_ffb073d758c2a9::t_d6a62db005ed6c 1-107
+src/maxtext/trainers/pre_train/train.py
+  s_ffb073d758c2a9::t_054618ba7d6188 838-843,895-896,1270-1271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d526caab48c080972e636bd4e137819ad27e33f1",
+  "prompts": {},
+  "sessions": {
+    "s_ffb073d758c2a9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b88-8a7b-7233-bfd3-4b20424cb98d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "zhiqiu <xianhe.xh@antgroup.com>"
+    }
+  }
+}
