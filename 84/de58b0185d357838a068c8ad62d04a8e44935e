@@ -1,0 +1,16 @@
+src/maxtext/layers/source_call_linear.py
+  h_8411564378d751 29-30,47,49-51,69-71,128-132,134-135,144
+tests/unit/source_call_linear_test.py
+  h_8411564378d751 69-70,90-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "84de58b0185d357838a068c8ad62d04a8e44935e",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

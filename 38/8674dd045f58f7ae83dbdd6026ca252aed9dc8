@@ -1,0 +1,18 @@
+src/maxtext/layers/initializers.py
+  h_8411564378d751 94,111-115
+src/maxtext/layers/moe.py
+  h_8411564378d751 957,3337
+tests/unit/ling3_initialization_test.py
+  h_8411564378d751 115-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "388674dd045f58f7ae83dbdd6026ca252aed9dc8",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

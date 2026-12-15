@@ -1,0 +1,23 @@
+src/maxtext/configs/types.py
+  s_17f08b24d13429::t_238f82cf5881f8 5061-5062
+src/maxtext/utils/batch_schedule.py
+  s_17f08b24d13429::t_e29b584f2d3799 102-103
+tests/unit/batch_schedule_test.py
+  s_17f08b24d13429::t_ef7dd56c89d03e 33,55-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f89c2d9bb6787791b9c75b4f3706a37bd7b484db",
+  "prompts": {},
+  "sessions": {
+    "s_17f08b24d13429": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14025-f23b-7412-9716-04d2dd4e54ee",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

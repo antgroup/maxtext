@@ -1,0 +1,14 @@
+src/maxtext/utils/dump_manager.py
+  h_8411564378d751 123-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f5c732799225676845e8cccc8e70170e65113178",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

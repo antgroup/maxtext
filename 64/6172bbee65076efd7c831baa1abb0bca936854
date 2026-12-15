@@ -1,0 +1,16 @@
+src/maxtext/configs/types.py
+  h_8411564378d751 4432-4433
+src/maxtext/input_pipeline/lazy_data_processing.py
+  h_8411564378d751 725,788-790,792-793,795,797-808,824,826,829,844,856-859,928,982,984,1022-1041
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "646172bbee65076efd7c831baa1abb0bca936854",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

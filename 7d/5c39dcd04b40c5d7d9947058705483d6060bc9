@@ -1,0 +1,25 @@
+src/maxtext/configs/base.yml
+  s_a6c23575e9d414::t_bb0073590e7e14 177
+src/maxtext/configs/types.py
+  s_a6c23575e9d414::t_6ecaf94bed0ca0 594
+src/maxtext/kernels/mxfp8_reference.py
+  s_a6c23575e9d414::t_f5687bfd876a00 1-57
+src/maxtext/layers/quantizations.py
+  s_a6c23575e9d414::t_a62ae8494c1adc 45,778-793,1139-1142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7d5c39dcd04b40c5d7d9947058705483d6060bc9",
+  "prompts": {},
+  "sessions": {
+    "s_a6c23575e9d414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a7d-e8b9-7340-88ef-f846b56fa5a9",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

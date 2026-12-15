@@ -1,0 +1,24 @@
+src/maxtext/configs/base.yml
+  h_773e121151bb2e 459
+src/maxtext/configs/types.py
+  h_773e121151bb2e 1069-1070,4884,4921
+src/maxtext/layers/moe.py
+  h_773e121151bb2e 3182,3227-3228
+src/maxtext/optimizers/optimizers.py
+  h_773e121151bb2e 76
+src/maxtext/trainers/pre_train/moe_gain_metrics.py
+  h_773e121151bb2e 73
+src/maxtext/utils/moe_gain.py
+  h_773e121151bb2e 37-38,41-43,56-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2fee2d8904603fb93545c4c57bf66f8c8659b4a9",
+  "prompts": {},
+  "humans": {
+    "h_773e121151bb2e": {
+      "author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}
