@@ -12,6 +12,16 @@ src/maxtext/utils/train_utils.py
   s_89c701a292eeab::t_66d2c6f1fcd07e 99-101,138-151,173
 tests/unit/train_compile_test.py
   s_fad41e35eca43d::t_4a23afbf209051 41,80-82
+src/maxtext/configs/types.py
+  s_373ee26b3c9709::t_701782f8230ab2 3570
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_4b33c5f41b33b5 1385
+src/maxtext/common/data_loader.py
+  s_373ee26b3c9709::t_d64ea2fc7c6bb4 124
+.github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
+  s_373ee26b3c9709::t_ad39eb0781c1d6 370
+.github/ci/hlo/ling3-plus-vl-256chips-256k.yml
+  s_373ee26b3c9709::t_337da6a23f0e1f 54
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -24,11 +34,83 @@ tests/unit/train_compile_test.py
     }
   },
   "sessions": {
+    "s_0e9fa4c8cce281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e88f-3f38-74d3-b2c4-f899efef3c44",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_2481f479ce0cf9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e831-97fd-7b80-bd5d-5732f9cd0745",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4197abad8766a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_7610aabb4dcad8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed8f-b15e-72d1-90cc-cede7a4e1652",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_993e07f3de1ed2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4de-0c76-7101-9e86-51a0a3666180",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_c1de493c2e1b85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c1de493c2e1b85",
+        "model": "unknown"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_c671aa0765c6e0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c671aa0765c6e0",
+        "model": "unknown"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
