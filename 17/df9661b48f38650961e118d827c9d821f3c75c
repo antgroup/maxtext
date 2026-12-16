@@ -1,7 +1,7 @@
 src/maxtext/tools/hlo/serialization/hlo_proto.py
-  s_d06fb8c0fac291::t_c9c336bd251ac1 14,21,53-75,82-104
+  s_d06fb8c0fac291::t_1df28822c88e90 14,21,53-75,82-104
 tests/unit/hlo/hlo_serialization_test.py
-  s_d06fb8c0fac291::t_054b380e8fd36d 187-260
+  s_d06fb8c0fac291::t_8bc2785e277951 187-260
 ---
 {
   "schema_version": "authorship/3.0.0",

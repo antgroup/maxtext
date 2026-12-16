@@ -1,57 +1,57 @@
 scripts/pretrain_ling3_tiny_vl.sh
   s_373ee26b3c9709::t_2a3d8c7042a922 708-711
-.github/workflows/ling3-plus-vl-bf16-validation.yml
-  s_373ee26b3c9709::t_cb81476dd42f04 84,191
-scripts/submit/k8s_templates.py
-  s_373ee26b3c9709::t_b5866b42100686 1015-1016
-.github/workflows/ling3-plus-vl-256k-reusable.yml
-  s_373ee26b3c9709::t_966a38796136ce 119-130,181-184,330-343,542
-tests/unit/ling3_tiny_vl_256k_accuracy_test.py
-  s_373ee26b3c9709::t_54d4fe9fb616c1 52-69,496-498
-scripts/submit/presets.py
-  s_373ee26b3c9709::t_0320af300f0bbf 603
-tests/unit/hlo_ci/ling3_plus_vl_workflow_test.py
-  s_373ee26b3c9709::t_07cc1197b7704c 272,280,285
-.github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
-  s_373ee26b3c9709::t_4607665dda376a 1,4-6,10-14,18,20,22,37,39-40,65-80,82,84,119,124,126-127,129-130,137-140,169-177,252,294-299,370-371,412,436-442,462,465-470,472-493,495,498-499,503,514-529,548,550,591-618,629-640
-.github/workflows/ling3-plus-vl-validation.yml
-  s_373ee26b3c9709::t_20e7278fc789f4 87
-.github/workflows/ling3-plus-vl-fp8-validation.yml
-  s_373ee26b3c9709::t_504093e3dce585 84,188
-scripts/submit/tiny_vl_profile.py
-  s_373ee26b3c9709::t_679c815af33013 48-55,58-59,66-79,86-96,99
-.github/workflows/ling3-plus-vl-256k-validation.yml
-  s_373ee26b3c9709::t_57b6d8ac5cc05a 90-101,133-135,161-163
-tests/unit/hlo_loss_validation_workflow_test.py
-  s_373ee26b3c9709::t_63f8da25b9a70f 51-58,116-118,129-130,150-152
-tests/unit/submit_dynamic_slicing_test.py
-  s_373ee26b3c9709::t_ff1bae608f6636 129-138
 scripts/ci/ling3_tiny_vl_256k_accuracy.py
   s_373ee26b3c9709::t_a31dad6ea564df 146-161,163-171,175-176,252,260-262,265,277-291,297,424-428,431-440
-tests/unit/tiny_vl_compact_workflow_test.py
-  s_373ee26b3c9709::t_f0f432ea72bbfa 182-189
-.github/workflows/hlo_ling3_plus_vl_256k_validation.yml
-  s_373ee26b3c9709::t_5583bdc339ada1 28-39,55-57
-tests/unit/tiny_vl_ci_review_test.py
-  s_89c701a292eeab::t_7616c54ca9a2aa 185-186,195-196
-  s_373ee26b3c9709::t_b9c4f17bd3fcce 33-105,108,152-155,162-163,166-167,183-184
-  s_89c701a292eeab::t_1e7ba6683d5970 192
-  s_89c701a292eeab::t_9724ec35de1030 193-194
-  s_89c701a292eeab::t_ea346785687d08 187-188,197-198,236,246,252,426
-.github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
-  s_373ee26b3c9709::t_f817a76a0d0f9d 28-38,65-67,96-98
+.github/workflows/ling3-plus-vl-bf16-validation.yml
+  s_373ee26b3c9709::t_cb81476dd42f04 84,191
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_373ee26b3c9709::t_60f3d3d4cf3279 2,13-32,52,72,103-122,145,212-218,225,227-235,276,293-297,320,362-365,384,386-394,411,439-444,480-483,485,505-506,512,634-639,643,645-648,651-656,658-667,670-682,684-686,689,692,695-700,702,705-720,852-859,976,978
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_373ee26b3c9709::t_966a38796136ce 119-130,181-184,330-343,542
+scripts/submit/k8s_templates.py
+  s_373ee26b3c9709::t_b5866b42100686 1015-1016
 tests/unit/plus_vl_256k_ci_test.py
   s_373ee26b3c9709::t_e81d3a0a29044b 1103-1138
-.github/workflows/ling3-tiny-vl-gbs1024.yml
-  s_373ee26b3c9709::t_84d20015a0d12d 26,52
+.github/workflows/ling3-plus-vl-fp8-validation.yml
+  s_373ee26b3c9709::t_504093e3dce585 84,188
 .github/workflows/hlo_loss_validation_ling3.yml
   s_373ee26b3c9709::t_27d067d85da15e 50-61,103-114,339-341
+tests/unit/hlo_ci/ling3_plus_vl_workflow_test.py
+  s_373ee26b3c9709::t_07cc1197b7704c 272,280,285
+scripts/submit/presets.py
+  s_373ee26b3c9709::t_0320af300f0bbf 603
 .github/workflows/ling3-tiny-vl-fp8-singlehost.yml
   s_373ee26b3c9709::t_11330c411906c6 11,43
 .github/workflows/ling3-tiny-vl-singlehost.yml
   s_373ee26b3c9709::t_d1e7e8edc6b809 39,105,145,342,491
-.github/workflows/ling3-tiny-vl-256k-gbs32.yml
-  s_373ee26b3c9709::t_60f3d3d4cf3279 2,13-32,52,72,103-122,145,212-218,225,227-235,276,293-297,320,362-365,384,386-394,411,439-444,480-483,485,505-506,512,634-639,643,645-648,651-656,658-667,670-682,684-686,689,692,695-700,702,705-720,852-859,976,978
+tests/unit/tiny_vl_ci_review_test.py
+  s_89c701a292eeab::t_9724ec35de1030 192
+  s_89c701a292eeab::t_7616c54ca9a2aa 183-184,193-194
+  s_89c701a292eeab::t_ea346785687d08 185-186,195-196
+  s_373ee26b3c9709::t_b9c4f17bd3fcce 33-105,108,152-155,162-163
+  s_89c701a292eeab::t_1ca7c7c96f1962 166-167,187-188,197-198,236,246,252,426
+.github/workflows/ling3-tiny-vl-gbs1024.yml
+  s_373ee26b3c9709::t_84d20015a0d12d 26,52
+tests/unit/submit_dynamic_slicing_test.py
+  s_373ee26b3c9709::t_ff1bae608f6636 129-138
+tests/unit/hlo_loss_validation_workflow_test.py
+  s_373ee26b3c9709::t_63f8da25b9a70f 51-58,116-118,129-130,150-152
+.github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
+  s_373ee26b3c9709::t_f817a76a0d0f9d 28-38,65-67,96-98
+.github/workflows/ling3-plus-vl-validation.yml
+  s_373ee26b3c9709::t_20e7278fc789f4 87
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_373ee26b3c9709::t_54d4fe9fb616c1 52-69,496-498
+.github/workflows/ling3-plus-vl-256k-validation.yml
+  s_373ee26b3c9709::t_57b6d8ac5cc05a 90-101,133-135,161-163
+scripts/submit/tiny_vl_profile.py
+  s_373ee26b3c9709::t_679c815af33013 48-55,58-59,66-79,86-96,99
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_373ee26b3c9709::t_f0f432ea72bbfa 182-189
+.github/workflows/hlo_ling3_plus_vl_256k_validation.yml
+  s_373ee26b3c9709::t_5583bdc339ada1 28-39,55-57
+.github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
+  s_373ee26b3c9709::t_4607665dda376a 1,4-6,10-14,18,20,22,37,39-40,65-80,82,84,119,124,126-127,129-130,137-140,169-177,252,294-299,370-371,412,436-442,462,465-470,472-493,495,498-499,503,514-529,548,550,591-618,629-640
 ---
 {
   "schema_version": "authorship/3.0.0",
