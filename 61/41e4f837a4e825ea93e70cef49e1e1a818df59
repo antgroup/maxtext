@@ -1,7 +1,7 @@
-src/maxtext/input_pipeline/vl_global_batch.py
-  s_373ee26b3c9709::t_4da6bf1380429b 1038-1042
 tests/unit/vl_global_batch_test.py
   s_373ee26b3c9709::t_4da6bf1380429b 1109-1110,1117
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_4da6bf1380429b 1038-1042
 ---
 {
   "schema_version": "authorship/3.0.0",
