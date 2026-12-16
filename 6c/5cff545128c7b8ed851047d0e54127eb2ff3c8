@@ -1,0 +1,59 @@
+tests/unit/hlo/hlo_kahn_sort_test.py
+  s_63191f702b6357::t_7234db0d36b9b0 1-29
+tests/unit/hlo/hlo_post_program_test.py
+  s_63191f702b6357::t_a8918e8fe4b2d2 41,43,55-58
+tests/unit/hlo/kahn_sort_test.cc
+  s_63191f702b6357::t_7234db0d36b9b0 1-106
+src/maxtext/tools/hlo/README.md
+  s_63191f702b6357::t_733afcf7908dca 237-256
+src/maxtext/tools/hlo/analysis/fusion.cc
+  s_63191f702b6357::t_a75e781eec1472 9,801-802,808-809
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  s_63191f702b6357::t_a355d40fd88562 9,221-225
+src/maxtext/tools/hlo/analysis/memory_preparation.cc
+  s_63191f702b6357::t_84fe2c9b3bc050 11,395,415,421-422,424-438,440-454,477-480,482-489
+src/maxtext/tools/hlo/ir/hlo_editor.cc
+  s_63191f702b6357::t_9d3ad13c5cee45 8,891,894-898
+src/maxtext/tools/hlo/ir/hlo_module.cc
+  s_63191f702b6357::t_83ecce3c3bc7e8 5,10,324,326-327,705-706
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/exports.cc
+  s_63191f702b6357::t_878e115db4a499 13,782-783
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/schedule.cc
+  s_63191f702b6357::t_7a9b3dd0a334b9 11-12,204,334-342,346-349,352-355,357-367,369-375,378-397,399-401,421-422
+src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/dcn_combine_context.cc
+  s_63191f702b6357::t_acf082969f154f 7,260,263,265-267
+src/maxtext/tools/hlo/pipeline/construction.cc
+  s_63191f702b6357::t_4ba22bfb027719 11,278-285
+src/maxtext/tools/hlo/scheduling/fence_constraints.h
+  s_63191f702b6357::t_9f97f08539d51a 1-188
+src/maxtext/tools/hlo/scheduling/kahn_sort.h
+  s_63191f702b6357::t_d757349cddb2f5 1-120
+src/maxtext/tools/hlo/scheduling/runtime_order.cc
+  s_63191f702b6357::t_c7c4c9a15381a2 9,88-90,92-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6c5cff545128c7b8ed851047d0e54127eb2ff3c8",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2d0f4478e9e5a3": 63,
+    "t_7234db0d36b9b0": 63,
+    "t_80b6fd6e247d90": 63,
+    "t_a8918e8fe4b2d2": 63,
+    "t_bc7e770c0279ef": 63,
+    "t_cd0fdbc0d09cc5": 63,
+    "t_f8b9d055ce6284": 63,
+    "t_f9eb0dea5f94f7": 63
+  }
+}

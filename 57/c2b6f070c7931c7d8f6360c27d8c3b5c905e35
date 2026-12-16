@@ -1,9 +1,14 @@
 tests/unit/lazy_bin_index_preparation_test.py
-  s_fd03d83f7e835d::t_1cab324a5b0c7b 21-47
+  s_fd03d83f7e835d::t_e8b7b74f3fb368 22,24-28
+  s_fd03d83f7e835d::t_3fdff3329b1d4e 21,29-46
+  s_fd03d83f7e835d::t_416bde7aa772a3 23
+  s_fd03d83f7e835d::t_1cab324a5b0c7b 21-47,47
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  s_fd03d83f7e835d::t_f781dade360193 326-327
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "57c2b6f070c7931c7d8f6360c27d8c3b5c905e35",
   "prompts": {},
   "sessions": {
@@ -15,8 +20,5 @@ tests/unit/lazy_bin_index_preparation_test.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
-  },
-  "trace_turns": {
-    "t_1cab324a5b0c7b": 14
   }
 }

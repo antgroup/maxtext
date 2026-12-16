@@ -12,6 +12,14 @@ src/maxtext/configs/base.yml
     }
   },
   "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",

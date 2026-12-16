@@ -3,36 +3,43 @@ src/maxtext/input_pipeline/load_sharding.py
   s_fad41e35eca43d::t_71b16028f2c1f2 127-131
   s_fad41e35eca43d::t_43c8b1cfb3e73c 127-131
   s_fad41e35eca43d::t_2fab0de58e312f 127-131
+  s_fad41e35eca43d::t_13c74a5836932d 127-131
 src/maxtext/trainers/post_train/sft/train_sft_deprecated.py
   s_0e9fa4c8cce281::t_cc4286df4b3e60 78,84,109
   s_fad41e35eca43d::t_486731cd1e82f2 78,84,109
   s_fad41e35eca43d::t_fa4602800f7770 78,84,109
   s_fad41e35eca43d::t_20eb805173d2d8 78,84,109
+  s_fad41e35eca43d::t_1d28eb42de7c62 78,84,109
 src/maxtext/trainers/pre_train/train.py
   s_0e9fa4c8cce281::t_484c6607302ce7 1339-1340,1358,1434
   s_89c701a292eeab::t_34ed117e8ee7bf 1339-1340,1358,1434
   s_4197abad8766a3::t_6cdb8309e59962 1339-1340,1358,1434
   s_89c701a292eeab::t_e0aa7745c61779 1339-1340,1358,1434
+  s_89c701a292eeab::t_9923db49622dd0 1339-1340,1358,1434
 src/maxtext/trainers/pre_train/train_compile.py
   s_0e9fa4c8cce281::t_1dc1d9ac017fa0 33,38,99,122,223,303
   s_fad41e35eca43d::t_dab886db59ea18 33,38,99,122,223,303
   s_fad41e35eca43d::t_0c5ad0998251b2 33,38,99,122,223,303
   s_89c701a292eeab::t_61210bbe7092f0 33,38,99,122,223,303
+  s_89c701a292eeab::t_34eddc83b5a2ac 33,38,99,122,223,303
 src/maxtext/utils/maxtext_utils.py
   s_0e9fa4c8cce281::t_e42ea50fe7695e 129-139,278,295-299
   s_89c701a292eeab::t_34217d1b3b6aed 129-139,278,295-299
   s_89c701a292eeab::t_70265e2dbb8f2c 129-139,278,295-299
   s_89c701a292eeab::t_960e67ba1696c5 129-139,278,295-299
+  s_89c701a292eeab::t_7833d1c2fcacf4 129-139,278,295-299
 src/maxtext/utils/train_utils.py
   s_0e9fa4c8cce281::t_e56477b4948707 99-101,138-151,173
   s_89c701a292eeab::t_c4b0ddaf054f0f 99-101,138-151,173
   s_89c701a292eeab::t_f9ab9e8014da5a 99-101,138-151,173
   s_89c701a292eeab::t_66d2c6f1fcd07e 99-101,138-151,173
+  s_89c701a292eeab::t_d1d9fbe30358b1 99-101,138-151,173
 tests/unit/train_compile_test.py
   s_0e9fa4c8cce281::t_048c791a401258 41,80-82
   s_fad41e35eca43d::t_21f9bd61032f47 41,80-82
   s_fad41e35eca43d::t_5f697d1a3e6b65 41,80-82
   s_fad41e35eca43d::t_4a23afbf209051 41,80-82
+  s_fad41e35eca43d::t_e70b11bb25d6a5 41,80-82
 src/maxtext/tools/hlo/serialization/patch.cc
   h_44a71ae2c427b5 43-44,403-404,405
   h_44a71ae2c427b5 405
@@ -358,6 +365,9 @@ tests/unit/hlo/oracles/collectives.py
   "base_commit_sha": "94c8d00c93aa60fd23b6fe6a072ff10c2a5be71d",
   "prompts": {},
   "humans": {
+    "h_2210e1c7d72f1d": {
+      "author": "brightcoder01 <bright.gong@outlook.com>"
+    },
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
     }
@@ -474,6 +484,14 @@ tests/unit/hlo/oracles/collectives.py
         "model": "gpt-6.1-sol"
       },
       "human_author": null
+    },
+    "s_b039c58f067d64": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b039c58f067d64",
+        "model": "unknown"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
     "s_c1de493c2e1b85": {
       "agent_id": {

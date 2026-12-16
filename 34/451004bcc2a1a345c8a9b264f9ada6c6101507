@@ -1,0 +1,40 @@
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_d06fb8c0fac291::t_2837b8989a8a56 1700-1705,1707-1744,1762-1775,1797-1799
+  s_d06fb8c0fac291::t_99ff0be6ed0291 5118-5119,5126,5130-5139
+  s_d06fb8c0fac291::t_9ea07456f44015 1706,1776-1796
+  s_d06fb8c0fac291::t_778dc46eb838c4 485-486,494-496,527-528,977-981,983-986,988-997,5140-5170
+  s_d06fb8c0fac291::t_ca29dfbdf9c845 982,5171
+  s_d06fb8c0fac291::t_4eaeb6fea6d240 1745-1761
+  s_d06fb8c0fac291::t_7d7f9bae00b8d3 482-484,487-493,497-526,529,1000,1024,1800-1802,5172-5185
+src/maxtext/tools/hlo/verification/engine.py
+  s_d06fb8c0fac291::t_38e81a995d16b6 12,168,746-747,793-803,821,835-836
+  s_d06fb8c0fac291::t_d7fc994bb1778e 737,775-780,784,787-788,792
+  s_d06fb8c0fac291::t_9443bc858efc8b 773-774
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_d06fb8c0fac291::t_fd07f1c9e7802f 1399
+  s_d06fb8c0fac291::t_6f1241b62955c0 1639-1640
+  s_d06fb8c0fac291::t_7183753019bc85 1663-1664
+  s_d06fb8c0fac291::t_84999afc30b049 1582-1638,1641-1662,1666
+  s_d06fb8c0fac291::t_200657f63a5d8d 1528,1532-1581
+  s_d06fb8c0fac291::t_21352a7f97b072 1400-1403,1434,1501,1665,1667-1674
+src/maxtext/tools/hlo/verification/regions.py
+  s_d06fb8c0fac291::t_3a27c96f4be5f0 1021-1034,1061-1078,1091-1111,1113-1115,1117-1150,1157,1172,1174-1179,1182,1184-1185
+  s_d06fb8c0fac291::t_4dc61c48679b2e 924,1086,1241
+  s_d06fb8c0fac291::t_4369cfb36e2a54 1079-1085,1087-1090,1112,1116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "34451004bcc2a1a345c8a9b264f9ada6c6101507",
+  "prompts": {},
+  "sessions": {
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

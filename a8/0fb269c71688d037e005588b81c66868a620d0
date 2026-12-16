@@ -1,19 +1,19 @@
 .github/ci/ling3-plus-vl-256k-enhance-loss-reference-4120114.json
-  s_8b422c7b5ec691::t_1107d4234f66af 33-2033
+  s_8b422c7b5ec691::t_dbe4b71ad25030 33-2033
 .github/workflows/ling3-plus-vl-256k-enhance-reusable.yml
-  s_8b422c7b5ec691::t_029afbd59c5cc4 11,65,78,80-85,214,233,236
+  s_8b422c7b5ec691::t_cec79cbaa997e2 11,65,78,80-85,214,233,236
 .github/workflows/loss_validation_ling3_reusable.yml
-  s_8b422c7b5ec691::t_2920dca6d96a9c 398,434,844,1140,1142-1143,1146,1265,1391,1536
+  s_8b422c7b5ec691::t_b6ca2f4246b884 398,434,844,1140,1142-1143,1146,1265,1391,1536
 docs/guides/plus_vl_256k_enhance_ci.md
-  s_8b422c7b5ec691::t_41db0998656d93 32-33,141,153-154,156-165
+  s_8b422c7b5ec691::t_21a35749da5791 32-33,141,153-154,156-165
 scripts/ci/ling_loss_validation_preflight.py
-  s_8b422c7b5ec691::t_9841f720846609 148-149,151
+  s_8b422c7b5ec691::t_d18dca997eb577 148-149,151
 tests/unit/loss_validation_workflow_test.py
-  s_8b422c7b5ec691::t_bbcbd8d86ae305 63
+  s_8b422c7b5ec691::t_131526478ace10 63
 tests/unit/metric_logger_per_dataset_test.py
-  s_8b422c7b5ec691::t_d060308332dfc1 171
+  s_8b422c7b5ec691::t_0e86fc385c130d 171
 tests/unit/plus_vl_enhance_ci_test.py
-  s_8b422c7b5ec691::t_85ed51ed2dd026 94,100,156,197-207,218-223,225-248,251,253-256,259-261,263-274,276
+  s_8b422c7b5ec691::t_142cece2e7d73b 94,100,156,197-207,218-223,225-248,251,253-256,259-261,263-274,276
 ---
 {
   "schema_version": "authorship/3.0.0",

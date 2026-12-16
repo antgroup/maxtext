@@ -206,6 +206,11 @@ tests/unit/hlo/hlo_tc_fallback_microbench_test.py
   s_89c701a292eeab::t_150479673786b5 5,78,80-82,84-86,88-89,93,98-106,113-135,742-743
 .github/ci/tiny-vl-csa-1m/prepare.sh
   s_89c701a292eeab::t_ad9a6dc274a80f 3,13,22
+  s_89c701a292eeab::t_f852c751db467f 3,13,22
+tests/unit/hlo/hlo_cost_model_test.py
+  s_89c701a292eeab::t_e3a81bea431452 2447
+tests/unit/hlo/hlo_node_cost_cache_test.py
+  s_89c701a292eeab::t_28f0b29e68aae4 19-20
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -218,6 +223,14 @@ tests/unit/hlo/hlo_tc_fallback_microbench_test.py
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_6b61d2fa0a4398": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23255-e7e4-7c71-bf77-86b0d0707fff",
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
@@ -250,6 +263,14 @@ tests/unit/hlo/hlo_tc_fallback_microbench_test.py
         "tool": "codex",
         "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_c8ec9ba7d1ef7c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c8ec9ba7d1ef7c",
+        "model": "unknown"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

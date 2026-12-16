@@ -21,10 +21,14 @@ tests/unit/ling3_vl_failed_frames_test.py
   s_89c701a292eeab::t_d66a66737148c8 1,9,12-13,17-41,45,48-57,59-67,70-77,81-83,85-87,89,91-115
 src/maxtext/models/ling3_vl.py
   s_373ee26b3c9709::t_ccf5464ac81c36 1147,1149-1150,1169-1172,1175-1187,1190-1199
-  s_89c701a292eeab::t_9d9d605cf4813c 1147,1149-1150,1169-1172,1178-1187,1190-1199
-  s_373ee26b3c9709::t_40c9ab86d18374 1177
-  s_89c701a292eeab::t_aafccec3eb264d 1175
-  s_89c701a292eeab::t_392bbe71ecafe5 1176
+  s_89c701a292eeab::t_9d9d605cf4813c 1147,1149-1150,1169-1172,1178-1187,1182-1187,1190-1199
+  s_373ee26b3c9709::t_40c9ab86d18374 1177,1181
+  s_89c701a292eeab::t_aafccec3eb264d 1175,1179
+  s_89c701a292eeab::t_392bbe71ecafe5 1176,1180
+  s_d06fb8c0fac291::t_aef82cbe7a83a4 1177
+  s_d06fb8c0fac291::t_75352ddb32075d 1175
+  s_d06fb8c0fac291::t_793c3ea3f31dfb 1176
+  s_d06fb8c0fac291::t_2d6da8dbee409f 1178
 src/maxtext/input_pipeline/antvl/dataset.py
   s_89c701a292eeab::t_31dacfea4d1203 340,353-356,359-390
 tests/unit/antvl/media_read_reuse_test.py
@@ -49,6 +53,14 @@ tests/unit/antvl/media_read_reuse_test.py
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

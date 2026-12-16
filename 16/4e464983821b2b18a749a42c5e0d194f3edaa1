@@ -5,6 +5,12 @@ tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_7f6a8d975b7d77 2
   s_373ee26b3c9709::t_fc0b48814d606b 2
   s_373ee26b3c9709::t_ebd4b583961518 2
+  s_373ee26b3c9709::t_3395f1baa4eb1a 2
+  s_373ee26b3c9709::t_b60c292e494afd 2
+  s_373ee26b3c9709::t_b2957f0f7d70c7 2
+  s_373ee26b3c9709::t_5184f243c28892 2
+  s_373ee26b3c9709::t_14378e7b9c241e 2
+  s_373ee26b3c9709::t_80b5d09978a211 2
 ---
 {
   "schema_version": "authorship/3.0.0",

@@ -1,0 +1,105 @@
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_d06fb8c0fac291::t_350ba4b928e490 1234-1235,1245-1248,1256-1257,1259-1260,1270-1271,1460-1467,1474-1476,1500-1502,1546-1553
+  s_d06fb8c0fac291::t_d2659eb9824f55 1163-1233,1236-1244,1249-1255,1258,1261-1269,1272-1281,5218-5236,5239,5245
+  s_d06fb8c0fac291::t_f9e85ceb00ab80 1456-1459,1468-1473,1477-1489,1492-1499,1503-1513,1532,1539,1554-1556,1566,2003-2005,4862-4868,5515-5517
+  s_d06fb8c0fac291::t_ecb092500bdfd4 1490-1491
+  s_d06fb8c0fac291::t_389918d328858b 4869
+src/maxtext/tools/hlo/verification/scatter.py
+  s_d06fb8c0fac291::t_cf38e47ab29c48 817-818,860-863,884-886
+  s_d06fb8c0fac291::t_9ec7e4c463e490 12,783-807,809-816,839-842,844-846,848-849,851-859,864-879,882-883
+src/maxtext/tools/hlo/verification/theorem_registry.py
+  s_d06fb8c0fac291::t_ae7f37f77afb7b 47,68-73,138-139,194
+  s_d06fb8c0fac291::t_6a27284b36eef7 1,3-5,9,11,15-46,54-55,58-59,74,77-80,86-88,91-98,100,102-116,132-136,140-141,149,155-157,159-162,177,188-192,197
+  s_d06fb8c0fac291::t_cf38e47ab29c48 61-66,81-85,120-128,144-147,150-151
+src/maxtext/tools/hlo/verification/engine.py
+  s_d06fb8c0fac291::t_a4e0dd70226fdd 15,53,59,162-163,236,250-253,271,336,415,422,427,460-476,478-480,891-894,922
+  s_d06fb8c0fac291::t_878e987c5f883f 306-307
+  s_d06fb8c0fac291::t_bf97a199417798 1077,1089,1110-1113
+  s_d06fb8c0fac291::t_54934018a3fe0a 272-273,275-284,381,390-393,416,431,477,540
+  s_d06fb8c0fac291::t_f5206e718626f4 428
+  s_d06fb8c0fac291::t_ae7f37f77afb7b 582
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_d06fb8c0fac291::t_878e987c5f883f 76-80,267-276,445,448,453,480-526,1502-1517,1519-1524,1526,1528-1535,1537-1548,1550-1552
+  s_d06fb8c0fac291::t_350ba4b928e490 2454-2455
+  s_d06fb8c0fac291::t_a4e0dd70226fdd 1,10
+  s_d06fb8c0fac291::t_f5206e718626f4 2129-2139,2144-2145,2150-2151,2347-2348,2350,2433-2435,2437-2442,2445-2446,2449-2453,2457,2460-2463,2465-2467
+  s_d06fb8c0fac291::t_5aef41ec49794c 2468-2471
+src/maxtext/tools/hlo/verification/tensor_rules.py
+  s_d06fb8c0fac291::t_cf38e47ab29c48 468-470,742,744
+  s_d06fb8c0fac291::t_1f093fa3d48cb0 13,424-439,441-456,458-467,732-737,741,743,745-751,814,817,851,1001,1024,1026
+src/maxtext/tools/hlo/verification/theorems.py
+  s_d06fb8c0fac291::t_1f093fa3d48cb0 87-101,107-114
+  s_d06fb8c0fac291::t_878e987c5f883f 82-84
+  s_d06fb8c0fac291::t_cf38e47ab29c48 102-106
+  s_d06fb8c0fac291::t_f5206e718626f4 71-72
+  s_d06fb8c0fac291::t_74d0a4d46a4444 85-86
+src/maxtext/tools/hlo/verification/regions.py
+  s_d06fb8c0fac291::t_11b88aaea79bc1 789-801,808,835,890-892,894-896,1725-1727,1730-1736,1758-1766,1768-1771,1773-1774,1776-1786,2221,2264-2265,2282
+src/maxtext/tools/hlo/verification/finite.py
+  s_d06fb8c0fac291::t_a4e0dd70226fdd 1-621
+src/maxtext/tools/hlo/scripts/verify_mathematical_equivalence.py
+  s_d06fb8c0fac291::t_bf97a199417798 46-50,75
+src/maxtext/tools/hlo/scripts/README.md
+  s_d06fb8c0fac291::t_ca1dbf7c81f3c8 41-51
+src/maxtext/tools/hlo/verification/README.md
+  s_d06fb8c0fac291::t_4d8a8a475bcc89 159-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1c01b709b33f8248ac9c24462c419a418c900c1f",
+  "prompts": {},
+  "sessions": {
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0c30c70d017058": 78,
+    "t_10426c4015f39c": 78,
+    "t_11b88aaea79bc1": 78,
+    "t_1857ce0f0a467f": 78,
+    "t_1b5d49241b9a31": 78,
+    "t_1e7e4333962bb2": 78,
+    "t_1f093fa3d48cb0": 78,
+    "t_2a6c69b4e94ba6": 78,
+    "t_2a8bfac0c25030": 78,
+    "t_2f285a053027c5": 78,
+    "t_350ba4b928e490": 78,
+    "t_35dbb7e7813322": 78,
+    "t_3742e69bb84438": 78,
+    "t_481ec01e1c1c4c": 78,
+    "t_4a0b05ed6b8f29": 78,
+    "t_4c8da05da00074": 78,
+    "t_54934018a3fe0a": 78,
+    "t_66e35a6b220d5c": 78,
+    "t_6a27284b36eef7": 78,
+    "t_70d212586a6f5a": 78,
+    "t_726577ecbfbb16": 78,
+    "t_878e987c5f883f": 78,
+    "t_8f021a99866e47": 78,
+    "t_9403aa1631523e": 78,
+    "t_949ca526b7d2fc": 78,
+    "t_9b0dc86c6196db": 78,
+    "t_9ec7e4c463e490": 78,
+    "t_a4e0dd70226fdd": 78,
+    "t_ae7f37f77afb7b": 78,
+    "t_bf97a199417798": 78,
+    "t_c6f09deba8bc00": 78,
+    "t_c8bc8c16f4f817": 78,
+    "t_cf38e47ab29c48": 78,
+    "t_d2659eb9824f55": 78,
+    "t_d4b2a877a9b45a": 78,
+    "t_e35f5cdcb338bf": 78,
+    "t_e5496a820b363a": 78,
+    "t_ecb092500bdfd4": 78,
+    "t_f5206e718626f4": 78,
+    "t_f9e85ceb00ab80": 78,
+    "t_ffa4f3aed92739": 78
+  }
+}

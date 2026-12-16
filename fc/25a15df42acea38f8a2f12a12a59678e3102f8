@@ -310,6 +310,7 @@ tests/unit/tiny_vl_ci_review_test.py
 src/maxtext/common/data_loader.py
   s_373ee26b3c9709::t_d64ea2fc7c6bb4 124
   s_373ee26b3c9709::t_ba8bfe4aa7a44f 124
+  s_d06fb8c0fac291::t_5dd22bf9bfc1a7 124
 .github/workflows/ling3-plus-vl-256k-validation.yml
   s_373ee26b3c9709::t_0076a0cf0bd106 90
 .github/workflows/ling3-plus-vl-bf16-validation.yml
@@ -322,6 +323,7 @@ src/maxtext/common/data_loader.py
   s_373ee26b3c9709::t_77b6bd056ceb1c 1,4-7,14,16,18,33,35-36,62,64,99,104,106,367,412,414-415,417,420-421,425,436,439-440,452,459,510
   s_373ee26b3c9709::t_ad39eb0781c1d6 370
   s_373ee26b3c9709::t_6960475bc81c5f 370
+  s_373ee26b3c9709::t_7572fc13cb229d 370
 .github/workflows/ling3-tiny-vl-fp8-singlehost.yml
   s_373ee26b3c9709::t_c3a863505c53d3 11,43
 .github/workflows/ling3-tiny-vl-gbs1024.yml
@@ -337,6 +339,7 @@ tests/unit/hlo_loss_validation_workflow_test.py
 .github/ci/hlo/ling3-plus-vl-256chips-256k.yml
   s_373ee26b3c9709::t_337da6a23f0e1f 54
   s_9884f58158fb21::t_3529a9a5408f2b 54
+  s_9884f58158fb21::t_80ac1f5b109b2e 54
 ---
 {
   "schema_version": "authorship/3.0.0",

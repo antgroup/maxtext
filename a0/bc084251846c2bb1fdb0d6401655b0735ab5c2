@@ -1,0 +1,246 @@
+.agents/skills/loss-validation-workflow/SKILL.md
+  h_e95c01fb1609aa 30-31
+.github/ci/experiments/ling3_plus_vl_8k_128chips_loss_validation.yaml
+  h_e95c01fb1609aa 1-150
+.github/workflows/README.md
+  h_e95c01fb1609aa 38
+.github/workflows/convert_hf_to_maxtext.yml
+  h_e95c01fb1609aa 39-40,327-335
+.github/workflows/loss_validation_ling3_plus_vl_bf16_128chips.yml
+  h_e95c01fb1609aa 1-194
+.github/workflows/loss_validation_ling3_reusable.yml
+  h_e95c01fb1609aa 48-54,344
+.gitignore
+  h_e95c01fb1609aa 166-168
+AGENTS.md
+  h_e95c01fb1609aa 1-50
+benchmarks/fp8_qag_parallel.py
+  h_e95c01fb1609aa 1-277
+benchmarks/ming_audio_flash_mock.py
+  h_e95c01fb1609aa 1-166
+docs/experiments/ming-audio-flash-8k/README.md
+  h_e95c01fb1609aa 1-51
+docs/experiments/ming-audio-flash-8k/acceptance.json
+  h_e95c01fb1609aa 1-314
+docs/experiments/ming-audio-flash-8k/runtime-source-check.json
+  h_e95c01fb1609aa 1-12
+docs/guides/loss_validation_submit_v2_design.md
+  h_e95c01fb1609aa 109-110
+docs/guides/ming_audio_flash_8k.md
+  h_e95c01fb1609aa 1-99
+docs/guides/ming_audio_vldata_training.md
+  h_e95c01fb1609aa 1-237
+docs/guides/optimization.md
+  h_e95c01fb1609aa 62
+docs/guides/optimization/fp8_qag.md
+  h_e95c01fb1609aa 1-105
+scripts/alignment/vldata_schema.py
+  h_e95c01fb1609aa 105-106,173-176
+scripts/ckpt_to_orbax.sh
+  h_e95c01fb1609aa 502,602-610
+scripts/pretrain_ming_audio.sh
+  h_e95c01fb1609aa 1-185
+scripts/submit/k8s_templates.py
+  h_e95c01fb1609aa 141-146,359-366,369-371,380-385,480-530,687,801
+src/maxtext/checkpoint_conversion/megatron/dcp_restore.py
+  h_e95c01fb1609aa 59,708,738,754-756,774
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  h_e95c01fb1609aa 71,296-298,300,461,508-510,1053-1063
+src/maxtext/checkpoint_conversion/megatron/fqn_map.py
+  h_e95c01fb1609aa 81-83,96-100
+src/maxtext/checkpoint_conversion/to_maxtext.py
+  h_e95c01fb1609aa 76,642-646,688-695
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  h_e95c01fb1609aa 80,101,1391-1395,1510-1513,1605,1622-1623,1641-1642,1697-1716
+src/maxtext/checkpoint_conversion/utils/param_mapping.py
+  h_e95c01fb1609aa 3561-3698,3745-3747,3796-3798,3826-3830
+src/maxtext/common/common_types.py
+  h_e95c01fb1609aa 75-76,121-129
+src/maxtext/common/data_loader.py
+  h_e95c01fb1609aa 35,66
+src/maxtext/configs/base.yml
+  h_e95c01fb1609aa 173-175,1402
+src/maxtext/configs/experiments/ming-audio-flash-335264778-restore.yml
+  h_e95c01fb1609aa 1-13
+src/maxtext/configs/models/ming-3.0-audio-flash-vl.yml
+  h_e95c01fb1609aa 1-205
+src/maxtext/configs/models/ming-3.0-audio-flash.yml
+  h_e95c01fb1609aa 1-169
+src/maxtext/configs/models/ming-3.0-audio-tiny.yml
+  h_e95c01fb1609aa 1-122
+src/maxtext/configs/types.py
+  h_e95c01fb1609aa 44,64,306-308,589-590,1794-1796,2058-2062,2329-2332,4117-4142,5615
+src/maxtext/inference/decode.py
+  h_e95c01fb1609aa 116-118,153
+src/maxtext/inference/maxengine/maxengine.py
+  h_e95c01fb1609aa 344,473-476,1623
+src/maxtext/input_pipeline/antvl/audio.py
+  h_e95c01fb1609aa 11,36-40,43-45,47,64,77-86,95-96,108-141,150-157,160-162,168-175,179,205,211,225-237
+src/maxtext/input_pipeline/antvl/chat_content.py
+  h_e95c01fb1609aa 531-534
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  h_e95c01fb1609aa 49-53,119,228-229,252-254
+src/maxtext/input_pipeline/antvl/chunk_cache.py
+  h_e95c01fb1609aa 148-150
+src/maxtext/input_pipeline/antvl/chunk_codec.py
+  h_e95c01fb1609aa 226-241,249,251,266-272,323-325,364,371,387-389,395,398,424
+src/maxtext/input_pipeline/antvl/chunk_shards.py
+  h_e95c01fb1609aa 10-11,23,38-43,83,95,214,243
+src/maxtext/input_pipeline/antvl/config.py
+  h_e95c01fb1609aa 80-86,90-92
+src/maxtext/input_pipeline/antvl/dataset.py
+  h_e95c01fb1609aa 153-178,311-335,557-558,614-622
+src/maxtext/input_pipeline/antvl/duplex_chat.py
+  h_e95c01fb1609aa 1-269
+src/maxtext/input_pipeline/antvl/materialize.py
+  h_e95c01fb1609aa 4,77,89-90,96-99,224,1088-1089,1094,1107
+src/maxtext/input_pipeline/antvl/media_processor.py
+  h_e95c01fb1609aa 6,139-140,168-174,182-183,199,202-207,209,231-265
+src/maxtext/input_pipeline/antvl/parallel_count.py
+  h_e95c01fb1609aa 22,121-122,189-203,229-236,275-279,285-287,317-330
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  h_e95c01fb1609aa 153-155,273-274,306-318,320,323
+src/maxtext/input_pipeline/antvl/types.py
+  h_e95c01fb1609aa 207
+src/maxtext/input_pipeline/ming_audio_mock.py
+  h_e95c01fb1609aa 1-32
+src/maxtext/input_pipeline/sft_auto_ratio.py
+  h_e95c01fb1609aa 90,107-108,127,167-173,181-189
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_e95c01fb1609aa 672-679,681,2145-2146
+src/maxtext/input_pipeline/vl_global_batch.py
+  h_e95c01fb1609aa 63,65-75,102-115,125-157,678-697,705-706,717-719,729,745-746,829-951,1018-1024,1296-1298,1378,1395-1396,1446-1449,1583-1592,1600-1601
+src/maxtext/input_pipeline/vl_post_processor.py
+  h_e95c01fb1609aa 188,317-320,411-418,484-486,558-581,602,615
+src/maxtext/input_pipeline/vl_static_config.py
+  h_e95c01fb1609aa 9,15-23,28-40,53-54,56-60,62-66,69-70,75-142,224-231,233-234,249-253,255-256,277,289,306-361,364-369,392-397,414-416
+src/maxtext/kernels/megablox/ops.py
+  h_e95c01fb1609aa 28,202-204,208,243-251,253,255-256,258,262,264,266-267,303,337,421-429,431-433,435-436,446,627,629-633,658,671,982-986,988,996
+src/maxtext/layers/decoders.py
+  h_e95c01fb1609aa 31-38,609,648-652,801,821
+src/maxtext/layers/encoders.py
+  h_e95c01fb1609aa 24,217-224,228,231-239,246-262
+src/maxtext/layers/fp8_qag.py
+  h_e95c01fb1609aa 7,15,17,19-21,24-25,27-78
+src/maxtext/layers/moe.py
+  h_e95c01fb1609aa 37,196-247,336,340,351-352,1276-1278,1284-1286,1320-1331,1819-1820,1823-1843,1846-1848,1850,1852-1858,2041-2085,2087-2111,2113-2136,2144-2147,2265-2270,2377,2383,2409,2412,2553,2856,2869,2872-2876,2891-2892
+src/maxtext/layers/nnx_decoders.py
+  h_e95c01fb1609aa 600,629,836,856
+src/maxtext/models/ming_audio.py
+  h_e95c01fb1609aa 1-410
+src/maxtext/models/models.py
+  h_e95c01fb1609aa 35,116-120,225,283-286,321,339-346,350,352-357,374,547,648-651,700,719-726,730,732-737,761,782
+src/maxtext/multimodal/ling3_vl_inputs.py
+  h_e95c01fb1609aa 53,379-381
+src/maxtext/multimodal/processor.py
+  h_e95c01fb1609aa 17-19,49-52,87-90,95-104,124-127,143-145,164-167,190-202,218-221,263-266
+src/maxtext/multimodal/processor_ming.py
+  h_e95c01fb1609aa 1-236
+src/maxtext/multimodal/training.py
+  h_e95c01fb1609aa 14-15,96-117,126-147,185
+src/maxtext/multimodal/utils.py
+  h_e95c01fb1609aa 221-238,355-358
+src/maxtext/optimizers/optimizers.py
+  h_e95c01fb1609aa 29,287-290,310-313
+src/maxtext/trainers/pre_train/train.py
+  h_e95c01fb1609aa 473-478
+src/maxtext/utils/globals.py
+  h_e95c01fb1609aa 23-28,31,48-51
+src/maxtext/utils/maxtext_utils.py
+  h_e95c01fb1609aa 1663-1668,1671,1697-1702,1705,1947,1979
+src/maxtext/utils/muon_utils.py
+  h_e95c01fb1609aa 106-117
+src/maxtext/utils/sharding.py
+  h_e95c01fb1609aa 26,46-53,90,102,104,114,116,130,136,138-145,167-181,184
+tests/assets/ming_audio_flash/config.json
+  h_e95c01fb1609aa 1-192
+tests/assets/ming_audio_flash/reference.json
+  h_e95c01fb1609aa 1-5
+tests/assets/ming_audio_tiny/audio_tower_shapes.json
+  h_e95c01fb1609aa 1-3186
+tests/unit/antvl/audio_test.py
+  h_e95c01fb1609aa 81,252-278,376-419
+tests/unit/antvl/checkpoint_contract_test.py
+  h_e95c01fb1609aa 150-160
+tests/unit/antvl/chunk_shards_test.py
+  h_e95c01fb1609aa 78,92-93
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  h_e95c01fb1609aa 291-308
+tests/unit/antvl/duplex_units_test.py
+  h_e95c01fb1609aa 1-142
+tests/unit/antvl/local_samples_test.py
+  h_e95c01fb1609aa 694-705
+tests/unit/antvl/pregen_index_test.py
+  h_e95c01fb1609aa 22,205-218
+tests/unit/antvl/record_plan_test.py
+  h_e95c01fb1609aa 9,17-18,135,151-152,167-170,277-292
+tests/unit/ci_resource_cleanup_test.py
+  h_e95c01fb1609aa 29,39-42,63-64,138-139
+tests/unit/configs_test.py
+  h_e95c01fb1609aa 382-394
+tests/unit/fp8_absmax_qag_test.py
+  h_e95c01fb1609aa 82,94,134-142
+tests/unit/fp8_qag_parallel_test.py
+  h_e95c01fb1609aa 1-527
+tests/unit/gmm_v2_quantization_metrics_test.py
+  h_e95c01fb1609aa 274-316
+tests/unit/hlo_ci/loss_validation_cluster_test.py
+  h_e95c01fb1609aa 158,300,308-313,349-351,434
+tests/unit/hlo_ci/loss_validation_ling3_plus_workflow_test.py
+  h_e95c01fb1609aa 31,159
+tests/unit/joint_weight_gradient_scatter_test.py
+  h_e95c01fb1609aa 201-202,381-410
+tests/unit/k8s_templates_test.py
+  h_e95c01fb1609aa 27,84,570-677,891-899
+tests/unit/ling3_processor_config_test.py
+  h_e95c01fb1609aa 153-157
+tests/unit/ling3_vl_inputs_test.py
+  h_e95c01fb1609aa 378-409
+tests/unit/loss_validation_cluster_test.py
+  h_e95c01fb1609aa 158,300,308-313,349-351,409
+tests/unit/loss_validation_ling3_plus_workflow_test.py
+  h_e95c01fb1609aa 31,182
+tests/unit/ming_audio_conversion_test.py
+  h_e95c01fb1609aa 1-248
+tests/unit/ming_audio_flash_training_test.py
+  h_e95c01fb1609aa 1-128
+tests/unit/ming_audio_test.py
+  h_e95c01fb1609aa 1-354
+tests/unit/ming_audio_vldata_test.py
+  h_e95c01fb1609aa 1-840
+tests/unit/moe_ring_ag_after_topk_test.py
+  h_e95c01fb1609aa 1-440
+tests/unit/moe_test.py
+  h_e95c01fb1609aa 781
+tests/unit/muon_hybrid_ns_test.py
+  h_e95c01fb1609aa 55-78
+tests/unit/optimizers_test.py
+  h_e95c01fb1609aa 23,1144-1155
+tests/unit/plus_vl_128chips_workflow_test.py
+  h_e95c01fb1609aa 1-119
+tests/unit/sft/sft_auto_ratio_test.py
+  h_e95c01fb1609aa 418-437
+tests/unit/sft/sft_epoch_extension_test.py
+  h_e95c01fb1609aa 35-53
+tests/unit/to_megatron_dcp_test.py
+  h_e95c01fb1609aa 107-124
+tests/unit/vl_post_processor_test.py
+  h_e95c01fb1609aa 524-551
+tests/unit/vl_static_config_test.py
+  h_e95c01fb1609aa 209-230
+tools/antvl/antmmf_config.py
+  h_e95c01fb1609aa 135-136,138,276-281
+tools/antvl/stage_local_audio_fold.py
+  h_e95c01fb1609aa 1-157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a0bc084251846c2bb1fdb0d6401655b0735ab5c2",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

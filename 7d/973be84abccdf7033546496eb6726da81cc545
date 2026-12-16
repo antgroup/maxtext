@@ -1,5 +1,5 @@
 tests/unit/central2_storage_migration_test.py
-  s_8b422c7b5ec691::t_854e3a6982d387 270
+  s_8b422c7b5ec691::t_58cfc7f1cde747 270
 ---
 {
   "schema_version": "authorship/3.0.0",

@@ -31,6 +31,12 @@ src/maxtext/tools/hlo/verification/theorem_registry.py
   s_89c701a292eeab::t_967cc771d02112 119-124
   s_89c701a292eeab::t_9fe287f62a7273 128
   s_89c701a292eeab::t_d3c2697cdc0d93 130
+  s_d06fb8c0fac291::t_f85c1d2f2c76ff 7,26,29,32,35,115,117,119-124,128,130
+  s_d06fb8c0fac291::t_ed38bd2e3f54bb 7,26,29,32,35,115,117,119-124,128,130
+  s_d06fb8c0fac291::t_d0ee301c0c8f92 7,26,29,32,35,115,117,119-124,128,130
+  s_d06fb8c0fac291::t_dec810ce2879a4 7,26,29,32,35,115,117,119-124,128,130
+  s_d06fb8c0fac291::t_e15d057af79041 7,26,29,32,35,115,117,119-124,128,130
+  s_d06fb8c0fac291::t_21cb7fc4cf1102 7,26,29,32,35,115,117,119-124,128,130
 src/maxtext/tools/hlo/verification/tensor_rules.py
   s_89c701a292eeab::t_d01d856632ae4d 1847,1856
   s_89c701a292eeab::t_7fa498eb9c682c 1-4,6-12,23,26,29-31,34-45,48-52,55-65,68-136,139-171,174-196,199-206,209-227,230-293,296-303,306-323,326-335,338-373,376-400,402-403,407-492,496-561,563-579,582-583,592,594,596,599,610-612,614,618-1202,1206-1269,1271-1274,1276-1280,1282,1285-1298,1300-1846,1848-1855,1857-1865,1867-1882,1885-1920,1923,1926-1938,1941-1945,1948-2028,2030-2034,2037-2197,2199,2203-2256
@@ -61,6 +67,12 @@ src/maxtext/tools/hlo/verification/tensor_rules.py
   s_89c701a292eeab::t_77ff0ae94da556 615-617
   s_d06fb8c0fac291::t_9edfd62b34baa2 13-19,21-22,24-25,585-591,593,595,597-598,600-609,613,615-617
   s_d06fb8c0fac291::t_9576c89da4579f 13-19,21-22,24-25,585-591,593,595,597-598,600-609,613,615-617
+  s_d06fb8c0fac291::t_4d8e7a98e71634 13-19,21-22,24-25,585-591,593,595,597-598,600-609,613,615-617
+  s_d06fb8c0fac291::t_ed58cf96cdca3e 13-19,21-22,24-25,585-591,593,595,597-598,600-609,613,615-617
+  s_d06fb8c0fac291::t_bc1a2dd9e4f3fa 13-19,21-22,24-25,585-591,593,595,597-598,600-609,613,615-617
+  s_d06fb8c0fac291::t_0f1e6608174416 13-19,21-22,24-25,585-591,593,595,597-598,600-609,613,615-617
+  s_d06fb8c0fac291::t_896d2d29c616d4 13-19,21-22,24-25,585-591,593,595,597-598,600-609,613,615-617
+  s_d06fb8c0fac291::t_0e3e6d3ab39f0a 13-19,21-22,24-25,585-591,593,595,597-598,600-609,613,615-617
 src/maxtext/tools/hlo/verification/theorems.py
   s_89c701a292eeab::t_7fa498eb9c682c 1,5-11,28-30,606-742,744-924,932-948,950-969,971-1186
   s_89c701a292eeab::t_f4a905a054cb60 49-50,390,397-405,560
@@ -331,6 +343,12 @@ src/maxtext/tools/hlo/scripts/README.md
   s_d06fb8c0fac291::t_a201b478569abb 209
   s_d06fb8c0fac291::t_580980642fa1d9 209
   s_d06fb8c0fac291::t_b9a6810d2ae923 209
+  s_d06fb8c0fac291::t_2eaf223c93e043 209
+  s_d06fb8c0fac291::t_d368d60db2f61d 209
+  s_d06fb8c0fac291::t_aa93e017b54fa1 209
+  s_d06fb8c0fac291::t_ad791fb316c32c 209
+  s_d06fb8c0fac291::t_cd373a871c0d23 209
+  s_d06fb8c0fac291::t_77100e5f186b35 209
 src/maxtext/tools/hlo/verification/physical_rules.py
   s_89c701a292eeab::t_435e3f748b276e 15-16
   s_89c701a292eeab::t_c125b38bf6c5c9 392-393,395,783-784,836,865,999,1048,1792,2140,2142
@@ -341,6 +359,12 @@ src/maxtext/tools/hlo/verification/physical_rules.py
   s_89c701a292eeab::t_32a5894243ece4 15-16
   s_d06fb8c0fac291::t_ade13aae5daafc 15-16
   s_89c701a292eeab::t_e24a2bcebebb31 15-16
+  s_d06fb8c0fac291::t_812518979fdb27 15-16
+  s_80810cbfd622e3::t_e14e6cd00a1576 15-16
+  s_89c701a292eeab::t_8bc1254a51f6f5 15-16
+  s_d06fb8c0fac291::t_4b23c9991c65d5 15-16
+  s_d06fb8c0fac291::t_2358da0cc423ae 15-16
+  s_d06fb8c0fac291::t_c12c69e5c29d75 15-16
 src/maxtext/tools/hlo/scripts/verify_mathematical_equivalence.py
   s_89c701a292eeab::t_1442c9648a60fc 68-71
   s_89c701a292eeab::t_25560d0f5dd112 38,48-50,53
@@ -360,6 +384,14 @@ src/maxtext/tools/hlo/scripts/verify_mathematical_equivalence.py
   "base_commit_sha": "c518b726f1198edb6a29c6f50d704b201deb5ec7",
   "prompts": {},
   "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",

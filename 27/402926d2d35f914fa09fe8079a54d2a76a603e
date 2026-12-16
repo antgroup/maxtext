@@ -1,9 +1,14 @@
-src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
-  h_44a71ae2c427b5 91-95,207,293-297,583-584,586,2760-2761,2764
-  s_fad41e35eca43d::t_41a88ef31fbad7 1215-1216,1259,1272-1273,1283-1284,2765-2769,2819
 tests/unit/hlo/hlo_collective_post_stage_test.py
   h_44a71ae2c427b5 21,61-96
-  s_fad41e35eca43d::t_683d1b84503938 957
+  s_fad41e35eca43d::t_db731c81f0ebbb 957
+  s_fad41e35eca43d::t_d76a7c2ce35cbe 21,61-96
+  s_0e9fa4c8cce281::t_e01960c86e4cf2 957
+  s_fad41e35eca43d::t_351530b1c7f3f5 21,61-96
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  h_44a71ae2c427b5 91-95,207,293-297,583-584,586,1215-1216,1259,1272-1273,1283-1284,2760-2761,2764,2764-2769,2819
+  s_fad41e35eca43d::t_406c201ac5ce02 1215-1216,1259,1272-1273,1283-1284,2765-2769,2819
+  s_fad41e35eca43d::t_dea54882434591 91-95,207,293-297,583-584,586,1215-1216,1259,1272-1273,1283-1284,2760-2761,2764-2769,2819
+  s_fad41e35eca43d::t_ff89be3a5d2004 91-95,207,293-297,583-584,586,1215-1216,1259,1272-1273,1283-1284,2760-2761,2764-2769,2819
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -16,6 +21,22 @@ tests/unit/hlo/hlo_collective_post_stage_test.py
     }
   },
   "sessions": {
+    "s_0e9fa4c8cce281": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e88f-3f38-74d3-b2c4-f899efef3c44",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
+    "s_993e07f3de1ed2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d4de-0c76-7101-9e86-51a0a3666180",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    },
     "s_fad41e35eca43d": {
       "agent_id": {
         "tool": "codex",
