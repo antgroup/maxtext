@@ -1,0 +1,14 @@
+LEGAL.md
+  h_6915aa6bfa6693 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5cbec4f1c9225293fe9779c6329108e5d0fb0016",
+  "prompts": {},
+  "humans": {
+    "h_6915aa6bfa6693": {
+      "author": "朱纹轩 <zhuw0b@U-9J697XMG-2101.local>"
+    }
+  }
+}

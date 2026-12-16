@@ -1,0 +1,34 @@
+src/maxtext/trainers/pre_train/router_metrics.py
+  s_0e509c30b922a5::t_f857aa6eb3744a 41-42,49-55
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_296a0d6ef74863 2264-2265,3096-3099,4605-4606,4938-4942,4984-4985,4987
+src/maxtext/trainers/pre_train/train.py
+  s_0e509c30b922a5::t_9a79fb57d1136a 1052,1054-1058
+  s_0e509c30b922a5::t_efce0a15be54fd 1053,1124,1290
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_296a0d6ef74863 462-463,1048,1050
+src/maxtext/trainers/pre_train/moe_gain_metrics.py
+  s_0e509c30b922a5::t_efce0a15be54fd 24,35-39,48,59-60,74-80,128,132-140,144,151,162
+src/maxtext/utils/parameter_stats.py
+  s_0e509c30b922a5::t_69a835b328610d 28,42-43,45-56,62,68,74-76,89-91,98,101,104,122-127
+src/maxtext/optimizers/elr.py
+  s_0e509c30b922a5::t_296a0d6ef74863 284,288
+src/maxtext/layers/moe.py
+  s_0e509c30b922a5::t_efce0a15be54fd 1233-1234,1243,1273-1281,3278
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f1facd285801eaceb50123d80cb655786052841b",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}

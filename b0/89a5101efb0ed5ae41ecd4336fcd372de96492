@@ -1,0 +1,26 @@
+src/maxtext/utils/maxtext_utils.py
+  s_0e509c30b922a5::t_e72011f51c7679 2098-2099,2122-2131,2182-2185
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_e72011f51c7679 893-894,902,904-906
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_e72011f51c7679 173-174,2572,2582-2590,4194-4202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b089a5101efb0ed5ae41ecd4336fcd372de96492",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_e72011f51c7679": 2
+  }
+}

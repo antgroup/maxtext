@@ -1,0 +1,22 @@
+tests/unit/tpu_loop_module_config_test.py
+  s_cf14fdba2dab6d::t_069cfe534bbbd1 1-52,56-64,68-92
+  s_cf14fdba2dab6d::t_c3eb40dbe5f8c5 53-55,65-67
+docs/loop_arch/loop_modules.md
+  s_cf14fdba2dab6d::t_4cbe7b67205994 178-195
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0758d288ee1d59486b5498b87b3fdd89e7c4701b",
+  "prompts": {},
+  "sessions": {
+    "s_cf14fdba2dab6d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aaf0-1904-7ad3-8a06-fa6649e8f000",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "司翁 <siweng.syj@antgroup.com>"
+    }
+  }
+}

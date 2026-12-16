@@ -1,0 +1,14 @@
+src/maxtext/layers/moe.py
+  h_8411564378d751 800
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f72a633984b5984c51389bc1277f2605af08f2f0",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

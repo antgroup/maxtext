@@ -1,0 +1,16 @@
+src/maxtext/input_pipeline/antsft/converter.py
+  h_6915aa6bfa6693 9,37-41,72-75,105
+src/maxtext/input_pipeline/antsft/thinking.py
+  h_6915aa6bfa6693 15-26,125-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b2fd0879f03aac81c2123451e9e80036d24619ce",
+  "prompts": {},
+  "humans": {
+    "h_6915aa6bfa6693": {
+      "author": "朱纹轩 <zhuw0b@U-9J697XMG-2101.local>"
+    }
+  }
+}

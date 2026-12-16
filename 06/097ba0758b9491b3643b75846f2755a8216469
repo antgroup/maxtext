@@ -1,0 +1,42 @@
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_07c3c808748ee0::t_73286816e8502d 6
+docs/guides/ling3_whisper_audio_training.md
+  s_07c3c808748ee0::t_b25241253f3a7b 260
+  s_07c3c808748ee0::t_73286816e8502d 238-244
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_07c3c808748ee0::t_73286816e8502d 18-19,64,220,222-224,233
+tests/unit/antvl/checkpoint_contract_test.py
+  s_07c3c808748ee0::t_73286816e8502d 46
+  s_07c3c808748ee0::t_2432557863e2b9 62-68,86-90
+  s_07c3c808748ee0::t_9911f7726ae7f0 91-92
+tests/unit/audio_training_entry_test.py
+  s_07c3c808748ee0::t_73286816e8502d 57-58
+tools/audio/mixed_batch.py
+  s_07c3c808748ee0::t_c222297de47960 21,52
+src/maxtext/input_pipeline/antvl/chat_content.py
+  s_07c3c808748ee0::t_73286816e8502d 190-193
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_07c3c808748ee0::t_73286816e8502d 233-237
+tests/unit/antvl/audio_capacity_context_test.py
+  s_07c3c808748ee0::t_c222297de47960 161-170
+  s_07c3c808748ee0::t_5b75d316580304 32-33,197-201
+  s_07c3c808748ee0::t_295396525c1b67 1-24,26-31,34-50,59-82,84-160,171-189,191-196,202
+  s_07c3c808748ee0::t_2432557863e2b9 51-58
+  s_07c3c808748ee0::t_286a9e071cabaa 25,83,190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "06097ba0758b9491b3643b75846f2755a8216469",
+  "prompts": {},
+  "sessions": {
+    "s_07c3c808748ee0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18bd1-c5a6-7770-85d1-7ffc6ae6d68e",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "zhaohailin.zhl <zhaohailin.zhl@antgroup.com>"
+    }
+  }
+}

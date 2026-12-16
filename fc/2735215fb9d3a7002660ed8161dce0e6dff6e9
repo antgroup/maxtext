@@ -1,0 +1,45 @@
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_ad6377fb18a58e::t_df13f784c696ac 57-64,75-80,97-101,175
+.github/workflows/convert-maxvl-14l-dcp.yml
+  s_ad6377fb18a58e::t_a33489190bad59 1-88
+.github/workflows/ling3-max-vl-14l-csa.yml
+  s_ad6377fb18a58e::t_068fcd5bd834ea 1-45
+scripts/ci/baselines/central-vl-256k-sft/ling3-max-vl-14l-csa.yaml
+  s_ad6377fb18a58e::t_55c1d0f1044a99 1-52
+scripts/ci/central_vl_sft/compare.py
+  s_ad6377fb18a58e::t_469e1ba60fb403 19,27-29,32,36,43,59-63,69-70,72-76,78,83,89
+scripts/ci/central_vl_sft/convert_maxvl.py
+  s_ad6377fb18a58e::t_66e2623b68c09f 1-85
+scripts/ci/central_vl_sft/render.py
+  s_ad6377fb18a58e::t_7ac8c9f336ce7b 13-17,33-36,54-67,97-100,144
+src/maxtext/checkpoint_conversion/megatron/fqn_map.py
+  s_ad6377fb18a58e::t_8ab01a268542ab 109-110,189-197
+src/maxtext/checkpoint_conversion/utils/hf_shape.py
+  s_ad6377fb18a58e::t_dff540abe972bb 1368-1389,1508
+src/maxtext/checkpoint_conversion/utils/param_mapping.py
+  s_ad6377fb18a58e::t_b660bbf3ceb625 2816-2819,2878-2884,3051-3053,3055-3060,3821,3873,3905
+src/maxtext/common/ling3_csa.py
+  s_ad6377fb18a58e::t_3095999cc6df61 18
+src/maxtext/configs/models/ling3-max-vl-14l-csa.yml
+  s_ad6377fb18a58e::t_2cb0299d4b19d8 1-34
+src/maxtext/configs/types.py
+  s_ad6377fb18a58e::t_f98438bad9992c 307,5575
+tests/unit/maxvl_central_sft_test.py
+  s_ad6377fb18a58e::t_a2e3d312a6ac4e 1-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fc2735215fb9d3a7002660ed8161dce0e6dff6e9",
+  "prompts": {},
+  "sessions": {
+    "s_ad6377fb18a58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ae-a579-7270-a9df-d2e33c4be17e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

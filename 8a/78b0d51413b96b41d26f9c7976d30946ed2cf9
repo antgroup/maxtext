@@ -1,0 +1,21 @@
+src/maxtext/layers/decoders.py
+  s_ad6377fb18a58e::t_9c0e66a27a7fba 1383-1384
+tests/unit/raw_sum_router_freeze_test.py
+  s_ad6377fb18a58e::t_b89f05450fbe5e 34-36,42,58-60,66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8a78b0d51413b96b41d26f9c7976d30946ed2cf9",
+  "prompts": {},
+  "sessions": {
+    "s_ad6377fb18a58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ae-a579-7270-a9df-d2e33c4be17e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

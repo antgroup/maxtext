@@ -1,0 +1,18 @@
+src/maxtext/configs/base.yml
+  h_8411564378d751 301
+src/maxtext/configs/types.py
+  h_8411564378d751 1016,4246-4247,4256,4264-4265
+src/maxtext/layers/moe.py
+  h_8411564378d751 3317,3355,3362,3365-3368,3377,3412-3416,3419,3422-3425
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "dc41b61d626794d7fb9d6e808f11f1c93c511e8b",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

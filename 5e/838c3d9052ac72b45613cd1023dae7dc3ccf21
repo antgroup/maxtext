@@ -1,0 +1,33 @@
+configs/tpu_loop/diff_modules/mlp_no_loop/19m-loop-balanced-kv-no-share-p2m4c2.yaml
+  s_101dbc840c2a2a::t_8c7af8bd5ad365 1-250
+configs/tpu_loop/diff_modules/mlp_no_loop/9m-loop-balanced-kv-no-share-p2m4c2.yaml
+  s_101dbc840c2a2a::t_8c7af8bd5ad365 1-250
+configs/tpu_loop/diff_modules/attn_no_loop/40m-loop-balanced-kv-no-share-p2m6c2.yaml
+  s_101dbc840c2a2a::t_8c7af8bd5ad365 1-250
+configs/tpu_loop/diff_modules/attn_no_loop/9m-loop-balanced-kv-no-share-p2m4c2.yaml
+  s_101dbc840c2a2a::t_8c7af8bd5ad365 1-250
+configs/tpu_loop/diff_modules/attn_no_loop/74m-loop-balanced-kv-no-share-p3m6c3.yaml
+  s_101dbc840c2a2a::t_8c7af8bd5ad365 1-250
+configs/tpu_loop/diff_modules/attn_no_loop/19m-loop-balanced-kv-no-share-p2m4c2.yaml
+  s_101dbc840c2a2a::t_8c7af8bd5ad365 1-250
+configs/tpu_loop/diff_modules/mlp_no_loop/74m-loop-balanced-kv-no-share-p3m6c3.yaml
+  s_101dbc840c2a2a::t_8c7af8bd5ad365 1-250
+configs/tpu_loop/diff_modules/mlp_no_loop/40m-loop-balanced-kv-no-share-p2m6c2.yaml
+  s_101dbc840c2a2a::t_8c7af8bd5ad365 1-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5e838c3d9052ac72b45613cd1023dae7dc3ccf21",
+  "prompts": {},
+  "sessions": {
+    "s_101dbc840c2a2a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aede-c743-76f3-97a9-cfb44adf96ca",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "司翁 <siweng.syj@antgroup.com>"
+    }
+  }
+}
