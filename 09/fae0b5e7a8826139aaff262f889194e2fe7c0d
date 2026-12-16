@@ -1,0 +1,25 @@
+src/maxtext/configs/base.yml
+  s_84c7a47a8af9dc::t_8c6d017c39d11d 1169
+src/maxtext/configs/types.py
+  s_84c7a47a8af9dc::t_21b94fea54ddc4 2444-2447,5109-5110
+src/maxtext/trainers/pre_train/train.py
+  s_84c7a47a8af9dc::t_cab26e3a81c524 1205-1214,1442
+tests/unit/pretrain_eval_schedule_test.py
+  s_84c7a47a8af9dc::t_45686951687874 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "09fae0b5e7a8826139aaff262f889194e2fe7c0d",
+  "prompts": {},
+  "sessions": {
+    "s_84c7a47a8af9dc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d11-b24a-78d3-8aeb-1e63612d90f6",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ruanmowen <ant_ruanmowen@MacBook-Air.local>"
+    }
+  }
+}
