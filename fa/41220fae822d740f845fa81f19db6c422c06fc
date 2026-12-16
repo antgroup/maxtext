@@ -1,0 +1,59 @@
+src/maxtext/tools/hlo/verification/README.md
+  s_d06fb8c0fac291::t_a27a07cee54d62 214-215,378-381
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_d06fb8c0fac291::t_1a079213a914d7 2008-2012
+src/maxtext/tools/hlo/verification/values.py
+  s_d06fb8c0fac291::t_1a079213a914d7 52-54
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_d06fb8c0fac291::t_bd52fbf06c6927 38,3764,3781-3797,3810,3833,3851,4675-4679
+  s_d06fb8c0fac291::t_1bf3196c8cd1b1 20-37,4185,4200-4208,4225-4228
+  s_d06fb8c0fac291::t_08dd7a3ca2bd35 48,4184,4218,4222-4224,4439-4522
+  s_d06fb8c0fac291::t_5265c60659096f 3765-3780,3798-3809,3811-3832,3834-3850,3852-3858,4648-4649,4660-4663,4674,4680-4688
+  s_80810cbfd622e3::t_7f7809f1f3806c 4523
+src/maxtext/tools/hlo/verification/theorems.py
+  s_d06fb8c0fac291::t_1a079213a914d7 601,603-604
+src/maxtext/tools/hlo/verification/regions.py
+  s_d06fb8c0fac291::t_1a079213a914d7 19,957-962,2103-2104,2115,2676-2678
+src/maxtext/tools/hlo/verification/packets.py
+  s_d06fb8c0fac291::t_1a079213a914d7 46
+src/maxtext/tools/hlo/verification/scatter.py
+  s_d06fb8c0fac291::t_a27a07cee54d62 390-394,402,756,760,762,765-766
+  s_d06fb8c0fac291::t_1a079213a914d7 313,753-755,757-759,761,763-764,767-769,779,795-796,816-817,822
+src/maxtext/tools/hlo/verification/engine.py
+  s_d06fb8c0fac291::t_1a079213a914d7 983-986
+  s_d06fb8c0fac291::t_64f20d0a036e9c 982
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fa41220fae822d740f845fa81f19db6c422c06fc",
+  "prompts": {},
+  "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_08dd7a3ca2bd35": 72,
+    "t_1a079213a914d7": 72,
+    "t_1bf3196c8cd1b1": 72,
+    "t_5265c60659096f": 72,
+    "t_64f20d0a036e9c": 72,
+    "t_8b51d7122a2221": 72,
+    "t_a27a07cee54d62": 72,
+    "t_bd52fbf06c6927": 72
+  }
+}
