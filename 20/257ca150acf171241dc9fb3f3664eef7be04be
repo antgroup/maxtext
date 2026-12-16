@@ -1,0 +1,31 @@
+src/maxtext/tools/hlo/scripts/README.md
+  s_d06fb8c0fac291::t_f52cabfbb0172b 10,14-55
+  s_d06fb8c0fac291::t_f653f70c265074 56
+src/maxtext/tools/hlo/verification/README.md
+  s_d06fb8c0fac291::t_fb4e8b005cf61e 245-252,382-391,408-413
+  s_d06fb8c0fac291::t_d1589e74b5af96 351-381
+  s_d06fb8c0fac291::t_ac0ecf9bc378b7 221-227
+  s_d06fb8c0fac291::t_f6f7349a31701b 214-215,403-406
+  s_d06fb8c0fac291::t_2e46f21d42aef9 414
+  s_d06fb8c0fac291::t_f60e8a4afc3c81 1-186,208-213,216-220,228-244,253-350,392-402,415-457
+  s_d06fb8c0fac291::t_e05e5d98a49f23 187-207
+  s_d06fb8c0fac291::t_c7c368181fcdf0 407
+.agents/skills/maxtext-hlo-optimization/SKILL.md
+  s_d06fb8c0fac291::t_5a96b2e4b6fae7 14-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "20257ca150acf171241dc9fb3f3664eef7be04be",
+  "prompts": {},
+  "sessions": {
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
