@@ -1,5 +1,5 @@
 tests/unit/lazy_bin_index_preparation_test.py
-  s_fd03d83f7e835d::t_2730e69348e5a0 301
+  s_fd03d83f7e835d::t_2730e69348e5a0 299-302,301,305,308
   s_fd03d83f7e835d::t_43f6e0e2977687 299-300,302,305,308
 ---
 {
