@@ -1,9 +1,7 @@
 tests/unit/ling3_vl_cpu_validation_test.py
   s_373ee26b3c9709::t_f03d96a4f89229 99-111
-  s_373ee26b3c9709::t_9505933e7afef7 99-111
 src/maxtext/multimodal/ling3_vl_inputs.py
   s_373ee26b3c9709::t_8b90c882545518 80-86,95-97,206
-  s_373ee26b3c9709::t_9505933e7afef7 80-86,95-97,206
 ---
 {
   "schema_version": "authorship/3.0.0",

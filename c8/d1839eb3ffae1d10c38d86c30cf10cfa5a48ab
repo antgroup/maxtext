@@ -1,7 +1,6 @@
 tests/unit/tiny_vl_ci_review_test.py
   s_373ee26b3c9709::t_89527c7b47a533 127-128,136,165-167,182
-  s_89c701a292eeab::t_185585ebd96f6c 183-185
-  s_373ee26b3c9709::t_882b1cb77eca22 127-128,136,165-167,182-185
+  s_89c701a292eeab::t_3804628b6d51ad 183-185
 ---
 {
   "schema_version": "authorship/3.0.0",

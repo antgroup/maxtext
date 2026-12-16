@@ -72,12 +72,15 @@ src/maxtext/input_pipeline/vl_data_processing.py
 src/maxtext/common/data_loader.py
   s_373ee26b3c9709::t_d64ea2fc7c6bb4 124
   s_373ee26b3c9709::t_ba8bfe4aa7a44f 124
+  s_d06fb8c0fac291::t_5dd22bf9bfc1a7 124
 .github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
   s_373ee26b3c9709::t_ad39eb0781c1d6 370
   s_373ee26b3c9709::t_6960475bc81c5f 370
+  s_373ee26b3c9709::t_7572fc13cb229d 370
 .github/ci/hlo/ling3-plus-vl-256chips-256k.yml
   s_373ee26b3c9709::t_337da6a23f0e1f 54
   s_9884f58158fb21::t_3529a9a5408f2b 54
+  s_9884f58158fb21::t_80ac1f5b109b2e 54
 src/maxtext/tools/hlo/serialization/patch.cc
   h_44a71ae2c427b5 43-44,403-404,405
   h_44a71ae2c427b5 405

@@ -1,0 +1,99 @@
+src/maxtext/tools/hlo/verification/engine.py
+  s_d06fb8c0fac291::t_38e81a995d16b6 12,168,746-747,793-803,821,835-836
+  s_d06fb8c0fac291::t_9443bc858efc8b 773-774
+  s_d06fb8c0fac291::t_d7fc994bb1778e 737,775-780,784,787-788,792
+src/maxtext/tools/hlo/verification/README.md
+  s_d06fb8c0fac291::t_d1589e74b5af96 336-366
+  s_d06fb8c0fac291::t_e05e5d98a49f23 187-207
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_d06fb8c0fac291::t_200657f63a5d8d 1399,1401,1434,1532-1588
+  s_d06fb8c0fac291::t_fd07f1c9e7802f 1400,1402-1403
+  s_d06fb8c0fac291::t_84999afc30b049 1501,1528,1589-1672
+  s_d06fb8c0fac291::t_7183753019bc85 1673-1674
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_d06fb8c0fac291::t_4eaeb6fea6d240 1748-1764
+  s_d06fb8c0fac291::t_2837b8989a8a56 1700-1708,1710-1747,1765-1778,1800-1802
+  s_d06fb8c0fac291::t_1af61121732acb 482-514,516-529
+  s_d06fb8c0fac291::t_99ff0be6ed0291 5130-5153
+  s_d06fb8c0fac291::t_9ea07456f44015 1709,1779-1799
+  s_d06fb8c0fac291::t_778dc46eb838c4 977-984,986,988-997,1000,1024,5118-5119,5126,5154-5184
+  s_d06fb8c0fac291::t_ca29dfbdf9c845 515,985,5185
+src/maxtext/tools/hlo/verification/regions.py
+  s_d06fb8c0fac291::t_3a27c96f4be5f0 1021-1034,1061-1078,1091-1111,1113-1115,1117-1150,1157,1172,1174-1179,1182,1184-1185
+  s_d06fb8c0fac291::t_4dc61c48679b2e 924,1086,1241
+  s_d06fb8c0fac291::t_4369cfb36e2a54 1079-1085,1087-1090,1112,1116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b47c420bace4e0805e4418399e5286827d4ed065",
+  "prompts": {},
+  "sessions": {
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0aa88512df5623": 69,
+    "t_0d51004bf5dcad": 71,
+    "t_116f235609811e": 68,
+    "t_1af61121732acb": 71,
+    "t_1d20b9136321d1": 68,
+    "t_200657f63a5d8d": 71,
+    "t_2147f6fd0a777c": 69,
+    "t_2837b8989a8a56": 71,
+    "t_3009b009446bf7": 68,
+    "t_3388affe61581d": 68,
+    "t_37116e8b94de07": 68,
+    "t_3725fd97c6fe1a": 68,
+    "t_38e81a995d16b6": 71,
+    "t_3a27c96f4be5f0": 69,
+    "t_3f6ecffe30b671": 68,
+    "t_4026dc2d5a243b": 68,
+    "t_405872cd7a2bb1": 68,
+    "t_4092cc1101fbba": 68,
+    "t_4369cfb36e2a54": 69,
+    "t_4c0aa7c131f11d": 68,
+    "t_4c4547b66feff8": 68,
+    "t_4cd8085d8a09a9": 69,
+    "t_4dc61c48679b2e": 69,
+    "t_4eaeb6fea6d240": 71,
+    "t_53d16bc4888abe": 68,
+    "t_54b436f182c910": 69,
+    "t_5e697ac956cabf": 68,
+    "t_6e401749f0f5e5": 69,
+    "t_759d3fac5d82de": 71,
+    "t_778dc46eb838c4": 69,
+    "t_7a0d228a7647a7": 71,
+    "t_7c842809c9fbc7": 68,
+    "t_80f28707091b0c": 68,
+    "t_8236b59a2682ae": 68,
+    "t_831c8891a539f5": 71,
+    "t_84999afc30b049": 71,
+    "t_8c411e280ef0b2": 71,
+    "t_9443bc858efc8b": 71,
+    "t_96f7cd8043f827": 69,
+    "t_984b3c2a68bc97": 69,
+    "t_99ff0be6ed0291": 69,
+    "t_9ea07456f44015": 71,
+    "t_ae9fd48d0962dc": 71,
+    "t_b5300329c45bf5": 71,
+    "t_c4641c7fbdcbcb": 71,
+    "t_d1589e74b5af96": 71,
+    "t_d4d4f3eb06d160": 68,
+    "t_d7fc994bb1778e": 71,
+    "t_e05e5d98a49f23": 69,
+    "t_e7e59c12c297de": 68,
+    "t_eeb61c925890ae": 68,
+    "t_f86dadc0d9829f": 71,
+    "t_f9692ada79c798": 69,
+    "t_fd07f1c9e7802f": 71,
+    "t_fdca7cb4ecb06c": 71,
+    "t_fde27229be8122": 68
+  }
+}

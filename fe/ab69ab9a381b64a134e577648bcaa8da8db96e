@@ -1,0 +1,114 @@
+docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
+  s_80810cbfd622e3::t_23775d184e8e1d 103,133-163,211-213
+  s_80810cbfd622e3::t_cca3339fd5d679 90-91
+tools/lazy_dataloader/check_lazy_outputs.py
+  s_80810cbfd622e3::t_80d73ec3edf4c6 82,130-134,163,290-295,525,528,542,549-551
+  s_80810cbfd622e3::t_e2c762ebb3aea8 569-572
+  s_80810cbfd622e3::t_5ec8e0d1a0280e 543,563-568,573-598,610,1252
+tools/mdata.py
+  s_80810cbfd622e3::t_ac74ef4a4bc215 306
+tools/lazy_dataloader/gen_datasets_from_mdata.py
+  s_80810cbfd622e3::t_ac74ef4a4bc215 191-212,338
+tests/unit/lazy_sft_loss_mask_test.py
+  s_80810cbfd622e3::t_cca3339fd5d679 119-127
+  s_80810cbfd622e3::t_8c978959a7d4d6 426
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_80810cbfd622e3::t_8c978959a7d4d6 76,111-114
+  s_80810cbfd622e3::t_aee7a3e42383e2 115-116
+tests/unit/lazy_bin_index_preparation_test.py
+  s_80810cbfd622e3::t_0ed86362ab1771 406-411
+  s_80810cbfd622e3::t_adcb6ed3857e33 365-372
+  s_80810cbfd622e3::t_b9a2d5b318db44 62,66-67
+  s_80810cbfd622e3::t_8c978959a7d4d6 311,390-393
+  s_80810cbfd622e3::t_5300ae80f76ee2 19,46-61,63-65,68-80,84-85,126-165,348,352,383-384,386,388
+  s_80810cbfd622e3::t_33dea6780d6df3 35,41-45,81-83
+  s_80810cbfd622e3::t_cd9700beabed03 404-405,412
+  s_80810cbfd622e3::t_3cf8a33cd705fd 86-125
+  s_80810cbfd622e3::t_cfc544630bb8cb 166-167,346-347,349-351,353-364,373-382,385,387,389,394-403
+tests/unit/test_lazy_dataloader_tools.py
+  s_80810cbfd622e3::t_80d73ec3edf4c6 551,570-571
+  s_80810cbfd622e3::t_ac74ef4a4bc215 42,179-191
+tools/lazy_dataloader/_overlay_common.py
+  s_80810cbfd622e3::t_80d73ec3edf4c6 115,153
+  s_80810cbfd622e3::t_435ada4ade9ce7 114,116-117,152,154-155
+  s_80810cbfd622e3::t_cd9700beabed03 101
+scripts/submit/submit.py
+  s_80810cbfd622e3::t_ac74ef4a4bc215 878,946
+tools/antvl/antmmf_config.py
+  s_80810cbfd622e3::t_f051a37b9239fe 229
+  s_80810cbfd622e3::t_435ada4ade9ce7 128
+src/maxtext/configs/base.yml
+  s_80810cbfd622e3::t_2417cddd0aef2f 847-851
+src/maxtext/configs/types.py
+  s_80810cbfd622e3::t_62ca246f59cf68 1903-1905,1910-1912,1925,2520-2524,2593
+src/maxtext/input_pipeline/_lazy_bfd_packing.py
+  s_80810cbfd622e3::t_51721702449f00 6-7,13-15,17,24-140,186-189,203-205,215-217,223-248,250-252,254,272-274,300-301
+src/maxtext/input_pipeline/_lazy_datasource.py
+  s_80810cbfd622e3::t_11d688722d90bc 29,451-453,603-605,706,729,811-812,831-834,997-999,1033-1034,1037-1039
+src/maxtext/input_pipeline/_sft_loss_mask.py
+  s_80810cbfd622e3::t_27cebc94171a6e 6,57-58,75-85,112-114,127
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_d06fb8c0fac291::t_89b757036d77a3 118-122,329,352-373
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_d06fb8c0fac291::t_2d299d269da21c 105,113-114,117-118,134-139,161-162
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  s_d06fb8c0fac291::t_8e7c2c1f57fe97 10,25,29,39-45,92,117,120-121,133-135,235,242-243,302,381,395-405,425-429,438-440
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_80810cbfd622e3::t_48f838b2fea193 27,225,234,293,296-300,312-320,331,333,343-344
+tests/unit/antvl/submit_mdata_test.py
+  s_80810cbfd622e3::t_f56bd41169d22e 76,82-89
+tools/antvl/resolve_mdata.py
+  s_80810cbfd622e3::t_a4d1c0d3534409 126-130,132-133
+tools/lazy_dataloader/warmup_blend_cache.py
+  s_80810cbfd622e3::t_9cdfbbd0f9d0fe 93-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "feab69ab9a381b64a134e577648bcaa8da8db96e",
+  "prompts": {},
+  "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ed86362ab1771": 3,
+    "t_23775d184e8e1d": 3,
+    "t_2988b35e04e051": 3,
+    "t_32ac06abb24704": 2,
+    "t_33dea6780d6df3": 3,
+    "t_3cf8a33cd705fd": 3,
+    "t_435ada4ade9ce7": 3,
+    "t_5300ae80f76ee2": 3,
+    "t_5ec8e0d1a0280e": 3,
+    "t_754283d23c2081": 3,
+    "t_77e0b9a2acdaf5": 3,
+    "t_80d73ec3edf4c6": 3,
+    "t_8c978959a7d4d6": 3,
+    "t_967a09a81348cd": 3,
+    "t_ac74ef4a4bc215": 3,
+    "t_adcb6ed3857e33": 2,
+    "t_aee7a3e42383e2": 3,
+    "t_b9a2d5b318db44": 3,
+    "t_c848243eef6d24": 2,
+    "t_cca3339fd5d679": 3,
+    "t_cd9700beabed03": 3,
+    "t_db396f12e60576": 3,
+    "t_e2c762ebb3aea8": 3,
+    "t_f051a37b9239fe": 3
+  }
+}
