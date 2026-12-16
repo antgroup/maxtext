@@ -1,78 +1,63 @@
-src/maxtext/tools/hlo/runtime/template_compile.py
-  s_fad41e35eca43d::t_25b6f77724af93 93-122
-.github/ci/central-vl-256k-sft/prepare.sh
-  s_fad41e35eca43d::t_3348a505d29962 1-32
-src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
-  s_fad41e35eca43d::t_039890c8fd2a88 89,1490
-src/maxtext/configs/models/ling3-air-vl-csa.yml
-  s_fad41e35eca43d::t_00a1bf46040893 1-24
-tests/unit/ling3_config_test.py
-  s_fad41e35eca43d::t_31748bf10393e1 63-74
-scripts/ci/baselines/central-vl-256k-sft/vldata.yaml
-  s_fad41e35eca43d::t_c4b313ee44b624 1-1972
-tests/unit/megatron_dcp_source_test.py
-  s_fad41e35eca43d::t_fa0055f51536eb 17,19,996-1056
-src/maxtext/configs/base.yml
-  s_89c701a292eeab::t_b78b1407e7eb62 475
-src/maxtext/configs/models/ling3-tiny-vl-csa.yml
-  s_fad41e35eca43d::t_6c35e54af5d2da 1-22
-scripts/ci/baselines/central-vl-256k-sft/ling3-tiny-vl-csa.yaml
-  s_fad41e35eca43d::t_5b08f5cda3c5df 1-66
-src/maxtext/trainers/pre_train/train_compile.py
-  s_fad41e35eca43d::t_1fd915786e0c1b 162,179
-src/maxtext/utils/globals.py
-  s_fad41e35eca43d::t_57c96973aa23ad 83-84
-scripts/ci/central_vl_sft/compare.py
-  s_fad41e35eca43d::t_e55a2dc4ae5449 1-92
-scripts/ci/baselines/central-vl-256k-sft/ling3-air-vl-csa.yaml
-  s_fad41e35eca43d::t_a8fce5af4b99a8 1-82
-tests/unit/scan_hint_test.py
-  s_fad41e35eca43d::t_adce8341b5a399 1-31
-.github/workflows/ling3-air-vl-csa.yml
-  s_fad41e35eca43d::t_6d1f06199dc71d 1-45
-src/maxtext/common/common_types.py
-  s_89c701a292eeab::t_c8b436da128d55 74-76
-src/maxtext/checkpoint_conversion/README.md
-  s_fad41e35eca43d::t_a028320b7c069c 41-42
 .github/ci/central-vl-256k-sft/aot-job.yaml
   s_fad41e35eca43d::t_21b845135eb457 1-78
-src/maxtext/trainers/pre_train/train.py
-  s_89c701a292eeab::t_2678753955b689 1470,1473-1474,1476-1486,1491-1493
-scripts/ci/baselines/central-vl-256k-sft/common.yaml
-  s_fad41e35eca43d::t_39cd082eb25092 1-110
-.github/ci/central-vl-256k-sft/jobset.yaml
-  s_fad41e35eca43d::t_dcb2c1aacc183d 1-170
-src/maxtext/configs/pyconfig.py
-  s_89c701a292eeab::t_f2ab8f4ee3a158 356-357
-.github/workflows/ling3-tiny-vl-csa.yml
-  s_fad41e35eca43d::t_6ac28aa0cbf757 1-45
-src/maxtext/utils/maxtext_utils.py
-  s_89c701a292eeab::t_9bc3993ffd5caa 130-142
-.github/workflows/central-vl-256k-sft-reusable.yml
-  s_fad41e35eca43d::t_4fb02c213042af 1-224
+scripts/ci/baselines/central-vl-256k-sft/ling3-air-vl-csa.yaml
+  s_fad41e35eca43d::t_a8fce5af4b99a8 1-82
 src/maxtext/configs/types.py
   s_89c701a292eeab::t_2be34a9df25eff 294-295,965-969,5089-5096,5104-5106
-src/maxtext/checkpoint_conversion/megatron/dcp_restore.py
-  s_fad41e35eca43d::t_d3d4fde120a6dd 661,729
-src/maxtext/utils/plus_vl_cp.py
-  s_fad41e35eca43d::t_45a377595d4513 9
+src/maxtext/utils/maxtext_utils.py
+  s_89c701a292eeab::t_9bc3993ffd5caa 130-142
+src/maxtext/trainers/pre_train/train.py
+  s_89c701a292eeab::t_2678753955b689 1470,1473-1474,1476-1486,1491-1493
+tests/unit/ling3_config_test.py
+  s_fad41e35eca43d::t_31748bf10393e1 63-74
+scripts/ci/baselines/central-vl-256k-sft/ling3-tiny-vl-csa.yaml
+  s_fad41e35eca43d::t_5b08f5cda3c5df 1-66
+src/maxtext/tools/hlo/runtime/template_compile.py
+  s_fad41e35eca43d::t_25b6f77724af93 93-122
+tests/unit/scan_hint_test.py
+  s_fad41e35eca43d::t_adce8341b5a399 1-31
 src/maxtext/checkpoint_conversion/fullstate/ling3_source.py
   s_89c701a292eeab::t_e7d37e08c3ec5a 69-75,298-299
-src/maxtext/input_pipeline/host_cpu_sharding.py
-  s_373ee26b3c9709::t_0c55cb349e9f68 222,238,242,246,248-249
-  s_89c701a292eeab::t_538419f7e87efe 222,238,242,246,248-249
-src/maxtext/input_pipeline/vl_data_processing.py
-  h_44a71ae2c427b5 2342
-  s_d06fb8c0fac291::t_94e82771413b5b 2342
-src/maxtext/input_pipeline/vl_row_placement.py
-  h_44a71ae2c427b5 9,238
-tests/unit/vl_collation_group_placement_test.py
-  h_44a71ae2c427b5 6-7
-  s_373ee26b3c9709::t_9e67c31150daf1 6-7
-  s_373ee26b3c9709::t_6e54ef5003ec0b 6-7
-  s_373ee26b3c9709::t_e401a06167200c 2
-  s_373ee26b3c9709::t_a327a268be7acf 2
-  s_373ee26b3c9709::t_7f6a8d975b7d77 2
+.github/workflows/ling3-air-vl-csa.yml
+  s_fad41e35eca43d::t_6d1f06199dc71d 1-45
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_b78b1407e7eb62 475
+scripts/ci/baselines/central-vl-256k-sft/common.yaml
+  s_fad41e35eca43d::t_39cd082eb25092 1-110
+scripts/ci/central_vl_sft/compare.py
+  s_fad41e35eca43d::t_e55a2dc4ae5449 1-92
+.github/ci/central-vl-256k-sft/jobset.yaml
+  s_fad41e35eca43d::t_dcb2c1aacc183d 1-170
+src/maxtext/configs/models/ling3-air-vl-csa.yml
+  s_fad41e35eca43d::t_00a1bf46040893 1-24
+scripts/ci/baselines/central-vl-256k-sft/vldata.yaml
+  s_fad41e35eca43d::t_c4b313ee44b624 1-1972
+src/maxtext/checkpoint_conversion/README.md
+  s_fad41e35eca43d::t_a028320b7c069c 41-42
+src/maxtext/utils/globals.py
+  s_fad41e35eca43d::t_57c96973aa23ad 83-84
+src/maxtext/checkpoint_conversion/megatron/dcp_restore.py
+  s_fad41e35eca43d::t_d3d4fde120a6dd 661,729
+src/maxtext/configs/models/ling3-tiny-vl-csa.yml
+  s_fad41e35eca43d::t_6c35e54af5d2da 1-22
+src/maxtext/common/common_types.py
+  s_89c701a292eeab::t_c8b436da128d55 74-76
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  s_fad41e35eca43d::t_039890c8fd2a88 89,1490
+src/maxtext/utils/plus_vl_cp.py
+  s_fad41e35eca43d::t_45a377595d4513 9
+.github/ci/central-vl-256k-sft/prepare.sh
+  s_fad41e35eca43d::t_3348a505d29962 1-32
+tests/unit/megatron_dcp_source_test.py
+  s_fad41e35eca43d::t_fa0055f51536eb 17,19,996-1056
+.github/workflows/ling3-tiny-vl-csa.yml
+  s_fad41e35eca43d::t_6ac28aa0cbf757 1-45
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_fad41e35eca43d::t_4fb02c213042af 1-224
+src/maxtext/trainers/pre_train/train_compile.py
+  s_fad41e35eca43d::t_1fd915786e0c1b 162,179
+src/maxtext/configs/pyconfig.py
+  s_89c701a292eeab::t_f2ab8f4ee3a158 356-357
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -85,43 +70,11 @@ tests/unit/vl_collation_group_placement_test.py
     }
   },
   "sessions": {
-    "s_1b6c0fffa5fd66": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a212ca-672d-7740-83d6-72674c1f3ff1",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": null
-    },
-    "s_373ee26b3c9709": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_6684784ea9efbc": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a2167e-5df1-7562-b41f-7d458d28e974",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_d06fb8c0fac291": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
-        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
