@@ -7,6 +7,7 @@ tests/unit/lazy_bin_index_preparation_test.py
   s_fd03d83f7e835d::t_3b737efd91ccf7 248-249,274
   s_fd03d83f7e835d::t_9a8c8acdf648fc 126-129,131-147,150-158
   s_fd03d83f7e835d::t_2fa66b0b37479b 271-272,277-278
+  s_fd03d83f7e835d::t_0e8e64138dff6b 123-125,130
 tests/unit/antvl/nlp_sharing_test.py
   s_fd03d83f7e835d::t_e23fb15ed7cd9e 56-102
 tests/unit/sft/dataset_preparation_test.py
@@ -25,7 +26,8 @@ src/maxtext/input_pipeline/antvl/nlp_dataset.py
   s_d06fb8c0fac291::t_89344114349e66 15,264,297-298,554-561,570,574,591,640-647,650
   s_fd03d83f7e835d::t_e3217dcd8edc57 113
 src/maxtext/input_pipeline/antvl/ratio_dataset.py
-  s_fd03d83f7e835d::t_a1da12cd67b6d2 22,574,682-686
+  s_fd03d83f7e835d::t_a1da12cd67b6d2 22,574,682-686,682-685
+  s_fd03d83f7e835d::t_ccef3635500686 686
 src/maxtext/input_pipeline/_lazy_datasource.py
   s_d06fb8c0fac291::t_21495549974aa3 803,828-830,1047,1049-1050,1053-1058
 src/maxtext/input_pipeline/lazy_bin_index_preparation.py
