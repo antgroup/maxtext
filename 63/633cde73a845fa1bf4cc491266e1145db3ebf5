@@ -131,6 +131,7 @@ tests/unit/ling3_vl_cpu_validation_test.py
   s_373ee26b3c9709::t_29fe4d5ebb86c7 972
   s_373ee26b3c9709::t_d916812fb80258 1112-1114,1116-1126,1143,1145,1153-1167
   s_89c701a292eeab::t_ec13049fdd9891 1180,1182,1189,1236,1243-1244,1248
+  s_89c701a292eeab::t_2011b42046678a 1180,1182,1189,1236,1243-1244,1248
 tests/unit/antvl/planner_placement_test.py
   s_373ee26b3c9709::t_07fa8f78dac27b 21
   s_373ee26b3c9709::t_facc91af7808ee 44-46
@@ -157,6 +158,8 @@ src/maxtext/common/data_loader.py
   s_373ee26b3c9709::t_34f9a6627970d9 20
   s_373ee26b3c9709::t_ba8bfe4aa7a44f 138,141-142
   s_373ee26b3c9709::t_269c93463e5858 116-117,119-122,149,152-153
+  s_d06fb8c0fac291::t_5dd22bf9bfc1a7 138,141-142
+  s_d06fb8c0fac291::t_f958576e36557d 116-117,119-122,149,152-153
 src/maxtext/input_pipeline/antvl/chunk_reader.py
   s_373ee26b3c9709::t_ca438783facaad 21,384,391,393-394,396-397,399-401,409
 src/maxtext/input_pipeline/antvl/dataset.py
@@ -199,6 +202,7 @@ tests/unit/tiny_vl_ci_review_test.py
   s_373ee26b3c9709::t_53d420371dd65e 93-95
   s_373ee26b3c9709::t_230206a90d0974 160,164
   s_89c701a292eeab::t_a82010cd59b917 92,163
+  s_89c701a292eeab::t_3b4098f7a6b6f8 92,163
 tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_f541a7e568e0ba 52-61,64-69,487-489
   s_373ee26b3c9709::t_1592925a87c310 62-63
@@ -224,6 +228,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   h_44a71ae2c427b5 120,123-130,182-183,330-332,338-340,542
   s_373ee26b3c9709::t_884d370e60c02a 119,121-122,181,333-334,336-337,341-343
   s_89c701a292eeab::t_a2f8a898cb3675 335
+  s_89c701a292eeab::t_6ecb33c02090ca 335
 .github/workflows/ling3-plus-vl-256k-validation.yml
   s_373ee26b3c9709::t_34219bb91e6b7e 90-101,133-135,161-163
   s_373ee26b3c9709::t_1e7f800aaf1ae5 90-93,133,161
@@ -246,6 +251,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_230206a90d0974 437,439-441,631-636,640,642-645,648-653,655-664,667-679,681-683,686,689
   s_373ee26b3c9709::t_bbe1686d667ae7 276,320,411,436,692-697,699,702-717,849-856
   s_89c701a292eeab::t_2ddd470b6a2cfc 438
+  s_89c701a292eeab::t_e8b30864f179ff 438
 .github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
   s_373ee26b3c9709::t_91dd2e66bfc452 1,4-6,10-14,18,20,22,37,39-40,65-76,65-80,77-80,82,84,119,124,126-127,129-130,137-139,137-140,140,170-177,252,294-299,370-371,412,436-439,436-442,440-442,462,465-470,472-493,495,498-499,503,514-529,548,550,591-618,629-640
   s_373ee26b3c9709::t_1592925a87c310 169
@@ -262,6 +268,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_53d420371dd65e 1,20,550
   s_373ee26b3c9709::t_bacb853c214502 18,22,37,39-40,124
   s_373ee26b3c9709::t_6960475bc81c5f 415
+  s_373ee26b3c9709::t_7572fc13cb229d 415
 .github/workflows/ling3-tiny-vl-fp8-singlehost.yml
   s_373ee26b3c9709::t_f446c9d5ee6e7a 11,43
   h_44a71ae2c427b5 11,43
@@ -299,9 +306,11 @@ src/maxtext/input_pipeline/antvl/worker_diagnostics.py
   s_373ee26b3c9709::t_7faf762fd25a7b 2-3,5,9-12
   s_373ee26b3c9709::t_124f03982b9aab 1,4,6-8,13-15
   s_373ee26b3c9709::t_c8567efcab816e 1,4,6-8,13-15
+  s_373ee26b3c9709::t_1d7568ddeb0c30 1,4,6-8,13-15
 .github/ci/hlo/ling3-plus-vl-256chips-256k.yml
   s_373ee26b3c9709::t_337da6a23f0e1f 54
   s_9884f58158fb21::t_3529a9a5408f2b 54
+  s_9884f58158fb21::t_80ac1f5b109b2e 54
 tests/unit/timing_test.py
   s_373ee26b3c9709::t_e28d16aed99e05 1-20,22-33,35-51
   s_373ee26b3c9709::t_410ec2d66b89cf 21
@@ -359,6 +368,14 @@ src/maxtext/utils/timing.py
         "tool": "codex",
         "id": "01a1d4de-0c76-7101-9e86-51a0a3666180",
         "model": "gpt-6.1-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
