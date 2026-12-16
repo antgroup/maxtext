@@ -42,6 +42,7 @@ tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_89c701a292eeab::t_2db622c4cc1aa6 543
   s_89c701a292eeab::t_d23de3a97bd414 543
   s_89c701a292eeab::t_41d8215155738f 543
+  s_89c701a292eeab::t_68dab110d0c01d 543
 .github/workflows/ling3-plus-vl-256k-validation.yml
   s_373ee26b3c9709::t_34219bb91e6b7e 90-109,142-146,172-176
   s_373ee26b3c9709::t_1e7f800aaf1ae5 90-93,106-109,142,146,172,176
