@@ -1,5 +1,9 @@
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_d06fb8c0fac291::t_62ffdbef56a81b 268-271
+src/maxtext/tools/hlo/verification/theorems.py
+  s_d06fb8c0fac291::t_e4bf5a5416959e 529-541,562-567,1057-1060,1081,1088
 tests/unit/hlo/hlo_mathematical_equivalence_test.py
-  s_d06fb8c0fac291::t_9707c0dc109630 1507-1530,1634-1650,3064-3096,3180-3181,3186-3187,3198-3209,3212
+  s_d06fb8c0fac291::t_329569320bde39 1507-1530,1634-1650,3064-3096,3180-3181,3186-3187,3198-3209,3212
 ---
 {
   "schema_version": "authorship/3.0.0",
