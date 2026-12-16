@@ -1,19 +1,31 @@
 tests/unit/ling3_tiny_vl_256k_accuracy_test.py
   s_373ee26b3c9709::t_ee19684ff971c3 52-57
+  s_373ee26b3c9709::t_368f7564afed66 52-57
 src/maxtext/configs/types.py
   s_6684784ea9efbc::t_23e9ef1acee806 3608
+  s_373ee26b3c9709::t_5041ae94845ac2 3608
 tests/unit/tiny_vl_ci_review_test.py
   s_373ee26b3c9709::t_fc6b1f95b305f9 607-642
+  s_373ee26b3c9709::t_26538ae1922d28 607-642
 src/maxtext/multimodal/training.py
   s_373ee26b3c9709::t_48c69ac8d8feeb 49,51-52,71
+  s_373ee26b3c9709::t_5041ae94845ac2 49,51-52,71
 .github/workflows/ling3-tiny-vl-256k-gbs32.yml
   s_373ee26b3c9709::t_f044210d46fc31 542-574,663-666,669-673,676
+  s_373ee26b3c9709::t_5f02c808f31c51 542-574,663-666,669-673,676
 src/maxtext/input_pipeline/antvl/dataset.py
   s_373ee26b3c9709::t_606873a38b8187 340,353-356,359-390
+  s_373ee26b3c9709::t_5041ae94845ac2 340,353-356,359-390
 tests/unit/antvl/media_read_reuse_test.py
   s_373ee26b3c9709::t_edc1c15ed1d881 388-408
+  s_373ee26b3c9709::t_f1419268e8ad9a 388-408
 tests/unit/token_exchange_multihop_test.py
   s_373ee26b3c9709::t_e4ebaae174f67b 253-254,271
+  s_373ee26b3c9709::t_5041ae94845ac2 253-254,271
+scripts/ci/ling3_tiny_vl_256k_accuracy.py
+  s_373ee26b3c9709::t_5041ae94845ac2 148-151
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_373ee26b3c9709::t_5041ae94845ac2 873-874,876-877
 ---
 {
   "schema_version": "authorship/3.0.0",
