@@ -9,6 +9,7 @@ src/maxtext/input_pipeline/host_cpu_sharding.py
   s_89c701a292eeab::t_47cb4c39532584 222,238,242,246,248-249
   s_89c701a292eeab::t_7b35b432358aee 222,238,242,246,248-249
   s_89c701a292eeab::t_9802b0abd99ebd 222,238,242,246,248-249
+  s_89c701a292eeab::t_a0b3e5ed703ac7 222,238,242,246,248-249
 tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_9e67c31150daf1 6-7
   s_373ee26b3c9709::t_a013622c08eaf9 6-7
@@ -20,6 +21,7 @@ tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_7f2ff024e65916 6-7
   s_373ee26b3c9709::t_bf3c42fbfec4d5 6-7
   s_373ee26b3c9709::t_7540d339854a9d 6-7
+  s_373ee26b3c9709::t_38187b9bcc9693 6-7
 src/maxtext/tools/hlo/pipeline/construction.cc
   s_9128c46ba57206::t_ad1288efb245eb 987
   h_44a71ae2c427b5 987
@@ -42,6 +44,7 @@ src/maxtext/input_pipeline/vl_data_processing.py
   s_d06fb8c0fac291::t_bf1ec09740a7f2 2342
   s_d06fb8c0fac291::t_20e28eed619257 2342
   s_d06fb8c0fac291::t_5b36220c537ba7 2342
+  s_d06fb8c0fac291::t_7e99cbeec797b4 2342
 ---
 {
   "schema_version": "authorship/3.0.0",
