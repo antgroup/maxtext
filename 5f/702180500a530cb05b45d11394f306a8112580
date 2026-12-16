@@ -1,12 +1,13 @@
-src/maxtext/tools/hlo/scripts/sc_local_ops_microbench.py
-  s_89c701a292eeab::t_8b228a1db84322 196-208,235
 tests/unit/hlo/hlo_tc_fallback_microbench_test.py
-  s_89c701a292eeab::t_cc274c7ce6815f 15-16,19,26-33
-  s_89c701a292eeab::t_866b6a9a27f306 34-35
+  s_89c701a292eeab::t_f93839b77308e4 27
+  s_89c701a292eeab::t_cc274c7ce6815f 15-16,28-29
+  s_89c701a292eeab::t_72bba604fe683c 19
+  s_89c701a292eeab::t_530cee5327e279 26
+  s_89c701a292eeab::t_f40eb26a2c7704 30-32
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.5",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "5f702180500a530cb05b45d11394f306a8112580",
   "prompts": {},
   "sessions": {
@@ -14,7 +15,7 @@ tests/unit/hlo/hlo_tc_fallback_microbench_test.py
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-sol"
+        "model": "gpt-6.2-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

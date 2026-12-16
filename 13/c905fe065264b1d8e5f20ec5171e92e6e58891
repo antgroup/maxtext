@@ -1,116 +1,85 @@
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.h
-  s_0e9fa4c8cce281::t_29497f566e0731 54
-  s_0e9fa4c8cce281::t_5da62480f6bef2 52-53,55-58,202,231
-  s_0e9fa4c8cce281::t_f31f28a5fb15e9 73
-  s_0e9fa4c8cce281::t_29356deaded0c0 140-141,140-142
-  s_fad41e35eca43d::t_2000485678e32e 142
-  h_44a71ae2c427b5 52-58,73,140-142,202,231
-tests/unit/hlo/ab_planning_probe.cc
-  s_0e9fa4c8cce281::t_5504a9352c9d08 81-82
-  h_44a71ae2c427b5 81-82
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.cc
-  s_0e9fa4c8cce281::t_f31f28a5fb15e9 350,353,556
-  s_0e9fa4c8cce281::t_29497f566e0731 398
-  s_0e9fa4c8cce281::t_3065d27a0adcb6 351-352
   s_0e9fa4c8cce281::t_5da62480f6bef2 394-397,399-400
-  h_44a71ae2c427b5 350-353,394-400,556
-tests/unit/hlo/hlo_ab_pipeline_policy_test.py
-  s_0e9fa4c8cce281::t_a8d5893a9e3e13 30-34,43,48-53,62,65-66,74-75,77-78
-  s_0e9fa4c8cce281::t_e3b537210ef842 44,60-61,76
-  s_0e9fa4c8cce281::t_d8003fc554a545 45-47
-  s_0e9fa4c8cce281::t_155e98ed6dcb48 35-42,67-72
-  s_0e9fa4c8cce281::t_ebee8a7451751c 63-64,73
-  s_0e9fa4c8cce281::t_ec5910ec91cf5c 54-59
-  h_44a71ae2c427b5 30-78
-tests/unit/hlo/fixtures/pipeline.py
-  s_0e9fa4c8cce281::t_c6aea7f0073420 1672,1694-1695,1699-1709,1712,1721
-  s_0e9fa4c8cce281::t_8d67c1d43766a8 1629-1660,1663-1670,1763-1764
-  s_0e9fa4c8cce281::t_63227f36b41f69 1661-1662
-  s_0e9fa4c8cce281::t_e3b537210ef842 1697,1710-1711,1722-1723
-  s_0e9fa4c8cce281::t_d509536eeb2b89 1734-1740,1748-1749,1757-1761
-  s_0e9fa4c8cce281::t_ec5910ec91cf5c 1683,1713-1718,1720,1741-1747,1750-1756
-  s_0e9fa4c8cce281::t_a8d5893a9e3e13 1673-1677,1724-1726,1729-1733,1762,1765,1765-1767
-  s_0e9fa4c8cce281::t_f66281bcd620ef 1671,1678-1682,1684-1693,1696,1698,1719,1727-1728
-  s_fad41e35eca43d::t_c958b61513bca6 1766-1767
-  h_44a71ae2c427b5 1629-1767
-src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_candidates.cc
-  s_0e9fa4c8cce281::t_29497f566e0731 197-198
-  s_0e9fa4c8cce281::t_ec5910ec91cf5c 193-195
-  s_0e9fa4c8cce281::t_afaa9c4efc59ed 180-182,185-192,196,199-209
-  s_0e9fa4c8cce281::t_15d9672fed130a 183-184
-  h_44a71ae2c427b5 180-209
-src/maxtext/tools/hlo/passes/collective_pipeline/collective_discovery.cc
-  s_0e9fa4c8cce281::t_15d9672fed130a 239,241
-  s_0e9fa4c8cce281::t_d7dda044fab2e2 81,132-136,138-145,150,152-153,155-168,170-176,180,191,224,242-243,255
-  s_0e9fa4c8cce281::t_ec5910ec91cf5c 226-238,240,244-248,250-251,256
-  s_0e9fa4c8cce281::t_e2be55e137652c 87-89
-  s_0e9fa4c8cce281::t_d8003fc554a545 63-65
-  s_0e9fa4c8cce281::t_c6aea7f0073420 149,151,177-178,185-186,188-189,192
-  s_0e9fa4c8cce281::t_29497f566e0731 169,195-222,249
-  s_0e9fa4c8cce281::t_5504a9352c9d08 6,48-57,66,75,77-80,82-86,90-126,130-131,137,179,181-184,187,190,193-194,253,257-258
-  s_0e9fa4c8cce281::t_193902fd16d3b7 58-62,67-74,76,127-129,146-148,154,223,225,252,254
-  s_fad41e35eca43d::t_6fa6c77abfe795 259
-  h_44a71ae2c427b5 6,48-259
-  s_0e9fa4c8cce281::t_93d9ca72ea4065 259
-src/maxtext/tools/hlo/passes/collective_pipeline/ab_planning.h
-  s_0e9fa4c8cce281::t_5da62480f6bef2 394-395
-  h_44a71ae2c427b5 394-395
+  s_0e9fa4c8cce281::t_3065d27a0adcb6 351-352
+  s_0e9fa4c8cce281::t_29497f566e0731 398
+  s_0e9fa4c8cce281::t_f31f28a5fb15e9 350,353,556
 tests/unit/hlo/oracles/collectives.py
   s_0e9fa4c8cce281::t_ebee8a7451751c 193,304-305
-  h_44a71ae2c427b5 193,304-305
+tests/unit/hlo/hlo_ab_pipeline_policy_test.py
+  s_0e9fa4c8cce281::t_d8003fc554a545 45-47
+  s_0e9fa4c8cce281::t_ebee8a7451751c 63-64,73
+  s_0e9fa4c8cce281::t_155e98ed6dcb48 35-42,67-72
+  s_0e9fa4c8cce281::t_e3b537210ef842 44,60-61,76
+  s_0e9fa4c8cce281::t_a8d5893a9e3e13 30-34,43,48-53,62,65-66,74-75,77-78
+  s_0e9fa4c8cce281::t_ec5910ec91cf5c 54-59
+src/maxtext/tools/hlo/passes/collective_pipeline/pipeline_candidates.cc
+  s_0e9fa4c8cce281::t_29497f566e0731 197-198
+  s_0e9fa4c8cce281::t_15d9672fed130a 183-184
+  s_0e9fa4c8cce281::t_ec5910ec91cf5c 193-195
+  s_0e9fa4c8cce281::t_afaa9c4efc59ed 180-182,185-192,196,199-209
+src/maxtext/tools/hlo/passes/collective_pipeline/ab_planning.h
+  s_0e9fa4c8cce281::t_5da62480f6bef2 394-395
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_discovery.cc
+  s_0e9fa4c8cce281::t_c6aea7f0073420 149,151,177-178,185-186,188-189,192
+  s_0e9fa4c8cce281::t_15d9672fed130a 239,241
+  s_0e9fa4c8cce281::t_d7dda044fab2e2 81,132-136,138-145,150,152-153,155-168,170-176,180,191,224,242-243,255
+  s_0e9fa4c8cce281::t_29497f566e0731 169,195-222,249
+  s_0e9fa4c8cce281::t_193902fd16d3b7 58-62,67-74,76,127-129,146-148,154,223,225,252,254
+  s_0e9fa4c8cce281::t_5504a9352c9d08 6,48-57,66,75,77-80,82-86,90-126,130-131,137,179,181-184,187,190,193-194,253,257-258
+  s_0e9fa4c8cce281::t_e2be55e137652c 87-89
+  s_0e9fa4c8cce281::t_d8003fc554a545 63-65
+  s_0e9fa4c8cce281::t_ec5910ec91cf5c 226-238,240,244-248,250-251,256
+  s_fad41e35eca43d::t_6b0c3cd1cc63c2 259
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.h
+  s_0e9fa4c8cce281::t_f31f28a5fb15e9 73
+  s_0e9fa4c8cce281::t_29356deaded0c0 140-141
+  s_0e9fa4c8cce281::t_5da62480f6bef2 52-53,55-58,202,231
+  s_0e9fa4c8cce281::t_29497f566e0731 54
+  s_fad41e35eca43d::t_f9a94788c6640d 142
 tests/unit/hlo/hlo_collective_pre_planning_test.py
   s_0e9fa4c8cce281::t_d242f802def4b7 56
-  h_44a71ae2c427b5 56
-tests/unit/hlo/collective_planning_probe.cc
-  s_0e9fa4c8cce281::t_f31f28a5fb15e9 169-175,177-179,206
-  s_0e9fa4c8cce281::t_ec5910ec91cf5c 382-386
-  s_0e9fa4c8cce281::t_29356deaded0c0 379-381,394
-  s_0e9fa4c8cce281::t_cd184f7e38c4f5 176
-  h_44a71ae2c427b5 169-179,206,379-386,394
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
   s_0e9fa4c8cce281::t_5da62480f6bef2 911,941-943
-  h_44a71ae2c427b5 911,941-943
-tests/unit/hlo/hlo_collective_planning_test.py
-  s_0e9fa4c8cce281::t_7d2355220ff05f 98,121-123
-  s_0e9fa4c8cce281::t_c6aea7f0073420 54-55
-  s_0e9fa4c8cce281::t_ec5910ec91cf5c 95-97,99-100,109-119
-  s_0e9fa4c8cce281::t_a8d5893a9e3e13 42-53,56-59,155
-  s_0e9fa4c8cce281::t_63227f36b41f69 120
-  s_0e9fa4c8cce281::t_29356deaded0c0 92-94,101-108,135-145,147-154
-  s_0e9fa4c8cce281::t_3065d27a0adcb6 60-70,72-74,80-82,88-91
-  s_0e9fa4c8cce281::t_cd184f7e38c4f5 83-87
-  s_0e9fa4c8cce281::t_b44d9bbe267936 146
-  s_0e9fa4c8cce281::t_49681af050fa65 71,75-79
-  s_0e9fa4c8cce281::t_155e98ed6dcb48 124-134
-  h_44a71ae2c427b5 42-155
 docs/guides/hlo_pipeline_builder.md
-  s_0e9fa4c8cce281::t_a560e61335512f 156-158
   s_0e9fa4c8cce281::t_53f2d63f99335b 139-155,159-164
-  h_44a71ae2c427b5 139-164
+  s_0e9fa4c8cce281::t_a560e61335512f 156-158
+tests/unit/hlo/collective_planning_probe.cc
+  s_0e9fa4c8cce281::t_cd184f7e38c4f5 176
+  s_0e9fa4c8cce281::t_29356deaded0c0 379-381,394
+  s_0e9fa4c8cce281::t_ec5910ec91cf5c 382-386
+  s_0e9fa4c8cce281::t_f31f28a5fb15e9 169-175,177-179,206
+tests/unit/hlo/fixtures/pipeline.py
+  s_0e9fa4c8cce281::t_a8d5893a9e3e13 1673-1677,1724-1726,1729-1733,1762,1765
+  s_0e9fa4c8cce281::t_e3b537210ef842 1697,1710-1711,1722-1723
+  s_0e9fa4c8cce281::t_63227f36b41f69 1661-1662
+  s_0e9fa4c8cce281::t_8d67c1d43766a8 1629-1660,1663-1670,1763-1764
+  s_0e9fa4c8cce281::t_ec5910ec91cf5c 1683,1713-1718,1720,1741-1747,1750-1756
+  s_0e9fa4c8cce281::t_c6aea7f0073420 1672,1694-1695,1699-1709,1712,1721
+  s_0e9fa4c8cce281::t_f66281bcd620ef 1671,1678-1682,1684-1693,1696,1698,1719,1727-1728
+  s_0e9fa4c8cce281::t_d509536eeb2b89 1734-1740,1748-1749,1757-1761
+  s_fad41e35eca43d::t_c79c2e34c50a3e 1766-1767
+tests/unit/hlo/ab_planning_probe.cc
+  s_0e9fa4c8cce281::t_5504a9352c9d08 81-82
+tests/unit/hlo/hlo_collective_planning_test.py
+  s_0e9fa4c8cce281::t_c6aea7f0073420 54-55
+  s_0e9fa4c8cce281::t_a8d5893a9e3e13 42-53,56-59,155
+  s_0e9fa4c8cce281::t_ec5910ec91cf5c 95-97,99-100,109-119
+  s_0e9fa4c8cce281::t_3065d27a0adcb6 60-70,72-74,80-82,88-91
+  s_0e9fa4c8cce281::t_29356deaded0c0 92-94,101-108,135-145,147-154
+  s_0e9fa4c8cce281::t_155e98ed6dcb48 124-134
+  s_0e9fa4c8cce281::t_49681af050fa65 71,75-79
+  s_0e9fa4c8cce281::t_b44d9bbe267936 146
+  s_0e9fa4c8cce281::t_cd184f7e38c4f5 83-87
+  s_0e9fa4c8cce281::t_63227f36b41f69 120
+  s_0e9fa4c8cce281::t_7d2355220ff05f 98,121-123
 src/maxtext/tools/hlo/passes/collective_placement/hlo_pass.py
   s_0e9fa4c8cce281::t_4dbfbf83429f95 321
-  h_44a71ae2c427b5 321
-  s_0e9fa4c8cce281::t_39f14c3ce677ae 321
-src/maxtext/tools/hlo/passes/collective_pipeline/hlo_pass.py
-  s_4197abad8766a3::t_be36ab55ec936e 206
-  h_44a71ae2c427b5 206
-tests/unit/hlo/hlo_ab_planning_test.py
-  s_89c701a292eeab::t_9d4987b1171e54 224-259
-  h_44a71ae2c427b5 224-259
-  s_0e9fa4c8cce281::t_f31f28a5fb15e9 224-228,234-240,242-243,252-257,259
-  s_0e9fa4c8cce281::t_ec5910ec91cf5c 244-251
-  s_0e9fa4c8cce281::t_3d68f88713ab4e 229-233,241,258
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "13c905fe065264b1d8e5f20ec5171e92e6e58891",
   "prompts": {},
-  "humans": {
-    "h_44a71ae2c427b5": {
-      "author": "Henry Huang <henry.hj@antgroup.com>"
-    }
-  },
   "sessions": {
     "s_0e9fa4c8cce281": {
       "agent_id": {
@@ -119,22 +88,6 @@ tests/unit/hlo/hlo_ab_planning_test.py
         "model": "gpt-6.1-sol"
       },
       "human_author": null
-    },
-    "s_4197abad8766a3": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a24169-839c-7220-b2f0-7b42280c48d7",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_89c701a292eeab": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
     "s_fad41e35eca43d": {
       "agent_id": {

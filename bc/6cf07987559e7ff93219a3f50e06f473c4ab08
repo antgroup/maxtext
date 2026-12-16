@@ -1,9 +1,9 @@
 .github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
-  s_fad41e35eca43d::t_a1b8bcb1000543 39,67
+  s_fad41e35eca43d::t_cd85ff2bf0154d 39,67
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "bc6cf07987559e7ff93219a3f50e06f473c4ab08",
   "prompts": {},
   "humans": {

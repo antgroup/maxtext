@@ -1,0 +1,32 @@
+tests/unit/plus_vl_loss_check_test.py
+  s_86541acb3813ec::t_42fda85ee30a5b 59-60,65,79-81,97-103
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_42fda85ee30a5b 852,854,858,863-866,869,879,882,893
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_5accb465670139 836-853,856,859,894,910,925,940,946-955,974,984,1030-1041,1063,1112-1113,1213-1219
+scripts/ci/loss_validation_worker.sh
+  s_86541acb3813ec::t_5accb465670139 17-22
+tests/unit/loss_validation_worker_follow_test.py
+  s_86541acb3813ec::t_5accb465670139 101
+  s_86541acb3813ec::t_42fda85ee30a5b 47-48,77,99-100,102-104,136,166-178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5ea4a050aca01b0f30a68927676014a10365f7e3",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_42fda85ee30a5b": 9,
+    "t_5accb465670139": 9
+  }
+}

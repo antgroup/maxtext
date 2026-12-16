@@ -20,6 +20,8 @@ scripts/datasets/ant_datasets_vl_dev.yml
   s_9884f58158fb21::t_d9d063c96dbaea 7,12
   s_fad41e35eca43d::t_a6cef39c4cfe6b 7,12
   s_fad41e35eca43d::t_4cc19bb08ed7ea 7,12
+  s_fad41e35eca43d::t_a3ea6fcf1a543e 7,12
+  s_fad41e35eca43d::t_2d290d7c78a2e5 7,12
 tests/unit/antvl/sft_dataset_test.py
   s_9884f58158fb21::t_044be44238c256 392-393,399,419
   s_9884f58158fb21::t_d9d063c96dbaea 399,419
@@ -29,6 +31,8 @@ tests/unit/antvl/submit_mdata_test.py
   s_9884f58158fb21::t_d9d063c96dbaea 99,115,206,220
   s_fad41e35eca43d::t_7b9daf633f4819 99,115,206,220
   s_fad41e35eca43d::t_da5295d8968e10 99,115,206,220
+  s_fad41e35eca43d::t_f58ee3e0e95a3e 99,115,206,220
+  s_fad41e35eca43d::t_7a018b0a2b62e6 99,115,206,220
 scripts/datasets/ant_datasets_vl_dev_32k.yml
   s_9884f58158fb21::t_044be44238c256 17,31
   s_9884f58158fb21::t_d9d063c96dbaea 31
@@ -38,6 +42,8 @@ scripts/alignment/vldata_schema.py
   s_9884f58158fb21::t_d9d063c96dbaea 59,106
   s_fad41e35eca43d::t_b5ec31e3f70c76 59,106
   s_89c701a292eeab::t_e9d36f35a80a96 59,106
+  s_89c701a292eeab::t_3661a2e764b022 59,106
+  s_89c701a292eeab::t_ad611b7a7ff21d 59,106
 scripts/datasets/ant_datasets_vl_tiny8k_353419728.yml
   s_9884f58158fb21::t_044be44238c256 22
   s_9884f58158fb21::t_d9d063c96dbaea 22

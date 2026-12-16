@@ -1,73 +1,19 @@
-src/maxtext/input_pipeline/antvl/materialize.py
-  s_89c701a292eeab::t_d53a80a0fef89c 598-601,661-664,688-691,735-753,949-952
-src/maxtext/input_pipeline/vl_global_batch.py
-  s_89c701a292eeab::t_720e0bf90fa6d6 721,731-734,743-746
-  s_373ee26b3c9709::t_0a945d5a803baa 942,967-981,985,1009,1048-1055
 tests/unit/antvl/native_processing_test.py
-  s_89c701a292eeab::t_b73aecec46ccb8 1057-1088
+  s_89c701a292eeab::t_f982bea226934d 1057-1088
 tests/unit/vl_global_batch_test.py
-  s_fad41e35eca43d::t_da2dbd8761c39c 249,255,940
-src/maxtext/input_pipeline/vl_data_processing.py
-  s_89c701a292eeab::t_32fc34311267a5 1099-1100,1102-1104
-  s_373ee26b3c9709::t_4b33c5f41b33b5 1347
-  s_373ee26b3c9709::t_ac95508495fc88 1400,1403-1407
-src/maxtext/configs/types.py
-  s_373ee26b3c9709::t_701782f8230ab2 3500
-src/maxtext/common/data_loader.py
-  s_373ee26b3c9709::t_d64ea2fc7c6bb4 124
-.github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
-  s_373ee26b3c9709::t_ad39eb0781c1d6 370
-.github/ci/hlo/ling3-plus-vl-256chips-256k.yml
-  s_373ee26b3c9709::t_337da6a23f0e1f 54
+  s_89c701a292eeab::t_2e736a56eef448 249,255,940
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "0ea78e43a3f67b60d5629c53e5c30ca5abec98ac",
   "prompts": {},
-  "humans": {
-    "h_44a71ae2c427b5": {
-      "author": "Henry Huang <henry.hj@antgroup.com>"
-    }
-  },
   "sessions": {
-    "s_373ee26b3c9709": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
-        "model": "gpt-6-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_4522460500d7f9": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
-        "model": "gpt-6.1-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_c1de493c2e1b85": {
-      "agent_id": {
-        "tool": "claude",
-        "id": "s_c1de493c2e1b85",
-        "model": "unknown"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_fad41e35eca43d": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
-        "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

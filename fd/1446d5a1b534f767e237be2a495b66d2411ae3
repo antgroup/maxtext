@@ -1,24 +1,27 @@
-src/maxtext/layers/moe.py
-  s_4197abad8766a3::t_045c2d83607dc8 35,808-839,2989-2992,3007-3059
-docs/guides/ling3_expert_chunks.md
-  s_89c701a292eeab::t_cf4ac179c5fc22 1-101
-tests/unit/expert_chunks_test.py
-  s_89c701a292eeab::t_3c9533491ef959 1-433
-src/maxtext/configs/base.yml
-  s_89c701a292eeab::t_db035ebed59e99 302-303,573-574
-src/maxtext/layers/expert_chunks.py
-  s_89c701a292eeab::t_c4e3e96224f933 1-366
-tests/unit/conftest.py
-  s_89c701a292eeab::t_01c1034921c049 8-18
 src/maxtext/configs/types.py
   s_89c701a292eeab::t_c85f13963d86c3 1016-1019
+tests/unit/expert_chunks_test.py
+  s_89c701a292eeab::t_3c9533491ef959 1-433
+src/maxtext/layers/moe.py
+  s_4197abad8766a3::t_045c2d83607dc8 35,808-839,2989-2992,3007-3059
+tests/unit/conftest.py
+  s_89c701a292eeab::t_01c1034921c049 8-18
+src/maxtext/layers/expert_chunks.py
+  s_89c701a292eeab::t_c4e3e96224f933 1-366
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_db035ebed59e99 302-303,573-574
+docs/guides/ling3_expert_chunks.md
+  s_89c701a292eeab::t_cf4ac179c5fc22 1-101
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "fd1446d5a1b534f767e237be2a495b66d2411ae3",
   "prompts": {},
   "humans": {
+    "h_2210e1c7d72f1d": {
+      "author": "brightcoder01 <bright.gong@outlook.com>"
+    },
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
     }

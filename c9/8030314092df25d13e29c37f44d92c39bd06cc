@@ -1,0 +1,44 @@
+src/maxtext/tools/hlo/analysis/communication_analysis.cc
+  s_63191f702b6357::t_aa91f9c3754928 44
+  s_63191f702b6357::t_3c33fdae0719d9 14-18,19,31-36,37,39-43
+src/maxtext/tools/hlo/scheduling/runtime_order.cc
+  s_63191f702b6357::t_74780a7b7800bb 352-354
+tests/unit/hlo/placement_rebinding_probe.cc
+  s_63191f702b6357::t_e787fd3c6bd2e2 4366
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.cc
+  s_63191f702b6357::t_e687a48c3a4593 498-499,524,532,545
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/schedule.cc
+  s_63191f702b6357::t_8cfc566e031065 352,389,398
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/search.cc
+  s_63191f702b6357::t_ff0108edb6392a 269-271,377-378
+src/maxtext/tools/hlo/scheduling/resource_fences.h
+  s_63191f702b6357::t_3f331b5fedea45 14,43,78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c98030314092df25d13e29c37f44d92c39bd06cc",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_134f18356d6135": 18,
+    "t_1697d18fa0b1bf": 18,
+    "t_24316c71d332d1": 18,
+    "t_2a36f588085795": 18,
+    "t_2dd4d7802b386b": 18,
+    "t_34fbbc61f2ffc9": 18,
+    "t_3cbb8c1ab6cc51": 18,
+    "t_8e3ea8489ba8e7": 18,
+    "t_a96a445aa8334e": 18,
+    "t_c5b968bde727b3": 18
+  }
+}

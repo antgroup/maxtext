@@ -19,6 +19,11 @@ src/maxtext/tools/hlo/utils/min_cut.cc
   "git_ai_version": "1.7.4",
   "base_commit_sha": "6e03f0039a85625b3a42c27d5cbd686d3a941c90",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_89c701a292eeab": {
       "agent_id": {

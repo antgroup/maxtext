@@ -270,8 +270,12 @@ tests/unit/hlo/hlo_tc_fallback_microbench_test.py
   s_89c701a292eeab::t_63815afc923bfc 18,197-199,201-219
   s_89c701a292eeab::t_732ccb15f17913 232,238
   s_89c701a292eeab::t_29931c202a6a20 305-306
-  s_89c701a292eeab::t_cc274c7ce6815f 15-16,25-27,29-32
+  s_89c701a292eeab::t_cc274c7ce6815f 15-16,25-27,26-27,27,29-32
   s_89c701a292eeab::t_866b6a9a27f306 33-34
+  s_89c701a292eeab::t_f93839b77308e4 25,26
+  s_89c701a292eeab::t_4f5d30c4ce0b01 29-31
+  s_89c701a292eeab::t_530cee5327e279 25
+  s_89c701a292eeab::t_f40eb26a2c7704 29-31
 src/maxtext/tools/hlo/scripts/tc_fallback_calibrate.py
   s_89c701a292eeab::t_84c24a604a6cfb 101
   s_89c701a292eeab::t_067ca252ed2836 7,28,31-32,37-39,49,59-67,73,75,81,83,87-94,97,102-103,113-116,136,155,172,209

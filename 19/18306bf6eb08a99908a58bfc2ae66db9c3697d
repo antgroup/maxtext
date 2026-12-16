@@ -1,26 +1,9 @@
 src/maxtext/configs/base.yml
   s_89c701a292eeab::t_c5c62a8328f5de 617,627
-  s_89c701a292eeab::t_09a35c4dc8a460 617,627
-  s_89c701a292eeab::t_c37ce8d88b9969 617,627
-tests/unit/tiny_vl_ci_review_test.py
-  s_fad41e35eca43d::t_fe6aa5dc63ea7e 4,62-64,92-93,116-119,127,145,201
-  s_fad41e35eca43d::t_521a1e54575491 190-200,202-211,449,458,537-540
-tests/unit/ling3_tiny_vl_256k_accuracy_test.py
-  s_fad41e35eca43d::t_79084862e5c3b1 198-200
-  s_fad41e35eca43d::t_521a1e54575491 188-191,195-197,201,309-327,348-349
-  s_fad41e35eca43d::t_9c321f54f01168 192-194
-  s_89c701a292eeab::t_49cc5858a72a88 192-194
-  s_89c701a292eeab::t_c0f9e99646da1d 192-194
-.github/workflows/ling3-tiny-vl-256k-gbs32.yml
-  s_fad41e35eca43d::t_07096dba072582 2,230,251
-  s_fad41e35eca43d::t_521a1e54575491 37-40,135-138,250,268-270,316,412,515-521,964,975
-scripts/ci/ling3_tiny_vl_256k_accuracy.py
-  s_fad41e35eca43d::t_0f92793fe2a55a 161,232-235,320-322,451
-  s_fad41e35eca43d::t_521a1e54575491 236-239,279,434,461-462,465-466
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.7",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "1918306bf6eb08a99908a58bfc2ae66db9c3697d",
   "prompts": {},
   "sessions": {
@@ -28,14 +11,6 @@ scripts/ci/ling3_tiny_vl_256k_accuracy.py
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
-        "model": "gpt-6.2-sol"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_fad41e35eca43d": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
         "model": "gpt-6.2-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"

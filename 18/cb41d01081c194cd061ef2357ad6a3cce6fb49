@@ -1,6 +1,10 @@
 src/maxtext/configs/base.yml
   h_44a71ae2c427b5 980,991
   s_373ee26b3c9709::t_290a0633735e11 777
+  s_373ee26b3c9709::t_bf4ed767130d23 777
+  s_50d271453802b8::t_a35dfc4a8ffb18 777
+  s_373ee26b3c9709::t_6c205c67a39a15 777
+  s_373ee26b3c9709::t_18c1a5fa5e0dae 777
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/program.h
   h_44a71ae2c427b5 12,308
 src/maxtext/tools/hlo/cost/cost_model.cc
@@ -58,13 +62,18 @@ src/maxtext/tools/hlo/cost/feature_scope.cc
 src/maxtext/tools/hlo/bindings/pass_codec.cc
   h_44a71ae2c427b5 38-43
 src/maxtext/configs/types.py
-  h_44a71ae2c427b5 3082-3088,3135-3140,3176-3179,3192-3194
+  h_44a71ae2c427b5 3082-3088,3088,3135-3140,3176-3179,3192-3194
   h_44a71ae2c427b5 3141
   s_6684784ea9efbc::t_49f3142b7759ec 3082-3088,3088
   s_373ee26b3c9709::t_290a0633735e11 1972,3439-3441
   s_373ee26b3c9709::t_701782f8230ab2 3445
   s_89c701a292eeab::t_e139466535c5a6 3445
   s_89c701a292eeab::t_ebb3b89910308c 3445
+  s_373ee26b3c9709::t_6c205c67a39a15 1972,3439-3441
+  s_373ee26b3c9709::t_18c1a5fa5e0dae 1972,3439-3441
+  s_50d271453802b8::t_a35dfc4a8ffb18 1972,3439-3441
+  s_373ee26b3c9709::t_bf4ed767130d23 1972,3439-3441
+  s_373ee26b3c9709::t_e2d21a890f3c6d 3445,3445
 src/maxtext/tools/hlo/cost/feature_scope.h
   h_44a71ae2c427b5 46-54,65-69,104-107,110-111
   h_44a71ae2c427b5 70,81
@@ -120,6 +129,7 @@ tests/unit/hlo/placement_rebinding_probe.cc
   s_373ee26b3c9709::t_6b1aea87ead702 6-23,143-146,154,180-183,259,480-486,505,518-519,552-556,558-561,588,747-749,752-754,757,845-849,853
   h_44a71ae2c427b5 6-23,143-146,154,180-183,259,480-486,505,518-519,552-556,558-560,747-748,752-753,845-848
   s_373ee26b3c9709::t_35888508d2ebfa 561,588,749,754,757,849,853
+  s_373ee26b3c9709::t_c2716da689502a 477
 .github/workflows/loss_validation_ling3_plus_256chips_reusable.yml
   s_373ee26b3c9709::t_3bfcfe0849518d 60-63,453
   h_44a71ae2c427b5 60-63,453
@@ -135,6 +145,7 @@ docs/guides/plus_vl_256k_loss_guard.md
 scripts/ci/ling3_aot_suite.py
   s_328d9f0c74549c::t_6f841ae58349f0 368
   h_44a71ae2c427b5 368
+  s_9128c46ba57206::t_4b5b456afde7e8 122,781
 src/maxtext/tools/hlo/passes/memory_optimization/README.md
   s_9128c46ba57206::t_f43868e506d33a 57-62
   h_44a71ae2c427b5 57-61
@@ -166,6 +177,11 @@ tests/unit/pyconfig_test.py
 .github/workflows/ling3-tiny-vl-256k-gbs32.yml
   s_373ee26b3c9709::t_1fd5acebe5eba0 32,104
   s_373ee26b3c9709::t_33f99b9e877707 541
+  s_373ee26b3c9709::t_6e393ae5b83bf6 541
+  s_373ee26b3c9709::t_37c7df888dfb5c 541
+  s_373ee26b3c9709::t_60f3d3d4cf3279 541
+  s_373ee26b3c9709::t_cb58e2e594ae2e 541
+  s_373ee26b3c9709::t_230206a90d0974 541
 tests/unit/tiny_vl_ci_review_test.py
   s_373ee26b3c9709::t_ac74c7580c7380 327
   s_bf05fc6325b9a0::t_a1832b05ebe027 403
@@ -173,9 +189,11 @@ tests/unit/tiny_vl_ci_review_test.py
 src/maxtext/common/data_loader.py
   s_373ee26b3c9709::t_d64ea2fc7c6bb4 124
   s_46be787eb269e0::t_efd6c0b20359a6 90,92-96,99-102,105
+  s_373ee26b3c9709::t_ba8bfe4aa7a44f 124
 .github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
   s_373ee26b3c9709::t_ad39eb0781c1d6 370
   s_373ee26b3c9709::t_77b6bd056ceb1c 1,4-7,14,16,18,33,35-36,62,64,99,104,106,367,412,414-415,417,420-421,425,436,439-440,452,459,510
+  s_373ee26b3c9709::t_6960475bc81c5f 370
 src/maxtext/tools/hlo/passes/combine_dcn_all_reduce/combine_dcn_all_reduce.cc
   s_0e9fa4c8cce281::t_074071aa364031 381
 .github/workflows/build_tpu_pretrain_image.yml
@@ -203,15 +221,29 @@ tests/unit/hlo_ci/ling3_plus_vl_workflow_test.py
 src/maxtext/input_pipeline/antvl/ratio_dataset.py
   s_373ee26b3c9709::t_bf4ed767130d23 182
   s_373ee26b3c9709::t_290a0633735e11 182
+  s_373ee26b3c9709::t_18c1a5fa5e0dae 182
+  s_50d271453802b8::t_a35dfc4a8ffb18 182
 src/maxtext/input_pipeline/vl_data_processing.py
   s_373ee26b3c9709::t_290a0633735e11 1183
   h_44a71ae2c427b5 1918
   s_89c701a292eeab::t_3b6591d39e939a 1918
   s_89c701a292eeab::t_a7db93de442d90 1918
+  s_373ee26b3c9709::t_6c205c67a39a15 1183
+  s_373ee26b3c9709::t_18c1a5fa5e0dae 1183
+  s_50d271453802b8::t_a35dfc4a8ffb18 1183
+  s_373ee26b3c9709::t_bf4ed767130d23 1183
+  s_89c701a292eeab::t_bd3e978a2ee9d5 1918
+  s_89c701a292eeab::t_9e31aee175dcb8 1918
+  s_d06fb8c0fac291::t_94e82771413b5b 1918
+  s_d06fb8c0fac291::t_e0768a355b149a 1918
+  s_d06fb8c0fac291::t_f2f599f21de1c8 1918
 src/maxtext/tools/hlo/pipeline/construction.cc
   s_9128c46ba57206::t_ad1288efb245eb 987
+  h_44a71ae2c427b5 987
 src/maxtext/tools/hlo/pipeline/loops.cc
   h_44a71ae2c427b5 629
+  s_9128c46ba57206::t_30434583f0d4a5 629
+  s_9128c46ba57206::t_776095dad574ea 629
 src/maxtext/utils/vocabulary_tiling.py
   s_bf05fc6325b9a0::t_a1832b05ebe027 396
   s_89c701a292eeab::t_9bfb9d15dab21b 396
@@ -224,6 +256,28 @@ scripts/ci/ling3_plus_vl_256k_validation.py
   h_44a71ae2c427b5 129-130,152,157,198,313-315,337-339,343,415-417,437-439
 tests/unit/vl_256k_nightly_workflow_test.py
   h_44a71ae2c427b5 119-122,133-136
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.cc
+  h_44a71ae2c427b5 779
+src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
+  h_44a71ae2c427b5 912
+  h_44a71ae2c427b5 912
+tests/unit/hlo/hlo_dcn_admission_test.py
+  s_9128c46ba57206::t_c32285f938e655 208
+  s_9128c46ba57206::t_bec2e593d02821 208
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_planning.cc
+  s_328d9f0c74549c::t_cb4438d91e1825 591
+src/maxtext/tools/hlo/passes/execution/post_stage.cc
+  s_9128c46ba57206::t_1e0296351df0b3 53
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
+  s_9128c46ba57206::t_5e5256b6bdf80c 1586,1590
+tests/unit/hlo/collective_planning_probe.cc
+  s_328d9f0c74549c::t_9bd2a7a248a656 454
+tests/unit/hlo/hlo_collective_pre_planning_test.py
+  s_328d9f0c74549c::t_1dda9a859f865f 630
+src/maxtext/tools/hlo/ir/hlo_editor.cc
+  s_9128c46ba57206::t_33fdd83141da1c 1568
+src/maxtext/tools/hlo/pipeline/compiler.cc
+  s_9128c46ba57206::t_a401e862ce7a1c 422
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -231,6 +285,9 @@ tests/unit/vl_256k_nightly_workflow_test.py
   "base_commit_sha": "18cb41d01081c194cd061ef2357ad6a3cce6fb49",
   "prompts": {},
   "humans": {
+    "h_2210e1c7d72f1d": {
+      "author": "brightcoder01 <bright.gong@outlook.com>"
+    },
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
     }
@@ -316,6 +373,14 @@ tests/unit/vl_256k_nightly_workflow_test.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_5e86f4415e6769": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_5e86f4415e6769",
+        "model": "unknown"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_6684784ea9efbc": {
       "agent_id": {
         "tool": "codex",
@@ -396,6 +461,22 @@ tests/unit/vl_256k_nightly_workflow_test.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_a890620f91b134": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f40-b64a-7b51-8719-f0c0485d723a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    },
+    "s_b039c58f067d64": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b039c58f067d64",
+        "model": "unknown"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_bf05fc6325b9a0": {
       "agent_id": {
         "tool": "codex",
@@ -419,6 +500,22 @@ tests/unit/vl_256k_nightly_workflow_test.py
         "model": "unknown"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_e02c28248b9b11": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fe1c-94df-7e70-b973-68af4983d118",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
     },
     "s_f616f0a82a2045": {
       "agent_id": {

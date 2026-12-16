@@ -1,0 +1,48 @@
+scripts/submit/v2/cli.py
+  s_86541acb3813ec::t_d7c88538b7e8f0 116
+  s_86541acb3813ec::t_5d4389755252d8 105-115,119,129,135
+  s_86541acb3813ec::t_e086d9032d32ab 104,120-124
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_22a42f267d4a3d 30-31,781,791-794,803-807,809,814-818
+  s_86541acb3813ec::t_444522a082353c 957-959,967-968,970-971,982-983,985-986,988-990,992,999,1011-1014
+  s_86541acb3813ec::t_e086d9032d32ab 29,808
+  s_86541acb3813ec::t_648a0e0cb4b04a 795-802,810-813,960-966,969,972-981,984,987,991,993-998,1000-1010
+tests/unit/ling3_plus_vl_aot_wait_test.py
+  s_86541acb3813ec::t_22a42f267d4a3d 12-14,113-121,124-154,156-165
+  s_86541acb3813ec::t_0607bfd79aedb5 122-123,155,166-167
+.github/workflows/aot_compile_ling3_reusable.yml
+  s_86541acb3813ec::t_5d4389755252d8 551,553-555
+  s_86541acb3813ec::t_c491713c42f965 545-550,556-565,585
+tests/unit/submit_v2_test.py
+  s_86541acb3813ec::t_22a42f267d4a3d 77-89
+  s_86541acb3813ec::t_e086d9032d32ab 90-95
+  s_86541acb3813ec::t_5d4389755252d8 96-105,107-113,205
+  s_86541acb3813ec::t_f36d56b9639a25 106
+scripts/submit/v2/ling_loss_validation.py
+  s_86541acb3813ec::t_5d4389755252d8 157-158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "30dc8641907735355ebd5f70907784e44567b2ad",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_22a42f267d4a3d": 13,
+    "t_444522a082353c": 13,
+    "t_5d4389755252d8": 13,
+    "t_648a0e0cb4b04a": 13,
+    "t_c491713c42f965": 13,
+    "t_d7c88538b7e8f0": 13,
+    "t_e086d9032d32ab": 13
+  }
+}

@@ -1,0 +1,20 @@
+tests/unit/lazy_bin_index_preparation_test.py
+  s_fd03d83f7e835d::t_2730e69348e5a0 301
+  s_fd03d83f7e835d::t_43f6e0e2977687 299-300,302,305,308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1a93dc06aea640d20bde6f8d13ba94b593d2955a",
+  "prompts": {},
+  "sessions": {
+    "s_fd03d83f7e835d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a6-32da-7e70-8e64-52dd5ffcf34b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

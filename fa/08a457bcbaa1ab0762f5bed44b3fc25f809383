@@ -1,12 +1,22 @@
 src/maxtext/tools/hlo/pipeline/construction.cc
   s_9128c46ba57206::t_ad1288efb245eb 700
+  h_44a71ae2c427b5 700
 src/maxtext/tools/hlo/passes/collective_pipeline/collective_pipeline.cc
   h_44a71ae2c427b5 1288,1289
   s_328d9f0c74549c::t_c47fe796505413 1288,1289
+  s_328d9f0c74549c::t_22cc49b5f77683 1288,1289
 src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
   s_9128c46ba57206::t_bff11c0d70c7b1 862-864,869
+  h_44a71ae2c427b5 862-863
+  s_9128c46ba57206::t_ce8e63d462c36f 864,869
 src/maxtext/tools/hlo/pipeline/loops.cc
   h_44a71ae2c427b5 578
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_89c701a292eeab::t_bd3e978a2ee9d5 1918
+  s_89c701a292eeab::t_9e31aee175dcb8 1918
+  s_d06fb8c0fac291::t_94e82771413b5b 1918
+  s_d06fb8c0fac291::t_e0768a355b149a 1918
+  s_d06fb8c0fac291::t_f2f599f21de1c8 1918
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -64,6 +74,14 @@ src/maxtext/tools/hlo/pipeline/loops.cc
         "tool": "codex",
         "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
         "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

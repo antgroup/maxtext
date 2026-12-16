@@ -832,6 +832,11 @@ src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
   "git_ai_version": "1.7.5",
   "base_commit_sha": "3f7a5401cc1a33e4938751b7429ee596afea668c",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_1087f843131e43": {
       "agent_id": {
