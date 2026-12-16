@@ -1,8 +1,9 @@
 tests/unit/hlo/hlo_tc_fallback_microbench_test.py
-  s_89c701a292eeab::t_cc274c7ce6815f 15-16,27-29
+  s_89c701a292eeab::t_f93839b77308e4 27
+  s_89c701a292eeab::t_cc274c7ce6815f 15-16,28-29
   s_89c701a292eeab::t_72bba604fe683c 19
-  s_89c701a292eeab::t_f93839b77308e4 26
-  s_89c701a292eeab::t_4f5d30c4ce0b01 30-32
+  s_89c701a292eeab::t_530cee5327e279 26
+  s_89c701a292eeab::t_f40eb26a2c7704 30-32
 ---
 {
   "schema_version": "authorship/3.0.0",
