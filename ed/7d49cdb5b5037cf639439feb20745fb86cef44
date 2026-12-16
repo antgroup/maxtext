@@ -1,20 +1,20 @@
-tests/unit/tiny_vl_ci_review_test.py
-  s_89c701a292eeab::t_231021d4583b39 33-39,42,61-62,70,87-90,97,99-101,103-104,116-119,122-127,131-137,175,185,191,607-642
-tests/unit/ling3_tiny_vl_256k_accuracy_test.py
-  s_89c701a292eeab::t_a29191df46b52f 52-75,502-504
-.github/workflows/ling3-tiny-vl-256k-gbs32.yml
-  s_89c701a292eeab::t_7fb984281c9866 2,13-36,76,107-130,220-226,233,235-239,280,292,298-302,325,367-370,389,391-395,412,440-446,482-485,487,507-508,514,542-574,663-674,676,680,682-685,688-693,695-704,707-719,721-723,726,729,732-737,739,742-757,889-896,1013,1015
 tests/unit/tiny_vl_compact_workflow_test.py
   s_89c701a292eeab::t_d26a7de1819d92 167-172,188-204
-  s_89c701a292eeab::t_bfbd780bc42323 205
-scripts/submit/k8s_templates.py
-  s_89c701a292eeab::t_b7be08ae7061bf 1015-1016
-scripts/pretrain_ling3_tiny_vl.sh
-  s_89c701a292eeab::t_0603626b6a8dc6 708-711
+  s_89c701a292eeab::t_1f2658f6be0d92 205
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_89c701a292eeab::t_a29191df46b52f 52-75,502-504
+tests/unit/tiny_vl_ci_review_test.py
+  s_89c701a292eeab::t_231021d4583b39 33-39,42,61-62,70,87-90,97,99-101,103-104,116-119,122-127,131-137,175,185,191,607-642
 tests/unit/submit_dynamic_slicing_test.py
   s_89c701a292eeab::t_fafb9144286917 129-138
 scripts/submit/tiny_vl_profile.py
   s_89c701a292eeab::t_a4598666677deb 48-55,58-59,66-79,86-96,99
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_89c701a292eeab::t_7fb984281c9866 2,13-36,76,107-130,220-226,233,235-239,280,292,298-302,325,367-370,389,391-395,412,440-446,482-485,487,507-508,514,542-574,663-674,676,680,682-685,688-693,695-704,707-719,721-723,726,729,732-737,739,742-757,889-896,1013,1015
+scripts/submit/k8s_templates.py
+  s_89c701a292eeab::t_b7be08ae7061bf 1015-1016
+scripts/pretrain_ling3_tiny_vl.sh
+  s_89c701a292eeab::t_0603626b6a8dc6 708-711
 scripts/submit/presets.py
   s_89c701a292eeab::t_2418eff1c2d03f 603
 ---
