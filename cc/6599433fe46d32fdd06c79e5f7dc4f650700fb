@@ -1,0 +1,65 @@
+tests/unit/lazy_bin_index_preparation_test.py
+  s_80810cbfd622e3::t_6855feb3518bcc 856,877-886,945,1136
+  s_80810cbfd622e3::t_49917aabc662ef 4,813,859
+  s_80810cbfd622e3::t_54be7900498d97 19,797-812,814-855,857-858,860-876,887-944,946-956
+  s_80810cbfd622e3::t_a01b27190de1d1 240,715,718,748,752,755,1138,1170,1173,1185,1199,1205,1239,1279
+  s_80810cbfd622e3::t_f9737be3a3cc30 285,634,714,719,754,757,778,996,998,1002-1004,1009,1131-1132,1137,1139-1141,1144-1146,1206,1278,1300
+  s_80810cbfd622e3::t_159db8947ca2db 161,338,396,635,638,664,723,751,1091,1134
+  s_80810cbfd622e3::t_10768fd3b6d7bd 957-958
+docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
+  s_80810cbfd622e3::t_b0eec6520b211e 160,172,189-192,230-245,247-262
+  s_80810cbfd622e3::t_49917aabc662ef 246
+src/maxtext/configs/base.yml
+  s_80810cbfd622e3::t_3d6498d8a7622a 843
+src/maxtext/configs/types.py
+  s_80810cbfd622e3::t_88e7d2109ec16b 2634
+src/maxtext/input_pipeline/_lazy_datasource.py
+  s_d06fb8c0fac291::t_d6718ca26b38f0 28,571,575,810,845,847,960,977,984,1059,1066-1068
+src/maxtext/input_pipeline/antvl/checkpoint_contract.py
+  s_d06fb8c0fac291::t_d76949a7ad7d8c 141
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_d06fb8c0fac291::t_52622d1c6b21b1 166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cc6599433fe46d32fdd06c79e5f7dc4f650700fb",
+  "prompts": {},
+  "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_159db8947ca2db": 14,
+    "t_2096b370baadd6": 14,
+    "t_42d0391bc2d414": 13,
+    "t_49917aabc662ef": 14,
+    "t_54be7900498d97": 14,
+    "t_6855feb3518bcc": 14,
+    "t_98ef7bd4a49c10": 11,
+    "t_9a6863a95c2ea8": 14,
+    "t_a01b27190de1d1": 14,
+    "t_acff016ffe7dc4": 14,
+    "t_b0eec6520b211e": 14,
+    "t_bbe92914141419": 14,
+    "t_c3d8f3fdb69740": 10,
+    "t_cbcd7aa499c6f8": 11,
+    "t_d00151acc761e5": 13,
+    "t_d89560626f64ba": 11,
+    "t_f9737be3a3cc30": 11
+  }
+}
