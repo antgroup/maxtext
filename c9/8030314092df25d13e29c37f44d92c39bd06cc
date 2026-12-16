@@ -19,6 +19,11 @@ src/maxtext/tools/hlo/scheduling/resource_fences.h
   "git_ai_version": "1.7.8",
   "base_commit_sha": "c98030314092df25d13e29c37f44d92c39bd06cc",
   "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
   "sessions": {
     "s_63191f702b6357": {
       "agent_id": {
@@ -28,11 +33,27 @@ src/maxtext/tools/hlo/scheduling/resource_fences.h
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_89c701a292eeab": {
       "agent_id": {
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

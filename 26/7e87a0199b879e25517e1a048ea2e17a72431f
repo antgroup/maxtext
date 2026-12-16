@@ -1,0 +1,26 @@
+tests/unit/ling3_aot_suite_test.py
+  s_63191f702b6357::t_555ad5d4455ecf 136-137
+scripts/ci/ling3_aot_suite.py
+  s_63191f702b6357::t_555ad5d4455ecf 241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "267e87a0199b879e25517e1a048ea2e17a72431f",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_083fd990fce40f": 118,
+    "t_4ab8be94930ff6": 115,
+    "t_555ad5d4455ecf": 119
+  }
+}

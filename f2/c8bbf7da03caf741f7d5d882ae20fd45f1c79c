@@ -1,21 +1,21 @@
 src/maxtext/input_pipeline/_sft_loss_mask.py
-  s_d06fb8c0fac291::t_ed7d2da90f6ebb 275
+  s_d06fb8c0fac291::t_ed7d2da90f6ebb 265,275,283-293
   s_fd03d83f7e835d::t_5ea086180c0bb9 265,283-293
 src/maxtext/input_pipeline/antsft/dataset_preparation.py
-  s_d06fb8c0fac291::t_280f42aede998a 9,37-42
+  s_d06fb8c0fac291::t_280f42aede998a 9,37-42,37-45,144-147,274,276,288
   s_fd03d83f7e835d::t_11bba5bf08b46e 43-45,144-147,274,276,288
 tests/unit/lazy_bin_index_preparation_test.py
-  s_fd03d83f7e835d::t_ea3fba0222cf94 255-256,258-261,263-267,269-286,288-314
-  s_fd03d83f7e835d::t_1e05e70114dd29 257,262,268
-  s_fd03d83f7e835d::t_7cd9154fe36776 164-170
-  s_fd03d83f7e835d::t_37b53db3c58f17 287,317
+  s_fd03d83f7e835d::t_ea3fba0222cf94 248-249,251-254,255-256,256-260,258-261,262-279,263-267,269-286,281-321,288-314
+  s_fd03d83f7e835d::t_1e05e70114dd29 250,255,257,261,262,268
+  s_fd03d83f7e835d::t_7cd9154fe36776 154-170,164-170
+  s_fd03d83f7e835d::t_37b53db3c58f17 280,287,317,322
   s_fd03d83f7e835d::t_efa0800dbfe5ea 154-163
   s_fd03d83f7e835d::t_0f38ecf7992b34 248-254,315-316,318-322
 src/maxtext/input_pipeline/lazy_bin_index_preparation.py
-  s_d06fb8c0fac291::t_28c18fd4325127 146-147,157-163,165,172-173,182,194-196,202
+  s_d06fb8c0fac291::t_28c18fd4325127 70,111,146-147,157-163,165,172-173,182,194-196,202
   s_fd03d83f7e835d::t_b7eb8db5fab0e5 70,111
 tests/unit/antvl/dataset_checkpoint_config_test.py
-  s_fd03d83f7e835d::t_7cd9154fe36776 46-73
+  s_fd03d83f7e835d::t_7cd9154fe36776 46-73,46-75
   s_fd03d83f7e835d::t_8dd350ef90eea6 74-75
 src/maxtext/input_pipeline/antvl/checkpoint_contract.py
   s_fd03d83f7e835d::t_c4b0e4c7960d42 5-7,181,285-300,302,307-311

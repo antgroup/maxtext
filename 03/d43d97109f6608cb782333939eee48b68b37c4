@@ -3,7 +3,7 @@ src/maxtext/input_pipeline/antvl/checkpoint_contract.py
 tests/unit/sft/dataset_preparation_test.py
   s_fd03d83f7e835d::t_361284a8e0dd26 95-122,127,129-131,133
 src/maxtext/input_pipeline/antvl/ratio_dataset.py
-  s_fd03d83f7e835d::t_a1da12cd67b6d2 22,574,682-685
+  s_fd03d83f7e835d::t_a1da12cd67b6d2 22,574,682-685,682-686
   s_fd03d83f7e835d::t_ccef3635500686 686
 src/maxtext/input_pipeline/antvl/global_planner.py
   s_fd03d83f7e835d::t_afd38a3aeebe5f 135
@@ -12,7 +12,7 @@ tests/unit/antvl/nlp_sharing_test.py
 src/maxtext/input_pipeline/antvl/config.py
   s_fd03d83f7e835d::t_afcdbdefb22373 9,99-106,112
 tests/unit/lazy_bin_index_preparation_test.py
-  s_fd03d83f7e835d::t_e23fb15ed7cd9e 148-149
+  s_fd03d83f7e835d::t_e23fb15ed7cd9e 123-125,130,148-149
   s_fd03d83f7e835d::t_0e8e64138dff6b 123-125,130
 src/maxtext/input_pipeline/antsft/dataset_preparation.py
   s_fd03d83f7e835d::t_2b0d89ffca618a 37-55,59,162

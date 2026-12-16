@@ -2,7 +2,7 @@ tests/unit/lazy_bin_index_preparation_test.py
   s_fd03d83f7e835d::t_e8b7b74f3fb368 22,24-28
   s_fd03d83f7e835d::t_3fdff3329b1d4e 21,29-46
   s_fd03d83f7e835d::t_416bde7aa772a3 23
-  s_fd03d83f7e835d::t_1cab324a5b0c7b 47
+  s_fd03d83f7e835d::t_1cab324a5b0c7b 21-47,47
 src/maxtext/input_pipeline/lazy_bin_index_preparation.py
   s_fd03d83f7e835d::t_f781dade360193 326-327
 ---

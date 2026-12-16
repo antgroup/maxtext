@@ -1,0 +1,56 @@
+.github/ci/air-vl-csa-1m/README.md
+  s_5701b95c35c394::t_35444804478a9b 5-9
+tests/unit/plus_vl_sft_workflow_test.py
+  s_5701b95c35c394::t_e7be5caa1dd805 438
+tests/unit/submit_v2_test.py
+  s_5701b95c35c394::t_382c7cff9aaa6f 22,40,50,57-71
+  s_5701b95c35c394::t_9f8fa20b5e9178 72-73
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_5701b95c35c394::t_e7be5caa1dd805 121,194
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_5701b95c35c394::t_e7be5caa1dd805 124,161
+scripts/submit/v2/cli.py
+  s_5701b95c35c394::t_752cf4f5447805 257
+  s_5701b95c35c394::t_18ec9e82113810 60
+  s_5701b95c35c394::t_36bd43c209a5fd 61-62,65,74
+.github/workflows/loss_validation_ling3_tiny_vl_e768_reusable.yml
+  s_5701b95c35c394::t_e7be5caa1dd805 88
+.github/workflows/ling3-plus-vl-sft-validation.yml
+  s_5701b95c35c394::t_e7be5caa1dd805 184,193
+tests/unit/air_vl_csa_1m_workflow_test.py
+  s_5701b95c35c394::t_e502feaf558abf 128-137
+  s_5701b95c35c394::t_35444804478a9b 124-127
+.github/workflows/ling3-air-vl-csa-1m.yml
+  s_5701b95c35c394::t_20d719a58acc8d 19,80,83-85,99-100,128
+  s_5701b95c35c394::t_8b91ed3209f0be 73-79
+scripts/submit/v2/ling_loss_validation.py
+  s_5701b95c35c394::t_752cf4f5447805 111-114,131
+  s_5701b95c35c394::t_36bd43c209a5fd 115,132,138-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "505f6816472de9e07230f18d299081f9582f551b",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_18ec9e82113810": 69,
+    "t_20d719a58acc8d": 69,
+    "t_35444804478a9b": 69,
+    "t_36bd43c209a5fd": 69,
+    "t_382c7cff9aaa6f": 69,
+    "t_752cf4f5447805": 69,
+    "t_8b91ed3209f0be": 70,
+    "t_e502feaf558abf": 69,
+    "t_e7be5caa1dd805": 69
+  }
+}

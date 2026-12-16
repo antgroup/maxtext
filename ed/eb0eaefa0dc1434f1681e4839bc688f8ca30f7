@@ -4,10 +4,12 @@ tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_e401a06167200c 3-4,11-52
   s_373ee26b3c9709::t_a327a268be7acf 3-4,11-52
   s_373ee26b3c9709::t_7f6a8d975b7d77 3-4,11-52
+  s_373ee26b3c9709::t_b60c292e494afd 3-4,11-52
 tests/unit/vl_cost_balanced_placement_test.py
   s_373ee26b3c9709::t_699115601a1472 101
   s_373ee26b3c9709::t_18281f629f2487 101
   s_89c701a292eeab::t_c9e7acd9532096 101
+  s_89c701a292eeab::t_c3d601d26fc896 101
 ---
 {
   "schema_version": "authorship/3.0.0",

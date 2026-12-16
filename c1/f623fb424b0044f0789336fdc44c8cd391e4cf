@@ -1,0 +1,25 @@
+tests/unit/air_vl_csa_1m_workflow_test.py
+  s_5701b95c35c394::t_0acb14be522caa 111-113
+.github/ci/air-vl-csa-1m/vldata.yaml
+  s_5701b95c35c394::t_8bde67aef129d8 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c1f623fb424b0044f0789336fdc44c8cd391e4cf",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0acb14be522caa": 66,
+    "t_8bde67aef129d8": 66
+  }
+}

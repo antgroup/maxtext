@@ -1,15 +1,17 @@
 src/maxtext/input_pipeline/_lazy_datasource.py
   s_fd03d83f7e835d::t_8f4624993e63d3 423,431,449-450,486,804,815,986,998
 tests/unit/antvl/dataset_checkpoint_config_test.py
-  s_fd03d83f7e835d::t_45410a94165129 55-57
+  s_fd03d83f7e835d::t_45410a94165129 55-57,100
   s_fd03d83f7e835d::t_26024a55f0956e 100
 tests/unit/lazy_bin_index_preparation_test.py
-  s_fd03d83f7e835d::t_45410a94165129 168-175,217-218
+  s_fd03d83f7e835d::t_45410a94165129 154-155,168-175,168-177,217-218
   s_fd03d83f7e835d::t_66a447903fb41b 154-155,176-177
 src/maxtext/input_pipeline/antvl/checkpoint_contract.py
   s_fd03d83f7e835d::t_f1129ae1c9da74 304-315
+  s_fd03d83f7e835d::t_4683e77bf657c2 304-315
 src/maxtext/input_pipeline/antvl/nlp_dataset.py
   s_fd03d83f7e835d::t_ccdcdf694ea688 120-121,149
+  s_fd03d83f7e835d::t_e3217dcd8edc57 120-121,149
 ---
 {
   "schema_version": "authorship/3.0.0",

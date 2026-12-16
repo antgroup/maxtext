@@ -1,10 +1,12 @@
 src/maxtext/configs/base.yml
   h_44a71ae2c427b5 1420
   s_89c701a292eeab::t_cf02a86c96cc1f 1420
+  s_d06fb8c0fac291::t_8576c02843af22 1420
 src/maxtext/configs/types.py
   h_44a71ae2c427b5 3754-3759
   s_6684784ea9efbc::t_9fd52cd6159e2f 3754-3759
   s_d06fb8c0fac291::t_a8d442564c48fd 3754-3759
+  s_d06fb8c0fac291::t_da9ca3ce59eca7 3754-3759
 src/maxtext/input_pipeline/vl_row_placement.py
   h_44a71ae2c427b5 16-18,21,55,73-74,87,362-366,368,386-390,431,442,444,446,451,455-456,463,470-472,474-476,481,483-485,489-492,495,499,501,504-506,525,544,550-552,554,559-566,569-571,574-602,629,631,633-637,651-656,658-664,666-668,675-676,679-687,689,691-692,697-699,705,707-711,715,719-801,824,831,846-851,997-1001
 tests/unit/vl_collation_group_placement_test.py
@@ -13,6 +15,8 @@ tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_5c05a702414bcd 5,170-256
   s_373ee26b3c9709::t_d2e3ff2a761820 1,6,82-169
   s_373ee26b3c9709::t_9dfd9b0914fcef 5,170-256
+  s_373ee26b3c9709::t_c588758a770792 1,6,82-169
+  s_373ee26b3c9709::t_d5f407cbef7231 5,170-256
 tests/unit/vl_global_placement_test.py
   h_44a71ae2c427b5 92,101-102,104,107-114,159-160,163-166
 tools/antvl/vl_packing_replay.py
