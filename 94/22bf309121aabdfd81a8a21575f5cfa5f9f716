@@ -3,6 +3,7 @@ src/maxtext/input_pipeline/vl_row_placement.py
   s_89c701a292eeab::t_b4d3ac1bfc51d9 243,543,642-643
   s_89c701a292eeab::t_980a7beb379136 243,543,642-643
   s_89c701a292eeab::t_cfe4419cb930ae 243,543,642-643
+  s_89c701a292eeab::t_081c59e03febfd 243,543,642-643
 src/maxtext/input_pipeline/antvl/global_planner.py
   h_44a71ae2c427b5 323,329
   s_373ee26b3c9709::t_69e16c44e447af 325,327-328
