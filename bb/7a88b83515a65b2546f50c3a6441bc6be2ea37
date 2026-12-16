@@ -1,13 +1,17 @@
 tests/unit/antvl/planner_placement_test.py
   s_373ee26b3c9709::t_b3d86a03a7d949 20,55,113-128
   s_373ee26b3c9709::t_294fbe148de32a 20,55,113-128
+  s_373ee26b3c9709::t_683291dce15fe1 20,55,113-128
 tests/unit/vl_cost_balanced_placement_test.py
   s_373ee26b3c9709::t_2f8c94c543f1dd 11,54-106
   s_89c701a292eeab::t_4cc03e0af3bd15 11,54-106
+  s_89c701a292eeab::t_1f770d3c35c7d7 11,54-106
 src/maxtext/input_pipeline/antvl/global_planner.py
   s_d06fb8c0fac291::t_a5581112c55a7b 302,322,345
+  s_d06fb8c0fac291::t_5392d68a4887fe 302,322,345
 src/maxtext/input_pipeline/vl_data_processing.py
   s_d06fb8c0fac291::t_8a8df9913c15e9 1446-1454,1469,1489,1497
+  s_d06fb8c0fac291::t_39dd5c212eb4fb 1446-1454,1469,1489,1497
 ---
 {
   "schema_version": "authorship/3.0.0",

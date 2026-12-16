@@ -1,9 +1,9 @@
 src/maxtext/checkpoint_conversion/utils/hf_shape.py
-  s_89c701a292eeab::t_4f1bb2c75adb87 1352-1368
+  s_89c701a292eeab::t_62ab4e9fd69392 1352-1368
 src/maxtext/checkpoint_conversion/utils/param_mapping.py
-  s_89c701a292eeab::t_535cece88f0dee 54-55,3533-3541,3598-3623
+  s_89c701a292eeab::t_f029f5c1866e95 54-55,3533-3541,3598-3623
 tests/unit/ling3_checkpoint_conversion_test.py
-  s_89c701a292eeab::t_6f5bf8b391ff7c 51-97
+  s_89c701a292eeab::t_b64ca1ec6c317e 51-97
 ---
 {
   "schema_version": "authorship/3.0.0",

@@ -1,0 +1,23 @@
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  s_63191f702b6357::t_5abb4669ff5a35 1504-1512,1561-1569,1577-1585,1592-1601,1603-1607,1631-1640
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a2db33ad8ac6f6d7dc80eb243e00da8991533bbd",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5abb4669ff5a35": 115,
+    "t_fa98f6857c379b": 115
+  }
+}

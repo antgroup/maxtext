@@ -1,0 +1,55 @@
+src/maxtext/tools/hlo/verification/theorems.py
+  s_d06fb8c0fac291::t_5d7618d53a3d3d 557-570,596
+  s_d06fb8c0fac291::t_f0df262a101816 611-624
+  s_d06fb8c0fac291::t_1d35fbc0963c48 744,748,754-755
+  s_d06fb8c0fac291::t_40208f8016b0ab 632,634-635
+  s_d06fb8c0fac291::t_9358ae6713c32c 625-626
+src/maxtext/tools/hlo/verification/engine.py
+  s_d06fb8c0fac291::t_d0bc4057032c64 982-986
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_d06fb8c0fac291::t_a6c4040d975008 4814-4848
+  s_d06fb8c0fac291::t_c8102caf6dddc3 1779
+  s_d06fb8c0fac291::t_aafe95bc5b538b 1781,1799-1800,4031-4033,4037-4040
+  s_d06fb8c0fac291::t_a69e9359153e1e 20-38,48,3923-4017,4350-4351,4366-4374,4384,4388-4394,4605-4689,4849-4850,4861-4864,4875-4889
+  s_d06fb8c0fac291::t_ea8307a2a9978e 1780,1782-1798,1801
+  s_d06fb8c0fac291::t_00c5dcfca8b511 532-533,3405-3453
+  s_d06fb8c0fac291::t_f404d67c3aad3b 514-531,534-563,1767-1778
+  s_d06fb8c0fac291::t_85eabbf9133664 3900-3922
+  s_d06fb8c0fac291::t_5c4c7602b82189 1802,3454
+src/maxtext/tools/hlo/verification/tensor_rules.py
+  s_d06fb8c0fac291::t_2e0a39cc56fec4 974-975,1014-1016
+  s_d06fb8c0fac291::t_5d7618d53a3d3d 13,951-973,976-1013
+  s_d06fb8c0fac291::t_3c5c43dd107cf9 1017-1018
+src/maxtext/tools/hlo/verification/values.py
+  s_d06fb8c0fac291::t_16d5562329fdee 1249,1263-1265,1312-1313,1315-1318,1320-1324,1352-1356
+  s_d06fb8c0fac291::t_2dfb8e0b1bffef 927-940,1373,1383
+  s_d06fb8c0fac291::t_04cad92fce97a9 52-54
+  s_d06fb8c0fac291::t_a3b1d4bf16fb5d 1314,1319
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_d06fb8c0fac291::t_5a6871714c6e29 2125-2129
+  s_d06fb8c0fac291::t_6f1241b62955c0 31,1706-1766,1789
+  s_d06fb8c0fac291::t_016a0307520158 1585-1587
+  s_d06fb8c0fac291::t_22d54043ce2b6e 1553-1584
+  s_d06fb8c0fac291::t_91ffdd13b5a806 765-770,776-784,1506-1515,1523,1531
+  s_d06fb8c0fac291::t_aae4e7cb38988e 1588-1589
+src/maxtext/tools/hlo/verification/theorem_registry.py
+  s_d06fb8c0fac291::t_f56b6a23eb3659 156-157
+  s_d06fb8c0fac291::t_f0df262a101816 177-180
+  s_d06fb8c0fac291::t_5d7618d53a3d3d 174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bc9bc87013e3ea49195c09193f2c311dae3d93e6",
+  "prompts": {},
+  "sessions": {
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

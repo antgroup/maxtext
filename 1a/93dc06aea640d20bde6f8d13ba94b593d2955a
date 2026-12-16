@@ -1,9 +1,10 @@
 tests/unit/lazy_bin_index_preparation_test.py
-  s_fd03d83f7e835d::t_2730e69348e5a0 299-302,305,308
+  s_fd03d83f7e835d::t_2730e69348e5a0 299-302,301,305,308
+  s_fd03d83f7e835d::t_43f6e0e2977687 299-300,302,305,308
 ---
 {
   "schema_version": "authorship/3.0.0",
-  "git_ai_version": "1.7.8",
+  "git_ai_version": "1.7.9",
   "base_commit_sha": "1a93dc06aea640d20bde6f8d13ba94b593d2955a",
   "prompts": {},
   "sessions": {
@@ -15,9 +16,5 @@ tests/unit/lazy_bin_index_preparation_test.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
-  },
-  "trace_turns": {
-    "t_2013addedcedc3": 44,
-    "t_2730e69348e5a0": 48
   }
 }
