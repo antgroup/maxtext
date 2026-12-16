@@ -1,9 +1,9 @@
 src/maxtext/kernels/megablox/ops.py
-  s_8b422c7b5ec691::t_1a7e586f1eae81 472-475
+  s_8b422c7b5ec691::t_88a59aa9622998 472-475
 src/maxtext/layers/moe.py
-  s_8b422c7b5ec691::t_926a76e9e40425 190,192-196,209-215,1749
+  s_8b422c7b5ec691::t_74fa384612e590 190,192-196,209-215,1749
 tests/unit/moe_test.py
-  s_8b422c7b5ec691::t_01c614bbef7886 1877,1941,1961,1965-1966,1983,2015
+  s_8b422c7b5ec691::t_39b7479d3969ba 1877,1941,1961,1965-1966,1983,2015
 ---
 {
   "schema_version": "authorship/3.0.0",
