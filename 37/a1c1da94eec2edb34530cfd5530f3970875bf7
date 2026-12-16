@@ -5,13 +5,44 @@
   "base_commit_sha": "37a1c1da94eec2edb34530cfd5530f3970875bf7",
   "prompts": {},
   "sessions": {
-    "s_63191f702b6357": {
+    "s_d06fb8c0fac291": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
         "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
+  },
+  "trace_turns": {
+    "t_026ce8387ff0b4": 66,
+    "t_1590b9bb952e08": 66,
+    "t_160132134f6163": 66,
+    "t_2093423ec8a1fb": 66,
+    "t_2dddbea7b75f73": 66,
+    "t_32f2327b293d28": 66,
+    "t_3aaff29d6ed256": 66,
+    "t_5018b0d7c446a3": 66,
+    "t_53686b9fa0269f": 66,
+    "t_59c2a1df882571": 66,
+    "t_5c1ab0ad8cf7db": 66,
+    "t_6ad1be7cf6abba": 66,
+    "t_6e4b602ad159f6": 66,
+    "t_738bc4e761c090": 66,
+    "t_7fa28207aa4c4c": 66,
+    "t_846cc5e7f56705": 66,
+    "t_8ea2034603617a": 66,
+    "t_9b3bad035ea0f6": 66,
+    "t_b15714f607cf39": 66,
+    "t_b50bb423c76530": 66,
+    "t_b6050f59cbe2d1": 66,
+    "t_bb82af4d0cdac7": 66,
+    "t_c037fa671d3673": 66,
+    "t_c84e031a74e12f": 66,
+    "t_ceec2b0ba6e37c": 66,
+    "t_d13f0a476c206f": 66,
+    "t_d6c1aaabad4fe6": 66,
+    "t_ee6c21d6861ed6": 66,
+    "t_fcd406b503b50e": 66
   }
 }
