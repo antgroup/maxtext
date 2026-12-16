@@ -1,0 +1,25 @@
+tests/unit/mdata_keys_test.py
+  s_5701b95c35c394::t_2e53203112f2b3 103-104
+scripts/ci/mdata_keys.py
+  s_5701b95c35c394::t_8043996f21a7c3 219-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "22f085507346c6396de6a117b470a6c24033a3bf",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2e53203112f2b3": 84,
+    "t_8043996f21a7c3": 84
+  }
+}

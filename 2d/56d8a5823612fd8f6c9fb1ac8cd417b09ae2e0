@@ -1,0 +1,41 @@
+tests/unit/antvl/nlp_sharing_test.py
+  s_80810cbfd622e3::t_3bfcd6b5a31158 103-149
+tests/unit/lazy_bin_index_preparation_test.py
+  s_80810cbfd622e3::t_36c7c6a7a9728f 588
+  s_80810cbfd622e3::t_ead25a080dd403 593-614
+  s_80810cbfd622e3::t_15d2d7e9d9e3bb 1317-1318,1327-1328
+  s_80810cbfd622e3::t_2e5e038f63b3cf 516-521,523,533,539-565,567-568,570-587,589-590
+  s_80810cbfd622e3::t_5466684481ad1d 566,569
+  s_80810cbfd622e3::t_55ef09c031ee67 591-592
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  s_80810cbfd622e3::t_dcbaf66c4c3f23 33,340-341,347,373,385-433,436-438,465-466,540-541,559-561
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2d56d8a5823612fd8f6c9fb1ac8cd417b09ae2e0",
+  "prompts": {},
+  "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_15d2d7e9d9e3bb": 38,
+    "t_280fa5565f85bd": 38,
+    "t_2e5e038f63b3cf": 38,
+    "t_36c7c6a7a9728f": 38,
+    "t_3bfcd6b5a31158": 38,
+    "t_5466684481ad1d": 38,
+    "t_931d9749820151": 38,
+    "t_99fa65e23e1e18": 38,
+    "t_b9de6e854eefed": 38,
+    "t_cd2a2783b1a0dd": 38,
+    "t_ead25a080dd403": 38
+  }
+}
