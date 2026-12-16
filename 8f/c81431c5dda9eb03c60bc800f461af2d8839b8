@@ -24,6 +24,7 @@ src/maxtext/input_pipeline/vl_row_placement.py
   s_89c701a292eeab::t_b4d3ac1bfc51d9 238,536,635-636
   s_89c701a292eeab::t_980a7beb379136 238,536,635-636
   s_89c701a292eeab::t_cfe4419cb930ae 238,536,635-636
+  s_89c701a292eeab::t_081c59e03febfd 238,536,635-636
 src/maxtext/input_pipeline/antvl/global_planner.py
   h_44a71ae2c427b5 309
   s_89c701a292eeab::t_b8878c89364832 139,162,309,313,314-320,321-322
