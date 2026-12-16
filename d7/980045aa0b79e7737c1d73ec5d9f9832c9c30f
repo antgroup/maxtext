@@ -1,0 +1,26 @@
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_ba97c9820753c5 1134-1149,1151,1153-1159,1162,1165-1179,1181-1198
+tests/unit/ling3_plus_vl_aot_wait_test.py
+  s_86541acb3813ec::t_ba97c9820753c5 124,139,143-145,172-174,178-181
+.github/workflows/aot_compile_ling3_reusable.yml
+  s_86541acb3813ec::t_b5b6796f40f908 554,716
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d7980045aa0b79e7737c1d73ec5d9f9832c9c30f",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_ba97c9820753c5": 20
+  }
+}

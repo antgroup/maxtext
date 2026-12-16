@@ -1,15 +1,11 @@
-scripts/submit/v2/loss_validation_tpu_worker.sh
-  s_d2d4ecf2d242f7::t_cd71a798ba8160 6-29,51-75,98,104-106
-tests/unit/tiny_vl_gbs1024_loss_check_test.py
-  s_d2d4ecf2d242f7::t_cd71a798ba8160 765
-  s_d2d4ecf2d242f7::t_1193050ae69b67 225-231
-  s_d2d4ecf2d242f7::t_a38738f0886685 189-190,201-202,212-214,216-219,237-240
-  s_d2d4ecf2d242f7::t_ba1c98da5cfea3 191-200,203-211,215,220-224,232-236,241-242
-tests/unit/submit_v2_test.py
-  s_d2d4ecf2d242f7::t_ba1c98da5cfea3 71-93
 scripts/submit/v2/ling_loss_validation.py
-  s_d2d4ecf2d242f7::t_cd71a798ba8160 139,141-145
-  s_d2d4ecf2d242f7::t_a38738f0886685 140
+  s_d2d4ecf2d242f7::t_7defd58ee5552c 139-145
+scripts/submit/v2/loss_validation_tpu_worker.sh
+  s_d2d4ecf2d242f7::t_9667db38820314 6-29,51-75,98,104-106
+tests/unit/submit_v2_test.py
+  s_d2d4ecf2d242f7::t_551a7b49775f8a 71-93
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_d2d4ecf2d242f7::t_edac4601467020 189-242,765
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -23,13 +19,7 @@ scripts/submit/v2/ling_loss_validation.py
         "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
         "model": "gpt-6.3-astra"
       },
-      "human_author": "mingliang.gml <mingliang.gml@antgroup.com>"
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
     }
-  },
-  "trace_turns": {
-    "t_1193050ae69b67": 8,
-    "t_a38738f0886685": 8,
-    "t_ba1c98da5cfea3": 8,
-    "t_cd71a798ba8160": 8
   }
 }
