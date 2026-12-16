@@ -1,9 +1,9 @@
 .github/actions/prepare-e768-validation/action.yml
-  s_b45be735f17d1c::t_82ab8f381cf641 47-61
+  s_b45be735f17d1c::t_dcdbb6ccfc3684 47-61
 .github/ci/ling3-tiny-vl-e768-loss-validation-64chips.yml
-  s_b45be735f17d1c::t_7f38f2f89b4b84 1-11
+  s_b45be735f17d1c::t_f8b698c2ba98fa 1-11
 .github/workflows/loss_validation_ling3_tiny_vl_e768_64chips_nightly.yml
-  s_b45be735f17d1c::t_cec596704bac04 1-21
+  s_b45be735f17d1c::t_47a998104f512c 1-21
 ---
 {
   "schema_version": "authorship/3.0.0",
