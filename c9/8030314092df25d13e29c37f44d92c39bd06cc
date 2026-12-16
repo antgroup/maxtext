@@ -27,6 +27,14 @@ src/maxtext/tools/hlo/scheduling/resource_fences.h
         "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   },
   "trace_turns": {
