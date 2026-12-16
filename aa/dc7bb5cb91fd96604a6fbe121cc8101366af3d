@@ -1,0 +1,46 @@
+tests/unit/compare_loss_test.py
+  s_03dc5d4b63cbd1::t_f473feaa86ebd4 34,68-69,84-104
+scripts/compare_loss.py
+  s_03dc5d4b63cbd1::t_a84a15223f8260 166,434,456,484
+  s_03dc5d4b63cbd1::t_f473feaa86ebd4 11,16-17,139-145,148-149,154,158-165,167,169,259-265,281,286-287,419-420,430,433,439,450,459,461,463,465,478,487,489,491,493,530,562,564-565
+scripts/submit/v2/ling_loss_validation.py
+  s_03dc5d4b63cbd1::t_f473feaa86ebd4 177-178,258
+tests/unit/tiny_vl_checkpoint_defaults_test.py
+  s_03dc5d4b63cbd1::t_6c37e1a78e0bfc 15
+  s_03dc5d4b63cbd1::t_3f48ff5a2725c0 45,67
+tests/unit/tiny_vl_fp8_submit_test.py
+  s_03dc5d4b63cbd1::t_5cb334d9d62b7c 190,335,367
+  s_03dc5d4b63cbd1::t_3f48ff5a2725c0 1-11,19-24,26-27,31-33,75-77,104-105,175-177,182-188,191-196,198-200,223-225,237-239,243-245,271-273,282-284,322-334,336-341,353-357,362-363,365-366,368,374-377
+  s_03dc5d4b63cbd1::t_a84a15223f8260 12-18,25,28-30,34-74,78-103,106-174,178-181,189,197,201-222,226-236,240-242,246-270,274-281,285-321,342-352,358-361,364,369-373,378-387
+.github/ci/experiments/README.md
+  s_03dc5d4b63cbd1::t_34c2f37bbd60e2 49-60
+  s_03dc5d4b63cbd1::t_3948989d654924 61
+.github/ci/experiments/ling3_tiny_vl_8k_4chips_fp8.yaml
+  s_03dc5d4b63cbd1::t_f473feaa86ebd4 1-154
+.github/workflows/ling3-tiny-vl-fp8-singlehost.yml
+  s_03dc5d4b63cbd1::t_3f48ff5a2725c0 24,26,28,43-157,159-182,184-224
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_03dc5d4b63cbd1::t_f473feaa86ebd4 225-229,245-248,1033,1057-1059,1277,1286,1328-1330,1358-1368,1395-1396,1422,1450-1452,1509,1576-1589
+  s_03dc5d4b63cbd1::t_90e84656180167 1590
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "aadc7bb5cb91fd96604a6fbe121cc8101366af3d",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3f48ff5a2725c0": 36,
+    "t_a84a15223f8260": 36,
+    "t_f473feaa86ebd4": 36
+  }
+}
