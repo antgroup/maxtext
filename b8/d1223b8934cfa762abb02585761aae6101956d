@@ -1,0 +1,45 @@
+.github/workflows/ling3-air-vl-csa-1m.yml
+  s_5701b95c35c394::t_db4d11751f3d92 27-30,38,79,83-86,208
+tests/unit/host_cpu_sharding_test.py
+  s_5701b95c35c394::t_db4d11751f3d92 79,90
+scripts/compare_loss.py
+  s_5701b95c35c394::t_cc97ed5441309c 65-83,97,105,116,119,122-126,145-146
+tests/unit/air_vl_csa_1m_workflow_test.py
+  s_5701b95c35c394::t_9208d76692826e 40-44,160-163
+  s_5701b95c35c394::t_3844a2216f4dbb 38-39,45-46,140,183,188-200,212-214
+  s_5701b95c35c394::t_3d074a97f7a1cc 52-57,64,120-121,136,141-148,150-155,157,166-172,187,201-211,215,221-237,267-270
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_5701b95c35c394::t_ef2dadabfe5fcd 1074,1079-1084,1086-1090,1093,1137
+.github/ci/air-vl-csa-1m/README.md
+  s_5701b95c35c394::t_70ced2390ccaeb 7,19-23
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_5701b95c35c394::t_bfaf446cbe093b 250,364-365,385
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b8d1223b8934cfa762abb02585761aae6101956d",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1984d8fbf7a216": 73,
+    "t_3844a2216f4dbb": 73,
+    "t_3d074a97f7a1cc": 73,
+    "t_70ced2390ccaeb": 73,
+    "t_7a3f52d1f0ae6a": 73,
+    "t_9208d76692826e": 73,
+    "t_97854f8f42d5a8": 73,
+    "t_cc97ed5441309c": 73,
+    "t_db4d11751f3d92": 73,
+    "t_ef2dadabfe5fcd": 73
+  }
+}
