@@ -1,0 +1,24 @@
+tests/unit/load_sharding_test.py
+  s_373ee26b3c9709::t_25712df04e9f49 113-128
+  s_373ee26b3c9709::t_27f1c5d87b967f 107-112,129-143
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_373ee26b3c9709::t_06eb31a4478545 155
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_297ebd3ea18612 1207,1212-1213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c5f00c741bafd08e19200a4dc15b2fb34b91fcbd",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

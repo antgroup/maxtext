@@ -1,0 +1,21 @@
+docs/guides/loss_validation_ci_workflow.md
+  s_3b92ab9695b27e::t_70061f007901d7 30-33,40,42-58,61-62
+  s_3b92ab9695b27e::t_598dd4fc4404f9 34-39
+  s_3b92ab9695b27e::t_a217f87343e5e7 41,59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "d578c56bba84bb195252129194cafca211ae5cfc",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

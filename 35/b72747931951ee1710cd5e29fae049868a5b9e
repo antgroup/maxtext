@@ -1,0 +1,28 @@
+docs/guides/flash_tensor_boundaries.md
+  h_4eaa2209a71a46 41-46,85-90
+scripts/validate_tensor_dump_request.py
+  h_4eaa2209a71a46 41,52-53,55-57,60,297-301,365
+src/maxtext/layers/attention_kda.py
+  h_4eaa2209a71a46 607-622,654,665-675,981-1010,1020-1027
+src/maxtext/layers/attention_op.py
+  h_4eaa2209a71a46 2446-2469,2493-2496
+src/maxtext/layers/moe.py
+  h_4eaa2209a71a46 2104-2109
+tests/unit/flash_shard_map_dump_test.py
+  h_4eaa2209a71a46 1-312
+tests/unit/moe_routing_dump_test.py
+  h_4eaa2209a71a46 215-221
+tests/unit/validate_tensor_dump_request_test.py
+  h_4eaa2209a71a46 74-76,177-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "35b72747931951ee1710cd5e29fae049868a5b9e",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

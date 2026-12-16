@@ -1,0 +1,19 @@
+src/maxtext/input_pipeline/vit_tile_balance.py
+  s_373ee26b3c9709::t_e5248073ca7e5c 320-321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0743d40dfea11c22f8fac6b399f896e51bd75adf",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

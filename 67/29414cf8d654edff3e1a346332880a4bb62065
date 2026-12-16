@@ -1,0 +1,21 @@
+scripts/ci/tiny_vl_csa_1m.py
+  s_5701b95c35c394::t_e0ae6743975a14 17,31-37,79,82,252-254
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_5701b95c35c394::t_207be223aa8b24 314-321,369-370
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6729414cf8d654edff3e1a346332880a4bb62065",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+tests/unit/hlo/hlo_placement_analysis_test.py
+  s_63191f702b6357::t_7027c3a0ec767d 10,1435-1447,1450-1454,1456-1457
+  s_63191f702b6357::t_dc75f976fab915 1398-1415,1430,1448-1449,1455
+  s_63191f702b6357::t_ead1ac70eecfe8 1416-1426,1429,1431-1434,1458
+  s_63191f702b6357::t_8793116b99c5dc 1427-1428
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/README.md
+  s_63191f702b6357::t_a854f9095bff00 83-89
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
+  s_63191f702b6357::t_bba51f89b9e395 260-278,313,343-390,400,403
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.h
+  s_63191f702b6357::t_1d60b360f8d607 142-144,146
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/search.cc
+  s_63191f702b6357::t_b7c5aa01737732 387,408-442
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b5ded37b0b0cc506055d4d0b8365381402221165",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_7027c3a0ec767d": 45,
+    "t_8793116b99c5dc": 45,
+    "t_dc75f976fab915": 45,
+    "t_ead1ac70eecfe8": 45,
+    "t_fc24448685bfda": 45
+  }
+}

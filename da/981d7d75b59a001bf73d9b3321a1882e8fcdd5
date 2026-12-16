@@ -1,0 +1,19 @@
+tests/unit/ling3_csa_hf_source_test.py
+  s_ae3e344189b5be::t_9b1373c44580a2 37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "da981d7d75b59a001bf73d9b3321a1882e8fcdd5",
+  "prompts": {},
+  "sessions": {
+    "s_ae3e344189b5be": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21727-b3a3-78d3-8d4d-1e06d1816664",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

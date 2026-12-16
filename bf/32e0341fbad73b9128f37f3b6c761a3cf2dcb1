@@ -1,0 +1,31 @@
+.github/workflows/aot_compile_ling3_reusable.yml
+  s_8b422c7b5ec691::t_3896b2e8e89f81 70,73,89,103,166,184,187,190,193,196,391-414,537-540
+.github/workflows/ling3-plus-vl-256k-enhance-reusable.yml
+  s_8b422c7b5ec691::t_d9d3f0a6c79d2c 11,13,33,49-51,71,76,81-82,86-87,92-101,103-107,189,213,219,225
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_8b422c7b5ec691::t_731a7887cc82a2 116-117,336-339,422-433,582,732,1404
+tests/unit/cp_loss_validation_config_test.py
+  s_8b422c7b5ec691::t_03087adf4bca7c 231
+tests/unit/loss_validation_workflow_test.py
+  s_8b422c7b5ec691::t_ed35c6072fd5b9 94
+tests/unit/plus_vl_enhance_ci_test.py
+  s_8b422c7b5ec691::t_035f0d93437910 374,390-399,497-499
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_8b422c7b5ec691::t_7fa9794896ac75 291,465-473,495-503
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bf32e0341fbad73b9128f37f3b6c761a3cf2dcb1",
+  "prompts": {},
+  "sessions": {
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

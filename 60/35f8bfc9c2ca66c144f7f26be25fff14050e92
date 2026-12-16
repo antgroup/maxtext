@@ -1,0 +1,29 @@
+tests/unit/hlo/hlo_cost_model_test.py
+  s_89c701a292eeab::t_9fdbadcb93553b 1782,1785-1787,1789,1796,1800-1801,1816-1818,3334-3341
+src/maxtext/tools/hlo/cost/config.py
+  s_89c701a292eeab::t_f015239a77fad7 142-147
+  s_89c701a292eeab::t_efdf9059b91064 7,9,138-141,148-163,188-192,226
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_89c701a292eeab::t_f015239a77fad7 167-202
+src/maxtext/tools/hlo/scripts/sc_collective_calibrate.py
+  s_89c701a292eeab::t_efdf9059b91064 7,23,185,218
+src/maxtext/tools/hlo/cost/calibrated_costs.cc
+  s_89c701a292eeab::t_c1450648c6f016 5475-5476,5478,5982-6009,6013-6014,6021-6023,6025-6026
+  s_89c701a292eeab::t_efdf9059b91064 5472,5477
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6035f8bfc9c2ca66c144f7f26be25fff14050e92",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

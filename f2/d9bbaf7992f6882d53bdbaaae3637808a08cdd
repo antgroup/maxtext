@@ -1,0 +1,41 @@
+.github/ci/tiny-vl-csa-1m/README.md
+  s_987e70a603a113::t_92751b7071cd61 54-70
+tests/unit/vl_packing_tiers_test.py
+  s_987e70a603a113::t_92751b7071cd61 176-206,397-398,416-432,599-617
+  s_987e70a603a113::t_541eeb814490c9 8,154-175,618-619,660-661,664
+tests/unit/dsa_standalone/vision_bucket_test.py
+  s_987e70a603a113::t_92751b7071cd61 146-177
+  s_987e70a603a113::t_a3d3272a692719 26,76-77
+.github/ci/tiny-vl-csa-1m/recipe.yaml
+  s_987e70a603a113::t_5da96b80c74eeb 91-92,116
+src/maxtext/configs/base.yml
+  s_987e70a603a113::t_85bb8796c0ace0 1421-1424,1611
+src/maxtext/configs/types.py
+  s_987e70a603a113::t_0bfd1f8b60b8b2 3734-3736,3756-3758,3760,3799-3808,5483-5488
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_987e70a603a113::t_0ef8f6a12b223a 1735-1736
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_987e70a603a113::t_b1790cb9255752 22-24,151-154,174-185,1089-1154,1172,1174-1175,1211-1212,1215-1225,1269,1298-1299,1303-1309,1325-1330,1339-1343,1539-1540
+src/maxtext/layers/vision_bucket.py
+  s_987e70a603a113::t_d4ffd3d09a1423 7,50-124,137,151,154-156,170-175,181-182,197-202,246-250,261,263-267
+src/maxtext/models/ling3_vl.py
+  s_987e70a603a113::t_4085f65204ce02 997,1575-1578,1594-1604,1658,1665-1666,1668-1673,1696,1701-1709,1724,1726-1740,1749
+tests/unit/ling3_vl_sharding_test.py
+  s_987e70a603a113::t_acc767f908ffdc 985-986,1000
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f2d9bbaf7992f6882d53bdbaaae3637808a08cdd",
+  "prompts": {},
+  "sessions": {
+    "s_987e70a603a113": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f55-0841-79c2-b259-10187d41fcb2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

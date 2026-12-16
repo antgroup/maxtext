@@ -1,0 +1,14 @@
+tests/unit/segment_splash_test.py
+  h_4eaa2209a71a46 522,524
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "981711badcdda0472b1d428005b7ff3fa9ff9d8c",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

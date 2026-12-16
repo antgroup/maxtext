@@ -1,0 +1,23 @@
+.github/ci/tiny-vl-csa-1m/README.md
+  s_3136a0ba676df2::t_b4c553834e8bab 63-67
+tests/unit/tiny_vl_csa_1m_loss_test.py
+  s_3136a0ba676df2::t_f3fa0869c2976f 1,9,11-14,17
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_3136a0ba676df2::t_ed59b24751c0c0 260-261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bef1e170a3d37c2fecddfa32ab0ac988088b991c",
+  "prompts": {},
+  "sessions": {
+    "s_3136a0ba676df2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e78-6efb-7910-a14b-b2eaf00ec628",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/maxtext/layers/dsa_production.py
+  s_963e13e0091544::t_ab41f1e57bcb26 305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "532526140077303a46410ac7109a4bb1eeef1b05",
+  "prompts": {},
+  "sessions": {
+    "s_963e13e0091544": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e87c-355c-7d00-8adb-1b7e3ca4fe10",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

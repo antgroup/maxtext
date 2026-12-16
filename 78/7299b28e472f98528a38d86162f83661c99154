@@ -1,0 +1,29 @@
+.github/ci/ling3-tiny-vl-e768-loss-validation-64chips.yml
+  s_75b111b08fcfb4::t_c2116bbbe46cd0 1-11
+.github/ci/ling3-tiny-vl-e768-loss-validation-8chips.yml
+  s_75b111b08fcfb4::t_2853881b362be8 1
+scripts/datasets/ling3_tiny_vl_e768_inputs.py
+  s_75b111b08fcfb4::t_2853881b362be8 105
+.github/actions/prepare-e768-validation/action.yml
+  s_75b111b08fcfb4::t_c2116bbbe46cd0 47-61
+src/maxtext/configs/experiments/ling3-tiny-vl-e768-from-scratch.yml
+  s_75b111b08fcfb4::t_466d8879ee24e2 10-11
+src/maxtext/configs/models/ling3-tiny-vl-e768.yml
+  s_75b111b08fcfb4::t_fbb85c0764381a 84-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "787299b28e472f98528a38d86162f83661c99154",
+  "prompts": {},
+  "sessions": {
+    "s_75b111b08fcfb4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23613-5e1b-7ee3-bc8d-685a21f93e0c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+.github/ci/ling3-plus-vl-256k-enhance-loss-reference-4120114.json
+  s_8b422c7b5ec691::t_dbe4b71ad25030 33-2033
+.github/workflows/ling3-plus-vl-256k-enhance-reusable.yml
+  s_8b422c7b5ec691::t_cec79cbaa997e2 11,65,78,80-85,214,233,236
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_8b422c7b5ec691::t_b6ca2f4246b884 398,434,844,1140,1142-1143,1146,1265,1391,1536
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_8b422c7b5ec691::t_21a35749da5791 32-33,141,153-154,156-165
+scripts/ci/ling_loss_validation_preflight.py
+  s_8b422c7b5ec691::t_d18dca997eb577 148-149,151
+tests/unit/loss_validation_workflow_test.py
+  s_8b422c7b5ec691::t_131526478ace10 63
+tests/unit/metric_logger_per_dataset_test.py
+  s_8b422c7b5ec691::t_0e86fc385c130d 171
+tests/unit/plus_vl_enhance_ci_test.py
+  s_8b422c7b5ec691::t_142cece2e7d73b 94,100,156,197-207,218-223,225-248,251,253-256,259-261,263-274,276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a80fb269c71688d037e005588b81c66868a620d0",
+  "prompts": {},
+  "sessions": {
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

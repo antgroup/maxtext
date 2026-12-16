@@ -1,0 +1,19 @@
+src/maxtext/layers/moe.py
+  h_6cbb81fe5a07fe 1574-1583,1666
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "44d0f2ca66e55c81655dceaf7358da1f55fd42ee",
+  "prompts": {},
+  "humans": {
+    "h_6cbb81fe5a07fe": {
+      "author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_072d6346d99a6a": 15,
+    "t_a86e7538b3795a": 15,
+    "t_c59a9230b6db35": 15
+  }
+}

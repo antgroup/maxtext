@@ -1,0 +1,87 @@
+deploy/hf-conversion/README.md
+  s_fad41e35eca43d::t_66f8e444ae4abd 316-372
+src/maxtext/common/checkpoint_retention.py
+  s_fad41e35eca43d::t_b7209b6a3517a7 1-215
+src/maxtext/common/checkpointing.py
+  s_89c701a292eeab::t_2b85ac0f64768a 715-718,738-740
+src/maxtext/common/gcp_workload_monitor.py
+  s_fad41e35eca43d::t_7c85044df50760 76-78,135-136,178-179
+src/maxtext/deploy/hf_conversion/ais_commit.py
+  s_89c701a292eeab::t_8dc31a65818726 861-862
+src/maxtext/deploy/hf_conversion/watcher.py
+  s_fad41e35eca43d::t_7b971ad51a30dd 36-37,49,316-331,362,440-444,479-504
+src/maxtext/deploy/mtc_backup_merger.py
+  s_fad41e35eca43d::t_f18924a1b521ad 654-663,673-677
+tests/unit/checkpoint_retention_test.py
+  s_fad41e35eca43d::t_1ed78a774590a5 1-256
+tests/unit/checkpointing_test.py
+  s_fad41e35eca43d::t_884bf1f9e7f203 41,2477-2492
+tests/unit/deploy/hf_conversion/ais_commit_test.py
+  s_89c701a292eeab::t_71f2de7f886f8f 1100-1123
+tests/unit/deploy/hf_conversion/watcher_test.py
+  s_fad41e35eca43d::t_f076521319aa06 28-29,35-49,95,135,155,175,197,219,239,272,386-387,544,573,593,617,694-696,740,757-759,812,879-1053
+tests/unit/mtc_backup_merger_test.py
+  s_fad41e35eca43d::t_e91b80e5919d5b 23,891-917
+src/maxtext/tools/hlo/analysis/control_frontier.h
+  h_44a71ae2c427b5 30-34
+src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
+  s_328d9f0c74549c::t_6b2bb8761d2831 442,580,680
+  h_44a71ae2c427b5 24-25,435-441,520-579,671-679
+  s_328d9f0c74549c::t_73f122fd5cb6e8 443-445,509-510,581-583,608-609,681-683
+src/maxtext/tools/hlo/analysis/hlo_ordering.cc
+  h_44a71ae2c427b5 99-128
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  h_44a71ae2c427b5 1876-1880
+  s_328d9f0c74549c::t_84e77fb29dbf28 1881-1882
+  s_328d9f0c74549c::t_f38eaf260f91a7 1883-1885
+tests/unit/hlo/hlo_collective_handoff_test.py
+  h_44a71ae2c427b5 5,11,92-195,197-222
+  s_9128c46ba57206::t_42ae7dd38005ac 223
+tests/unit/hlo/hlo_closed_dcn_parallel_test.py
+  h_44a71ae2c427b5 161-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9c6002d387ed363b1f35407ebbf0a29f3ad2bd62",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fad41e35eca43d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

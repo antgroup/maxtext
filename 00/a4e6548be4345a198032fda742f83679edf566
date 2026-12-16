@@ -1,0 +1,23 @@
+tests/unit/kda_attention_test.py
+  s_87d4af120bfeba::t_e8d9fff13f457a 77-98
+src/dependencies/requirements/base_requirements/tpu-base-requirements.txt
+  s_87d4af120bfeba::t_d983b366510c37 3-7
+src/dependencies/requirements/generated_requirements/tpu-requirements.txt
+  s_87d4af120bfeba::t_d983b366510c37 54,107-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "00a4e6548be4345a198032fda742f83679edf566",
+  "prompts": {},
+  "sessions": {
+    "s_87d4af120bfeba": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a210ff-0a8e-70e0-b71b-fa43e398e3ad",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

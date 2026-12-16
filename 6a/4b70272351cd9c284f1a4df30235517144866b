@@ -1,0 +1,61 @@
+src/maxtext/tools/hlo/analysis/topology.cc
+  s_89c701a292eeab::t_42e3bd5a541ab2 57-58,60-62,64,72-86,88-96,151-154,157,165
+  s_89c701a292eeab::t_f973a94c615d13 57-58,60-62,64,72-86,88-96,151-154,157,165
+  s_89c701a292eeab::t_0dffeeb31cba44 57-58,60-62,64,72-86,88-96,151-154,165
+  s_89c701a292eeab::t_6a59d15cff20c0 157
+src/maxtext/tools/hlo/analysis/topology.h
+  s_89c701a292eeab::t_966dc62a669e25 24-25
+  s_89c701a292eeab::t_44330c1431347f 24-25
+  s_89c701a292eeab::t_0dffeeb31cba44 24-25
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  s_89c701a292eeab::t_712b5332b89e93 689-696,728,858-871
+  s_89c701a292eeab::t_aaf0ffaf0116be 689-696,728
+  s_89c701a292eeab::t_7fa7ff61edcb59 689
+  s_89c701a292eeab::t_0e309af6216e4d 690-696,728
+src/maxtext/tools/hlo/bindings/pass_api.h
+  s_89c701a292eeab::t_320e15e9bc85e1 8
+src/maxtext/tools/hlo/bindings/pass_bridge.py
+  s_89c701a292eeab::t_34131f80c77c67 60,148,155,196,208,263,367,379,435,478,513,553,584,1031,1075,1087,1100,1178,1191,1240,1283,1320,1400,1412,1415-1417,1442,1457,1473-1477,1521
+  s_89c701a292eeab::t_5a64c7f72fe88d 1415-1417
+  s_89c701a292eeab::t_0e309af6216e4d 1415-1417
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
+  s_89c701a292eeab::t_e560a588fa8f32 70,147
+  s_89c701a292eeab::t_25ec95aeaf4975 70,147
+  s_89c701a292eeab::t_0e309af6216e4d 70,147
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
+  s_89c701a292eeab::t_abc9a371140523 10,454-472,550,680-681,683-684,688-689,699-718,760-763,767,779-792,797-817,911-918,924-928
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.h
+  s_89c701a292eeab::t_f89b0ae89f5494 14-17,102-103,107
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
+  s_89c701a292eeab::t_261fd43e40703f 172,191-228,371-375,392-398,400,402-403,408-412,544,738-739,741-761,799-808,870-893
+  s_89c701a292eeab::t_a7627d2dccc0d0 172,191-228,371-375,392-398,400,402-403,408-412,544
+  s_89c701a292eeab::t_fa2be5766eb1f0 392-397
+  s_89c701a292eeab::t_a52fcec761e98a 172,191-228,371-375,400,402-403,408-412,544
+  s_89c701a292eeab::t_e12eee358408c6 398
+src/maxtext/tools/hlo/runtime/loader.py
+  s_89c701a292eeab::t_6c94b1940f7368 51
+tests/unit/hlo/hlo_tpu_topology_test.py
+  s_89c701a292eeab::t_6828bf1a7bb6bd 6,18,20-21,30-63,66-99,214-330,379-380
+  s_89c701a292eeab::t_ba46e3bf869e4c 18,20-21,30-63,214-330,379-380
+  s_89c701a292eeab::t_7be6f706def039 320-322
+  s_89c701a292eeab::t_84a37d3bbc3a7e 31-61,214-240,242-259,261-290,292-309,311-318,323-324,327-330,379-380
+  s_89c701a292eeab::t_5dffb92b54c1fb 18,20-21,30,62-63,241,260,291,310,319,325-326
+tests/unit/hlo/hlo_two_stage_template_test.py
+  s_89c701a292eeab::t_8dccaa479033fd 19-20,63-103,254-265,287-298,302,306
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6a4b70272351cd9c284f1a4df30235517144866b",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

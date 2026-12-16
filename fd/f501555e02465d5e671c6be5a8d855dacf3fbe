@@ -1,0 +1,25 @@
+docs/guides/ling3_vit_all_gather_cp.md
+  s_ce9ace17c13414::t_4d0be567782069 18-21,49-50,52-54
+  s_ce9ace17c13414::t_2ef74a53645891 51
+tests/unit/ling3_vit_ag_cp_test.py
+  s_ce9ace17c13414::t_4d0be567782069 152-163,181-187,340-343
+  s_ce9ace17c13414::t_d43031da564bbb 164-180
+src/maxtext/configs/types.py
+  s_ce9ace17c13414::t_8ebb162ebce14a 4510-4519
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "fdf501555e02465d5e671c6be5a8d855dacf3fbe",
+  "prompts": {},
+  "sessions": {
+    "s_ce9ace17c13414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a61a-2c93-7361-9c81-e19d003db437",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

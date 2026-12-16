@@ -1,0 +1,29 @@
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_373ee26b3c9709::t_a4caf361a9a74a 8-10,95-113,131-134,137-140
+src/maxtext/input_pipeline/antvl/worker_diagnostics.py
+  s_373ee26b3c9709::t_a4caf361a9a74a 1-35
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_a4caf361a9a74a 377,382-390,401-405,1963-1965
+src/maxtext/input_pipeline/antvl/chunk_reader.py
+  s_373ee26b3c9709::t_a4caf361a9a74a 22,409,416,418-419,421-422,424-426,434
+src/maxtext/input_pipeline/antvl/dataset.py
+  s_373ee26b3c9709::t_a4caf361a9a74a 349-350,357-366
+tests/unit/antvl/worker_diagnostics_test.py
+  s_373ee26b3c9709::t_228a1f163931c3 1-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f3a54f8797b206c53b3d831901b5db4de6be5efc",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

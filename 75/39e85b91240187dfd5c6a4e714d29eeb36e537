@@ -1,0 +1,22 @@
+.github/workflows/diagnose_bf16_grad_order_once.yml
+  s_03dc5d4b63cbd1::t_8baee4a0b7ae91 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7539e85b91240187dfd5c6a4e714d29eeb36e537",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8baee4a0b7ae91": 15
+  }
+}

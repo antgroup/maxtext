@@ -1,0 +1,27 @@
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_595830e49c05a5::t_3bd52228f768d4 11,78,202-207,292-295
+.github/workflows/ling3-plus-vl-256k-validation.yml
+  s_595830e49c05a5::t_3b0aa596693da2 57
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_595830e49c05a5::t_fa909433cb4409 25-39
+scripts/ci/ling3_plus_vl_256k_validation.py
+  s_595830e49c05a5::t_9e5c5da5490d20 235-248,420-422,445-447
+tests/unit/plus_vl_256k_ci_test.py
+  s_595830e49c05a5::t_102c415c79d4ce 729-731,742,745-825
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c43e3c782f9fb201a08567919483b2c2f1721d56",
+  "prompts": {},
+  "sessions": {
+    "s_595830e49c05a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bac-a9f9-7a73-b797-362ada5682e3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

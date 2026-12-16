@@ -1,0 +1,21 @@
+.github/ci/experiments/ling3_tiny_vl_csa_256k_central_sft.yaml
+  s_3a83805c06aab2::t_387ef371401206 44-48,50
+scripts/ci/loss_validation_cluster.py
+  s_3a83805c06aab2::t_3830d873ee51c2 67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "98c3e6ea22914caf65be91d0d0b9f755a6d40286",
+  "prompts": {},
+  "sessions": {
+    "s_3a83805c06aab2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25e01-8e60-7443-b22b-7cc31863553c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

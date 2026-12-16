@@ -1,0 +1,31 @@
+src/maxtext/input_pipeline/antvl/chunk_shards.py
+  s_b85bfe9b522366::t_b4e2a00febef4b 7,11,37-39
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_b85bfe9b522366::t_e37f4688da25ff 749-753
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_b85bfe9b522366::t_cb76e6f51c040d 558-562
+tests/unit/antvl/chunk_shards_test.py
+  s_b85bfe9b522366::t_3c45fce623ac90 10,39-60
+tests/unit/antvl/native_processing_test.py
+  s_b85bfe9b522366::t_4e8a62d356573d 29,32,1237-1248
+tests/unit/vl_post_processor_test.py
+  s_b85bfe9b522366::t_078bc64d386e5f 195-216,582
+tools/antvl/README.md
+  s_b85bfe9b522366::t_730190be505263 491-496
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "df153612ed26302f492d26fc2bde526a4fbfcff2",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

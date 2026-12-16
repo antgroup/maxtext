@@ -1,0 +1,25 @@
+tests/unit/antvl/nlp_attention_test.py
+  s_b45be735f17d1c::t_dac4aeba89337d 17-18,48-57,69-70,77-78,80-81
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_b45be735f17d1c::t_bd333c0e623ad0 64-65,72-73,487
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2de9ecff9540f6ab16d4fb7e59843d41313004a3",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bd333c0e623ad0": 478,
+    "t_dac4aeba89337d": 478
+  }
+}

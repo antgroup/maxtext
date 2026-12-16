@@ -1,0 +1,32 @@
+tests/integration/benchmark/fp8_weight_qdq_smoke.py
+  s_a852e53f25ff8c::t_342fbf12b3ed2d 1-76
+docs/guides/optimization/fp8_weight_mxfp4_qdq.md
+  s_a852e53f25ff8c::t_22cc99a0b7f849 1-47
+tests/unit/fp8_weight_qdq_test.py
+  s_a852e53f25ff8c::t_342fbf12b3ed2d 99
+  s_a852e53f25ff8c::t_68850ca3cd5c1f 15,57-58,75,108,123-141
+  s_a852e53f25ff8c::t_40d70b398f972a 12-14
+  s_a852e53f25ff8c::t_60315e75093824 16-18,54-56
+  s_a852e53f25ff8c::t_a6afdeac4b8db5 59-61,72-74
+  s_a852e53f25ff8c::t_6315c1457ea605 76-78,96-98
+  s_a852e53f25ff8c::t_9db8af8a1047fb 100-102,105-107
+  s_a852e53f25ff8c::t_54a8c8d8018d92 109-111,120-122
+tests/unit/moe_test.py
+  s_a852e53f25ff8c::t_a93113b93b6700 516,527,545,593,595,626-628,646
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "326276a2a1e7727630ec9cc458930547755d41b5",
+  "prompts": {},
+  "sessions": {
+    "s_a852e53f25ff8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed4d-e06f-72b0-8183-d5a2f9f86150",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  }
+}

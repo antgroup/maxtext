@@ -1,0 +1,67 @@
+src/maxtext/input_pipeline/antvl/processors.py
+  s_b85bfe9b522366::t_156380782cc37d 102-104
+tests/unit/antvl/vldata_config_test.py
+  s_b85bfe9b522366::t_156380782cc37d 354-376
+src/dependencies/requirements/requirements_audio.txt
+  s_b85bfe9b522366::t_156380782cc37d 1-6
+pyproject.toml
+  s_b85bfe9b522366::t_156380782cc37d 51
+src/maxtext/input_pipeline/antvl/tokenizer.py
+  s_b85bfe9b522366::t_156380782cc37d 219,241-242,263,343-345,363,368-370
+src/maxtext/input_pipeline/antvl/chunk_shards.py
+  s_b85bfe9b522366::t_156380782cc37d 10,36-37
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_b85bfe9b522366::t_14a069658f5623 1084
+  s_b85bfe9b522366::t_857f016975e03b 36-38,68,232-238,663-664,764-766,1085-1086,1098
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_b85bfe9b522366::t_156380782cc37d 299,505
+src/maxtext/input_pipeline/antvl/preprocessing.py
+  s_b85bfe9b522366::t_156380782cc37d 141-144,169-170,193-197,211-213
+src/maxtext/input_pipeline/antvl/types.py
+  s_b85bfe9b522366::t_156380782cc37d 146-147
+  s_b85bfe9b522366::t_560113c7d0d33f 208
+scripts/alignment/vldata_schema.py
+  s_b85bfe9b522366::t_156380782cc37d 103-114,374
+tests/unit/antvl/audio_test.py
+  s_b85bfe9b522366::t_156380782cc37d 1-181
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_b85bfe9b522366::t_156380782cc37d 786-788
+src/maxtext/input_pipeline/antvl/audio.py
+  s_b85bfe9b522366::t_156380782cc37d 1-142
+src/maxtext/input_pipeline/antvl/media_processor.py
+  s_b85bfe9b522366::t_156380782cc37d 138-139,158,160,162,193-198
+tests/unit/antvl/compare_samples_test.py
+  s_b85bfe9b522366::t_156380782cc37d 54-61,73-90
+src/maxtext/input_pipeline/vl_post_processor.py
+  s_b85bfe9b522366::t_156380782cc37d 175,181-185,237,352-353
+tools/antvl/compare_samples.py
+  s_b85bfe9b522366::t_857f016975e03b 32-34,132-135
+tools/antvl/antmmf_config.py
+  s_b85bfe9b522366::t_857f016975e03b 273
+tools/antvl/provenance.py
+  s_b85bfe9b522366::t_857f016975e03b 31-34
+tests/unit/vl_global_batch_test.py
+  s_b85bfe9b522366::t_857f016975e03b 103-118
+src/maxtext/configs/types.py
+  s_b85bfe9b522366::t_857f016975e03b 1785-1799,1807,1821,2325
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a38ed34545c02b9a685bc38b093519ad224240b4",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_560113c7d0d33f": 41,
+    "t_857f016975e03b": 41
+  }
+}

@@ -1,0 +1,57 @@
+tests/unit/ling3_csa_dcp_export_test.py
+  s_12089791d427a3::t_2ac6c5a0b310d6 42
+  s_12089791d427a3::t_3416265a6ddceb 44-55,67-70,136-146
+  s_12089791d427a3::t_038b67593d13f3 1-17,19-22,24-26,28-41,43,56-66,71-127
+  s_12089791d427a3::t_e4f1ca7ce8537e 18,23,27,128-135,147-165
+tests/unit/ling3_csa_hf_source_test.py
+  s_12089791d427a3::t_038b67593d13f3 27
+  s_12089791d427a3::t_e4f1ca7ce8537e 205-207
+  s_12089791d427a3::t_09073e8d01ce21 26,114,116-162,165-178,181-204,208-209
+  s_12089791d427a3::t_2ac6c5a0b310d6 115,163,179
+  s_12089791d427a3::t_3416265a6ddceb 164,180
+  s_ec16fdda0cb88d::t_5ab30d7b16f8ff 210-211
+docs/guides/checkpointing_solutions/ling3_csa_conversion.md
+  s_12089791d427a3::t_e4f1ca7ce8537e 1-74
+src/maxtext/checkpoint_conversion/fullstate/ling3_hf_source.py
+  s_ec16fdda0cb88d::t_182e616f592db5 15,22-23,32,38-76,93-120,128-154,171-175,180-185,194,196-201,247,254-255,267,271-272,359-365
+src/maxtext/checkpoint_conversion/fullstate/orbax_frontend.py
+  s_12089791d427a3::t_042c9c8198752a 59,65,79-80,183-188,194,197,204-206,350,362,372-382,578-597
+src/maxtext/checkpoint_conversion/to_maxtext_fullstate.py
+  s_ec16fdda0cb88d::t_736e4ebc13430c 1066-1068,1400-1403,1507-1508,1510-1511,1620,1622-1625
+src/maxtext/checkpoint_conversion/to_megatron_dcp.py
+  s_12089791d427a3::t_702442b786b6c4 67,81,83,110,136-141,180-181,219,225,233,252-261,318-364,684,689,699-707,732-736,740,757-759,784-787,817
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2a5ce6616aaa9b48fcee863d92ccd2583aaddc7f",
+  "prompts": {},
+  "sessions": {
+    "s_12089791d427a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df4-ecdc-76a3-8a78-5b8972811723",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    },
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_038b67593d13f3": 1,
+    "t_09073e8d01ce21": 1,
+    "t_2ac6c5a0b310d6": 1,
+    "t_3416265a6ddceb": 1,
+    "t_937696d37da6f8": 1,
+    "t_a32abc14827910": 1,
+    "t_e4f1ca7ce8537e": 1,
+    "t_f6a6ff63fc71cd": 1
+  }
+}

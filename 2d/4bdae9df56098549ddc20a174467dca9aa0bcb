@@ -1,0 +1,41 @@
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-a2a.yml
+  s_8b422c7b5ec691::t_2e7f07f591f6b9 18,22
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_8b422c7b5ec691::t_bc1ffc4a988886 18,22
+.github/workflows/ling3-plus-vl-256k-enhance-reusable.yml
+  s_8b422c7b5ec691::t_c48eaa347824b1 19,23,42-43,46-51,58,62,64-65,67-73,77-99,107,110,112-117,120,127-131,134-138,140,142-146,148-163,167-169,171-194,198-233
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_8b422c7b5ec691::t_8b0c497231c94f 223-226,336,389,441-442,801-803,1008-1025,1115,1238,1365,1511-1515
+docs/guides/loss_validation_submit_v2_design.md
+  s_8b422c7b5ec691::t_dab6c6fab098d2 124-129,135
+scripts/ci/plus_vl_mdata_requirements.txt
+  s_8b422c7b5ec691::t_a8ee4da0f2838c 1-4
+scripts/submit/v2/cli.py
+  s_8b422c7b5ec691::t_17da5122e9cf24 57-60,70,124,137-138,174,176-177,219-221
+scripts/submit/v2/cpu_aot.py
+  s_8b422c7b5ec691::t_6687a55cb1feef 77-78,81-82,86-88
+scripts/submit/v2/launch_maxtext.py
+  s_8b422c7b5ec691::t_47c1e05a614e74 58-96,109-117
+scripts/submit/v2/ling_loss_validation.py
+  s_8b422c7b5ec691::t_906e32db8e4368 3-4,143-150,154-156,174-194,235-238,277-294,300
+tests/unit/plus_vl_enhance_ci_test.py
+  s_8b422c7b5ec691::t_6ce4094ce2b7c4 208,367-368,371-374,376-381,383-430,480-492,1005,1007-1009,1012-1014,1016,1019-1026,1033,1039,1041-1083
+tests/unit/submit_v2_test.py
+  s_8b422c7b5ec691::t_e2826ef3bd79c5 256-308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2d4bdae9df56098549ddc20a174467dca9aa0bcb",
+  "prompts": {},
+  "sessions": {
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_8b422c7b5ec691::t_25514224da132a 58-67
+scripts/submit/v2/cli.py
+  s_8b422c7b5ec691::t_3ea4971aaf4ed7 124,165,173
+scripts/submit/v2/launch_maxtext.py
+  s_8b422c7b5ec691::t_40d250512ac509 58-83,99-100
+tests/unit/submit_v2_test.py
+  s_8b422c7b5ec691::t_058eb468d0e24c 258,290-292
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d52f0dac76399ce363cb74a3aaab14103e114a9a",
+  "prompts": {},
+  "sessions": {
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

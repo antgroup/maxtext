@@ -1,0 +1,19 @@
+tests/unit/hlo/hlo_dcn_packet_test.py
+  s_89c701a292eeab::t_58fc034518c9eb 138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "47d18d9be899a2a9abe9d73cfd6398ad30d8d327",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

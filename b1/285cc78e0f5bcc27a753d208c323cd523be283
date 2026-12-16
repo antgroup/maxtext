@@ -1,0 +1,23 @@
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_595830e49c05a5::t_331a7b32a9b054 330
+tests/unit/plus_vl_256k_ci_test.py
+  s_595830e49c05a5::t_5b447851fead61 1268-1293
+tests/unit/plus_vl_nightly_capacity_test.py
+  s_595830e49c05a5::t_4c5c2e9369eee2 188-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b1285cc78e0f5bcc27a753d208c323cd523be283",
+  "prompts": {},
+  "sessions": {
+    "s_595830e49c05a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bac-a9f9-7a73-b797-362ada5682e3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

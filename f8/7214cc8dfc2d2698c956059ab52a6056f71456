@@ -1,0 +1,22 @@
+tests/unit/dsa_standalone/vision_bucket_test.py
+  s_987e70a603a113::t_8d140cb9398cde 172-180
+  s_987e70a603a113::t_185da0d8a6f3a6 4-5,181-254
+src/maxtext/layers/vision_bucket.py
+  s_987e70a603a113::t_41d688a531fb1b 51-56,61-62,71-72,75-79,82,88,90,93-94,97-100,102-105,108-109,112-113,116-117,121-123,125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "f87214cc8dfc2d2698c956059ab52a6056f71456",
+  "prompts": {},
+  "sessions": {
+    "s_987e70a603a113": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f55-0841-79c2-b259-10187d41fcb2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_0b58d349020026 807-810
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "62086d5cc4bbf362837562c5de244b9f7d9e757e",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

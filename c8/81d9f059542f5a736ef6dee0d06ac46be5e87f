@@ -1,0 +1,22 @@
+.github/workflows/diagnose_bf16_parity_once.yml
+  s_03dc5d4b63cbd1::t_2520036346ae63 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c881d9f059542f5a736ef6dee0d06ac46be5e87f",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2520036346ae63": 12
+  }
+}

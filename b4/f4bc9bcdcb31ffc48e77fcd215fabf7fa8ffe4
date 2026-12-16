@@ -1,0 +1,31 @@
+src/maxtext/configs/base.yml
+  s_d06fb8c0fac291::t_d5ebba26e50ba6 1418
+src/maxtext/configs/types.py
+  s_d06fb8c0fac291::t_6c1eacd2a09574 3739-3744
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_94b75ca2d424de 1,5,81-168
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b4f4bc9bcdcb31ffc48e77fcd215fabf7fa8ffe4",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

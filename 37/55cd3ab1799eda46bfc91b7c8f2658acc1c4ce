@@ -1,0 +1,81 @@
+tests/unit/hlo/hlo_dcn_writeback_test.py
+  s_89c701a292eeab::t_d54ad9e590cf73 168
+src/maxtext/tools/hlo/hook.py
+  s_89c701a292eeab::t_d54ad9e590cf73 25,1400
+src/maxtext/tools/hlo/cost/config.py
+  s_89c701a292eeab::t_41335b2e2a4090 40
+  s_89c701a292eeab::t_d54ad9e590cf73 12,19-38
+  s_89c701a292eeab::t_75e2572243d3ea 39
+src/maxtext/tools/hlo/utils/integer.h
+  s_89c701a292eeab::t_21c8c2395fe711 15
+src/maxtext/tools/hlo/scripts/verify_hlo_optimization.py
+  s_89c701a292eeab::t_d54ad9e590cf73 10,12,24-265,267-741
+tests/unit/hlo/hlo_two_stage_plan_test.py
+  s_89c701a292eeab::t_d54ad9e590cf73 19-20,23-24,637-875
+  s_89c701a292eeab::t_4b6d2a2a8ff997 876-877
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_89c701a292eeab::t_19214bac980009 2250-2252
+  s_89c701a292eeab::t_d54ad9e590cf73 1,32-35,37-44,1740-2247,2255-2291,2293-2341,2344-2991
+  s_89c701a292eeab::t_f3209d9d1397ff 36,2248-2249,2253-2254,2292,2342-2343
+  s_89c701a292eeab::t_e7f28c603f7a3d 1610,1620,1681,1691,1718,1728,1739
+  s_89c701a292eeab::t_4b9b2595de9693 1725,1736
+  s_89c701a292eeab::t_40dab5b0cacb5d 45
+.agents/skills/maxtext-hlo-optimization/SKILL.md
+  s_89c701a292eeab::t_94e3a39d865989 80,110
+src/maxtext/tools/hlo/scripts/README.md
+  s_89c701a292eeab::t_1a7874178bd057 585,593,608,616,671,727,734,740
+src/maxtext/tools/hlo/scripts/tc_fusion_calibrate.py
+  s_89c701a292eeab::t_c9d5c2ed144a89 1172
+  s_89c701a292eeab::t_17979ad2b39f19 1173
+  s_89c701a292eeab::t_e7f28c603f7a3d 1,5,11,13-15,17,637-642,660,695-1171
+src/maxtext/tools/hlo/cost/cost_model.cc
+  s_89c701a292eeab::t_a62639bf8da0fb 1306
+tests/unit/hlo/hlo_two_stage_template_test.py
+  s_89c701a292eeab::t_4b83f33f92c76a 2262-2263
+  s_89c701a292eeab::t_e7f28c603f7a3d 1,21-32,455-638,640-2153,2155-2261
+  s_89c701a292eeab::t_4b9b2595de9693 33,639,2154
+src/maxtext/tools/hlo/analysis/async_collective.cc
+  s_89c701a292eeab::t_6845cccefd1355 379
+tests/unit/hlo/hlo_dcn_packet_test.py
+  s_89c701a292eeab::t_d54ad9e590cf73 17,23-26,631-674
+  s_89c701a292eeab::t_22a31b381b8cbc 96-98
+  s_89c701a292eeab::t_6693946737cec5 675-676
+tests/unit/hlo/hlo_tpu_topology_test.py
+  s_89c701a292eeab::t_d54ad9e590cf73 17,19
+src/maxtext/tools/hlo/scripts/tc_fallback_microbench.py
+  s_89c701a292eeab::t_e7f28c603f7a3d 1,12,18,21,684-689,718,729-785,787-1369
+  s_89c701a292eeab::t_f7a8f0d52602f7 1371
+  s_89c701a292eeab::t_6b1f4c9a4e848e 786,1370
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3755cd3ab1799eda46bfc91b7c8f2658acc1c4ce",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_19214bac980009": 337,
+    "t_21c8c2395fe711": 335,
+    "t_22a31b381b8cbc": 335,
+    "t_3a5bb97d70a2f5": 337,
+    "t_41335b2e2a4090": 337,
+    "t_483ccdc50785e2": 337,
+    "t_4b9b2595de9693": 335,
+    "t_6845cccefd1355": 335,
+    "t_6b1f4c9a4e848e": 335,
+    "t_a62639bf8da0fb": 335,
+    "t_c9d5c2ed144a89": 335,
+    "t_d54ad9e590cf73": 337,
+    "t_e7f28c603f7a3d": 335,
+    "t_f3209d9d1397ff": 337
+  }
+}

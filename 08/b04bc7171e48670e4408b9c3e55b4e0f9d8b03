@@ -1,0 +1,20 @@
+src/maxtext/tools/hlo/README.md
+  h_44a71ae2c427b5 105-113
+src/maxtext/tools/hlo/pipeline/construction.cc
+  h_44a71ae2c427b5 4,12,845,847,850-852,854,862-869,872-922,924,929-947,949-966,968-989
+tests/unit/hlo/hlo_pipeline_construction_test.py
+  h_44a71ae2c427b5 10,13,85-109,127,130,135,138,162-265
+tests/unit/hlo/pipeline_construction_probe.cc
+  h_44a71ae2c427b5 4,76-109,203-255,354-365
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "08b04bc7171e48670e4408b9c3e55b4e0f9d8b03",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

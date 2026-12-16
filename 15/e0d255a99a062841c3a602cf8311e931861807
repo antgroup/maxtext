@@ -1,0 +1,62 @@
+tests/unit/hlo/hlo_hook_executor_test.py
+  s_7629514d3dd574::t_f804e79733f855 17-45
+tests/unit/hlo/fixtures/search.h
+  s_7629514d3dd574::t_cac1f2fd06bc0b 4
+  s_7629514d3dd574::t_020f376120a39e 136-178
+tests/unit/hlo/placement_rebinding_probe.cc
+  s_7629514d3dd574::t_020f376120a39e 3535-3536
+src/maxtext/configs/base.yml
+  s_7629514d3dd574::t_d346e8c98266fa 1039
+src/maxtext/configs/types.py
+  s_7629514d3dd574::t_b5aa6b7841f990 3374-3377
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  s_7629514d3dd574::t_da01135c3fc072 1532-1536
+src/maxtext/tools/hlo/bindings/pass_bridge.py
+  s_7629514d3dd574::t_5e7d7f870896a6 855,885-886
+src/maxtext/tools/hlo/hook.py
+  s_7629514d3dd574::t_0b6fb63b0f3cd1 26,192,638-640,782-784,949-951,1238-1240,1364-1380,1463
+src/maxtext/tools/hlo/passes/collective_placement/hlo_pass.py
+  s_7629514d3dd574::t_eaa30e04a74934 9,335,353-355
+src/maxtext/tools/hlo/passes/collective_placement/options.py
+  s_7629514d3dd574::t_3669e702127c32 3-4,7-12
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/abi.h
+  s_7629514d3dd574::t_2a5ad36955e193 162-167
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  s_7629514d3dd574::t_c62c1f2472a422 1671-1674,2006-2007,2228-2229,2503,2513
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.h
+  s_7629514d3dd574::t_5d311156d50e09 351,395-396
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/program.h
+  s_7629514d3dd574::t_c5acc8d094daf9 281-284
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/search.cc
+  s_7629514d3dd574::t_e6a522b37fffef 484-512,525-549,573-574,590-596,603-604,626-630,633-634,637,657-658,663-673,677,684-686,704-706,708,1635,1657
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/views.cc
+  s_7629514d3dd574::t_3e1e0953c3ef4c 17
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/views.h
+  s_7629514d3dd574::t_c608dc42e2f95e 14,16,202-204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "15e0d255a99a062841c3a602cf8311e931861807",
+  "prompts": {},
+  "sessions": {
+    "s_7629514d3dd574": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2304b-e075-7063-ab2e-8350bbf1d768",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_020f376120a39e": 7,
+    "t_63eb22e4473a13": 7,
+    "t_646e11847a868a": 7,
+    "t_b545cfae79ef45": 7,
+    "t_cac1f2fd06bc0b": 7,
+    "t_d25d73ffda5cdc": 7,
+    "t_f41060633605c9": 7,
+    "t_f804e79733f855": 7
+  }
+}

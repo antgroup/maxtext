@@ -1,0 +1,20 @@
+docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
+  h_4eaa2209a71a46 170-181
+src/maxtext/input_pipeline/_lazy_datasource.py
+  h_4eaa2209a71a46 28-29,573-574,1051
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  h_4eaa2209a71a46 14,16,22,46-48,68-71,112-113,120-122
+tests/unit/lazy_bin_index_preparation_test.py
+  h_4eaa2209a71a46 7,11,18-74,153,179,185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c0f58a8de0a8abc3b371012062178fbe4914e26a",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+tests/unit/tiny_vl_ci_review_test.py
+  s_373ee26b3c9709::t_53d420371dd65e 70-72
+.github/workflows/ling3-tiny-vl-8k-baseline-perf.yml
+  s_373ee26b3c9709::t_53d420371dd65e 1,20,556
+  s_373ee26b3c9709::t_bacb853c214502 18,22,37,39-40,128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "64d14935e139534bc4767ab666da5a5d3bdb2e47",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

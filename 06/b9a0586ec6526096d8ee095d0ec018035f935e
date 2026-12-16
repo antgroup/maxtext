@@ -1,0 +1,19 @@
+tests/unit/hlo/hlo_hook_executor_test.py
+  s_9128c46ba57206::t_b03972dda289b6 68-76,107-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "06b9a0586ec6526096d8ee095d0ec018035f935e",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

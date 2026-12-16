@@ -1,0 +1,63 @@
+.github/workflows/ling3-plus-vl-fp8-nightly.yml
+  s_86541acb3813ec::t_80b66bfbf6f5e2 23
+.github/workflows/aot_compile_ling3_reusable.yml
+  s_86541acb3813ec::t_80b66bfbf6f5e2 538-541,544-551,557,565-567,625
+scripts/submit/v2/cli.py
+  s_86541acb3813ec::t_80b66bfbf6f5e2 47,95-96,143
+tests/unit/plus_vl_lr_schedule_test.py
+  s_86541acb3813ec::t_c08565c855759d 355-365
+  s_86541acb3813ec::t_8d6234d0e00760 367
+tests/unit/hlo_ci/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_8d6234d0e00760 375-378
+  s_86541acb3813ec::t_4cfb6c596fd367 374,742-743,747,773,776-778
+scripts/ci/loss_validation_worker.sh
+  s_86541acb3813ec::t_80b66bfbf6f5e2 17-18,20
+tests/unit/submit_v2_test.py
+  s_86541acb3813ec::t_c08565c855759d 69,72-75,105,119-121,130,133-134
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_4cfb6c596fd367 364,691-692,1080,1083-1085
+  s_86541acb3813ec::t_b6a97371198433 716,759,769-773,988,1188
+  s_86541acb3813ec::t_c08565c855759d 734-735,741,753,755-756,776-777,779,833,840-842,954,965-966,1010-1012,1063,1069,1113-1117,1134,1168,1184,1189,1227-1228,1331,1342
+  s_86541acb3813ec::t_8d6234d0e00760 365-368,711-713,764,1135-1139,1159-1167,1169,1176,1178-1181
+  s_86541acb3813ec::t_61632278376b11 708,710,714-715,757-758,760-762,766
+  s_86541acb3813ec::t_21bb840e61b0ce 767-768
+tests/unit/loss_validation_worker_follow_test.py
+  s_86541acb3813ec::t_80b66bfbf6f5e2 34-49,55,102
+scripts/submit/v2/ling_loss_validation.py
+  s_86541acb3813ec::t_80b66bfbf6f5e2 108-109,117,128,135-136
+tests/unit/plus_vl_loss_check_test.py
+  s_86541acb3813ec::t_c08565c855759d 104-111
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_80b66bfbf6f5e2 424-426,810-814,816,819,829,856-866,868,870,875-876,885-895,901-902,915-916,922,926,939,942,945,957,970,988,1086-1094,1348,1368,1372,1378,1471,1481,1487,1598-1601,1635-1636
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_86541acb3813ec::t_80b66bfbf6f5e2 457,461
+.github/workflows/ling3-plus-vl-fp8-validation.yml
+  s_86541acb3813ec::t_b6a97371198433 20,102,279-281,348-350
+  s_86541acb3813ec::t_61632278376b11 269,284-287,296-297,306,308-316,338,351-352,356,366-371,373-374,382-383
+  s_86541acb3813ec::t_6eff83899360b2 65,150,154,158,201,225,249,272,277,282-283,288,290-292,295,298,300-301,304,319,321-323,325-335,337,341-344,347,355,358-359,363,447
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1320337db0d68c277215b7a3e1781d5580be77df",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4cfb6c596fd367": 40,
+    "t_61632278376b11": 40,
+    "t_6eff83899360b2": 40,
+    "t_80b66bfbf6f5e2": 40,
+    "t_8d6234d0e00760": 40,
+    "t_b6a97371198433": 40,
+    "t_c08565c855759d": 40
+  }
+}

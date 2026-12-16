@@ -1,0 +1,41 @@
+.github/ci/experiments/README.md
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 26-37
+.github/ci/experiments/ling3_tiny_vl_8k_4chips_bf16.yaml
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 1-131
+tests/unit/compare_loss_test.py
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 184
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 240-243,1547-1560
+  s_03dc5d4b63cbd1::t_16caa218b1ea70 1561
+tests/unit/vl_launcher_revision_test.py
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 140
+tests/unit/tiny_vl_bf16_submit_test.py
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 1-324
+.github/workflows/ling3_tiny_vl_4chips_reusable.yml
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 1-283
+scripts/compare_loss.py
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 138-144,427,451,453,455,457,479,481,483,485,553,555-556
+.github/workflows/ling3-tiny-vl-singlehost.yml
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 3,65,69,93,138-157,159
+scripts/submit/v2/ling_loss_validation.py
+  s_03dc5d4b63cbd1::t_4795d3cefd05a0 167-168,179-180,260,262,268
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f93392662725e35a7ad0286d3dcc12d6576fcc31",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4795d3cefd05a0": 38
+  }
+}

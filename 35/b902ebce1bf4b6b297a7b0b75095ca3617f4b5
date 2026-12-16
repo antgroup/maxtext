@@ -1,0 +1,22 @@
+src/maxtext/tools/hlo/analysis/memory_preparation.cc
+  s_9128c46ba57206::t_7dba6370a5a8c3 160
+  s_9128c46ba57206::t_8e94a4a2596e7c 11,70-159,161-239,702,722-726
+tests/unit/hlo/hlo_module_memory_test.py
+  s_9128c46ba57206::t_7dba6370a5a8c3 65-180
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "35b902ebce1bf4b6b297a7b0b75095ca3617f4b5",
+  "prompts": {},
+  "sessions": {
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

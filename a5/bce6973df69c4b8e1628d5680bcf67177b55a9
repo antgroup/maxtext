@@ -1,0 +1,53 @@
+src/maxtext/tools/hlo/analysis/fusion.cc
+  s_4522460500d7f9::t_301e70882539d6 32-72,963,968,1071,1090
+tests/unit/hlo/hlo_dcn_module_test.py
+  s_9128c46ba57206::t_7090b784392e17 121-132
+tests/unit/hlo/hlo_fusion_slicing_test.py
+  s_9128c46ba57206::t_96263c4a82ed1e 5,292-357
+tests/unit/hlo/hlo_collective_candidate_discovery_test.py
+  s_9128c46ba57206::t_2c46caff5c5e5a 13,321
+  s_328d9f0c74549c::t_df590e057a8713 13,321
+tests/unit/hlo/hlo_collective_handoff_test.py
+  s_9128c46ba57206::t_2c46caff5c5e5a 10,196
+  s_9128c46ba57206::t_9981b5eed8f548 10,196
+tests/unit/hlo/support/xla.py
+  s_9128c46ba57206::t_556ff57fc1e1d7 3-4
+  s_9128c46ba57206::t_2c46caff5c5e5a 1-2,5-10
+tests/unit/hlo/memory_preparation_probe.cc
+  s_9128c46ba57206::t_16039adbd91b00 1245-1252
+tests/unit/hlo/hlo_memory_region_constraints_test.py
+  s_9128c46ba57206::t_2c46caff5c5e5a 90,92,122
+  s_9128c46ba57206::t_c696688bd95f3f 90,92,122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a5bce6973df69c4b8e1628d5680bcf67177b55a9",
+  "prompts": {},
+  "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

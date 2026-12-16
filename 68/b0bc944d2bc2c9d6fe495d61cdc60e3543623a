@@ -1,0 +1,26 @@
+scripts/datasets/ling32_e768_inputs.py
+  s_21b7ac1d6df6f2::t_687fec7a06acb9 148-157
+  s_21b7ac1d6df6f2::t_a46a8fddc2629b 15,68,108-117,119,130-132
+.github/workflows/loss_validation_ling32_tiny_vl_e768_reusable.yml
+  s_21b7ac1d6df6f2::t_0e090331975426 27-31,33-34,36-40,42,44-45,57-58,64,68,71-72,77-78,83-84,87-88,94-98,100-115,117-141,143-161
+  s_21b7ac1d6df6f2::t_2e892ad6526edf 172
+tests/unit/ling32_tiny_vl_e768_loss_validation_test.py
+  s_21b7ac1d6df6f2::t_960babc2fc7137 179-180,194-198,207-219,224-226
+  s_21b7ac1d6df6f2::t_687fec7a06acb9 193,199-206
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "68b0bc944d2bc2c9d6fe495d61cdc60e3543623a",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

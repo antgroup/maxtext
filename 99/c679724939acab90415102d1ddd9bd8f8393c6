@@ -1,0 +1,22 @@
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 1796
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  h_4eaa2209a71a46 91-93,164-167,302
+tests/unit/antvl/build_nlp_source_lengths_test.py
+  h_4eaa2209a71a46 21-28,36-42
+tests/unit/antvl/nlp_sharing_test.py
+  h_4eaa2209a71a46 76-86,129,149,158
+tools/antvl/build_nlp_source_lengths.py
+  h_4eaa2209a71a46 13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "99c679724939acab90415102d1ddd9bd8f8393c6",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

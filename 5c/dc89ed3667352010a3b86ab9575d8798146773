@@ -1,0 +1,24 @@
+tests/unit/tiny_loss_storage_render_test.py
+  s_03dc5d4b63cbd1::t_bca87ee68b1522 53-54,163-186
+.github/workflows/loss_validation_ling3_tiny_reusable.yml
+  s_03dc5d4b63cbd1::t_bca87ee68b1522 145-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5cdc89ed3667352010a3b86ab9575d8798146773",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bca87ee68b1522": 7
+  }
+}

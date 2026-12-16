@@ -1,0 +1,83 @@
+tests/unit/vl_launcher_revision_test.py
+  s_3b92ab9695b27e::t_00658127029e4a 139-142,152-156
+  s_aded7546d83e16::t_7543ebc4faf09c 157-159
+tests/unit/tiny_vl_compact_workflow_test.py
+  s_3b92ab9695b27e::t_00658127029e4a 168-172
+  s_3b92ab9695b27e::t_5001703ce91f4b 177-178
+tests/unit/vl_resolved_dataset_workflow_test.py
+  s_3b92ab9695b27e::t_00658127029e4a 17
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_3b92ab9695b27e::t_e04f7bcb14eb7b 469
+  s_3b92ab9695b27e::t_00658127029e4a 481,492-493,499-500,503-504,506,517-518
+  s_3b92ab9695b27e::t_f509c84df6cc03 519
+  s_3b92ab9695b27e::t_7b932d4e05ab32 501-502,520,544-548
+  s_3b92ab9695b27e::t_fb91a008edbff3 507-509
+tests/unit/router_cp_loss_test.py
+  s_3b92ab9695b27e::t_00658127029e4a 203
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_3b92ab9695b27e::t_5001703ce91f4b 21-37,39,41-45,47,239
+  s_3b92ab9695b27e::t_0ea9e9d5ce056b 62-64
+  s_3b92ab9695b27e::t_fb18074dd12f59 38,48
+  s_3b92ab9695b27e::t_f509c84df6cc03 40,46
+  s_3b92ab9695b27e::t_e04f7bcb14eb7b 69
+tests/unit/tiny_vl_ci_review_test.py
+  s_3b92ab9695b27e::t_fb91a008edbff3 428
+  s_3b92ab9695b27e::t_0ea9e9d5ce056b 35,59,136,247-250,253-255,408-410,422-427,429-430,433,649
+  s_3b92ab9695b27e::t_e04f7bcb14eb7b 243,251-252
+docs/guides/ling3_tiny_vl_256k_accuracy_ci.md
+  s_3b92ab9695b27e::t_e04f7bcb14eb7b 11
+  s_3b92ab9695b27e::t_f509c84df6cc03 9,24,32
+  s_3b92ab9695b27e::t_7b932d4e05ab32 44
+  s_3b92ab9695b27e::t_d7e3e3d5c875ce 17,22
+tests/unit/tiny_vl_checkpoint_defaults_test.py
+  s_3b92ab9695b27e::t_00658127029e4a 54-55,68
+.github/workflows/ling3-tiny-vl-256k-gbs32-nightly.yml
+  s_3b92ab9695b27e::t_f509c84df6cc03 1,18,23
+  s_3b92ab9695b27e::t_4c49736ed0d131 20
+  s_3b92ab9695b27e::t_fb18074dd12f59 13,25,36
+  s_3b92ab9695b27e::t_916851c36bd124 5-6,17,19,26-31,37
+  s_3b92ab9695b27e::t_374d062a7792a0 21-22
+  s_3b92ab9695b27e::t_5140876eaf4acb 24
+scripts/ci/ling3_tiny_vl_256k_runtime_summary.py
+  s_3b92ab9695b27e::t_930b392c9ba278 53-54
+  s_3b92ab9695b27e::t_fb91a008edbff3 10,12,16-18,20-22,24-43,45-51,55-70
+  s_3b92ab9695b27e::t_42f8deaee07ace 1-9,13-15,19,23,44,52,71-74
+  s_3b92ab9695b27e::t_fb18074dd12f59 11
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_3b92ab9695b27e::t_e04f7bcb14eb7b 172-173
+  s_3b92ab9695b27e::t_4c49736ed0d131 2,44,46,115,117,157,161-171,174-180
+tests/unit/central2_storage_migration_test.py
+  s_3b92ab9695b27e::t_fb91a008edbff3 36-40
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_3b92ab9695b27e::t_930b392c9ba278 242-243
+  s_3b92ab9695b27e::t_7b932d4e05ab32 464,630,689,848-849,852,880,883-885,1012-1013
+  s_3b92ab9695b27e::t_afce1e8dd0e370 509,542,559,732-744,765-778,782-811
+  s_3b92ab9695b27e::t_4c49736ed0d131 1-93,97-241,244-448,450-463,468-508,510-541,543-558,560-629,631-673,675-688,693-731,745-764,779-781,812-847,850-851,853-879,881-882,886-1011,1014-1019,1021-1120
+  s_3b92ab9695b27e::t_e04f7bcb14eb7b 94-96
+  s_3b92ab9695b27e::t_42f8deaee07ace 449,674,1020
+  s_3b92ab9695b27e::t_db8a90964667c4 465-467,690-692
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5bd4cb1a193d866956a6dbe91a8dfb2215e7190f",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    },
+    "s_aded7546d83e16": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f9c8e-f223-70e0-98ea-2a2174522de6",
+        "model": "gpt-6-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

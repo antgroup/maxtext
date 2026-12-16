@@ -1,0 +1,16 @@
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 182,501-502,505,594-597,599
+tests/unit/antvl/periodic_schedule_test.py
+  h_44a71ae2c427b5 465-467
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5b22b13ab0dd709ff5877d1281ba10f1075d385d",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

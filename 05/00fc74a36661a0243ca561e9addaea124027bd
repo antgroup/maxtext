@@ -1,0 +1,21 @@
+tests/unit/antvl/training_entry_test.py
+  s_36234cb741fedc::t_0f3f906dfd4874 1144-1146
+  s_36234cb741fedc::t_9d7ef968be93ec 1059
+  s_36234cb741fedc::t_d6b5e3d9db78e8 1046-1049
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0500fc74a36661a0243ca561e9addaea124027bd",
+  "prompts": {},
+  "sessions": {
+    "s_36234cb741fedc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20726-00b5-7fb0-97da-d4a6dbd9c624",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+pyproject.toml
+  s_9648137d2fd6ee::t_dd564b6cace806 46-48
+src/dependencies/github_deps/post_train_deps.txt
+  s_9648137d2fd6ee::t_ccb028624ceac0 4
+src/dependencies/github_deps/pre_train_deps.txt
+  s_9648137d2fd6ee::t_b47bf4b77066e0 3
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_9648137d2fd6ee::t_52867d8bfc32a2 45
+src/dependencies/requirements/requirements.txt
+  s_9648137d2fd6ee::t_2de90fbff5b69b 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a6cef2afd03ec2497f70c7317fa6b234fcc95d87",
+  "prompts": {},
+  "sessions": {
+    "s_9648137d2fd6ee": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef10-f407-7473-9e4f-71cc206c4b3e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

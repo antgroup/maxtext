@@ -1,0 +1,24 @@
+.github/workflows/README.md
+  s_86541acb3813ec::t_bebbaeae440e5d 44,46-54
+.github/ci/experiments/README.md
+  s_86541acb3813ec::t_bebbaeae440e5d 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5612d7437ec650a45785696bad4d28a3f927d929",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bebbaeae440e5d": 41
+  }
+}

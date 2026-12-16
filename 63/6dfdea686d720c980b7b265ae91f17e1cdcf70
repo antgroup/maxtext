@@ -1,0 +1,72 @@
+.github/workflows/ling3-plus-vl-256k-kda-all-gather.yml
+  h_4eaa2209a71a46 11-14,69
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  h_4eaa2209a71a46 63-66,171-172,197,271-277,342,346-351,354,357,359-363
+.github/workflows/ling3-plus-vl-256k-validation.yml
+  h_4eaa2209a71a46 23-26,110,137
+.github/workflows/tpu_pretrain_smoke_test.yml
+  h_4eaa2209a71a46 355-357,360,363-367,377,381-383
+docs/guides/flash_replay.md
+  h_4eaa2209a71a46 1-128
+docs/guides/flash_tensor_boundaries.md
+  h_4eaa2209a71a46 1-78
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 999-1002
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 3267-3269
+src/maxtext/layers/attention_kda.py
+  h_4eaa2209a71a46 624-639,653-663,685-692,701-708,948-973,981,1002-1009
+src/maxtext/layers/attention_mla.py
+  h_4eaa2209a71a46 1171-1178,1737-1751
+src/maxtext/layers/attention_op.py
+  h_4eaa2209a71a46 84,2148-2179,2315-2322
+src/maxtext/layers/moe.py
+  h_4eaa2209a71a46 1227,1237-1240,1822-1839,1848-1849,1884,1886-1888,1936,1972,2112-2117,2220
+src/maxtext/layers/multi_token_prediction.py
+  h_4eaa2209a71a46 34,380-396,401,417,568-591
+src/maxtext/models/ling3.py
+  h_4eaa2209a71a46 375-390,392-399,467-482,484-491
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 108,918-949,1047-1049,1110,1147,1162-1165,1167,1173-1174,1179,1191-1192,1198,1234,1371,1471-1472,1546-1550,1629,1664-1671,1683,1816
+src/maxtext/utils/backends/pact.py
+  h_4eaa2209a71a46 74-77
+src/maxtext/utils/dump_config.py
+  h_4eaa2209a71a46 28-29,117-119,143-145
+src/maxtext/utils/dump_manager.py
+  h_4eaa2209a71a46 25,122,128,143,172,191-199,237-240,281-313,320
+src/maxtext/utils/dump_points.py
+  h_4eaa2209a71a46 75-103
+src/maxtext/utils/flash_replay.py
+  h_4eaa2209a71a46 1-578
+src/maxtext/utils/pact_layer_dump.py
+  h_4eaa2209a71a46 32,91-92,137,155-158,342-356
+src/maxtext/utils/tensor_dump.py
+  h_4eaa2209a71a46 24-26,323-378
+tests/unit/ci_bootstrap_test.py
+  h_4eaa2209a71a46 49-50,56,73,79-81,83,98
+tests/unit/ci_comment_workflow_test.py
+  h_4eaa2209a71a46 71-133
+tests/unit/flash_boundary_dump_test.py
+  h_4eaa2209a71a46 1-215
+tests/unit/flash_replay_test.py
+  h_4eaa2209a71a46 1-263
+tests/unit/loss_normalizer_groups_test.py
+  h_4eaa2209a71a46 38-40
+tests/unit/moe_routing_dump_test.py
+  h_4eaa2209a71a46 1-223
+tests/unit/multi_token_prediction_test.py
+  h_4eaa2209a71a46 135,141,149-153,165-166,181-185,192,212-213
+tools/flash_replay.py
+  h_4eaa2209a71a46 1-177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "636dfdea686d720c980b7b265ae91f17e1cdcf70",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

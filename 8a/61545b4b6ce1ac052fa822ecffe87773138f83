@@ -1,0 +1,31 @@
+tools/antvl/resolve_mdata.py
+  s_fd03d83f7e835d::t_de0409a57086a8 126-131
+tests/unit/antvl/submit_mdata_test.py
+  s_fd03d83f7e835d::t_c45f7745068aef 74-85
+tests/unit/lazy_bin_index_preparation_test.py
+  s_fd03d83f7e835d::t_bdc4149354b14a 179,183-191,196
+  s_fd03d83f7e835d::t_efa0800dbfe5ea 16,155-178,180-182,192-195,197-205
+  s_fd03d83f7e835d::t_d198f0d9221912 206-207
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8a61545b4b6ce1ac052fa822ecffe87773138f83",
+  "prompts": {},
+  "sessions": {
+    "s_fd03d83f7e835d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a6-32da-7e70-8e64-52dd5ffcf34b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_bdc4149354b14a": 57,
+    "t_c45f7745068aef": 57,
+    "t_de0409a57086a8": 57,
+    "t_efa0800dbfe5ea": 57
+  }
+}

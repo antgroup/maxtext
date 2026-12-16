@@ -1,0 +1,21 @@
+benchmarks/kernel_block_size_sweep.py
+  s_d6fb1a587abe75::t_ad15b67f1bf578 534,867-868
+  s_d6fb1a587abe75::t_f713def9199ef1 514,535,613
+  s_d6fb1a587abe75::t_1a5ff2a823e3ac 251-252
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "9cbea54292a2935adbfa213d276e7c38ac310c12",
+  "prompts": {},
+  "sessions": {
+    "s_d6fb1a587abe75": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a63d-c7f9-7273-8951-3c7f342f67f7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

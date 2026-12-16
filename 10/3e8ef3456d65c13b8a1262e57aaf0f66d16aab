@@ -1,0 +1,21 @@
+.github/ci/unit-tests-jobset.yaml
+  s_1e34323d7fa09b::t_891028d4708a87 93
+.github/ci/unit-tests-cpu-jobset.yaml
+  s_1e34323d7fa09b::t_891028d4708a87 88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "103e8ef3456d65c13b8a1262e57aaf0f66d16aab",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

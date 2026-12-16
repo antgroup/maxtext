@@ -1,0 +1,16 @@
+.github/workflows/ling3-tiny-vl-256k-csa-perf.yml
+  h_4eaa2209a71a46 1-204
+docs/guides/tiny_vl_256k_csa_ci.md
+  h_4eaa2209a71a46 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "5115c8d38f35f526948b63e28cfbf0ae56adf88f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

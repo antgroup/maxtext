@@ -1,0 +1,23 @@
+.github/actions/prepare-e768-validation/action.yml
+  s_b45be735f17d1c::t_3575600cfbdfd0 47-61
+.github/ci/ling3-tiny-vl-e768-loss-validation-64chips.yml
+  s_b45be735f17d1c::t_c5f1ebce87de5a 1-11
+.github/workflows/loss_validation_ling3_tiny_vl_e768_64chips_nightly.yml
+  s_b45be735f17d1c::t_4b4102dc96ef28 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "08f48d6026ec8f1651a27ab88a6025eef2228ec7",
+  "prompts": {},
+  "sessions": {
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

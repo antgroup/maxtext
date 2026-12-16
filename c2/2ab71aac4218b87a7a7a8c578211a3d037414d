@@ -1,0 +1,40 @@
+.github/workflows/ling3-tiny-vl-csa.yml
+  s_d512d8f87cfc27::t_ce51a0ee7ab69d 317
+scripts/submit/k8s_templates.py
+  s_d512d8f87cfc27::t_3f15fa5b0520c6 9
+  s_d512d8f87cfc27::t_ce51a0ee7ab69d 1250-1257
+scripts/submit/v2/launch_maxtext.py
+  s_d512d8f87cfc27::t_ce51a0ee7ab69d 63
+tests/unit/loss_validation_workflow_test.py
+  s_d512d8f87cfc27::t_3f15fa5b0520c6 17,21,117-140
+  s_d512d8f87cfc27::t_005f2d2c851c93 141
+tests/unit/aot_cpu_placement_test.py
+  s_d512d8f87cfc27::t_3f15fa5b0520c6 7,12-13,18,187-240
+  s_d512d8f87cfc27::t_7a503c5199c102 241-252
+tests/unit/cp_loss_validation_config_test.py
+  s_d512d8f87cfc27::t_3f15fa5b0520c6 922,955-956
+scripts/submit/v2/cpu_aot.py
+  s_d512d8f87cfc27::t_ce51a0ee7ab69d 98,101,109
+scripts/submit/v2/ling_loss_validation.py
+  s_d512d8f87cfc27::t_ce51a0ee7ab69d 152-156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c22ab71aac4218b87a7a7a8c578211a3d037414d",
+  "prompts": {},
+  "sessions": {
+    "s_d512d8f87cfc27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c1-afdf-77c1-aaaf-0d2ecb8a926c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3f15fa5b0520c6": 16,
+    "t_ce51a0ee7ab69d": 16
+  }
+}

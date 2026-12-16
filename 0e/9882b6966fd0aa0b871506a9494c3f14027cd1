@@ -1,0 +1,39 @@
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_b45be735f17d1c::t_96213a0cc1ad8d 113-116,129,293-294
+tests/unit/antvl/nlp_attention_test.py
+  s_b45be735f17d1c::t_200127fbd59364 10,16-28,32-58
+  s_b45be735f17d1c::t_a7ddff3590accf 29-31
+  s_89c701a292eeab::t_08997610d5159c 59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0e9882b6966fd0aa0b871506a9494c3f14027cd1",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_b45be735f17d1c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_200127fbd59364": 209,
+    "t_4acb704b12b310": 216,
+    "t_96213a0cc1ad8d": 209,
+    "t_a7ddff3590accf": 210,
+    "t_bb56f6478531f9": 213,
+    "t_ed0cb464d92e96": 215
+  }
+}

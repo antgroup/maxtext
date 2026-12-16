@@ -1,0 +1,21 @@
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_c273b6647c8202::t_6fc6c5693836fd 10-14,41-42,76,78,83-88,100
+scripts/ci/tiny_vl_csa_1m.py
+  s_c273b6647c8202::t_6fc6c5693836fd 11,61-71,75,97,100,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6250bb0884e82960809460dcf34637ff06451ee1",
+  "prompts": {},
+  "sessions": {
+    "s_c273b6647c8202": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20db1-7057-7550-9fc0-11bb6d242b5a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

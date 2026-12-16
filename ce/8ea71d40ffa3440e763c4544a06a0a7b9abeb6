@@ -1,0 +1,36 @@
+.github/ci/tpu-loss-validation-ling3-flash-128chips-256k-ag-jobset.yaml
+  s_d26625f1234f42::t_907b148a48cbbd 17-20
+.github/ci/experiments/ling3_flash_256k_a2a_loss_validation.yaml
+  s_d26625f1234f42::t_afa3d69b90ac7c 1-114
+.github/workflows/README.md
+  s_d26625f1234f42::t_168a50f9e5993c 26-27,54
+.agents/skills/loss-validation-workflow/SKILL.md
+  s_d26625f1234f42::t_168a50f9e5993c 17,28
+tests/unit/cp_loss_validation_config_test.py
+  s_d26625f1234f42::t_bdef0972b33215 295
+  s_d26625f1234f42::t_a88ccf60bfc2f1 255,299
+  s_d26625f1234f42::t_34c0a3d32ac43e 247-254,256-262,265-294,297-298,300-337
+  s_d26625f1234f42::t_907b148a48cbbd 90
+  s_d26625f1234f42::t_168a50f9e5993c 263-264,296
+.github/workflows/loss_validation_ling3_flash_128chips_256k_nightly.yaml
+  s_d26625f1234f42::t_e4c0f5e36fb616 40-43,45-46,59-64,66-68,70-77,79-148,150-154,156-169,174-178,180-182,186,189-191,195,197
+  s_d26625f1234f42::t_907b148a48cbbd 155
+  s_d26625f1234f42::t_aa2d33b6808a8b 36,69
+  s_d26625f1234f42::t_168a50f9e5993c 44,47-48,65,149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ce8ea71d40ffa3440e763c4544a06a0a7b9abeb6",
+  "prompts": {},
+  "sessions": {
+    "s_d26625f1234f42": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25acb-fc76-7c03-8c1a-6d840e2cf091",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

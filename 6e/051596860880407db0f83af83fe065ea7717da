@@ -1,0 +1,17 @@
+tests/unit/vl_256k_nightly_workflow_test.py
+  h_44a71ae2c427b5 4-6,59-102
+  h_44a71ae2c427b5 112,125
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  h_44a71ae2c427b5 470-472,481,550
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6e051596860880407db0f83af83fe065ea7717da",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

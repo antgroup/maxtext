@@ -1,0 +1,35 @@
+tests/unit/router_algorithm_metrics_test.py
+  s_89c701a292eeab::t_e6b25b0055f933 38,904-922
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_f0cd9d17c82157 1215
+src/maxtext/configs/types.py
+  s_89c701a292eeab::t_7fee957006cc5d 3603
+src/maxtext/layers/moe.py
+  s_89c701a292eeab::t_46aa7de19e2021 430-437,1044,1074-1078,1086-1087,1090,1095,1211,1218-1221,1238-1243,1526,1818,1953,1955-1956,2308-2309,3059-3068,3148,3167-3168
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_89c701a292eeab::t_0c2b1d7e28706f 259-283
+src/maxtext/trainers/pre_train/train.py
+  s_89c701a292eeab::t_a41e3b58549c51 1162-1174
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ba2292d868432385347448941161d37c88ac80e3",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0afd41f72abaf5": 849,
+    "t_9c817b3a808448": 849,
+    "t_e6b25b0055f933": 849,
+    "t_e9d5fe415d9ba3": 849
+  }
+}

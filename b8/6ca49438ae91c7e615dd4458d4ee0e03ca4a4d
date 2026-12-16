@@ -1,0 +1,20 @@
+src/maxtext/input_pipeline/antvl/external_state.py
+  h_4eaa2209a71a46 372-373
+tests/unit/antvl/periodic_schedule_test.py
+  h_4eaa2209a71a46 844-848,857-866,884-886,888-900
+tests/unit/configs_value_test.py
+  h_4eaa2209a71a46 179-196
+tools/antvl/README.md
+  h_4eaa2209a71a46 1104-1125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b86ca49438ae91c7e615dd4458d4ee0e03ca4a4d",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

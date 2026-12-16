@@ -1,0 +1,23 @@
+scripts/submit/v2/launch_maxtext.py
+  s_d2d4ecf2d242f7::t_b8e1bcdca2d627 5,35-47,59
+scripts/submit/v2/ling_loss_validation.py
+  s_d2d4ecf2d242f7::t_3fd5c6f5d089af 144,155,177-178,281-282
+tests/unit/submit_v2_test.py
+  s_d2d4ecf2d242f7::t_c2c90e17de9cfb 90-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3d0157c970ba155b6e800f09e5597a67b397588f",
+  "prompts": {},
+  "sessions": {
+    "s_d2d4ecf2d242f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}
