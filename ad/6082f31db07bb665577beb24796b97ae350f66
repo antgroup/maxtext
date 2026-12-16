@@ -1,0 +1,19 @@
+tests/unit/ling3_plus_vl_aot_wait_test.py
+  s_86541acb3813ec::t_0a8036cdb39b7f 124,144-147,183-185
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ad6082f31db07bb665577beb24796b97ae350f66",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

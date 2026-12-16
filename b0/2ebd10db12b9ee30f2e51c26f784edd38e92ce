@@ -1,0 +1,22 @@
+tests/unit/router_cp_loss_test.py
+  s_5701b95c35c394::t_cad850f8ce2e40 185,212-215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b02ebd10db12b9ee30f2e51c26f784edd38e92ce",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_cad850f8ce2e40": 82
+  }
+}
