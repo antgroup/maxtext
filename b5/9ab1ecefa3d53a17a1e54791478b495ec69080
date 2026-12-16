@@ -1,7 +1,7 @@
 .github/workflows/ling3-tiny-vl-256k-gbs32.yml
-  s_89c701a292eeab::t_9be2e6672cf335 453-454
+  s_89c701a292eeab::t_a00cd54eb7f4d8 453-454
 tests/unit/ling3_tiny_vl_256k_accuracy_test.py
-  s_89c701a292eeab::t_07b4018237793d 71-72
+  s_89c701a292eeab::t_cfddd32d4dde55 71-72
 ---
 {
   "schema_version": "authorship/3.0.0",

@@ -1,11 +1,12 @@
 src/maxtext/input_pipeline/lazy_bin_index_preparation.py
-  s_fd03d83f7e835d::t_c781ef102fe538 3-4,249-268
+  s_fd03d83f7e835d::t_c781ef102fe538 3-4,249-268,276,301-302,320,324
   s_fd03d83f7e835d::t_17d1602c17eaee 276,301-302,320,324
 tests/unit/lazy_bin_index_preparation_test.py
-  s_fd03d83f7e835d::t_e8b7b74f3fb368 502-514,517-546,555,558-564
-  s_fd03d83f7e835d::t_416bde7aa772a3 547-554,556-557
-  s_fd03d83f7e835d::t_8363bfb1181220 515-516
+  s_fd03d83f7e835d::t_e8b7b74f3fb368 22,24-28,502-514,502-519,517-546,522-551,555,558-564,560,563-569
+  s_fd03d83f7e835d::t_416bde7aa772a3 23,547-554,552-559,556-557,561-562
+  s_fd03d83f7e835d::t_8363bfb1181220 515-516,520-521
   s_fd03d83f7e835d::t_08e9268809a934 22-28,565-571
+  s_fd03d83f7e835d::t_161ac88fef69f2 570-571
 docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
   s_fd03d83f7e835d::t_416bde7aa772a3 144,148-158
 ---

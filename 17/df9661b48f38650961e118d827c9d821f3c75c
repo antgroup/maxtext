@@ -1,7 +1,11 @@
 src/maxtext/tools/hlo/serialization/hlo_proto.py
   s_d06fb8c0fac291::t_1df28822c88e90 14,21,53-75,82-104
+  s_89c701a292eeab::t_831a098fe4c81e 14,21,53-75,82-101,103-104
+  s_89c701a292eeab::t_d4bd01e4e17bef 102
 tests/unit/hlo/hlo_serialization_test.py
   s_d06fb8c0fac291::t_8bc2785e277951 187-260
+  s_89c701a292eeab::t_451927c19bbbe7 188-194,196-197,204,209-211,213,226,242,250
+  s_89c701a292eeab::t_598ca18c51fad0 187,195,198-203,205-208,212,214-225,227-241,243-249,251-260
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -9,6 +13,14 @@ tests/unit/hlo/hlo_serialization_test.py
   "base_commit_sha": "17df9661b48f38650961e118d827c9d821f3c75c",
   "prompts": {},
   "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_d06fb8c0fac291": {
       "agent_id": {
         "tool": "codex",

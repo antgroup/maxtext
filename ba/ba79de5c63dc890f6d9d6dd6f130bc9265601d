@@ -18,9 +18,11 @@ tests/unit/hlo/hlo_region_parallel_test.py
   s_9f6e18bc7f5b70::t_25acfbf63e11ef 108,111
   s_9f6e18bc7f5b70::t_19611ad5c259cd 119-123
   s_9f6e18bc7f5b70::t_35b0aa1472126d 147
+  s_9f6e18bc7f5b70::t_d3be406f210f95 147
 src/maxtext/tools/hlo/utils/executor.cc
   s_9f6e18bc7f5b70::t_fd01e9557b01a1 59-88,120-121,170-235
   s_9f6e18bc7f5b70::t_4bbd51c5b85535 236
+  s_9f6e18bc7f5b70::t_aefbeae0f081e3 236
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session.cc
   s_9f6e18bc7f5b70::t_c37efaf693db07 304-308
 ---

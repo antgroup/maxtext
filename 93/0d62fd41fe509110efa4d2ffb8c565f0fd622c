@@ -8,6 +8,7 @@ tests/unit/antvl/global_placement_simulation_test.py
   s_89c701a292eeab::t_d07e5940005cae 155-156
   s_89c701a292eeab::t_86b0557d2e8633 155-156
   s_89c701a292eeab::t_9ba7d44697b902 155-156
+  s_89c701a292eeab::t_3887df7998167f 155-156
 tests/unit/multimodal_training_adapter_test.py
   s_373ee26b3c9709::t_0b6f49fbf16fce 1-56,58-62,64-68
   s_373ee26b3c9709::t_07fa8f78dac27b 57,63
@@ -18,6 +19,7 @@ tests/unit/multimodal_training_adapter_test.py
   s_373ee26b3c9709::t_d123da42a353b3 57,63
   s_373ee26b3c9709::t_7129665a251d44 57,63
   s_373ee26b3c9709::t_f2e1a12d9b6e91 57,63
+  s_373ee26b3c9709::t_cb57a35aad17ab 57,63
 tests/unit/token_exchange_multihop_test.py
   s_373ee26b3c9709::t_0b6f49fbf16fce 1-66,68-303,305-309
   h_44a71ae2c427b5 136-187,252-298
@@ -31,6 +33,7 @@ tests/unit/token_exchange_multihop_test.py
   s_373ee26b3c9709::t_ae9efcc3adee15 67,304
   s_373ee26b3c9709::t_0073d15d7061d5 67,304
   s_373ee26b3c9709::t_c3a51fd4089ff9 67,304
+  s_373ee26b3c9709::t_a033b0b4aad6a2 67,304
 src/maxtext/configs/base.yml
   s_373ee26b3c9709::t_5601270f0e1977 1365,1367-1368,1534
   h_44a71ae2c427b5 1365,1367-1368
@@ -61,6 +64,8 @@ src/maxtext/input_pipeline/vl_data_processing.py
   s_d06fb8c0fac291::t_83c7bb2b6ca75c 30,32-34
   s_d06fb8c0fac291::t_a90f8f96d128f3 31,111,115-118
   s_d06fb8c0fac291::t_17e588b0d84064 30,32-34
+  s_d06fb8c0fac291::t_fabd9183c708ee 31,111,115-118
+  s_d06fb8c0fac291::t_095f02f4729db8 30,32-34
 src/maxtext/input_pipeline/vl_row_placement.py
   s_373ee26b3c9709::t_542fe5122167cc 39-41,96-97,127-130,152-156,162-166,383,459,512-516,604,607,623-625,644-647,726-729,735
   h_44a71ae2c427b5 21-23,54,330,333,337-351,387,636-640,702,726-729
@@ -108,6 +113,8 @@ src/maxtext/input_pipeline/vit_tile_balance.py
   s_89c701a292eeab::t_66d66af0cf403f 53,109,144,177,229,364-365,367
   s_89c701a292eeab::t_d38355f6d78656 26,49
   s_89c701a292eeab::t_75688e753805f2 53,109,144,177,229,364-365,367
+  s_89c701a292eeab::t_822f4ec7f81168 26,49
+  s_89c701a292eeab::t_9e30fadea7cc57 53,109,144,177,229,364-365,367
 tests/unit/vit_tile_balance_test.py
   h_44a71ae2c427b5 1-2,6-17,34-72,75-87,89-127,129-191
   s_373ee26b3c9709::t_cbf5aadf0a8799 192-246
@@ -132,6 +139,8 @@ tests/unit/vit_tile_balance_test.py
   s_373ee26b3c9709::t_5b6c11788d8fc1 3-5,18-33,88,128
   s_373ee26b3c9709::t_c7611637900cd1 192-246
   s_373ee26b3c9709::t_912dce1803c200 3-5,18-33,88,128
+  s_373ee26b3c9709::t_76456b6eb8a5f7 192-246
+  s_373ee26b3c9709::t_7680812567cf04 3-5,18-33,88,128
 src/maxtext/input_pipeline/vit_tile_cost.py
   s_373ee26b3c9709::t_1dfd819d035cdc 1-14,17-61,78-79,82-120,122-131
   s_373ee26b3c9709::t_cbf5aadf0a8799 15-16
@@ -160,6 +169,8 @@ src/maxtext/input_pipeline/vl_global_batch.py
   s_d06fb8c0fac291::t_51a2505e5a1158 27,30-32,728-730
   s_d06fb8c0fac291::t_f8323f55d713fd 26,241-248
   s_d06fb8c0fac291::t_c44803492133c1 27,30-32,728-730
+  s_d06fb8c0fac291::t_b1f639506c1750 26,241-248
+  s_d06fb8c0fac291::t_1fd30cf51192d9 27,30-32,728-730
 tests/unit/ling3_vl_failed_frames_test.py
   s_373ee26b3c9709::t_07fa8f78dac27b 19
   s_373ee26b3c9709::t_2f82c9717c237c 19
@@ -169,6 +180,7 @@ tests/unit/ling3_vl_failed_frames_test.py
   s_89c701a292eeab::t_43ab99e0e60d85 19
   s_89c701a292eeab::t_9d9faa114d40fe 19
   s_89c701a292eeab::t_9619ca258cc5c3 19
+  s_89c701a292eeab::t_ad2fcefa2ab41b 19
 src/maxtext/input_pipeline/antvl/ratio_dataset.py
   s_373ee26b3c9709::t_07fa8f78dac27b 259
   s_373ee26b3c9709::t_ed5a698cc551c4 259
@@ -178,6 +190,7 @@ src/maxtext/input_pipeline/antvl/ratio_dataset.py
   s_d06fb8c0fac291::t_8ed1b38419b987 259
   s_d06fb8c0fac291::t_a8e7ac8d294fdb 259
   s_d06fb8c0fac291::t_e31cf04b0c774a 259
+  s_d06fb8c0fac291::t_259c94d8482559 259
 tests/unit/vl_global_placement_test.py
   s_373ee26b3c9709::t_07fa8f78dac27b 197
   s_373ee26b3c9709::t_facc91af7808ee 149
@@ -190,6 +203,7 @@ tests/unit/antvl/vl_packing_replay_test.py
   s_373ee26b3c9709::t_272a15c708a7b3 28
   s_373ee26b3c9709::t_713737f01c8c06 28
   s_373ee26b3c9709::t_339da13c1bbbf6 28
+  s_373ee26b3c9709::t_e9f9a6a80eb5f8 28
 tests/unit/ling3_vl_cpu_validation_test.py
   s_373ee26b3c9709::t_07fa8f78dac27b 899,934,943-944,1094,1096-1097
   s_373ee26b3c9709::t_facc91af7808ee 900-921
@@ -204,6 +218,7 @@ tests/unit/ling3_vl_cpu_validation_test.py
   s_89c701a292eeab::t_ab7519cffa6fee 899-921,934,943-944,1094,1096-1097
   s_89c701a292eeab::t_478313ae0a5604 899-921,934,943-944,1094,1096-1097
   s_89c701a292eeab::t_d8086517d92700 899-921,934,943-944,1094,1096-1097
+  s_89c701a292eeab::t_b6c8a0b50cf9ae 899-921,934,943-944,1094,1096-1097
 tests/unit/antvl/planner_placement_test.py
   s_373ee26b3c9709::t_07fa8f78dac27b 21
   s_373ee26b3c9709::t_facc91af7808ee 44-46
@@ -214,6 +229,7 @@ tests/unit/antvl/planner_placement_test.py
   s_373ee26b3c9709::t_d5a8f46b0ade9a 21,44-46
   s_373ee26b3c9709::t_617c9d0420b46e 21,44-46
   s_373ee26b3c9709::t_f8af2d9883a096 21,44-46
+  s_373ee26b3c9709::t_9d47f4b67ba160 21,44-46
 tests/unit/token_exchange_test.py
   s_373ee26b3c9709::t_facc91af7808ee 22-24,182-184,206-209,261
   s_373ee26b3c9709::t_07fa8f78dac27b 38
@@ -224,6 +240,7 @@ tests/unit/token_exchange_test.py
   s_373ee26b3c9709::t_1545c9f9a1ad47 22-24,38,182-184,206-209,261
   s_373ee26b3c9709::t_c2f35e450ee0b2 22-24,38,182-184,206-209,261
   s_373ee26b3c9709::t_5331b0fd3d76b3 22-24,38,182-184,206-209,261
+  s_373ee26b3c9709::t_0830d95d6f904f 22-24,38,182-184,206-209,261
 tools/antvl/vl_packing_replay.py
   s_373ee26b3c9709::t_07fa8f78dac27b 172
 src/maxtext/input_pipeline/antvl/chunk_codec.py
@@ -235,6 +252,7 @@ src/maxtext/input_pipeline/antvl/chunk_codec.py
   s_373ee26b3c9709::t_c169f50c54c1a3 361
   s_373ee26b3c9709::t_71660e52fd96c6 361
   s_d06fb8c0fac291::t_13a1a6a2bb861f 361
+  s_d06fb8c0fac291::t_8a390194d4c0a3 361
 src/maxtext/input_pipeline/antvl/materialize.py
   s_373ee26b3c9709::t_07fa8f78dac27b 922
   s_373ee26b3c9709::t_27a97625daf25d 922
@@ -244,6 +262,7 @@ src/maxtext/input_pipeline/antvl/materialize.py
   s_d06fb8c0fac291::t_15b1bdcb761086 922
   s_d06fb8c0fac291::t_55b4126fd5bd25 922
   s_d06fb8c0fac291::t_9d475b74d9c2b1 922
+  s_d06fb8c0fac291::t_99eec4ad12961c 922
 tests/unit/vl_global_batch_test.py
   s_373ee26b3c9709::t_152773a22c4a76 968-987
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.h
