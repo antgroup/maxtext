@@ -1,0 +1,27 @@
+scripts/submit/v2/ling_loss_validation.py
+  s_d2d4ecf2d242f7::t_e4b473372efa68 144,155,177-178,281-282
+scripts/submit/v2/launch_maxtext.py
+  s_d2d4ecf2d242f7::t_e4b473372efa68 5,35-47,59
+tests/unit/submit_v2_test.py
+  s_d2d4ecf2d242f7::t_310e2fda58d294 90-109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3d0157c970ba155b6e800f09e5597a67b397588f",
+  "prompts": {},
+  "sessions": {
+    "s_d2d4ecf2d242f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "mingliang.gml <mingliang.gml@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_310e2fda58d294": 8,
+    "t_e4b473372efa68": 8
+  }
+}

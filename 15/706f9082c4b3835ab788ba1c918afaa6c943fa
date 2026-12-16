@@ -75,6 +75,8 @@ src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
   s_9128c46ba57206::t_bff11c0d70c7b1 912
 src/maxtext/tools/hlo/pipeline/loops.cc
   h_44a71ae2c427b5 629
+src/maxtext/tools/hlo/analysis/async_collective.cc
+  s_89c701a292eeab::t_03ecfc73f03be6 364
 ---
 {
   "schema_version": "authorship/3.0.0",

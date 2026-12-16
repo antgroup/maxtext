@@ -1,35 +1,35 @@
-tests/unit/hlo/hlo_collective_candidate_discovery_test.py
-  s_fad41e35eca43d::t_1ac4e40f0d88f4 11,42-48
-  s_fad41e35eca43d::t_9b7489476a3923 49
-src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
-  s_fad41e35eca43d::t_032cf367135ff4 59-86
-tests/unit/hlo/fixtures/pipeline.py
-  s_fad41e35eca43d::t_93dea9c83fe1be 1077-1202
 src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.cc
-  s_0e9fa4c8cce281::t_cabda22e88b9d1 132-135,138-140
   s_fad41e35eca43d::t_50c1ea0a709dad 136-137
-  s_fad41e35eca43d::t_c84de5bc5923e9 141-144
-tests/unit/hlo/hlo_placement_partition_test.py
-  s_fad41e35eca43d::t_b66e0f6e39b9f5 21-22,96,104,112,120,125,188-196
-  s_fad41e35eca43d::t_699fc0649b400b 197
-src/maxtext/tools/hlo/passes/README.md
-  s_0e9fa4c8cce281::t_50d74cb9430422 6-15,46-54
-  s_0e9fa4c8cce281::t_25fc62ad711804 27-36,43-45,55-58
-  s_0e9fa4c8cce281::t_4b8b3f9ba7e865 37-42
-src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
-  s_fad41e35eca43d::t_b02ab819a06aa7 63-64
+  s_0e9fa4c8cce281::t_cabda22e88b9d1 132-135,138-140
+  s_fad41e35eca43d::t_79f41f9a782142 141-144
 tests/unit/hlo/hlo_forward_statistics_analysis_test.py
   s_fad41e35eca43d::t_78775eb5f822d3 12,191-245
-  s_fad41e35eca43d::t_ef5ce6ffed2c63 246-247
+  s_fad41e35eca43d::t_39b1c80693c7f8 246-247
+tests/unit/hlo/hlo_collective_candidate_discovery_test.py
+  s_fad41e35eca43d::t_1ac4e40f0d88f4 11,42-48
+  s_fad41e35eca43d::t_b9f369f8951cfb 49
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
+  s_fad41e35eca43d::t_b02ab819a06aa7 63-64
+tests/unit/hlo/hlo_placement_partition_test.py
+  s_fad41e35eca43d::t_b66e0f6e39b9f5 21-22,96,104,112,120,125,188-196
+  s_fad41e35eca43d::t_733d392571e4ae 197
+src/maxtext/tools/hlo/passes/README.md
+  s_0e9fa4c8cce281::t_25fc62ad711804 27-36,43-45,55-58
+  s_0e9fa4c8cce281::t_4b8b3f9ba7e865 37-42
+  s_0e9fa4c8cce281::t_50d74cb9430422 6-15,46-54
+tests/unit/hlo/fixtures/pipeline.py
+  s_fad41e35eca43d::t_93dea9c83fe1be 1077-1202
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
+  s_fad41e35eca43d::t_032cf367135ff4 59-86
 tests/unit/hlo/hlo_forward_dcn_hoist_test.py
   s_fad41e35eca43d::t_1d2bb75cfb3fa6 16,41-97
-  s_fad41e35eca43d::t_c13e2276bdeceb 98
+  s_fad41e35eca43d::t_29306fa0a600f1 98
 src/maxtext/tools/hlo/passes/collective_placement/collective_handoff.h
-  s_fad41e35eca43d::t_b0bd60dafa7a9b 19-20
+  s_fad41e35eca43d::t_fb8807aa82b65d 19-20
 src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_preparation.cc
-  s_fad41e35eca43d::t_c640cb38010bd0 262
+  s_fad41e35eca43d::t_faa4502589f463 262
 src/maxtext/tools/hlo/passes/collective_placement/pre_scheduler/collective_placement_candidates.cc
-  s_fad41e35eca43d::t_4ff39951a856bc 255
+  s_fad41e35eca43d::t_f49e892b1a6278 255
 ---
 {
   "schema_version": "authorship/3.0.0",
