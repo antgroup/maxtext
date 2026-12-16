@@ -1,0 +1,16 @@
+src/maxtext/checkpoint_conversion/megatron/dcp_source.py
+  h_4f36b96570ed5b 34-35,40,46,79,492-499,540-543,567-570,580
+tests/unit/megatron_dcp_source_test.py
+  h_4f36b96570ed5b 284-307
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "018c0913fb04a4c89ff379957dd5e35c01e280fa",
+  "prompts": {},
+  "humans": {
+    "h_4f36b96570ed5b": {
+      "author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}
