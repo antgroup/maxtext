@@ -1,0 +1,45 @@
+.github/workflows/ling3_max_vl_14l_csa.yml
+  s_ad6377fb18a58e::t_559c92c9ded0c2 10-14,35-37,94,113-114,116-117,120-121
+  s_ad6377fb18a58e::t_32c6bc25c637d8 112,115,118,284
+scripts/ci/central_vl_sft/compare.py
+  s_ad6377fb18a58e::t_32c6bc25c637d8 59-62,85
+  s_ad6377fb18a58e::t_1806f0745e1fa9 87-88
+scripts/submit/v2/cli.py
+  s_ad6377fb18a58e::t_559c92c9ded0c2 43-44,274
+tests/unit/maxvl_14l_csa_test.py
+  s_ad6377fb18a58e::t_ed5b3f54319e7f 41,44,51-61,148-169
+  s_ad6377fb18a58e::t_32c6bc25c637d8 196
+  s_ad6377fb18a58e::t_83667efa932e6b 170-171
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_ad6377fb18a58e::t_32c6bc25c637d8 25-28,185,204,207-212
+src/maxtext/common/ling3_csa.py
+  s_ad6377fb18a58e::t_1646177957b877 22
+src/maxtext/configs/models/ling3-max-vl-14l-csa.yml
+  s_ad6377fb18a58e::t_390f6079731457 1-2
+src/maxtext/configs/models/ling3-max-vl.yml
+  s_ad6377fb18a58e::t_4043db122da032 1-174
+src/maxtext/configs/types.py
+  s_ad6377fb18a58e::t_a861038ab37142 305
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "8251fee18c28a579066ab05e4d7eac11b336d291",
+  "prompts": {},
+  "sessions": {
+    "s_ad6377fb18a58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ae-a579-7270-a9df-d2e33c4be17e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_32c6bc25c637d8": 34,
+    "t_559c92c9ded0c2": 34,
+    "t_ed5b3f54319e7f": 34,
+    "t_f76d70280a04bd": 34
+  }
+}
