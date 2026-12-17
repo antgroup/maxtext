@@ -27,6 +27,7 @@ tests/unit/token_exchange_multihop_test.py
   s_373ee26b3c9709::t_5041ae94845ac2 256-257,274
   s_373ee26b3c9709::t_d441050ad3fef4 256-257,274
   s_373ee26b3c9709::t_955ddbd5227da9 256-257,274
+  s_373ee26b3c9709::t_e4ebaae174f67b 256-257,274
 src/maxtext/input_pipeline/vl_row_placement.py
   s_373ee26b3c9709::t_5041ae94845ac2 873-874,876-877
 ---
