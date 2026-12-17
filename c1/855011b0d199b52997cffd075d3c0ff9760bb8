@@ -1,0 +1,32 @@
+tests/unit/hlo/hlo_memory_optimization_test.py
+  s_bb99297cd9fc99::t_d92a9c60c32372 133-137
+  s_bb99297cd9fc99::t_b31f70d3e3a6ca 109,138-143
+src/maxtext/tools/hlo/passes/memory_optimization/README.md
+  s_bb99297cd9fc99::t_e7311a57e8a6ca 56-59
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.py
+  s_bb99297cd9fc99::t_017de01e7c5aad 18
+src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
+  s_bb99297cd9fc99::t_fcedb18c06e07c 818-832,847,856-859,869
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c1855011b0d199b52997cffd075d3c0ff9760bb8",
+  "prompts": {},
+  "sessions": {
+    "s_bb99297cd9fc99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d9d-f98a-77c2-9488-677d4dc2fcab",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0cbd7e1b189b6f": 22,
+    "t_b31f70d3e3a6ca": 22,
+    "t_c503b6e886d3d5": 18,
+    "t_d92a9c60c32372": 22
+  }
+}
