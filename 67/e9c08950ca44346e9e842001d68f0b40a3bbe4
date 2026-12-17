@@ -1,0 +1,135 @@
+.github/ci/tpu-1024chips-ling3-antdata-fullstate-job.yaml
+  s_3ede4e20289463::t_29a4f18fe7fd5c 117-118
+.github/ci/tpu-1024chips-ling3-docker-antdata-job.yaml
+  s_3ede4e20289463::t_848780c528f9f6 106-107
+.github/ci/tpu-1024chips-ling3-flash-antdata-job.yaml
+  s_3ede4e20289463::t_b6a2d8574508bb 120-121
+.github/ci/tpu-1024chips-ling3-flash-docker-antdata-job.yaml
+  s_3ede4e20289463::t_a428060bb5770a 106-107
+.github/ci/tpu-128chips-ling3-antdata-job.yaml
+  s_3ede4e20289463::t_792075edcd1102 119-120
+.github/ci/tpu-128chips-ling3-flash-antdata-job.yaml
+  s_3ede4e20289463::t_b6aba9736c5d66 120-121
+.github/ci/tpu-2048chips-ling3-flash-docker-antdata-job.yaml
+  s_3ede4e20289463::t_0516064a246595 106-107
+.github/ci/tpu-256chips-ling3-antdata-job.yaml
+  s_3ede4e20289463::t_08206edc10d702 119-120
+.github/ci/tpu-256chips-ling3-flash-antdata-job.yaml
+  s_3ede4e20289463::t_8712762a993415 120-121
+.github/ci/tpu-4chips-docker-test-job.yaml
+  s_3ede4e20289463::t_ac07e4e9eca86c 82-83
+.github/ci/tpu-4chips-ling3-job.yaml
+  s_3ede4e20289463::t_bb863ced357b78 95-96
+.github/ci/tpu-512chips-ling3-antdata-job.yaml
+  s_3ede4e20289463::t_dc2ebd82262643 119-120
+.github/ci/tpu-512chips-ling3-docker-antdata-job.yaml
+  s_3ede4e20289463::t_2e446da5d8aae3 106-107
+.github/ci/tpu-512chips-ling3-flash-antdata-job.yaml
+  s_3ede4e20289463::t_1d8a1064536f5b 120-121
+.github/ci/tpu-512chips-ling3-flash-docker-antdata-job.yaml
+  s_3ede4e20289463::t_8c97c5130b5bc4 107-108
+.github/ci/tpu-64chips-ling3-antdata-fullstate-job.yaml
+  s_3ede4e20289463::t_7d7b33c57f5647 118-119
+.github/ci/tpu-64chips-ling3-antdata-job.yaml
+  s_3ede4e20289463::t_2795542af3cc2d 117-118
+.github/ci/tpu-64chips-ling3-flash-docker-antdata-job.yaml
+  s_3ede4e20289463::t_d55065c75b628a 106-107
+.github/ci/tpu-64chips-ling3-flash-job.yaml
+  s_3ede4e20289463::t_7a93e4ff8a5ec8 113-114
+.github/ci/tpu-64chips-ling3-job.yaml
+  s_3ede4e20289463::t_cdf6029b406dca 110-111
+docs/guides/checkpointing_solutions/multi_tier_checkpointing.md
+  s_3ede4e20289463::t_f59e31c489ff98 182-193
+scripts/_lib/eval_conv_gate.sh
+  s_3ede4e20289463::t_fe43afb60e038f 59-68
+scripts/submit_docker_test_4chips_job.sh
+  s_3ede4e20289463::t_f62caaf1fa3ec8 40
+scripts/submit_ling3_1024chips_antdata_fullstate_job.sh
+  s_3ede4e20289463::t_59daecb969bf4c 138
+scripts/submit_ling3_1024chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_67ae7780cb487a 157
+scripts/submit_ling3_128chips_antdata_job.sh
+  s_3ede4e20289463::t_85f894cb0d2655 131
+scripts/submit_ling3_256chips_antdata_job.sh
+  s_3ede4e20289463::t_59348af2273939 144
+scripts/submit_ling3_512chips_antdata_job.sh
+  s_3ede4e20289463::t_ad98129d6d3fc9 145
+scripts/submit_ling3_64chips_antdata_fullstate_job.sh
+  s_3ede4e20289463::t_25b89f838f44d6 121
+scripts/submit_ling3_64chips_antdata_job.sh
+  s_3ede4e20289463::t_f94030997b5e20 116
+scripts/submit_ling3_64chips_job.sh
+  s_3ede4e20289463::t_8c073eb404df7f 117
+scripts/submit_ling3_flash_1024chips_antdata_job.sh
+  s_3ede4e20289463::t_96abb1252ac105 155
+scripts/submit_ling3_flash_1024chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_dd1cc9690fb484 182
+scripts/submit_ling3_flash_128chips_antdata_job.sh
+  s_3ede4e20289463::t_840e06c00987c3 167
+scripts/submit_ling3_flash_2048chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_2ae89dc7bd0e8f 182
+scripts/submit_ling3_flash_256chips_antdata_job.sh
+  s_3ede4e20289463::t_87453cb622ff06 160
+scripts/submit_ling3_flash_512chips_antdata_job.sh
+  s_3ede4e20289463::t_6fe1c62e8c0acf 155
+scripts/submit_ling3_flash_512chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_57280c6285a258 176
+scripts/submit_ling3_flash_64chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_e0ba8fd8944be0 172
+scripts/submit_ling3_flash_64chips_job.sh
+  s_3ede4e20289463::t_69dfe42af3cbaf 149
+scripts/submit_ling3_job.sh
+  s_3ede4e20289463::t_e19d5a444fdccb 111
+scripts/submit_ling3_tiny_512chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_fed93d6058bc0d 152
+src/maxtext/checkpoint_conversion/mtc_backup_to_orbax.py
+  s_3ede4e20289463::t_29c4a6c84655f3 62,80,105-109,404-411,413-433,518,536,549,553-557,565-568
+src/maxtext/common/checkpoint_retention.py
+  s_3ede4e20289463::t_da7ade93d6ca41 80,84-85,91,100,120-121,214-217
+src/maxtext/common/checkpointing.py
+  s_3ede4e20289463::t_58f66b8626dc80 1846-1848,2811,2844-2856,2888,2993-2995,2997-3002,3005,3009-3010,3049,3052
+src/maxtext/deploy/hf_conversion/ais_commit.py
+  s_3ede4e20289463::t_771e52554c7b91 747-752
+src/maxtext/deploy/mtc_backup_merger.py
+  s_3ede4e20289463::t_1d406fa20d6d1c 28,393-396,405,408,421,423-424,447,508,510,515,519,588-589,597-598,764-773,831,846,849-859,870-871,890
+src/maxtext/trainers/pre_train/train.py
+  s_3ede4e20289463::t_26fdd754c34168 1632
+tests/unit/checkpoint_retention_test.py
+  s_c1c7248eba6f6e::t_0f2a7b2c63b2b7 286-317
+tests/unit/checkpointing_test.py
+  s_3ede4e20289463::t_90b675d1c8239d 536,1128-1172,1174-1175
+tests/unit/deploy/hf_conversion/ais_commit_test.py
+  s_3ede4e20289463::t_4a235fe93ef843 24,344-364
+tests/unit/deploy/hf_conversion/watcher_test.py
+  s_3ede4e20289463::t_2ef514b842a481 140-144,149
+tests/unit/mtc_backup_merger_test.py
+  s_3ede4e20289463::t_430e4b3b82d2de 119,128,172,288-289,304-307,530-593,830,857
+tests/unit/mtc_logical_shard_validation_test.py
+  s_3ede4e20289463::t_4d5841900f5457 89-92
+tests/unit/submit_mtc_merger_test.py
+  s_3ede4e20289463::t_13b6180d13e6fc 18-19,35-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "67e9c08950ca44346e9e842001d68f0b40a3bbe4",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    },
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
