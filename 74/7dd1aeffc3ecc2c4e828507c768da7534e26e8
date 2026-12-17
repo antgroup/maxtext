@@ -1,0 +1,31 @@
+tests/unit/antvl/preprocessing_coordinator_test.py
+  s_d512d8f87cfc27::t_9229d85559092b 6,14,20-22,90,98-131
+  s_d512d8f87cfc27::t_b5c49f7f1033b6 132-133
+src/maxtext/input_pipeline/antvl/preprocessing_coordinator.py
+  s_d512d8f87cfc27::t_c8da9cc74407cd 13-14,41,98-101
+src/maxtext/input_pipeline/antvl/process_lifecycle.py
+  s_d512d8f87cfc27::t_ecce953ef48fd1 16-19
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  s_d512d8f87cfc27::t_202cfb9efede59 14,110-112,131-133
+src/maxtext/input_pipeline/antvl/shard_readiness.py
+  s_d512d8f87cfc27::t_f39e24d14cc4c5 19-22,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "747dd1aeffc3ecc2c4e828507c768da7534e26e8",
+  "prompts": {},
+  "sessions": {
+    "s_d512d8f87cfc27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c1-afdf-77c1-aaaf-0d2ecb8a926c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_9229d85559092b": 2
+  }
+}

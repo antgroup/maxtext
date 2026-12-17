@@ -3,6 +3,7 @@ src/maxtext/input_pipeline/vl_row_placement.py
   s_89c701a292eeab::t_b4d3ac1bfc51d9 243,543,642-643
   s_89c701a292eeab::t_980a7beb379136 243,543,642-643
   s_89c701a292eeab::t_cfe4419cb930ae 243,543,642-643
+  s_89c701a292eeab::t_081c59e03febfd 243,543,642-643
 src/maxtext/input_pipeline/antvl/global_planner.py
   h_44a71ae2c427b5 323,329
   s_373ee26b3c9709::t_69e16c44e447af 325,327-328
@@ -10,17 +11,21 @@ src/maxtext/input_pipeline/antvl/global_planner.py
   s_89c701a292eeab::t_eba1782e9819b1 147,170,323,332,334-340,345-346
   s_d06fb8c0fac291::t_65677745d52fa7 323
   s_d06fb8c0fac291::t_dc81a5f0c29c76 329
+  s_d06fb8c0fac291::t_1105907b5b08c0 323
+  s_d06fb8c0fac291::t_ca8c353c88ac82 329
 tests/unit/antvl/planner_placement_test.py
   h_44a71ae2c427b5 6,113-114
   s_9c62c53e492162::t_877747e29c2bdc 110-111
   s_373ee26b3c9709::t_ac7fbd0252ebaf 6
   s_373ee26b3c9709::t_800a062a7a9a39 6
+  s_373ee26b3c9709::t_d4a103c044b307 6
 src/maxtext/input_pipeline/vl_data_processing.py
   h_44a71ae2c427b5 2525
   s_373ee26b3c9709::t_cb13795432c1f6 1671
   s_89c701a292eeab::t_3b6591d39e939a 1671,1680,2525
   s_89c701a292eeab::t_a7db93de442d90 1671,1680,2525
   s_d06fb8c0fac291::t_94e82771413b5b 2525
+  s_d06fb8c0fac291::t_bf1ec09740a7f2 2525
 tests/unit/host_cpu_sharding_test.py
   h_44a71ae2c427b5 26,89-90
 tests/unit/vl_collation_group_placement_test.py
@@ -30,6 +35,8 @@ tests/unit/vl_collation_group_placement_test.py
   s_373ee26b3c9709::t_9e67c31150daf1 6-7
   s_373ee26b3c9709::t_6e54ef5003ec0b 6-7
   s_373ee26b3c9709::t_7f6a8d975b7d77 2
+  s_373ee26b3c9709::t_7f2ff024e65916 6-7
+  s_373ee26b3c9709::t_b60c292e494afd 2
 src/maxtext/layers/dsa_production.py
   s_373ee26b3c9709::t_d8b280c9ff9ad2 681,816
 src/maxtext/input_pipeline/antvl/offline_pack_indexed_record.py
@@ -39,6 +46,7 @@ src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
 src/maxtext/input_pipeline/host_cpu_sharding.py
   s_373ee26b3c9709::t_0c55cb349e9f68 222,238,242,246,248-249
   s_89c701a292eeab::t_538419f7e87efe 222,238,242,246,248-249
+  s_89c701a292eeab::t_47cb4c39532584 222,238,242,246,248-249
 src/maxtext/utils/vocabulary_tiling.py
   s_bf05fc6325b9a0::t_a1832b05ebe027 406
 tests/unit/tiny_vl_ci_review_test.py

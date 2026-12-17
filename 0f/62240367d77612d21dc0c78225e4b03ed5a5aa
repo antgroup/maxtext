@@ -1,0 +1,39 @@
+docs/guides/ling3_max_vl_model.md
+  s_ad6377fb18a58e::t_ae57eb64c79f74 1-70
+src/maxtext/configs/models/ling3-max-vl-14l.yml
+  s_ad6377fb18a58e::t_1e607264b350ff 1-156
+src/maxtext/configs/models/ling3-max-vl.yml
+  s_ad6377fb18a58e::t_c514e2230a47e9 1-153
+src/maxtext/layers/decoders.py
+  s_ad6377fb18a58e::t_56f40b4f8255ba 54,1366-1385
+src/maxtext/layers/ling3_scan_layout.py
+  s_ad6377fb18a58e::t_4baf44200bf321 53-105,156-159,235-254
+src/maxtext/layers/moe.py
+  s_ad6377fb18a58e::t_ad6fc1737f1816 83
+src/maxtext/models/ling3.py
+  s_ad6377fb18a58e::t_042374d43c2b83 39,118
+src/maxtext/utils/maxtext_utils.py
+  s_ad6377fb18a58e::t_bf9744b1f11851 1225-1226
+src/maxtext/utils/qk_clip_utils.py
+  s_ad6377fb18a58e::t_a8c3f4282e74bd 256-259
+tests/unit/inference_assets_test.py
+  s_ad6377fb18a58e::t_5bd0e93e631112 742-772
+tests/unit/ling3_explicit_layout_test.py
+  s_ad6377fb18a58e::t_e6535f91dbdde9 1-303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0f62240367d77612d21dc0c78225e4b03ed5a5aa",
+  "prompts": {},
+  "sessions": {
+    "s_ad6377fb18a58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ae-a579-7270-a9df-d2e33c4be17e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

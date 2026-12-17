@@ -1,0 +1,16 @@
+scripts/ci/central_vl_sft/render.py
+  h_4f36b96570ed5b 65-66
+tests/unit/maxvl_central_sft_test.py
+  h_4f36b96570ed5b 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9652dac5cff5f4ccaf53e09a3adbfa4dc218a663",
+  "prompts": {},
+  "humans": {
+    "h_4f36b96570ed5b": {
+      "author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

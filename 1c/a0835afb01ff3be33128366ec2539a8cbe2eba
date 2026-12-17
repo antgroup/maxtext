@@ -1,0 +1,43 @@
+docs/guides/ling3_gradient_roles.md
+  s_ad6377fb18a58e::t_1102d37cb6248b 1-68
+docs/guides/ling3_source_call_wgrad.md
+  s_ad6377fb18a58e::t_03169511dbbb95 1-33
+src/maxtext/layers/attention_kda.py
+  s_ad6377fb18a58e::t_871c81ea761937 292,308,324,341,364,382,401
+src/maxtext/layers/attention_mla.py
+  s_ad6377fb18a58e::t_2a60b00db8a1f1 867,884,908,925,952,977,993
+src/maxtext/layers/attentions.py
+  s_ad6377fb18a58e::t_f07d10c25b531f 742
+src/maxtext/layers/embeddings.py
+  s_ad6377fb18a58e::t_cb1335c7e34c9e 30,156-160,179-180
+src/maxtext/layers/gradient_precision.py
+  s_ad6377fb18a58e::t_e2491f4b7127ab 1-177
+src/maxtext/layers/source_call_linear.py
+  s_ad6377fb18a58e::t_4dd6b2988ca1d8 1-153
+src/maxtext/trainers/post_train/sft/train_sft.py
+  s_ad6377fb18a58e::t_9f6c05c8e1db75 138,146-147
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_ad6377fb18a58e::t_330ac33768c91c 734-735
+tests/unit/gradient_precision_test.py
+  s_ad6377fb18a58e::t_8dddfabcfb8090 1-214
+tests/unit/raw_sum_router_freeze_test.py
+  s_ad6377fb18a58e::t_981505088355e7 1-287
+tests/unit/source_call_linear_test.py
+  s_ad6377fb18a58e::t_d1c525eff049cb 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1ca0835afb01ff3be33128366ec2539a8cbe2eba",
+  "prompts": {},
+  "sessions": {
+    "s_ad6377fb18a58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ae-a579-7270-a9df-d2e33c4be17e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

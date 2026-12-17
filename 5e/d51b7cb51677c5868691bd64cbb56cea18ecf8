@@ -1,7 +1,7 @@
 .github/workflows/hlo_loss_validation_ling3.yml
-  s_89c701a292eeab::t_09d5df60fa7b7e 5,39,43,80,84,309,311
+  s_89c701a292eeab::t_b35e2b2aaac922 5,39,43,80,84,309,311
 .github/workflows/ling3-plus-vl-256k-hlo-reusable.yml
-  s_fad41e35eca43d::t_32df4c7e3e8773 39,67
+  s_fad41e35eca43d::t_be6bf7c01713db 39,67
 ---
 {
   "schema_version": "authorship/3.0.0",

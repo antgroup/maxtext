@@ -8,6 +8,10 @@ src/maxtext/tools/hlo/cost/cost_model.h
   s_89c701a292eeab::t_4bb12f09d2c43c 36
 tests/unit/hlo/hlo_node_cost_cache_test.py
   s_89c701a292eeab::t_28f0b29e68aae4 19-20
+src/maxtext/tools/hlo/cost/cost_model.cc
+  s_89c701a292eeab::t_d67f80187a9831 2016
+.github/ci/tiny-vl-csa-1m/prepare.sh
+  s_89c701a292eeab::t_ad9a6dc274a80f 10
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -47,11 +51,27 @@ tests/unit/hlo/hlo_node_cost_cache_test.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
+    "s_954844d5764a83": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_954844d5764a83",
+        "model": "unknown"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_b45be735f17d1c": {
       "agent_id": {
         "tool": "codex",
         "id": "01a234d8-99be-7913-a4bc-3bff70507bc5",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

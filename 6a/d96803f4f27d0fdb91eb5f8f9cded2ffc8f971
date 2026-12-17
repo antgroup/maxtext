@@ -1,0 +1,23 @@
+tests/unit/vldata_config_test.py
+  s_80810cbfd622e3::t_b585456420ed1c 58,78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6ad96803f4f27d0fdb91eb5f8f9cded2ffc8f971",
+  "prompts": {},
+  "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4fe3648b0cd4aa": 24,
+    "t_b585456420ed1c": 34
+  }
+}

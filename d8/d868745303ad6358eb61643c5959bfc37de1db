@@ -1,0 +1,29 @@
+src/maxtext/configs/types.py
+  s_02dbcf8755e144::t_91291a9931577a 1183-1188,4427-4435
+src/maxtext/layers/moe.py
+  s_02dbcf8755e144::t_37840ece3c2df9 3082,3084,3086,3099,3102-3105
+src/maxtext/trainers/pre_train/train.py
+  s_02dbcf8755e144::t_b92f6c072adead 213,569-570
+src/maxtext/utils/gradient_accumulation.py
+  s_02dbcf8755e144::t_ac6ca60fe0e769 53-61,66,70,280
+tests/unit/host_mbs_global_test.py
+  s_02dbcf8755e144::t_7013dfbb1641f4 1-103
+tests/unit/loss_normalizer_groups_test.py
+  s_02dbcf8755e144::t_045617a3e9b049 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d8d868745303ad6358eb61643c5959bfc37de1db",
+  "prompts": {},
+  "sessions": {
+    "s_02dbcf8755e144": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211fb-80e1-7362-931c-31f6104a311c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

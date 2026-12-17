@@ -1,9 +1,9 @@
-src/maxtext/models/ling3_vl.py
-  s_373ee26b3c9709::t_40c9ab86d18374 1188-1189
-  s_d06fb8c0fac291::t_aef82cbe7a83a4 1173-1174
 tests/unit/ling3_vl_failed_frames_test.py
   s_373ee26b3c9709::t_40c9ab86d18374 68
-  s_89c701a292eeab::t_596bc33cf03273 46-47
+  s_89c701a292eeab::t_94aeb91cd1d36c 46-47
+src/maxtext/models/ling3_vl.py
+  s_373ee26b3c9709::t_40c9ab86d18374 1188-1189
+  s_d06fb8c0fac291::t_bdc425bf7be4b6 1173-1174
 ---
 {
   "schema_version": "authorship/3.0.0",

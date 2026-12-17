@@ -1,0 +1,91 @@
+src/maxtext/layers/decoders.py
+  s_0e509c30b922a5::t_5f6953fb584e0c 495,764
+src/maxtext/trainers/pre_train/train.py
+  s_0e509c30b922a5::t_88c3efed406d4d 46,969-977,979-981,1025-1035,1274-1276
+  s_0e509c30b922a5::t_ce33d6405618f5 1084-1086
+  s_0e509c30b922a5::t_d75b8d01bc689d 47,1083
+src/maxtext/layers/attention_residual.py
+  s_0e509c30b922a5::t_5f6953fb584e0c 64-65,70-79,117,129-130
+  s_0e509c30b922a5::t_01a2d8b236336e 66-69,112-114
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_1bd21afee7eb6f 900-910,918
+  s_0e509c30b922a5::t_ce33d6405618f5 911
+src/maxtext/utils/parameter_stats.py
+  s_0e509c30b922a5::t_d75b8d01bc689d 1-96,98-113,118-153,156
+  s_0e509c30b922a5::t_ce33d6405618f5 97,114-117,154-155
+src/maxtext/layers/normalizations.py
+  s_0e509c30b922a5::t_5f6953fb584e0c 47,60-62,68-71,77,250,263
+src/maxtext/models/ling3.py
+  s_0e509c30b922a5::t_5f6953fb584e0c 34,99,108,162-176,487-488,517-518
+src/maxtext/optimizers/elr.py
+  s_0e509c30b922a5::t_01a2d8b236336e 15,233-236,238,240,242-243
+  s_0e509c30b922a5::t_ce33d6405618f5 83-86,281-290,299
+  s_0e509c30b922a5::t_d75b8d01bc689d 21
+  s_0e509c30b922a5::t_370edca11d403e 30,76,82,87-89,154,156,163-166,172,191,199-203,306
+  s_0e509c30b922a5::t_88c3efed406d4d 292,298,315
+  s_0e509c30b922a5::t_5f6953fb584e0c 1-14,16-20,22-29,31-75,77-81,90-153,155,157-162,167-171,173-190,192-198,204-232,237,239,241,244-280,291,293-297,300-305,307-314,316-320
+src/maxtext/layers/embeddings.py
+  s_0e509c30b922a5::t_370edca11d403e 157-158
+  s_0e509c30b922a5::t_5f6953fb584e0c 28,138-139,206
+src/maxtext/configs/elr_policy.py
+  s_0e509c30b922a5::t_1bd21afee7eb6f 1-112
+src/maxtext/utils/muon_utils.py
+  s_0e509c30b922a5::t_370edca11d403e 159-160,214-215,334-342,349
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_1bd21afee7eb6f 2508-2527,2532-2533,2535-2541,2547-2551,2605,2647-2648,4244-4258,5032-5045,5051
+  s_0e509c30b922a5::t_01a2d8b236336e 2534,2542-2546,5046-5050
+src/maxtext/trainers/pre_train/router_metrics.py
+  s_0e509c30b922a5::t_88c3efed406d4d 103-104
+src/maxtext/configs/pyconfig_deprecated.py
+  s_0e509c30b922a5::t_01a2d8b236336e 708-711,717-718
+src/maxtext/optimizers/optimizers.py
+  s_0e509c30b922a5::t_01a2d8b236336e 21
+  s_0e509c30b922a5::t_370edca11d403e 18,33-34,323,405-412,429
+src/maxtext/layers/attention_kda.py
+  s_0e509c30b922a5::t_5f6953fb584e0c 135,151-163,188,259,268,277,419,615,620,625,1004
+src/maxtext/configs/pyconfig.py
+  s_0e509c30b922a5::t_1bd21afee7eb6f 32,238-239,391-393
+src/maxtext/layers/linears.py
+  s_0e509c30b922a5::t_5f6953fb584e0c 34,172,249-250,303,401,445,634-638
+src/maxtext/layers/attention_mla.py
+  s_0e509c30b922a5::t_5f6953fb584e0c 717,758
+src/maxtext/layers/moe.py
+  s_0e509c30b922a5::t_5f6953fb584e0c 37,691-693,751,969,3142-3144
+  s_0e509c30b922a5::t_01a2d8b236336e 617
+src/maxtext/utils/maxtext_utils.py
+  s_0e509c30b922a5::t_88c3efed406d4d 47,1784-1794,2068,2074
+  s_0e509c30b922a5::t_370edca11d403e 2092-2102,2104-2114
+third_party/optax_muon/__init__.py
+  s_0e509c30b922a5::t_370edca11d403e 25-26,29
+third_party/optax_muon/_muon.py
+  s_0e509c30b922a5::t_370edca11d403e 220-265,1993-2012,2021,2040-2045,2052,2055,2078,2152,2201-2202,2303-2304,2367-2368,2370-2374,2376-2382,2416,2418-2420
+src/maxtext/common/checkpointing.py
+  s_0e509c30b922a5::t_88c3efed406d4d 34,2957-2958
+src/maxtext/layers/elr_amplitudes.py
+  s_0e509c30b922a5::t_5f6953fb584e0c 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "92a48dde1310f41eb76e1b0705564cb7501d6197",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01a2d8b236336e": 14,
+    "t_1bd21afee7eb6f": 14,
+    "t_370edca11d403e": 14,
+    "t_5f6953fb584e0c": 14,
+    "t_88c3efed406d4d": 14,
+    "t_ce33d6405618f5": 14,
+    "t_d75b8d01bc689d": 14
+  }
+}

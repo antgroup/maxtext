@@ -1,9 +1,9 @@
 src/maxtext/tools/hlo/verification/physical_rules.py
-  s_d06fb8c0fac291::t_d66f08dc12b013 268-271
+  s_d06fb8c0fac291::t_1d17b058aa1a0c 268-271
 src/maxtext/tools/hlo/verification/theorems.py
-  s_9e5326a4901524::t_dedba1b4945b92 529-541,562-567,1057-1060,1081,1088
+  s_d06fb8c0fac291::t_9442f92151c427 529-541,562-567,1057-1060,1081,1088
 tests/unit/hlo/hlo_mathematical_equivalence_test.py
-  s_d06fb8c0fac291::t_761c71792adb53 1507-1530,1634-1650,3064-3096,3180-3181,3186-3187,3198-3209,3212
+  s_d06fb8c0fac291::t_08b6ebc0bc2db0 1507-1530,1634-1650,3064-3096,3180-3181,3186-3187,3198-3209,3212
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -11,14 +11,6 @@ tests/unit/hlo/hlo_mathematical_equivalence_test.py
   "base_commit_sha": "6815aaf79f73ec957a19dd091e1064e536e51e63",
   "prompts": {},
   "sessions": {
-    "s_9e5326a4901524": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a27369-e731-76e2-a901-53e02972896a",
-        "model": "gpt-6.3-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
     "s_d06fb8c0fac291": {
       "agent_id": {
         "tool": "codex",

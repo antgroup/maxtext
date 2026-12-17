@@ -1,0 +1,26 @@
+src/maxtext/common/vertex_tensorboard.py
+  s_0e509c30b922a5::t_55d5d0311ae6fb 50-51,63,69-82,154,179,190,331,348,355-363,380-381,383-394,397-398,400-412,548,551,555,669-671,676,680,718,727-732,739-741,744-749,751,758-764,766-771,773-776,778-783,785-791,793-800,802-812,820,823,827-836,841
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1e78fd1964ff696430dc65cac1327491fe78409f",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0beb3524b6884d": 32,
+    "t_448c9da5c89e84": 32,
+    "t_55d5d0311ae6fb": 34,
+    "t_83372883800023": 34,
+    "t_8570f47350ef5b": 32
+  }
+}

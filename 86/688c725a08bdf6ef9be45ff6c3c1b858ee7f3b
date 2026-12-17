@@ -1,21 +1,27 @@
-scripts/alignment/vldata_schema.py
-  s_89c701a292eeab::t_12aae075d6c787 133
-tests/unit/antvl/vldata_config_test.py
-  s_5e86f4415e6769::t_396a38372df959 340-341,888-891,910-912,914-916,924
-scripts/datasets/ant_datasets_vl_dev.yml
-  s_fad41e35eca43d::t_158694b1078526 44-46
-tools/antvl/antmmf_config.py
-  s_89c701a292eeab::t_c01c572dff5691 10,127,250-255
-src/maxtext/input_pipeline/antvl/nlp_dataset.py
-  s_5e86f4415e6769::t_3b8b6d3c6b9a11 190,203-216,373-376
-tests/unit/antvl/dataset_checkpoint_config_test.py
-  s_5e86f4415e6769::t_41fedc5f08c140 172-201
-tests/unit/antvl/nlp_attention_test.py
-  s_5e86f4415e6769::t_548e73f5e8d0b5 1-115
 src/maxtext/configs/types.py
-  s_5e86f4415e6769::t_2072d1f5e46ee5 1671-1673,1676-1685
+  s_b039c58f067d64::t_c71399a31ed63f 1671-1673,1676-1685
+  s_373ee26b3c9709::t_701782f8230ab2 3500
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_b039c58f067d64::t_95cc629ebe16ad 190,203-216,373-376
+tests/unit/antvl/nlp_attention_test.py
+  s_b039c58f067d64::t_5dc3fab53ea8e2 1-115
+tests/unit/antvl/vldata_config_test.py
+  s_b039c58f067d64::t_4e60eefe9682bc 340-341,888-891,910-912,914-916,924
+scripts/datasets/ant_datasets_vl_dev.yml
+  s_fad41e35eca43d::t_c9f5b90e8e3e6b 44-46
+scripts/alignment/vldata_schema.py
+  s_89c701a292eeab::t_e07f2fca3adcf9 133
+tests/unit/antvl/dataset_checkpoint_config_test.py
+  s_b039c58f067d64::t_6ef175b1e90f7e 172-201
+tools/antvl/antmmf_config.py
+  s_89c701a292eeab::t_c7c6174863eff6 10,127,250-255
 tools/antvl/README.md
-  s_89c701a292eeab::t_310c4ac1422906 82-104
+  s_89c701a292eeab::t_e435ed56bb6f5b 82-104
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_373ee26b3c9709::t_4b33c5f41b33b5 1345
+  s_373ee26b3c9709::t_ac95508495fc88 1398,1401-1405
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_373ee26b3c9709::t_0a945d5a803baa 935,960-974,978,1002,1041-1048
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -23,16 +29,27 @@ tools/antvl/README.md
   "base_commit_sha": "86688c725a08bdf6ef9be45ff6c3c1b858ee7f3b",
   "prompts": {},
   "humans": {
+    "h_2210e1c7d72f1d": {
+      "author": "brightcoder01 <bright.gong@outlook.com>"
+    },
     "h_44a71ae2c427b5": {
       "author": "Henry Huang <henry.hj@antgroup.com>"
     }
   },
   "sessions": {
-    "s_5e86f4415e6769": {
+    "s_373ee26b3c9709": {
       "agent_id": {
-        "tool": "claude",
-        "id": "s_5e86f4415e6769",
-        "model": "unknown"
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_4522460500d7f9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18c6f-f989-7842-a534-61339bff5c04",
+        "model": "gpt-6.1-sol"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },
@@ -41,6 +58,22 @@ tools/antvl/README.md
         "tool": "codex",
         "id": "01a21bca-7907-7682-8364-3de6de60878e",
         "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_b039c58f067d64": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_b039c58f067d64",
+        "model": "unknown"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     },

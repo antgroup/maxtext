@@ -1,11 +1,12 @@
-tools/antvl/resolve_mdata.py
-  s_fd03d83f7e835d::t_de0409a57086a8 126-131
+tests/unit/lazy_bin_index_preparation_test.py
+  s_fd03d83f7e835d::t_efa0800dbfe5ea 16,155-176,155-178,178-180,180-182,190-193,192-195,195-203,197-205
+  s_fd03d83f7e835d::t_bdc4149354b14a 177,179,181-189,183-191,194,196
+  s_fd03d83f7e835d::t_bf73ba1f2a3786 204-207
+  s_fd03d83f7e835d::t_d198f0d9221912 206-207
 tests/unit/antvl/submit_mdata_test.py
   s_fd03d83f7e835d::t_c45f7745068aef 74-85
-tests/unit/lazy_bin_index_preparation_test.py
-  s_fd03d83f7e835d::t_bdc4149354b14a 179,183-191,196
-  s_fd03d83f7e835d::t_efa0800dbfe5ea 16,155-178,180-182,192-195,197-205
-  s_fd03d83f7e835d::t_d198f0d9221912 206-207
+tools/antvl/resolve_mdata.py
+  s_fd03d83f7e835d::t_de0409a57086a8 126-131
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -21,11 +22,5 @@ tests/unit/lazy_bin_index_preparation_test.py
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
-  },
-  "trace_turns": {
-    "t_bdc4149354b14a": 57,
-    "t_c45f7745068aef": 57,
-    "t_de0409a57086a8": 57,
-    "t_efa0800dbfe5ea": 57
   }
 }

@@ -1,0 +1,27 @@
+.github/ci/central-vl-256k-sft/maxvl_train.sh
+  s_ad6377fb18a58e::t_5d7e81dcc321f0 1-14
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_ad6377fb18a58e::t_94e390aa6f4394 106-121
+scripts/ci/baselines/central-vl-256k-sft/ling3-max-vl-14l-csa.yaml
+  s_ad6377fb18a58e::t_226ee4e803f4fc 15,18,51,53,56-58
+scripts/ci/central_vl_sft/render.py
+  s_ad6377fb18a58e::t_3dc87b2c2c1876 45-81,104-107,146-148,164,181-182
+tests/unit/maxvl_central_sft_test.py
+  s_ad6377fb18a58e::t_30fd039b01fef8 51,53-58,63-75,83-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6afcc2c43e2cd50aaa54a68009b37836693c53b8",
+  "prompts": {},
+  "sessions": {
+    "s_ad6377fb18a58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ae-a579-7270-a9df-d2e33c4be17e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

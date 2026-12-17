@@ -3,6 +3,7 @@ src/maxtext/input_pipeline/_sft_pack_datasource.py
   s_373ee26b3c9709::t_c9e96f914dabe1 164-167,181-182,288,295-304
   s_373ee26b3c9709::t_049f51a6e2ae10 164-167,181-182,288,295-304
   s_89c701a292eeab::t_5d37f4a04517e5 164-167,181-182,288,295-304
+  s_89c701a292eeab::t_a84bae60f40ea2 164-167,181-182,288,295-304
 src/maxtext/input_pipeline/antsft/indexed.py
   h_44a71ae2c427b5 214,217-234
   s_373ee26b3c9709::t_aca6d8654a999e 214,217-234
@@ -15,21 +16,25 @@ src/maxtext/input_pipeline/antvl/global_planner.py
   s_373ee26b3c9709::t_62ba68dc418c82 315
   s_373ee26b3c9709::t_b316220f81a813 13,56,304-314,316-323,344,350,354-355
   s_d06fb8c0fac291::t_65677745d52fa7 13,56,304-323,344,350,354-355
+  s_d06fb8c0fac291::t_1105907b5b08c0 13,56,304-323,344,350,354-355
 src/maxtext/input_pipeline/antvl/sample_prefetch.py
   h_44a71ae2c427b5 84
   s_373ee26b3c9709::t_bdfeba378a830e 84
   s_373ee26b3c9709::t_336934dc382aaf 84
   s_373ee26b3c9709::t_b2cfc05dd8203d 84
+  s_373ee26b3c9709::t_cf2bf00cc54c9a 84
 src/maxtext/input_pipeline/antvl/sft_dataset.py
   h_44a71ae2c427b5 252-267,278
   s_373ee26b3c9709::t_d55ac58e0c3aa9 252-267,278
   s_373ee26b3c9709::t_d706ea8b235d80 252-267,278
   s_d06fb8c0fac291::t_a7cf2d090bf309 252-267,278
+  s_d06fb8c0fac291::t_42a3e299096ccf 252-267,278
 src/maxtext/input_pipeline/vl_data_processing.py
   h_44a71ae2c427b5 1519-1527,1545-1548,1568,1576,2108
   s_373ee26b3c9709::t_0a09e2e7d6d6eb 1546-1547
   s_a5290762b8bc3d::t_d90bc9be0b5d97 1548,2108
   s_d06fb8c0fac291::t_0271d84935c5ed 1546-1548,2108
+  s_d06fb8c0fac291::t_1c7be1bcd13e06 1546-1548,2108
 src/maxtext/input_pipeline/vl_row_placement.py
   h_44a71ae2c427b5 6-8,75-76,97,99-100,113,321-344,1062-1084
   s_373ee26b3c9709::t_a03718f60f1eae 6-8,113
@@ -41,6 +46,7 @@ tests/unit/antvl/planner_placement_test.py
   s_373ee26b3c9709::t_266246ff6fb791 1,4,7,140-152,154-173,175-182
   s_373ee26b3c9709::t_ac7fbd0252ebaf 1,4,7,140-183
   s_373ee26b3c9709::t_800a062a7a9a39 1,4,7,140-183
+  s_373ee26b3c9709::t_d4a103c044b307 1,4,7,140-183
 tests/unit/sft/antsft_indexed_test.py
   h_44a71ae2c427b5 10,137-139,332-334
   s_373ee26b3c9709::t_a2ff2c81f28fb0 138-139
@@ -52,6 +58,7 @@ tests/unit/sft/sft_pack_datasource_test.py
   s_373ee26b3c9709::t_c501062432945a 112-128
   s_373ee26b3c9709::t_7f24dba9989231 112-128
   s_89c701a292eeab::t_147fd6209d61d6 112-128
+  s_89c701a292eeab::t_c8def2bc70867e 112-128
 tests/unit/vl_cost_balanced_placement_test.py
   h_44a71ae2c427b5 11,54-106
 src/maxtext/input_pipeline/antvl/offline_pack_dataset.py

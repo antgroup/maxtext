@@ -1,0 +1,43 @@
+src/maxtext/trainers/pre_train/train.py
+  s_0e509c30b922a5::t_01953d93e4bb21 1052
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_86e581aad6d69b 1032-1033,1035
+src/maxtext/models/ling3.py
+  s_0e509c30b922a5::t_86e581aad6d69b 164
+src/maxtext/layers/embeddings.py
+  s_0e509c30b922a5::t_86e581aad6d69b 138
+src/maxtext/layers/moe.py
+  s_0e509c30b922a5::t_86e581aad6d69b 865
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_86e581aad6d69b 2283,2286-2288,4642-4648,4650
+src/maxtext/layers/decoders.py
+  s_0e509c30b922a5::t_86e581aad6d69b 756
+src/maxtext/optimizers/elr.py
+  s_0e509c30b922a5::t_86e581aad6d69b 332,638
+src/maxtext/layers/attention_kda.py
+  s_0e509c30b922a5::t_86e581aad6d69b 254
+src/maxtext/utils/parameter_stats.py
+  s_0e509c30b922a5::t_6bdcacecbf74b9 38,124-125,176-177,185,217
+  s_0e509c30b922a5::t_01953d93e4bb21 28-32,48-49,58-59,68,70-72,123,184,186-187,203,218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8500d5e799baec1905963d957186cafeee60fa1c",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_01953d93e4bb21": 210,
+    "t_6bdcacecbf74b9": 210,
+    "t_86e581aad6d69b": 210
+  }
+}

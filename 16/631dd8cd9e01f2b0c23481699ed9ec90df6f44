@@ -1,9 +1,9 @@
-tests/unit/loss_normalizer_groups_test.py
-  s_373ee26b3c9709::t_53d09519ceb7b6 18,45
 tests/unit/token_exchange_multihop_test.py
   s_373ee26b3c9709::t_c78af98bb72339 47-49,51,65,68,75,80
 tests/unit/data_loader_retention_test.py
   s_373ee26b3c9709::t_3a99de28e9e222 19-20,29
+tests/unit/loss_normalizer_groups_test.py
+  s_373ee26b3c9709::t_53d09519ceb7b6 18,45
 ---
 {
   "schema_version": "authorship/3.0.0",

@@ -16,6 +16,7 @@ src/maxtext/input_pipeline/vl_data_processing.py
   s_89c701a292eeab::t_9e31aee175dcb8 1918
   s_d06fb8c0fac291::t_94e82771413b5b 1918
   s_d06fb8c0fac291::t_e0768a355b149a 1918
+  s_d06fb8c0fac291::t_f2f599f21de1c8 1918
 src/maxtext/configs/types.py
   s_89c701a292eeab::t_e139466535c5a6 3364
   s_89c701a292eeab::t_ebb3b89910308c 3364
@@ -24,6 +25,7 @@ src/maxtext/input_pipeline/antvl/global_planner.py
   s_89c701a292eeab::t_eba1782e9819b1 97,120
 src/maxtext/tools/hlo/pipeline/construction.cc
   s_9128c46ba57206::t_ad1288efb245eb 700
+  h_44a71ae2c427b5 700
 src/maxtext/tools/hlo/pipeline/loops.cc
   h_44a71ae2c427b5 578
 ---

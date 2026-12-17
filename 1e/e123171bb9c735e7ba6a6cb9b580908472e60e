@@ -1,0 +1,41 @@
+tests/unit/cp_loss_validation_config_test.py
+  s_d2d4ecf2d242f7::t_3eef60aa30b6df 827,829
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_d2d4ecf2d242f7::t_3eef60aa30b6df 310
+scripts/submit/v2/ling_loss_validation.py
+  s_d2d4ecf2d242f7::t_4fb55dc3e06aae 84,87-88,94-97,238
+  s_d2d4ecf2d242f7::t_310bf1c0a8cea1 152-153
+  s_d2d4ecf2d242f7::t_9d70c6c8f5e371 85-86
+tests/unit/submit_v2_test.py
+  s_d2d4ecf2d242f7::t_9d70c6c8f5e371 157-159
+  s_d2d4ecf2d242f7::t_9de1f0c9b59cb9 110-123
+  s_d2d4ecf2d242f7::t_3eef60aa30b6df 160-162,165
+  s_d2d4ecf2d242f7::t_77a4a0895f0a07 163-164
+  s_d2d4ecf2d242f7::t_315367d1cd67cd 155-156
+scripts/submit/v2/loss_validation_tpu_worker.sh
+  s_d2d4ecf2d242f7::t_4fb55dc3e06aae 104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "1ee123171bb9c735e7ba6a6cb9b580908472e60e",
+  "prompts": {},
+  "sessions": {
+    "s_d2d4ecf2d242f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "mingliang.gml <mingliang.gml@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_310bf1c0a8cea1": 9,
+    "t_3eef60aa30b6df": 9,
+    "t_4fb55dc3e06aae": 9,
+    "t_77a4a0895f0a07": 9,
+    "t_9d70c6c8f5e371": 9,
+    "t_9de1f0c9b59cb9": 9
+  }
+}

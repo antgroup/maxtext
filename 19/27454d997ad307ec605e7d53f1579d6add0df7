@@ -1,0 +1,30 @@
+src/maxtext/configs/elr_policy.py
+  s_0e509c30b922a5::t_fd8b3c366b9128 82,87-91,97-99
+third_party/optax_muon/_muon.py
+  s_0e509c30b922a5::t_80524d6006948e 2004-2006
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_80524d6006948e 2519
+src/maxtext/layers/attention_residual.py
+  s_0e509c30b922a5::t_fd8b3c366b9128 113-115
+  s_0e509c30b922a5::t_80524d6006948e 112,116,121,134-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1927454d997ad307ec605e7d53f1579d6add0df7",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_80524d6006948e": 40,
+    "t_fd8b3c366b9128": 40
+  }
+}

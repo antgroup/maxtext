@@ -1,0 +1,80 @@
+tests/unit/hlo/placement_rebinding_probe.cc
+  s_63191f702b6357::t_eb34ef65f59e0a 2846-2852,4481-4482,4493-4497
+  s_63191f702b6357::t_cb201e803f67e8 4433-4437,4460-4479,4483-4489,4491
+  s_63191f702b6357::t_caa45747a3a546 2937,2940-2944,2951,2953,2956,2972
+  s_63191f702b6357::t_c8d643e2db82db 2931-2934
+tests/unit/hlo/hlo_scheduling_graph_test.py
+  s_63191f702b6357::t_cb201e803f67e8 1544,1548,1552-1560,1570-1576,1586-1591,1602,1608-1630,1641-1645,1650,1670,1674,1717,1722,1728
+  s_63191f702b6357::t_eb34ef65f59e0a 1475-1503,1513-1534,1714
+  s_63191f702b6357::t_caa45747a3a546 1651,1655,1677-1691,1693-1694,1715-1716,1718
+  s_63191f702b6357::t_3a1f7a0aa9db37 1647,1652,1656,1692,1695-1709,1713,1724-1726
+  s_63191f702b6357::t_b4be14572d0605 1535-1543,1545-1547,1549-1551,1646,1648-1649,1653-1654,1657-1669,1671-1673,1675-1676,1710-1712,1719-1721,1723,1727,1729,1731,1748
+docs/guides/hlo_post_scheduler.md
+  s_63191f702b6357::t_eb34ef65f59e0a 111-122,166-185,330-331,337-339
+tests/unit/hlo/hlo_native_timing_guard_test.py
+  s_63191f702b6357::t_eb34ef65f59e0a 172
+  s_63191f702b6357::t_f15be7226d5eb5 97-101,103-108,110-121,123
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/README.md
+  s_63191f702b6357::t_c728a4721b5ddb 84-130,141-142
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/abi.h
+  s_63191f702b6357::t_e2bff65f36e537 205
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/collective_phase_inputs.cc
+  s_63191f702b6357::t_d3367997818f4d 1753-1757,1768-1769
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/evaluation.h
+  s_63191f702b6357::t_7b8a38385dc9f7 10-11
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.cc
+  s_63191f702b6357::t_51778ac1761f7a 656-657,665-676,679-684,686-687,689,691,716-732,734-735,737,744-745,747-748,752-756,759-762,766-785,787-788,790-796,798-801,803-811,813-837,839-840,900,913,915-916,918-921
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/placement.h
+  s_63191f702b6357::t_996cd370babc07 4,39-40,42,47-52,54-56,58-69
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/schedule.cc
+  s_63191f702b6357::t_4e216488d55aac 8,29-33,75-89,127,129,154-156,294-298,301-306,310,312-313,330,363,365,367,370-373,376-382,393-395,397-401,402-403,405-411,414-418,420-430,432-439,441-471,472-477,479-480,481,508,520-523,525-526,528-529,531
+  s_63191f702b6357::t_53555b0a02d818 113-126,128,131-132,157-159,286-287,317,329,356,364,368-369,383,396,404,412-413,419,431,440,478,486,492,498,524,527
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/schedule.h
+  s_63191f702b6357::t_4805808be5abcb 40-50,62,75-83
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/search.cc
+  s_63191f702b6357::t_18964022d7991b 52,57,64,73,80,100,121-125,128-130,132-151,156,168,310,321,352-353,784-785,787-793,795-798,823-824,1029-1066,1075-1076,1179,1384,1400,1869,1872,1906,1934-1937,1939-1970,1972-1975,2013,2194-2211,2213-2217,2219-2221,2223-2224,2227,2231-2236,2239-2243,2245-2260,2262-2274,2276
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/session.cc
+  s_63191f702b6357::t_8c30cbaae0fec3 231-235,272
+src/maxtext/tools/hlo/passes/collective_placement/post_scheduler/state.h
+  s_63191f702b6357::t_ada6d22f42cceb 165
+src/maxtext/tools/hlo/scheduling/ready_queue.h
+  s_63191f702b6357::t_eaecb6c6e6335e 43,45-46
+  s_63191f702b6357::t_f906f65fae4ec7 15-17,20-21,23-26,28,30,34-35,40,44,48,50-56,58-59,64-84,86-89,93-96,102-108
+src/maxtext/tools/hlo/scheduling/timing.cc
+  s_63191f702b6357::t_b83956e721f745 113-116,118
+src/maxtext/tools/hlo/scheduling/timing.h
+  s_63191f702b6357::t_19029268eef628 167-180
+tests/unit/hlo/hlo_native_phase_builder_test.py
+  s_63191f702b6357::t_76a2f85eec13f2 445-448,459
+tests/unit/hlo/hlo_placement_analysis_test.py
+  s_63191f702b6357::t_bdd6783783261f 1368,1370-1372,1375-1378,1470,1484,1497-1502,1507
+tests/unit/hlo/kahn_sort_test.cc
+  s_63191f702b6357::t_c8d643e2db82db 138-148
+src/maxtext/tools/hlo/README.md
+  s_63191f702b6357::t_2bd53fa1cf90ff 261-265
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "12252ba8a3332fe460dcd7a54f3694da4a4540e8",
+  "prompts": {},
+  "sessions": {
+    "s_63191f702b6357": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26fd6-8ac8-7c92-84b5-a214d8517df5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3a1f7a0aa9db37": 76,
+    "t_3a6c277dee2a8d": 65,
+    "t_7bc853a6fa3f8a": 93,
+    "t_7c32eade215e1e": 91,
+    "t_caa45747a3a546": 76,
+    "t_cb201e803f67e8": 84,
+    "t_eb34ef65f59e0a": 85
+  }
+}

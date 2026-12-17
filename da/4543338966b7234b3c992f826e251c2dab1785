@@ -1,0 +1,33 @@
+src/maxtext/optimizers/elr.py
+  s_ba9cd0085a9b91::t_7a826d096a6fcd 336-337,339,342,346-347,360-381,383-388,412,434-441,507
+  s_ba9cd0085a9b91::t_f6ecbf6870ec66 433,526-531
+  s_ba9cd0085a9b91::t_143716187fef93 382,504-506
+  s_ba9cd0085a9b91::t_fae230e92ad497 532-533
+src/maxtext/configs/base.yml
+  s_ba9cd0085a9b91::t_7a826d096a6fcd 1041-1042
+src/maxtext/configs/types.py
+  s_ba9cd0085a9b91::t_7a826d096a6fcd 2308-2311,4631-4634
+third_party/optax_muon/_muon.py
+  s_ba9cd0085a9b91::t_f6ecbf6870ec66 1995,1998-2001,2023-2026
+  s_ba9cd0085a9b91::t_143716187fef93 1937-1961,1969,2095,2144-2146,2247-2248,2317-2331,2365
+src/maxtext/utils/parameter_stats.py
+  s_ba9cd0085a9b91::t_143716187fef93 48-49,61-63,77-81
+src/maxtext/optimizers/optimizers.py
+  s_ba9cd0085a9b91::t_143716187fef93 214,286-288,300-302
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "da4543338966b7234b3c992f826e251c2dab1785",
+  "prompts": {},
+  "sessions": {
+    "s_ba9cd0085a9b91": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f715-294a-78a1-883b-75a04ee08644",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}

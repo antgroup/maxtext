@@ -1,0 +1,14 @@
+.github/workflows/tiny_vl_csa_east_check.yml
+  h_44a71ae2c427b5 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bc598c67934f3595cc9e1ff80d924752d5111848",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
