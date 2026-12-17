@@ -1,0 +1,27 @@
+deploy/hf-conversion/README.md
+  s_3ede4e20289463::t_eebd578c3cb347 322-334,348-350
+src/maxtext/deploy/hf_conversion/ais_commit.py
+  s_3ede4e20289463::t_20c04c85affd32 742,745-746,750-752
+src/maxtext/deploy/hf_conversion/watcher.py
+  s_3ede4e20289463::t_e2fe6c72d1a6cd 491-500
+tests/unit/deploy/hf_conversion/ais_commit_test.py
+  s_3ede4e20289463::t_8b679ecadc1080 24,365-402
+tests/unit/deploy/hf_conversion/watcher_test.py
+  s_3ede4e20289463::t_78ee0c1b63bb77 32,916-947
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "dae325b8f4c5eb92233e59166dee1e2d9435a78a",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
