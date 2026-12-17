@@ -1,0 +1,22 @@
+tests/unit/pretrain_eval_schedule_test.py
+  s_f3266df3b30191::t_5781f05b9d308c 28-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0da55658873ac61b9e00416b41100c92e3edbca2",
+  "prompts": {},
+  "sessions": {
+    "s_f3266df3b30191": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283ed-5b5c-7ab1-8372-91c5d998cd5b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ruanmowen <ant_ruanmowen@MacBook-Air.local>"
+    }
+  },
+  "trace_turns": {
+    "t_5781f05b9d308c": 13
+  }
+}
