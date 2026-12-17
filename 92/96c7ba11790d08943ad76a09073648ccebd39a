@@ -1,0 +1,29 @@
+tests/unit/antvl/preprocessing_coordinator_test.py
+  s_d512d8f87cfc27::t_5bf0f55aeea9a2 22,115-142
+  s_d512d8f87cfc27::t_fe4e8ed5507f17 143-144
+src/maxtext/input_pipeline/antvl/preprocessing_coordinator.py
+  s_d512d8f87cfc27::t_a14acdc84a1e6e 14,98-101
+src/maxtext/input_pipeline/antvl/shard_readiness.py
+  s_d512d8f87cfc27::t_7f9189bb597629 19-22,80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9296c7ba11790d08943ad76a09073648ccebd39a",
+  "prompts": {},
+  "sessions": {
+    "s_d512d8f87cfc27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272c1-afdf-77c1-aaaf-0d2ecb8a926c",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_25e216a3fb41fd": 2,
+    "t_5bf0f55aeea9a2": 2,
+    "t_f6962c5a916c7b": 5
+  }
+}
