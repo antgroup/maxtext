@@ -1,0 +1,24 @@
+src/maxtext/layers/attention_mla.py
+  s_31e7929be784fd::t_e88a9cda7debba 461,463-467
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_31e7929be784fd::t_e9c3be1db7973c 263-280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "96ec089a54a30cfc31a4d1226afc278220b2268e",
+  "prompts": {},
+  "sessions": {
+    "s_31e7929be784fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f44-243f-7f13-ac7c-1c31cdb64919",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_65515694fdd331": 13
+  }
+}
