@@ -1,0 +1,87 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_89c701a292eeab::t_a780b0e1fe206d 341
+docs/guides.md
+  s_89c701a292eeab::t_dbc29ef9fa1e34 87
+docs/guides/mla_segment_tile_skip.md
+  s_fad41e35eca43d::t_e0a802a4e863ea 1-52
+src/maxtext/configs/base.yml
+  s_89c701a292eeab::t_7b73ead9f2aa84 1456
+src/maxtext/configs/types.py
+  s_89c701a292eeab::t_1534765550a0f7 746-749
+src/maxtext/layers/attention_op.py
+  s_89c701a292eeab::t_94c095a146683d 22,1130,1341-1342,1381-1394,1540-1550,1703,1949-1954,1965,1994
+src/maxtext/layers/segment_splash.py
+  s_89c701a292eeab::t_039ceee4695a39 143,160,180-187,189-190,214-223,227-230,236,243-250,252,262,266-290,299,310,319
+tests/unit/mla_segment_splash_test.py
+  s_fad41e35eca43d::t_3aac291ebc52e2 1-784
+tests/unit/tiny_vl_ci_review_test.py
+  s_89c701a292eeab::t_1e4ca841e5ce03 49,73-79,84
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
+  h_44a71ae2c427b5 70
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/collective_templates.cc
+  h_44a71ae2c427b5 325-331
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.h
+  h_44a71ae2c427b5 27
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
+  h_44a71ae2c427b5 181-201,459,469,488-491,508-512,530
+tests/unit/hlo/hlo_runtime_template_compile_test.py
+  h_44a71ae2c427b5 533-576
+  s_9128c46ba57206::t_fb92de9600c642 577
+tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
+  h_44a71ae2c427b5 31,53-83
+  s_9128c46ba57206::t_291a4f5c297677 84
+tests/unit/hlo/hlo_two_stage_plan_test.py
+  h_44a71ae2c427b5 18,35-89
+  s_9128c46ba57206::t_ce721ac3a5b860 90
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  h_44a71ae2c427b5 668-673,703-704
+docs/guides/optimization/two_stage_reduce_scatter.md
+  h_44a71ae2c427b5 50-59
+tests/unit/hlo/oracles/collectives.py
+  s_328d9f0c74549c::t_35d3af121e0ed3 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bb76e0067dfb32f18c00904ec5e9b9b682781ee7",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_fad41e35eca43d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21c3d-1f96-71e3-8c96-b7d8e96d056b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

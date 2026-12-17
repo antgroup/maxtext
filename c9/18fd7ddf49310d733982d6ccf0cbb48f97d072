@@ -1,0 +1,43 @@
+src/maxtext/input_pipeline/antsft/index_builder.py
+  s_13192641ef8bbc::t_fcdf5bfa961cf7 26,281-282,300-301,306,342
+src/maxtext/input_pipeline/antsft/index_compat.py
+  s_13192641ef8bbc::t_7b35c120dc271d 7-26,110
+src/maxtext/input_pipeline/antsft/indexed.py
+  s_13192641ef8bbc::t_9f7054028a35b6 32,135-138
+src/maxtext/input_pipeline/antsft/jsonl.py
+  s_13192641ef8bbc::t_21685ecedea749 9-34,37,39-42
+src/maxtext/input_pipeline/antsft/runtime.py
+  s_13192641ef8bbc::t_0acfec46a4274f 20,172-174,187-188
+tests/unit/sft/antsft_indexed_test.py
+  s_13192641ef8bbc::t_f163e3a2f07a9f 92-105
+tests/unit/sft/antsft_jsonl_test.py
+  s_13192641ef8bbc::t_7a570987dc3475 1-38
+tests/unit/sft/sft_runtime_test.py
+  s_13192641ef8bbc::t_bf9fcb67a97a23 212-226
+src/maxtext/tools/hlo/analysis/fusion.cc
+  s_89c701a292eeab::t_bde740c08b258b 149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c918fd7ddf49310d733982d6ccf0cbb48f97d072",
+  "prompts": {},
+  "sessions": {
+    "s_13192641ef8bbc": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24526-c2c4-71f3-b24c-693b6733247b",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

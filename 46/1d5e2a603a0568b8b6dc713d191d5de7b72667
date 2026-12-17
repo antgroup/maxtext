@@ -1,0 +1,21 @@
+.agents/skills/manage-ling-training-issue/SKILL.md
+  s_e02c28248b9b11::t_92f49be2a1fae1 1-51
+.claude/skills/manage-ling-training-issue
+  s_e02c28248b9b11::t_15d341217e8c17 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "461d5e2a603a0568b8b6dc713d191d5de7b72667",
+  "prompts": {},
+  "sessions": {
+    "s_e02c28248b9b11": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fe1c-94df-7e70-b973-68af4983d118",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "mingliang.gml <mingliang.gml@antgroup.com>"
+    }
+  }
+}

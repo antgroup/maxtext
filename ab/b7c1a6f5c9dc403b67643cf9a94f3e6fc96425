@@ -1,0 +1,23 @@
+.agents/skills/maxtext-hlo-optimization/SKILL.md
+  s_d06fb8c0fac291::t_5a96b2e4b6fae7 14-17
+src/maxtext/tools/hlo/scripts/README.md
+  s_d06fb8c0fac291::t_f52cabfbb0172b 10,14-56
+src/maxtext/tools/hlo/verification/README.md
+  s_d06fb8c0fac291::t_f60e8a4afc3c81 1-380
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "abb7c1a6f5c9dc403b67643cf9a94f3e6fc96425",
+  "prompts": {},
+  "sessions": {
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

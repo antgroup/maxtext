@@ -1,0 +1,18 @@
+.github/workflows/ling3-plus-vl-256k-kda-all-gather.yml
+  h_4eaa2209a71a46 11-14,69
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  h_4eaa2209a71a46 47-50,151-152,173,231-237,302,306-311,314,317,319-323
+.github/workflows/ling3-plus-vl-256k-validation.yml
+  h_4eaa2209a71a46 23-26,110,137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c6ab950ee2b0c51e4086db08220485d33e7222c3",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

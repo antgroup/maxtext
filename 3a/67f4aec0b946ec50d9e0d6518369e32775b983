@@ -1,0 +1,21 @@
+src/maxtext/utils/vocabulary_tiling.py
+  s_df456cb43e0d36::t_2d0ee55d9347b8 18,283-335,353,381-384
+tests/unit/vocabulary_tiling_mtp_test.py
+  s_df456cb43e0d36::t_6b3a37d48b612d 7-8,13-14,207-271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3a67f4aec0b946ec50d9e0d6518369e32775b983",
+  "prompts": {},
+  "sessions": {
+    "s_df456cb43e0d36": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21297-c813-7850-9f3e-e425bd84ee0a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

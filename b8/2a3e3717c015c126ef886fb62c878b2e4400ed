@@ -1,0 +1,22 @@
+tests/unit/lazy_shard_load_timeout_test.py
+  s_80810cbfd622e3::t_1ef08c27283a89 87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b82a3e3717c015c126ef886fb62c878b2e4400ed",
+  "prompts": {},
+  "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1ef08c27283a89": 34
+  }
+}

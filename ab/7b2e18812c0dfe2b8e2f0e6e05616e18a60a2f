@@ -1,0 +1,45 @@
+docs/guides.md
+  s_46328e3cb19eda::t_880a9c293ffa5e 91
+docs/guides/pack_segment_diagnostics.md
+  s_46328e3cb19eda::t_880a9c293ffa5e 44-48
+tests/unit/ga_segment_length_test.py
+  s_46328e3cb19eda::t_c671203d4ac4a3 87
+  s_46328e3cb19eda::t_d72e53f4635163 212-217
+  s_46328e3cb19eda::t_1df1db5fe06125 55,82-84
+  s_46328e3cb19eda::t_d789ac512b54ee 118-124
+  s_46328e3cb19eda::t_7b3c0d8357d565 169-170,172,190,193-195
+  s_46328e3cb19eda::t_36cfa0750da287 62-65,74-81,109-117,128-129,131-135,151-157,160-162,179-183,203-211,218-225
+  s_46328e3cb19eda::t_28976b97cac510 1-54,56-61,66-73,85-86,88-108,125-127,130,136-150,158-159,163-168,171,173-178,184-189,191-192,196-202
+scripts/diagnostics/summarize_pack_segments.py
+  s_46328e3cb19eda::t_7b3c0d8357d565 29
+docs/guides/ga_segment_length.md
+  s_46328e3cb19eda::t_880a9c293ffa5e 1-33,36-39,41-47
+  s_46328e3cb19eda::t_af0aec10273df2 40
+  s_46328e3cb19eda::t_ab932f69532194 34-35
+src/maxtext/configs/base.yml
+  s_46328e3cb19eda::t_52fc49b844994f 1039
+src/maxtext/configs/types.py
+  s_46328e3cb19eda::t_7c083412e81bb9 2395-2401
+src/maxtext/input_pipeline/pack_segment_stats.py
+  s_46328e3cb19eda::t_d2c1bb572eb5b4 21-27,110,180-192,198-202,266-272,281,306-307,320-336,349-352,378-380,410-419,430-434,507
+src/maxtext/utils/ga_batch_layout.py
+  s_46328e3cb19eda::t_78924552ebbe20 1-102
+src/maxtext/utils/gradient_accumulation.py
+  s_46328e3cb19eda::t_f485af35e38b29 27-33,52-53,79,84-86,208-210,259
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ab7b2e18812c0dfe2b8e2f0e6e05616e18a60a2f",
+  "prompts": {},
+  "sessions": {
+    "s_46328e3cb19eda": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c013-ca88-7221-ba6e-fdcf595ea599",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

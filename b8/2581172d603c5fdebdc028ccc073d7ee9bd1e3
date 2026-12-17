@@ -1,0 +1,35 @@
+src/dependencies/github_deps/pre_train_deps.txt
+  s_ce9ace17c13414::t_266230978c866d 3
+src/dependencies/github_deps/post_train_deps.txt
+  s_ce9ace17c13414::t_266230978c866d 4
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_ce9ace17c13414::t_266230978c866d 45
+src/dependencies/requirements/requirements.txt
+  s_ce9ace17c13414::t_266230978c866d 43
+pyproject.toml
+  s_ce9ace17c13414::t_266230978c866d 47
+src/maxtext/configs/base.yml
+  s_ce9ace17c13414::t_21eeff55e47655 1415
+src/maxtext/configs/types.py
+  s_ce9ace17c13414::t_4d05c4d055e9e2 3762
+src/maxtext/layers/attention_op.py
+  s_ce9ace17c13414::t_6536fbe30554b0 1740-1741
+src/maxtext/layers/segment_splash.py
+  s_ce9ace17c13414::t_2fac6024f048a2 228,257-272,353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b82581172d603c5fdebdc028ccc073d7ee9bd1e3",
+  "prompts": {},
+  "sessions": {
+    "s_ce9ace17c13414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a61a-2c93-7361-9c81-e19d003db437",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

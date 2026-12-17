@@ -1,0 +1,37 @@
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_595830e49c05a5::t_7efc48bcf21dba 358,362,367-368,383
+scripts/submit/k8s_templates.py
+  s_8b422c7b5ec691::t_efd359e2ef1d99 17,72,78,86
+scripts/submit/storage.py
+  s_595830e49c05a5::t_66046297e544b6 29-40
+tests/unit/plus_vl_256k_ci_test.py
+  s_595830e49c05a5::t_c9cbf4aed39c98 107,123-131,592-593,959
+tests/unit/plus_vl_central_nightly_test.py
+  s_595830e49c05a5::t_5cfc4e9ba104d2 31-32,65
+tests/unit/shared_storage_test.py
+  s_8b422c7b5ec691::t_0ae8176c905d2c 14-15,21-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3dca14c215583f59cfdd914f8762878ece6e4aaf",
+  "prompts": {},
+  "sessions": {
+    "s_595830e49c05a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bac-a9f9-7a73-b797-362ada5682e3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    },
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+tests/unit/lazy_bin_index_preparation_test.py
+  s_fd03d83f7e835d::t_7cd9154fe36776 99-100
+  s_fd03d83f7e835d::t_9a8c8acdf648fc 29,61-92,70-73,75-98
+  s_fd03d83f7e835d::t_f5488fddef7eb8 24-38,30-38,40-41,52-53,57,61-63,93-102,101-110,105-125,113-133,128
+  s_fd03d83f7e835d::t_3b737efd91ccf7 103-104,111-112,129-131
+  s_fd03d83f7e835d::t_e23fb15ed7cd9e 67-69,74
+  s_fd03d83f7e835d::t_e2eceb2452642c 24-28,64-66
+  s_fd03d83f7e835d::t_2fa66b0b37479b 126-127,132-133
+docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
+  s_fd03d83f7e835d::t_f7e811186d2967 162-175
+  s_fd03d83f7e835d::t_6850077314a57f 162-175
+src/maxtext/input_pipeline/_lazy_datasource.py
+  s_fd03d83f7e835d::t_80c2506661518b 960-972
+src/maxtext/input_pipeline/antvl/config.py
+  s_fd03d83f7e835d::t_d368da8855b8a0 92-110
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_fd03d83f7e835d::t_46d14a5bb28304 114,116-117,119-120,123-124,159,270,334
+src/maxtext/input_pipeline/lazy_bin_index_preparation.py
+  s_fd03d83f7e835d::t_304449f78456ef 322-339,341-348,352,372
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_fd03d83f7e835d::t_e6194f8b443163 317-318
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f60cff7b034a652bfb32fcf5227afa8584510e3b",
+  "prompts": {},
+  "sessions": {
+    "s_fd03d83f7e835d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a272a6-32da-7e70-8e64-52dd5ffcf34b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_3b92ab9695b27e::t_95f8060b4254b7 2,44,46
+docs/guides/ling3_tiny_vl_256k_accuracy_ci.md
+  s_3b92ab9695b27e::t_95f8060b4254b7 11
+tests/unit/tiny_vl_ci_review_test.py
+  s_3b92ab9695b27e::t_95f8060b4254b7 243,247
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_3b92ab9695b27e::t_95f8060b4254b7 62
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_3b92ab9695b27e::t_95f8060b4254b7 2,44,46,115,117
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_3b92ab9695b27e::t_95f8060b4254b7 481
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "141ad8b58538087e1c72e7bf4f2eeb7f1b59a0f5",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

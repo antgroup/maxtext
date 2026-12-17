@@ -1,0 +1,25 @@
+.agents/skills/loss-validation-workflow/SKILL.md
+  s_c7a22396dad715::t_9331bc64d7d348 30-31
+.github/workflows/README.md
+  s_c7a22396dad715::t_67a33770e21ea3 38
+docs/guides/loss_validation_submit_v2_design.md
+  s_c7a22396dad715::t_41035f68990aef 109-110
+tests/unit/ci_resource_cleanup_test.py
+  s_c7a22396dad715::t_f4623ee24c6e76 29,39-42,63-64,138-139
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bc78239d323a8ed6c32054644af04bc90c3e9c49",
+  "prompts": {},
+  "sessions": {
+    "s_c7a22396dad715": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2654c-233b-7711-bbab-78040277f5dc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

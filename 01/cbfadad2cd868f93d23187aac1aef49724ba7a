@@ -1,0 +1,20 @@
+src/maxtext/configs/base.yml
+  h_e95c01fb1609aa 459
+src/maxtext/configs/types.py
+  h_e95c01fb1609aa 958-960
+src/maxtext/layers/attention_mla.py
+  h_e95c01fb1609aa 806
+src/maxtext/layers/normalizations.py
+  h_e95c01fb1609aa 26,50,61,71-72,82-86,88-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "01cbfadad2cd868f93d23187aac1aef49724ba7a",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

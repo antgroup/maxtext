@@ -1,0 +1,25 @@
+tests/unit/dsa_mla_tops_test.py
+  s_0b89b0728eb8e8::t_f6fc7bede8cb26 170
+tests/unit/fp8_full_foundation_test.py
+  s_0b89b0728eb8e8::t_f6fc7bede8cb26 97,110-120,124-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f58fcbeb1bb8c388789840a7fad9b0f7423de847",
+  "prompts": {},
+  "sessions": {
+    "s_0b89b0728eb8e8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253a1-e356-7362-b128-9affd9171d4c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_87de2e80d0a7cd": 13,
+    "t_f6fc7bede8cb26": 13
+  }
+}

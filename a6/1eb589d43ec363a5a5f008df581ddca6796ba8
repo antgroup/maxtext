@@ -1,0 +1,40 @@
+.github/ci/tiny-vl-csa-256k/b2.yaml
+  h_4eaa2209a71a46 1-63
+.github/workflows/ling3-tiny-vl-csa-256k-b2.yml
+  h_4eaa2209a71a46 1-166
+docs/perf/tiny-vl-csa-256k-b2.md
+  h_4eaa2209a71a46 1-29
+scripts/ci/tiny_vl_csa_256k.py
+  h_4eaa2209a71a46 65,158-160
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1629-1632
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 548-550,3791-3793,5573-5581
+src/maxtext/layers/linears.py
+  h_4eaa2209a71a46 307
+src/maxtext/layers/quantizations.py
+  h_4eaa2209a71a46 773,777,779-782,828-836,1020
+src/maxtext/layers/vit_cp_local.py
+  h_4eaa2209a71a46 75-77
+src/maxtext/layers/vit_tier_offload.py
+  h_4eaa2209a71a46 11,44-49,51-58
+src/maxtext/models/ling3_vl.py
+  h_4eaa2209a71a46 47-67,330-334,373-374,390-401,662-663,681-683,697,700-701,719,724,1963-1968,1970,1972-1978,1980-2028,2030-2066,2068
+tests/unit/fp8_replica_local_test.py
+  h_4eaa2209a71a46 39,46,72,91,95,150-181
+tests/unit/tiny_vl_csa_256k_workflow_test.py
+  h_4eaa2209a71a46 175-185,196,200-201,209,214-221,224-231,234,236-243,269
+tests/unit/vl_packing_tiers_test.py
+  h_4eaa2209a71a46 449-451,515-525,528-533,1026-1064
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a61eb589d43ec363a5a5f008df581ddca6796ba8",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

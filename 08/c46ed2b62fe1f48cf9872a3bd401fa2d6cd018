@@ -1,0 +1,19 @@
+tests/unit/hlo/hlo_two_stage_reduce_scatter_test.py
+  s_89c701a292eeab::t_3a86bb089d2dd0 683-688
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "08c46ed2b62fe1f48cf9872a3bd401fa2d6cd018",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

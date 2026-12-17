@@ -1,0 +1,19 @@
+tools/antvl/probe_encrypted_jsonl.py
+  s_39ba9ba1bc5f63::t_2e143d5af72a09 1-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a8603e5cab6e3e2582b02c36342fb7de69e7e07a",
+  "prompts": {},
+  "sessions": {
+    "s_39ba9ba1bc5f63": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f19a-aa62-7ef1-990e-b34623437288",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

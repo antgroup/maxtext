@@ -1,0 +1,23 @@
+src/maxtext/layers/gradient_precision.py
+  s_a6c23575e9d414::t_4a732936c62e8c 166-176
+src/maxtext/layers/source_call_linear.py
+  s_a6c23575e9d414::t_7d56b7468c7a51 15,20,29-30,50-51,62-63,153-170
+tests/unit/source_call_linear_test.py
+  s_a6c23575e9d414::t_7d40174b06deed 89-117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6a19030ae5b7fb763b79db2840b141b206412dd5",
+  "prompts": {},
+  "sessions": {
+    "s_a6c23575e9d414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24a7d-e8b9-7340-88ef-f846b56fa5a9",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

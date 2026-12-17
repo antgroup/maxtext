@@ -1,0 +1,21 @@
+src/maxtext/input_pipeline/antvl/materialize.py
+  s_89c701a292eeab::t_cf9a93b343e06e 383-385,569,574-575,584-610,630-640,654-655,662-665,667-669,673-675,708-713
+tests/unit/antvl/native_processing_test.py
+  s_89c701a292eeab::t_9663643ad19ca2 50-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6264f90e1739d7306d9c4cc7ce05e15f741cfe8c",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

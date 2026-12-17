@@ -1,0 +1,31 @@
+.github/workflows/air-1m-gbs80-adpaf-p0.yml
+  s_c1c7248eba6f6e::t_d692bed4c9c640 60-61,69
+  s_c1c7248eba6f6e::t_10ac5e84da4734 1-59,62-68,70-108
+.github/ci/air-vl-csa-1m/adpaf_p0_restore_expectations.json
+  s_c1c7248eba6f6e::t_acd9e934891344 1-8
+.github/ci/air-vl-csa-1m/adpaf_model_entry_probe.py
+  s_c1c7248eba6f6e::t_115063be15be2a 69,105,179
+  s_c1c7248eba6f6e::t_7f9e9ebf0428ad 1-5,7-25,27-59,62-68,70-104,106-112,116-156,168-176,178,180-186,188-200,202-209,211,216-227,229-231,233-234,236-240
+  s_c1c7248eba6f6e::t_acd9e934891344 60-61,187,201
+  s_c1c7248eba6f6e::t_90af3849958787 6,26,113-115,157-167,177,210,212-215,228,232,235
+  s_c1c7248eba6f6e::t_bfffe660f347dd 241
+.github/ci/air-vl-csa-1m/adpaf_p0_render.py
+  s_c1c7248eba6f6e::t_115063be15be2a 21
+  s_c1c7248eba6f6e::t_acd9e934891344 1-20,22-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "2474144e5cd736615293dd652a2322993dff8e52",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+tests/unit/fp8_weight_qdq_test.py
+  s_a852e53f25ff8c::t_1b6e4eb0390fa5 93
+tests/integration/benchmark/fp8_weight_qdq_smoke.py
+  s_a852e53f25ff8c::t_a5328419032acd 8,12,16,39,75-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "92987fb54332887d6c96e98cfa178523b41918f1",
+  "prompts": {},
+  "sessions": {
+    "s_a852e53f25ff8c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed4d-e06f-72b0-8183-d5a2f9f86150",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  }
+}

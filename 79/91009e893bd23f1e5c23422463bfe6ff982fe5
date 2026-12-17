@@ -1,0 +1,51 @@
+scripts/ci/plus_vl_enhance_ci.py
+  s_1e34323d7fa09b::t_475d506ea3de59 4,27,61,63-67,148-156,158-168,170-171,214-221
+  s_1e34323d7fa09b::t_f7493a59c7a07b 157,169
+tests/unit/plus_vl_mdata_keys_test.py
+  s_1e34323d7fa09b::t_fe27edb8dff98b 48,81
+  s_1e34323d7fa09b::t_4bd49cb922d54b 145-184,186-206
+  s_1e34323d7fa09b::t_8d60b9799e6976 28-33,42-47,49-50,54-56,80,82,84-86,131-139
+  s_1e34323d7fa09b::t_082752259697dc 1-27,34-37,39,41,51-53,57-79,83,87-90,92-130,140-144
+  s_1e34323d7fa09b::t_95281ada89fa53 38,91
+  s_1e34323d7fa09b::t_25fcf51334cd79 40,185
+.github/workflows/ling3-plus-vl-256k-enhance-fp8-ag.yml
+  s_1e34323d7fa09b::t_b11bab3190ce91 70,75-79
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_1e34323d7fa09b::t_b11bab3190ce91 45-47,50-59,85-87,94-96,99-106
+  s_1e34323d7fa09b::t_fe27edb8dff98b 48-49
+scripts/ci/plus_vl_mdata_keys.py
+  s_1e34323d7fa09b::t_95281ada89fa53 21-24,30-31,179,184,186,251
+  s_1e34323d7fa09b::t_f7493a59c7a07b 27,29,32-35,39,43-68,72-88,92-98,102-123,127-178,181-183,185,187-195,245-250
+  s_1e34323d7fa09b::t_fe27edb8dff98b 199,205,212-213,224
+  s_1e34323d7fa09b::t_475d506ea3de59 196-198,200-204,206-211,214-223,225-244,252-268
+  s_1e34323d7fa09b::t_6c23822a577e38 1-20,25-26,28,36-38,40-42,69-71,89-91,99-101,124-126,180
+.github/ci/ling3-plus-vl-256k-enhance-256chips-fp8-ag-aot.yaml
+  s_1e34323d7fa09b::t_fe27edb8dff98b 15
+.github/ci/mdata_kms_public_key.json
+  s_1e34323d7fa09b::t_6c23822a577e38 1-6
+scripts/ci/resolve_plus_vl_enhance_datasets.py
+  s_1e34323d7fa09b::t_035c78ef436f96 9,14,18,26,28,60-63,66-94,100-113,121-133,139-141,143-146,183
+  s_1e34323d7fa09b::t_fe27edb8dff98b 64-65
+  s_1e34323d7fa09b::t_f7493a59c7a07b 95-99,114-120,164-170
+tests/unit/plus_vl_enhance_ci_test.py
+  s_1e34323d7fa09b::t_81a7a228683255 48,85,126-132
+  s_1e34323d7fa09b::t_8d60b9799e6976 86-88
+.github/ci/ling3-plus-vl-256k-enhance-resolved-datasets.yaml
+  s_1e34323d7fa09b::t_265d21503d8cd3 3,20-28,1955
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7991009e893bd23f1e5c23422463bfe6ff982fe5",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

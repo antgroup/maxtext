@@ -1,0 +1,54 @@
+scripts/submit/k8s_templates.py
+  s_21b7ac1d6df6f2::t_91a66458ae73f5 1003-1004
+.github/workflows/loss_validation_ling3_tiny_vl_e768_reusable.yml
+  s_21b7ac1d6df6f2::t_91a66458ae73f5 82,96,101,132,152,206
+tests/unit/ling3_checkpoint_conversion_test.py
+  s_21b7ac1d6df6f2::t_5ffa6f27ff280b 33,501-521
+  s_21b7ac1d6df6f2::t_09224ff8ea30a1 522-523
+  s_21b7ac1d6df6f2::t_45485c89919abd 524
+tests/unit/ling3_tiny_vl_e768_loss_validation_test.py
+  s_21b7ac1d6df6f2::t_91a66458ae73f5 48-49
+  s_21b7ac1d6df6f2::t_5ffa6f27ff280b 27,59,174-178
+  s_21b7ac1d6df6f2::t_9996fde872db4e 156-173
+  s_21b7ac1d6df6f2::t_3f09435a44b656 179-180
+tests/unit/antvl/reference_loader_scatter_test.py
+  s_21b7ac1d6df6f2::t_5ffa6f27ff280b 5,13,110-116
+tests/unit/submit_dynamic_slicing_test.py
+  s_21b7ac1d6df6f2::t_5ffa6f27ff280b 139-149
+scripts/pretrain_ling3_tiny_vl_e768.sh
+  s_21b7ac1d6df6f2::t_91a66458ae73f5 8
+src/maxtext/checkpoint_conversion/utils/param_mapping.py
+  s_21b7ac1d6df6f2::t_f87502207863a1 55,2684-2723,2877-2880,3058-3061,3206-3209,3348-3351
+src/maxtext/configs/base.yml
+  s_21b7ac1d6df6f2::t_1db7f49cf75322 350
+src/maxtext/configs/experiments/ling3-tiny-vl-e768-from-scratch.yml
+  s_21b7ac1d6df6f2::t_8f78b2303969cd 6,8-9
+src/maxtext/configs/models/ling3-tiny-vl-e768.yml
+  s_21b7ac1d6df6f2::t_58a76387dc3858 27
+src/maxtext/configs/types.py
+  s_21b7ac1d6df6f2::t_336c9872a6ed8f 1419-1422,5229-5249
+src/maxtext/input_pipeline/antvl/global_planner.py
+  s_21b7ac1d6df6f2::t_ad36369059b2c5 66-67
+src/maxtext/layers/ling3_scan_layout.py
+  s_21b7ac1d6df6f2::t_94e42b175c0310 121-126
+src/maxtext/layers/moe.py
+  s_21b7ac1d6df6f2::t_eadcd382bedd25 2993-2994
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_21b7ac1d6df6f2::t_0b8eae20dde467 462-464
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0f8c2a102c267ff49725ff93096a6204d8573fb1",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

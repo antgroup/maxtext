@@ -1,0 +1,66 @@
+.github/ci/air-vl-csa-1m/stage_keys.py
+  s_5701b95c35c394::t_49f6dc18813065 18
+scripts/ci/tiny_vl_csa_1m_subset.py
+  s_5701b95c35c394::t_49f6dc18813065 54-55,57,62-63
+.github/workflows/ling3-air-vl-csa-1m.yml
+  s_5701b95c35c394::t_ddeae0858dc32d 101,108,192-193
+  s_5701b95c35c394::t_93589b2a5616fc 3-4,8-12,32-40,42-100,102-107,109-146,148,150-172,174-191,194-208
+scripts/ci/tiny_vl_csa_1m.py
+  s_5701b95c35c394::t_49f6dc18813065 1,28,49,69,131-151,169,177,188-189,217-218,220
+tests/unit/loss_validation_workflow_test.py
+  s_5701b95c35c394::t_f2ba14c57f13b1 64-66
+  s_5701b95c35c394::t_d1f61ec13abf01 63,82
+scripts/submit/v2/maxtext_runtime_env.sh
+  s_5701b95c35c394::t_49f6dc18813065 21-24
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_5701b95c35c394::t_49f6dc18813065 30-47,49-215
+scripts/ci/plus_vl_enhance_ci.py
+  s_5701b95c35c394::t_49f6dc18813065 516-536
+  s_5701b95c35c394::t_b78216b08d8bc4 537-538
+tests/unit/tiny_vl_csa_1m_render_test.py
+  s_5701b95c35c394::t_49f6dc18813065 40,297-298
+scripts/ci/wait_for_training_job.py
+  s_5701b95c35c394::t_49f6dc18813065 9,47
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_5701b95c35c394::t_49f6dc18813065 3,8,47,50,53,55-56,58,62,72,97,99,101,104,108,112-113,123,140,181
+scripts/ci/tiny_vl_csa_1m_storage.py
+  s_5701b95c35c394::t_49f6dc18813065 60,63-64,98,163
+scripts/submit/v2/ling_loss_validation.py
+  s_5701b95c35c394::t_49f6dc18813065 71,103-106
+.github/ci/experiments/ling3_air_vl_csa_1m_loss_validation.yaml
+  s_5701b95c35c394::t_49f6dc18813065 1-185
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_5701b95c35c394::t_ddeae0858dc32d 65-76,841,849-851,1037-1039,1060-1092,1097,1186-1187,1361-1366,1467-1469,1584,1636
+.github/ci/air-vl-csa-1m/vldata.yaml
+  s_5701b95c35c394::t_49f6dc18813065 2,36-1269,2505,2508,2527-2576,2628,2648-2797,2950,2969-2970,2994-3043,3116,3127
+.github/ci/air-vl-csa-1m/README.md
+  s_5701b95c35c394::t_5c4c0d740af235 3-5,11,15
+scripts/ci/loss_validation_worker.sh
+  s_5701b95c35c394::t_93a702f08b7362 18-27
+scripts/submit/aot_contract.py
+  s_5701b95c35c394::t_e646aa4024eac6 80-90
+tests/unit/air_vl_csa_1m_workflow_test.py
+  s_5701b95c35c394::t_01a12f85367147 1-15,21,26-28,31-35,38-118,121-125,128-144,146-147,150-169,171-202
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6d62f126d3fd05d09376b8c264878efc0831909e",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_49f6dc18813065": 63,
+    "t_93589b2a5616fc": 63,
+    "t_ddeae0858dc32d": 63,
+    "t_f2ba14c57f13b1": 63
+  }
+}

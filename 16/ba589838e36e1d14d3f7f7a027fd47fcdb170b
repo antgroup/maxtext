@@ -1,0 +1,39 @@
+src/maxtext/layers/attention_kda.py
+  s_5d71e4a5e224e3::t_31fae484964087 88
+  s_5d71e4a5e224e3::t_71c9a97010c524 92,547
+  s_5d71e4a5e224e3::t_085fddd1c252db 69,75
+  s_5d71e4a5e224e3::t_d01977ef54191a 61-68,70-74,76-87,89-91,93-99,546,550-557,752-754,764-766
+src/maxtext/configs/types.py
+  s_5d71e4a5e224e3::t_d01977ef54191a 893-899
+  s_5d71e4a5e224e3::t_47170a50580de3 5019-5022
+src/maxtext/configs/base.yml
+  s_5d71e4a5e224e3::t_d01977ef54191a 1289
+tests/unit/kda_attention_test.py
+  s_5d71e4a5e224e3::t_bd0ced7b9bcacc 37,41-57,59-76,79-82
+  s_5d71e4a5e224e3::t_71c9a97010c524 58,77-78
+  s_3acc833b37012b::t_983c06e50e92c8 83-84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "16ba589838e36e1d14d3f7f7a027fd47fcdb170b",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    },
+    "s_5d71e4a5e224e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c8a1-9582-7641-996d-44e0032d2bf5",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

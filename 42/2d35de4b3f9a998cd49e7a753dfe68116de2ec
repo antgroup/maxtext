@@ -1,0 +1,14 @@
+src/maxtext/configs/base.yml
+  h_44a71ae2c427b5 616,626
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "422d35de4b3f9a998cd49e7a753dfe68116de2ec",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

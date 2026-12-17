@@ -1,0 +1,23 @@
+.github/ci/pr2227-small/native_helpers.py
+  s_12089791d427a3::t_985d981728b46a 1-370
+.github/ci/pr2227-small/run_shell_validation.py
+  s_12089791d427a3::t_7631f39f935511 1-134
+.github/workflows/build_tpu_pretrain_image.yml
+  s_12089791d427a3::t_137a6d0ee5d2b9 1,8,24,55,58,61,66,74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2df80a3a6a8839cf494e5910e5f64eb4ee61af51",
+  "prompts": {},
+  "sessions": {
+    "s_12089791d427a3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25df4-ecdc-76a3-8a78-5b8972811723",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

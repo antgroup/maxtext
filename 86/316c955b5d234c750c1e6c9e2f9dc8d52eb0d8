@@ -1,0 +1,31 @@
+.github/ci/air-256k-rc10-short/mtp_vision_probe.py
+  s_c1c7248eba6f6e::t_3f23f01d909cbd 1-13,15-17,19-21,23-25,61-63,82-84,123-125,145-147
+  s_c1c7248eba6f6e::t_bebd7de5c76d8d 14,18,22,26-60,64-81,85-122,126-144,148
+.github/ci/air-256k-rc10-short/mtp-vision-baseline-inputs.json
+  s_c1c7248eba6f6e::t_3f23f01d909cbd 1-32
+.github/workflows/air-256k-sft-mtp-vision-step0.yml
+  s_c1c7248eba6f6e::t_3f23f01d909cbd 1-151,154-207
+  s_c1c7248eba6f6e::t_b2e33b50e0d470 152-153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "86316c955b5d234c750c1e6c9e2f9dc8d52eb0d8",
+  "prompts": {},
+  "sessions": {
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_210e5adc497bd9": 23,
+    "t_3f23f01d909cbd": 23,
+    "t_b2e33b50e0d470": 23,
+    "t_bebd7de5c76d8d": 23
+  }
+}

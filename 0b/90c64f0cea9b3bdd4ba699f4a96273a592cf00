@@ -1,0 +1,25 @@
+scripts/submit/v2/ling_loss_validation.py
+  s_d2d4ecf2d242f7::t_7defd58ee5552c 139-145
+scripts/submit/v2/loss_validation_tpu_worker.sh
+  s_d2d4ecf2d242f7::t_9667db38820314 6-29,51-75,98,104-106
+tests/unit/submit_v2_test.py
+  s_d2d4ecf2d242f7::t_551a7b49775f8a 71-93
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_d2d4ecf2d242f7::t_edac4601467020 189-242,765
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0b90c64f0cea9b3bdd4ba699f4a96273a592cf00",
+  "prompts": {},
+  "sessions": {
+    "s_d2d4ecf2d242f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+src/maxtext/tools/hlo/bindings/pass_bridge.py
+  s_89c701a292eeab::t_0e309af6216e4d 1415-1417
+tests/unit/hlo/hlo_tpu_topology_test.py
+  s_89c701a292eeab::t_7be6f706def039 285-287
+  s_89c701a292eeab::t_84a37d3bbc3a7e 30-60,179-205,207-224,226-255,257-274,276-283,288-289,292-295,344-345
+  s_89c701a292eeab::t_5dffb92b54c1fb 17,19-20,29,61-62,206,225,256,275,284,290-291
+src/maxtext/tools/hlo/bindings/pass_api.cc
+  s_89c701a292eeab::t_7fa7ff61edcb59 689
+  s_89c701a292eeab::t_0e309af6216e4d 690-696,728
+src/maxtext/tools/hlo/analysis/topology.h
+  s_89c701a292eeab::t_0dffeeb31cba44 24-25
+src/maxtext/tools/hlo/analysis/topology.cc
+  s_89c701a292eeab::t_0dffeeb31cba44 57-58,60-62,64,72-86,88-96,151-154,165
+  s_89c701a292eeab::t_6a59d15cff20c0 157
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/two_stage_reduce_scatter.cc
+  s_89c701a292eeab::t_fa2be5766eb1f0 392-397
+  s_89c701a292eeab::t_a52fcec761e98a 172,191-228,371-375,400,402-403,408-412,544
+  s_89c701a292eeab::t_e12eee358408c6 398
+src/maxtext/tools/hlo/passes/two_stage_reduce_scatter/__init__.py
+  s_89c701a292eeab::t_0e309af6216e4d 70,147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "14f4987fa64edb69cd5b136d8c7866580c0dee59",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": null
+    }
+  }
+}

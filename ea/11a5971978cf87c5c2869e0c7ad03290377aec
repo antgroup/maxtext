@@ -1,0 +1,14 @@
+.github/workflows/ling3-air-vl-csa-1m-adpaf.yml
+  h_01352290bced36 1,7,161-313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ea11a5971978cf87c5c2869e0c7ad03290377aec",
+  "prompts": {},
+  "humans": {
+    "h_01352290bced36": {
+      "author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

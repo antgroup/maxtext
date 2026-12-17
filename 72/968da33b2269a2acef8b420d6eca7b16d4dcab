@@ -1,0 +1,27 @@
+pyproject.toml
+  s_ce9ace17c13414::t_23d3d01a29d0de 45-47
+src/dependencies/github_deps/post_train_deps.txt
+  s_ce9ace17c13414::t_208017a7a4d265 4
+src/dependencies/github_deps/pre_train_deps.txt
+  s_ce9ace17c13414::t_50265aaaf907d2 3
+src/dependencies/requirements/base_requirements/requirements.txt
+  s_ce9ace17c13414::t_c8e4fed2b23147 45
+src/dependencies/requirements/requirements.txt
+  s_ce9ace17c13414::t_cffc10ee9b4dc4 43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "72968da33b2269a2acef8b420d6eca7b16d4dcab",
+  "prompts": {},
+  "sessions": {
+    "s_ce9ace17c13414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a61a-2c93-7361-9c81-e19d003db437",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

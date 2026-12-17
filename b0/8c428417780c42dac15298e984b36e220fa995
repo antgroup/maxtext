@@ -1,0 +1,21 @@
+benchmarks/vision_frame_cp_benchmark.py
+  s_268238866b6f5b::t_daee621eb0b4ec 75-77,100,139,184-195,197-200,228-229,283-284
+  s_268238866b6f5b::t_1533007067d996 196
+  s_268238866b6f5b::t_31fe54fbdfa3ad 285
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b08c428417780c42dac15298e984b36e220fa995",
+  "prompts": {},
+  "sessions": {
+    "s_268238866b6f5b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1b07f-05d6-7722-b399-e6f9adfbca94",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

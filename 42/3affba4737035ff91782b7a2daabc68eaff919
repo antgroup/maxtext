@@ -1,0 +1,23 @@
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_3b92ab9695b27e::t_394245746f6779 344-348
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_3b92ab9695b27e::t_e0c2f3b672c596 99-100
+tests/unit/plus_vl_256k_ci_test.py
+  s_3b92ab9695b27e::t_e0c2f3b672c596 492,494-498,501-503,517-518,532-535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "423affba4737035ff91782b7a2daabc68eaff919",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

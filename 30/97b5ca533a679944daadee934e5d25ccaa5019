@@ -1,0 +1,23 @@
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_733bc7b720b38a::t_f1148b0a7e95b1 19-24,76-78,162-163,172-174
+tests/unit/shared_storage_test.py
+  s_733bc7b720b38a::t_f1148b0a7e95b1 145-150,152,165-170
+.github/workflows/README.md
+  s_733bc7b720b38a::t_ac05b0f4bb78ff 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3097b5ca533a679944daadee934e5d25ccaa5019",
+  "prompts": {},
+  "sessions": {
+    "s_733bc7b720b38a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a250b3-193a-7610-81c1-7ccfc32ab8a1",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

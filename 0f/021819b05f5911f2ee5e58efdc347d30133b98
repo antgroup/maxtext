@@ -1,0 +1,27 @@
+tests/unit/hlo/hlo_tc_fallback_microbench_test.py
+  s_89c701a292eeab::t_674bcdc981782b 203-251
+src/maxtext/tools/hlo/scripts/README.md
+  s_89c701a292eeab::t_674bcdc981782b 178-180
+src/maxtext/tools/hlo/scripts/sc_collective_microbench.py
+  s_89c701a292eeab::t_1e8b4410f17740 374-378,597-598
+  s_89c701a292eeab::t_f621b04e88a7cc 20,379,387-391,496-497,595-596,599-604,609-610
+src/maxtext/tools/hlo/scripts/sc_collective_calibrate.py
+  s_89c701a292eeab::t_674bcdc981782b 416,427
+  s_89c701a292eeab::t_cb7debb0022495 403-415,417-426,428-438,493-494,498-501,504-505
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0f021819b05f5911f2ee5e58efdc347d30133b98",
+  "prompts": {},
+  "sessions": {
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

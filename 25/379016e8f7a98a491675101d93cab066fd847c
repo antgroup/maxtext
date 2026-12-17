@@ -1,0 +1,16 @@
+.github/ci/central-vl-256k-sft/aot-job.yaml
+  h_e95c01fb1609aa 49,51
+.github/ci/central-vl-256k-sft/jobset.yaml
+  h_e95c01fb1609aa 93,95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "25379016e8f7a98a491675101d93cab066fd847c",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

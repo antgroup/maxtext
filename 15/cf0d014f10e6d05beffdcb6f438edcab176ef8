@@ -1,0 +1,45 @@
+.github/actionlint.yaml
+  s_595830e49c05a5::t_e980c129d7cffd 35-40
+.github/ci/ling3-plus-vl-256chips-256k.yml
+  s_595830e49c05a5::t_a7f3161966a422 66-67,69-70,74-104
+.github/workflows/ling3-plus-vl-256k-kda-all-gather-nightly.yml
+  s_595830e49c05a5::t_139bcfd334d826 25,29
+.github/workflows/ling3-plus-vl-256k-nightly.yml
+  s_595830e49c05a5::t_948d0d4b57e84d 26,30
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_595830e49c05a5::t_1ca473dc3f9c1e 413-414
+docs/guides/plus_vl_256k_loss_guard.md
+  s_595830e49c05a5::t_5dd4dd91e8cb36 23
+docs/guides/plus_vl_bf16_all_gather_tuning.md
+  s_595830e49c05a5::t_c3b5d94f072326 1,3-6,8-15,17-23,25-31,33-38,43,52-57,79-84,91
+scripts/ci/ling3_plus_vl_256k_validation.py
+  s_595830e49c05a5::t_149c143bd49a84 253-254
+tests/unit/plus_vl_256k_ci_test.py
+  s_595830e49c05a5::t_f7c8d7f606bf2a 606,647-649,965,981-982,989,1005-1006,1043-1044,1047,1049,1054,1076,1084-1085,1089-1115
+tests/unit/vl_256k_nightly_workflow_test.py
+  s_8b422c7b5ec691::t_d0e699e41ea300 140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "15cf0d014f10e6d05beffdcb6f438edcab176ef8",
+  "prompts": {},
+  "sessions": {
+    "s_595830e49c05a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23bac-a9f9-7a73-b797-362ada5682e3",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    },
+    "s_8b422c7b5ec691": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25367-19e4-7bd3-8637-7f1e140ba8ce",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

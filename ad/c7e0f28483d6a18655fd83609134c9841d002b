@@ -1,0 +1,31 @@
+tests/unit/mx_qat_test.py
+  s_c4fd29b93d6774::t_826c6ff96e6767 33,146-148,216-219,222-227,293-294,323-324,416-417,419,422,436-437,440,443-444,447,449-450
+scripts/sft_ling3_flash_vl.py
+  s_c4fd29b93d6774::t_826c6ff96e6767 7-8
+tests/unit/moe_test.py
+  s_c4fd29b93d6774::t_826c6ff96e6767 38,517-520,523-533,543,545,547,562-565,568,571,595,626,652,657,663-669,675,691,694,705-715,727,729,734-736,738,740-742
+docs/guides/optimization.md
+  s_c4fd29b93d6774::t_826c6ff96e6767 62
+docs/guides/optimization/routed_moe_qat_w4a8.md
+  s_c4fd29b93d6774::t_826c6ff96e6767 1-52
+tests/unit/fp8_weight_qdq_test.py
+  s_c4fd29b93d6774::t_826c6ff96e6767 1-66
+scripts/pretrain_ling3_flash.sh
+  s_c4fd29b93d6774::t_826c6ff96e6767 272
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "adc7e0f28483d6a18655fd83609134c9841d002b",
+  "prompts": {},
+  "sessions": {
+    "s_c4fd29b93d6774": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2066c-a79b-75d3-b3aa-5104ff122734",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

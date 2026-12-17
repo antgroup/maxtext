@@ -1,0 +1,41 @@
+docs/guides/ling3_vit_all_gather_cp.md
+  s_ce9ace17c13414::t_22d7eaed26d21d 70-73,161-171
+  s_ce9ace17c13414::t_7fb16babe10d2a 126-144,149-155
+  s_ce9ace17c13414::t_d489e504c94217 13-17,105-106,120-125,145-148,156
+tests/unit/segment_splash_test.py
+  s_ce9ace17c13414::t_f1696dc762a31b 1587-1588
+  s_ce9ace17c13414::t_22d7eaed26d21d 1566-1568,1571,1573,1581-1582,1586,1589-1596
+tests/unit/ling3_vit_ag_cp_test.py
+  s_ce9ace17c13414::t_88f09ef1eb0112 253-254,256,259-260,265,269,274-276,311-319,364-368,378,382,390-395,398-401,410-418,420,422-425,427-429,448-488,530,535-536,568,573-576,579-583,587-590,595,600,602-611
+  s_ce9ace17c13414::t_c4028274b57d77 302,374-375,396-397,403,419,430-434
+  s_ce9ace17c13414::t_ce6f744dad2c45 257-258,577-578,584-586
+  s_ce9ace17c13414::t_4f245e838160fd 402
+src/maxtext/configs/types.py
+  s_ce9ace17c13414::t_39a3d0a8f5016d 3852,3861-3864,4970-4976
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_ce9ace17c13414::t_b6f176e5023a4c 1721
+src/maxtext/input_pipeline/vl_legacy_row_placement.py
+  s_ce9ace17c13414::t_8ad2eb17dbf90f 35,426-428
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_ce9ace17c13414::t_5ae4d1f6321729 1462,1490-1491,1497,1499-1500
+src/maxtext/layers/segment_splash.py
+  s_ce9ace17c13414::t_bb7c55ec61673e 12,244-252,300,304-305,816-817,1511-1512,1571,1589-1596
+src/maxtext/models/ling3_vl.py
+  s_ce9ace17c13414::t_884f7bbc6a75f3 400-409,464-473,1926
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7b6526db0513b3ed0457d9226f6dd34b8a120097",
+  "prompts": {},
+  "sessions": {
+    "s_ce9ace17c13414": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1a61a-2c93-7361-9c81-e19d003db437",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

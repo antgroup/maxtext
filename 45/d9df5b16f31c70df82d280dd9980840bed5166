@@ -1,0 +1,71 @@
+tests/unit/hlo/hlo_fusion_slicing_test.py
+  h_44a71ae2c427b5 68-91,236-485,486
+  h_44a71ae2c427b5 486
+  s_9128c46ba57206::t_d1ac6388c2c81f 486
+src/maxtext/tools/hlo/pipeline/construction.h
+  h_44a71ae2c427b5 158-159
+src/maxtext/tools/hlo/pipeline/loops.h
+  h_44a71ae2c427b5 149-150
+src/maxtext/tools/hlo/pipeline/loops.cc
+  h_44a71ae2c427b5 305-306,307,308,616,644
+  h_44a71ae2c427b5 307,616,644
+  s_9128c46ba57206::t_255230d43ac878 307,616,644
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.cc
+  h_44a71ae2c427b5 22,141-150,151-153,219-220,393-395,415-433,434,899,901-904
+  h_44a71ae2c427b5 151-153,434,899
+  s_328d9f0c74549c::t_e461ee4a3b8af6 151-153,434,899
+src/maxtext/tools/hlo/passes/collective_pipeline/collective_discovery.cc
+  h_44a71ae2c427b5 895-898,899-903,904-906,907,908-912,913,914-915,916-934,1016
+  h_44a71ae2c427b5 899-903,907,913,916-934,1016
+  s_328d9f0c74549c::t_bfbea8bd8573e4 899-903,907,913,916-934,1016
+tests/unit/hlo/hlo_collective_dcn_extension_test.py
+  h_44a71ae2c427b5 146-147
+tests/unit/hlo/oracles/collectives.py
+  h_44a71ae2c427b5 199,224-226
+tests/unit/hlo/hlo_collective_pre_materialization_test.py
+  h_44a71ae2c427b5 95-173
+src/maxtext/tools/hlo/passes/collective_pipeline/forward_statistics.h
+  h_44a71ae2c427b5 55-57
+src/maxtext/tools/hlo/passes/collective_pipeline/dcn_pipeline.cc
+  h_44a71ae2c427b5 15
+tests/unit/hlo/pipeline_loop_probe.cc
+  h_44a71ae2c427b5 354
+src/maxtext/tools/hlo/analysis/fusion.cc
+  h_44a71ae2c427b5 819-846,847,848-852,853-919,920-921,922-931,934-962,963-974,1138,1260,1285-1296,1337,1454
+  h_44a71ae2c427b5 819-846,848-852,920-921,963-974,1138,1260,1285-1296,1337,1454
+  s_9128c46ba57206::t_4178a60c9e85ae 819-846,848-852,920-921,963-974,1138,1260,1285-1296,1337,1454
+tests/unit/hlo/hlo_forward_dcn_hoist_test.py
+  h_44a71ae2c427b5 253-286
+src/maxtext/tools/hlo/pipeline/construction.cc
+  h_44a71ae2c427b5 1738-1739,1796-1799,1818,1824-1825,1827
+  s_9128c46ba57206::t_4d1617c37817c1 1738-1739,1796-1799,1818,1824-1825,1827
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "45d9df5b16f31c70df82d280dd9980840bed5166",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_328d9f0c74549c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f6b5-a38e-7062-bdaf-f4bbd8500952",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_9128c46ba57206": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18677-02bd-7ee1-b489-bae37d487c30",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

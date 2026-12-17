@@ -1,0 +1,36 @@
+scripts/compare_loss.py
+  s_5701b95c35c394::t_2c7a0e4964755b 128-131
+  s_5701b95c35c394::t_a249e6b654b4c7 119-127,133-134,142
+scripts/ci/loss_validation_step_time.py
+  s_5701b95c35c394::t_2c7a0e4964755b 29
+  s_5701b95c35c394::t_a249e6b654b4c7 25-26,50-51,53-55
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_5701b95c35c394::t_a249e6b654b4c7 1075,1077,1085-1088
+tests/unit/air_vl_csa_1m_workflow_test.py
+  s_5701b95c35c394::t_e0c3d47a8917c6 194,196-204,206-209,211-235,262,267,273-274,282,284,307,315,319,323
+  s_5701b95c35c394::t_2c7a0e4964755b 195,205,210
+.github/ci/air-vl-csa-1m/README.md
+  s_5701b95c35c394::t_ccd2c871853ec6 17,21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "900faa2b0409b6f08d2ae8240fa14017d5a21438",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2c7a0e4964755b": 79,
+    "t_a249e6b654b4c7": 79,
+    "t_ccd2c871853ec6": 79,
+    "t_e0c3d47a8917c6": 79
+  }
+}

@@ -1,0 +1,14 @@
+.github/workflows/ling3-tiny-vl-csa.yml
+  h_e95c01fb1609aa 19-22,260
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "42c3b9af8e72c18e076575edeae30ec0e486fb45",
+  "prompts": {},
+  "humans": {
+    "h_e95c01fb1609aa": {
+      "author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+scripts/orbax_to_ckpt.sh
+  s_8d80a28971d85d::t_d17576143cd5a3 26-29,45,112,121-122,125-126,267-270,272-277,298,335
+  s_8d80a28971d85d::t_92bf76ebe8b3c8 271
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "a594363afbc42476385619c8b0f49387a05584eb",
+  "prompts": {},
+  "sessions": {
+    "s_8d80a28971d85d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ce8e-04f2-72a2-b550-cc0f34ebd05f",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

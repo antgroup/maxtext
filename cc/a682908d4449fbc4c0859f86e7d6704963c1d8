@@ -1,0 +1,22 @@
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_33d7ec9715bf43 801-848,864-865,869,871-874,884
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cca682908d4449fbc4c0859f86e7d6704963c1d8",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_33d7ec9715bf43": 15
+  }
+}

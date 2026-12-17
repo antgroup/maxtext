@@ -1,0 +1,21 @@
+scripts/ci/loss_validation_cluster.py
+  s_c273b6647c8202::t_19f61c39e21f7e 79-86,88-89
+scripts/ci/tiny_vl_csa_1m.py
+  s_c273b6647c8202::t_8356f77a2d5afd 11,95-96
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "6f441972195f36a63b1a605d05f5abd85da5c3cb",
+  "prompts": {},
+  "sessions": {
+    "s_c273b6647c8202": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20db1-7057-7550-9fc0-11bb6d242b5a",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

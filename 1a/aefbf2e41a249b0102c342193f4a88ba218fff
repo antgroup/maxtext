@@ -1,0 +1,27 @@
+.github/ci/tiny-vl-csa-1m/vldata.yaml
+  s_3acc833b37012b::t_56d7d52893316d 20
+.github/workflows/ling3-tiny-vl-csa-1m.yml
+  s_3acc833b37012b::t_407a7a485a1b99 52
+src/maxtext/configs/types.py
+  s_3acc833b37012b::t_84bfeecddf9e66 1765-1767
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_3acc833b37012b::t_879720e29c2ded 186-190
+tests/unit/antvl/nlp_attention_test.py
+  s_3acc833b37012b::t_f2c7f7dcc8cdd3 60-64,75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "1aaefbf2e41a249b0102c342193f4a88ba218fff",
+  "prompts": {},
+  "sessions": {
+    "s_3acc833b37012b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a09f53-ba07-7be2-aaf9-daf4c5a65592",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

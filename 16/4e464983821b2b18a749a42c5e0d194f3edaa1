@@ -1,0 +1,38 @@
+tests/unit/vl_collation_group_placement_test.py
+  s_373ee26b3c9709::t_a327a268be7acf 2
+  s_373ee26b3c9709::t_f4a9bd7e5b32b1 2
+  s_373ee26b3c9709::t_93e40f62088943 2
+  s_373ee26b3c9709::t_7f6a8d975b7d77 2
+  s_373ee26b3c9709::t_fc0b48814d606b 2
+  s_373ee26b3c9709::t_ebd4b583961518 2
+  s_373ee26b3c9709::t_3395f1baa4eb1a 2
+  s_373ee26b3c9709::t_b60c292e494afd 2
+  s_373ee26b3c9709::t_b2957f0f7d70c7 2
+  s_373ee26b3c9709::t_5184f243c28892 2
+  s_373ee26b3c9709::t_14378e7b9c241e 2
+  s_373ee26b3c9709::t_80b5d09978a211 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "164e464983821b2b18a749a42c5e0d194f3edaa1",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_89c701a292eeab": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21bca-7907-7682-8364-3de6de60878e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

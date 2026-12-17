@@ -1,0 +1,69 @@
+src/maxtext/input_pipeline/antvl/builder.py
+  h_44a71ae2c427b5 328,388
+  s_373ee26b3c9709::t_f9fc50adf7b86b 328,388
+src/maxtext/input_pipeline/antvl/dataset.py
+  h_44a71ae2c427b5 339,373,622,645
+  s_373ee26b3c9709::t_f9fc50adf7b86b 339,373,622,645
+src/maxtext/input_pipeline/antvl/materialize.py
+  h_44a71ae2c427b5 1152,1212-1216
+  s_373ee26b3c9709::t_f9fc50adf7b86b 1152,1212-1216
+src/maxtext/input_pipeline/antvl/media_processor.py
+  h_44a71ae2c427b5 262,274
+  s_373ee26b3c9709::t_f9fc50adf7b86b 262,274
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  h_44a71ae2c427b5 213,234
+  s_373ee26b3c9709::t_f9fc50adf7b86b 213,234
+src/maxtext/input_pipeline/antvl/ratio_dataset.py
+  h_44a71ae2c427b5 7,13-15,152,210,328,331,337-339,341,343-355,362-369,373-374
+  s_373ee26b3c9709::t_d72ec30fbc6e23 7,13-15,152,210,328,331,337-339,341,343-355,362-369,373-374
+src/maxtext/input_pipeline/antvl/sample_prefetch.py
+  h_44a71ae2c427b5 4,27-38,43-44,71-76,117-123,125-136,214
+  s_373ee26b3c9709::t_08a048acbd32bf 4,27-38,43-44,71-76,117-123,125-135,214
+  s_373ee26b3c9709::t_6b0bc9a88b3653 136
+src/maxtext/input_pipeline/vl_data_processing.py
+  h_44a71ae2c427b5 1736-1741,1743,2420-2428
+  s_373ee26b3c9709::t_5fbce7e39eca1d 1736-1738,2421-2427
+  s_373ee26b3c9709::t_d72ec30fbc6e23 1739-1741,1743,2420,2428
+tests/unit/antvl/consumer_buffer_lifetime_test.py
+  h_44a71ae2c427b5 4,6,8,12-14,50-100
+  s_373ee26b3c9709::t_8cfda3ca0179db 4,6,8,12-14,50-52,55-100
+  s_373ee26b3c9709::t_5fbce7e39eca1d 54
+  s_373ee26b3c9709::t_6b0bc9a88b3653 53
+tests/unit/antvl/global_placement_simulation_test.py
+  h_44a71ae2c427b5 24,32-42,90-93,97-98,108-111,116,122-128,148
+  s_373ee26b3c9709::t_24fd2a902b7b2f 97,122-128,148
+  s_373ee26b3c9709::t_a33b46bb3db6da 24,32-42,90-93,98,108-111,116
+tests/unit/antvl/media_read_reuse_test.py
+  h_44a71ae2c427b5 13,402-403,411-457
+  s_373ee26b3c9709::t_6b0bc9a88b3653 445,455-457
+  s_373ee26b3c9709::t_a33b46bb3db6da 402
+  s_373ee26b3c9709::t_8cfda3ca0179db 13,403,411-444,446-454
+tests/unit/antvl/offline_pack_test.py
+  h_44a71ae2c427b5 374-377
+  s_373ee26b3c9709::t_a33b46bb3db6da 374-377
+tests/unit/ling3_vl_cpu_validation_test.py
+  h_44a71ae2c427b5 1111,1178-1179,1187-1188
+  s_373ee26b3c9709::t_a33b46bb3db6da 1111
+  s_373ee26b3c9709::t_75a638e6e94d87 1178-1179,1187-1188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c087fa1c57cc9dec1053d633b9531564e9bc0bf7",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

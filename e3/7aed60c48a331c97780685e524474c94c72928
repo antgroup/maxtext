@@ -1,0 +1,16 @@
+scripts/reference_losses_ling3_flash_audio_8k_gpu_335264778_1000step.json
+  h_44a71ae2c427b5 1-6036
+scripts/reference_metrics_ling3_flash_audio_8k_gpu_335264778.csv
+  h_44a71ae2c427b5 1-14564
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e37aed60c48a331c97780685e524474c94c72928",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+docs/guides/ling3_tiny_vl_256k_csa_gpu_migration.md
+  h_4eaa2209a71a46 7,9-15,17-21,55,61,65,80-98
+scripts/submit/examples/ling3_tiny_vl_256k_csa_gb200_354334700_synthetic.yml
+  h_4eaa2209a71a46 1-2,8,12,50
+scripts/submit/examples/ling3_tiny_vl_256k_csa_h200_358388006_synthetic.yml
+  h_4eaa2209a71a46 1-2,8,12,50
+tests/unit/tiny_vl_csa_synthetic_submit_test.py
+  h_4eaa2209a71a46 29-32,35-68,76-77,83-90,92-100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c9280259245ed6d105d8a2538a96dd0941fa0e49",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+.github/ci/tiny-vl-csa-1m/recipe.yaml
+  s_987e70a603a113::t_c4e596a0601f53 113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "26554ca1ba005c7d048aaf69d18646cd4ac40182",
+  "prompts": {},
+  "sessions": {
+    "s_987e70a603a113": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22f55-0841-79c2-b259-10187d41fcb2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

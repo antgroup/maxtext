@@ -1,0 +1,45 @@
+docs/guides/ling3_vl_vision_attention.md
+  s_5c7791adbb03bd::t_089d1d4aa73b6b 364-370
+  s_5c7791adbb03bd::t_afdbe2b2d847c3 377-379
+  s_5c7791adbb03bd::t_80bee794c8f58e 361-363
+  s_5c7791adbb03bd::t_43ed653156a872 371-376
+  s_5c7791adbb03bd::t_871b5a14a2f459 380-382
+src/maxtext/configs/base.yml
+  s_5c7791adbb03bd::t_3fc04ac9130402 1357-1358
+src/maxtext/configs/types.py
+  s_5c7791adbb03bd::t_92ff641a818d5b 3468-3471
+src/maxtext/kernels/attention/vit_tile_bridge.py
+  s_5c7791adbb03bd::t_2e152e393a84aa 1-211
+src/maxtext/layers/attention_op.py
+  s_5c7791adbb03bd::t_171b05fc41c963 1941
+src/maxtext/layers/segment_splash.py
+  s_5c7791adbb03bd::t_409e488ffdd92f 14,104,119-124,147-148,744,769-779,794
+src/maxtext/models/ling3_vl.py
+  s_5c7791adbb03bd::t_16cc0ba53d2ebd 37,419-429,460-464,544-547,556-559
+tools/reproducers/vit_query_chunk_hlo.py
+  s_5c7791adbb03bd::t_e269f05c68bdb4 1-116
+tools/reproducers/vit_tile_bridge_collective.py
+  s_5c7791adbb03bd::t_920247d8e41e64 1-111
+tools/reproducers/vit_tile_bridge_head_probe.py
+  s_5c7791adbb03bd::t_7c813ebada09d0 1-116
+tools/reproducers/vit_tile_bridge_hlo.py
+  s_5c7791adbb03bd::t_c3358948218750 1-65
+tools/reproducers/vit_tile_bridge_model.py
+  s_5c7791adbb03bd::t_92184ee8c23dc7 1-344
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "567f86f8aa21ccca2a1646c8115cdd088885e4a5",
+  "prompts": {},
+  "sessions": {
+    "s_5c7791adbb03bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e75f-8974-7b91-9032-99f667cbc3a1",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

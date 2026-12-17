@@ -1,0 +1,24 @@
+src/maxtext/input_pipeline/antvl/offline_pack_dataset.py
+  s_373ee26b3c9709::t_12df9809b89c0a 15-25,27-29,76
+  s_373ee26b3c9709::t_e02ff1ca7a96f6 26
+  s_373ee26b3c9709::t_03b2dd9cc45bc3 12
+  s_373ee26b3c9709::t_27a53f554c0362 13-14
+tests/unit/antvl/offline_pack_test.py
+  s_373ee26b3c9709::t_e314a76a86be24 188,465-466
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "ac31b8710dc1a8c0069a1c4347ca7a35a086e26b",
+  "prompts": {},
+  "sessions": {
+    "s_373ee26b3c9709": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+tests/unit/hlo/hlo_mathematical_equivalence_test.py
+  s_5701b95c35c394::t_5edfb04ac05799 1-6209
+tests/unit/hlo/hlo_serialization_test.py
+  s_5701b95c35c394::t_5edfb04ac05799 187-260
+.agents/skills/maxtext-hlo-optimization/SKILL.md
+  s_5701b95c35c394::t_5edfb04ac05799 14-17
+tests/unit/dsa_mla_tops_test.py
+  s_5701b95c35c394::t_5edfb04ac05799 10-11,16-17,19,23,169-212
+  s_5701b95c35c394::t_c7f97d7ed38d62 213-214
+tests/unit/fp8_full_foundation_test.py
+  s_5701b95c35c394::t_5edfb04ac05799 97,110-120,124-126
+src/maxtext/layers/attention_mla.py
+  s_5701b95c35c394::t_8a313cd4de82bd 189-190,207-209,225,237
+src/maxtext/layers/quantizations.py
+  s_5701b95c35c394::t_37b97f199c0aad 998
+src/maxtext/tools/hlo/scripts/README.md
+  s_5701b95c35c394::t_95f7808f67e8c1 10,14-67
+src/maxtext/tools/hlo/scripts/verify_mathematical_equivalence.py
+  s_5701b95c35c394::t_e6b99b2fe767ac 1-92
+src/maxtext/tools/hlo/serialization/hlo_proto.py
+  s_5701b95c35c394::t_72707e5cb3c6c0 14,21,53-75,82-104
+src/maxtext/tools/hlo/verification/README.md
+  s_5701b95c35c394::t_793038f4e8ecc6 1-506
+src/maxtext/tools/hlo/verification/__init__.py
+  s_5701b95c35c394::t_0ad2a0b3b8e78d 1
+src/maxtext/tools/hlo/verification/addresses.py
+  s_5701b95c35c394::t_272abd470c0cc3 1-289
+src/maxtext/tools/hlo/verification/engine.py
+  s_5701b95c35c394::t_149c1b8a7d280d 1-1118
+src/maxtext/tools/hlo/verification/finite.py
+  s_5701b95c35c394::t_48a3413c342209 1-621
+src/maxtext/tools/hlo/verification/packets.py
+  s_5701b95c35c394::t_b59d234840c561 1-1048
+src/maxtext/tools/hlo/verification/physical_rules.py
+  s_5701b95c35c394::t_6eab73a249b61d 1-2471
+src/maxtext/tools/hlo/verification/regions.py
+  s_5701b95c35c394::t_1f315ab826161e 1-3647
+src/maxtext/tools/hlo/verification/scatter.py
+  s_5701b95c35c394::t_29b24ed7d57108 1-886
+src/maxtext/tools/hlo/verification/tensor_rules.py
+  s_5701b95c35c394::t_907e77a4d17703 1-2067
+src/maxtext/tools/hlo/verification/theorem_registry.py
+  s_5701b95c35c394::t_8ade55e8d749d4 1-203
+src/maxtext/tools/hlo/verification/theorems.py
+  s_5701b95c35c394::t_f7774b11e6d830 1-1397
+src/maxtext/tools/hlo/verification/values.py
+  s_5701b95c35c394::t_764ce5afde336a 1-1799
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "f24eabd32196051cfea657af091821e0517104a2",
+  "prompts": {},
+  "sessions": {
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5edfb04ac05799": 87
+  }
+}

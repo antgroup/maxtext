@@ -1,0 +1,23 @@
+docs/guides/plus_vl_256k_enhance_ci.md
+  s_1e34323d7fa09b::t_f8f63f9f12be44 88-93,189-195
+scripts/ci/plus_vl_mdata_keys.py
+  s_1e34323d7fa09b::t_be90a13d4a4ffe 21,172
+tests/unit/plus_vl_mdata_keys_test.py
+  s_1e34323d7fa09b::t_7f0fac06709815 7,12,14,26-28,32,35-48,61,69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "243893bf75dbea3c8589727ae482dd3e8358c4d8",
+  "prompts": {},
+  "sessions": {
+    "s_1e34323d7fa09b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1aa23-4e28-7643-b6b2-2f7c0053b700",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  }
+}

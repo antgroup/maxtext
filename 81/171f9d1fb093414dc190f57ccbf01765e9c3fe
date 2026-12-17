@@ -1,0 +1,23 @@
+src/maxtext/common/checkpointing.py
+  s_02dbcf8755e144::t_7e65e95edec06e 2786-2792,2803,2848-2850
+src/maxtext/configs/types.py
+  s_02dbcf8755e144::t_7e65e95edec06e 406-408
+tests/unit/checkpointing_test.py
+  s_02dbcf8755e144::t_12bb67464897dd 499-522
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "81171f9d1fb093414dc190f57ccbf01765e9c3fe",
+  "prompts": {},
+  "sessions": {
+    "s_02dbcf8755e144": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211fb-80e1-7362-931c-31f6104a311c",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

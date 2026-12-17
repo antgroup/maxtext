@@ -1,0 +1,42 @@
+tests/unit/optimizers_test.py
+  s_4184c92f30cb4c::t_a2a9f9c7d92f17 468,476,479-482
+  s_4184c92f30cb4c::t_6367aa1eb62e9b 469-475
+  s_4184c92f30cb4c::t_965308cebdf6f0 467,483-492
+tests/unit/megatron_split_dataset_id_test.py
+  s_4184c92f30cb4c::t_965308cebdf6f0 47-62
+src/maxtext/configs/models/ling3-tiny.yml
+  s_5701b95c35c394::t_60db7a100a8f9a 129-133
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f1663f83eca5faab76c1e943923ee8354b44b011",
+  "prompts": {},
+  "sessions": {
+    "s_4184c92f30cb4c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a253e6-df7c-7940-9e71-5cf4324655db",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    },
+    "s_5701b95c35c394": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23b3d-b4e0-7c40-9826-7b5ab723691e",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Insideyyy <jzh2333@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_18305aac000e94": 19,
+    "t_6367aa1eb62e9b": 19,
+    "t_965308cebdf6f0": 19,
+    "t_a2a9f9c7d92f17": 19,
+    "t_a3558814267049": 19,
+    "t_bffa12e0a9c97d": 19,
+    "t_eb0c1066e5e524": 19
+  }
+}

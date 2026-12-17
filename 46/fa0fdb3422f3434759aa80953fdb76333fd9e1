@@ -1,0 +1,23 @@
+src/maxtext/common/common_types.py
+  s_83760685e78040::t_097ecea6e2abba 82,84-94,96-101
+src/maxtext/configs/types.py
+  s_83760685e78040::t_67b400318677cb 45-46,5173
+src/maxtext/trainers/pre_train/train.py
+  s_83760685e78040::t_3c8cd854d0707b 52,488,987-988
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "46fa0fdb3422f3434759aa80953fdb76333fd9e1",
+  "prompts": {},
+  "sessions": {
+    "s_83760685e78040": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1f969-5621-7582-b674-f5a2cc224c2f",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  }
+}

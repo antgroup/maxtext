@@ -1,0 +1,28 @@
+.github/ci/tiny-vl-csa-1m/recipe.yaml
+  h_4eaa2209a71a46 6-7
+src/maxtext/common/ga_pixel_diagnostics.py
+  h_4eaa2209a71a46 1-59
+src/maxtext/common/ga_pixels.py
+  h_4eaa2209a71a46 38,42-47,53,59
+src/maxtext/configs/base.yml
+  h_4eaa2209a71a46 1435
+src/maxtext/configs/types.py
+  h_4eaa2209a71a46 3895
+src/maxtext/trainers/pre_train/train.py
+  h_4eaa2209a71a46 1232
+src/maxtext/utils/gradient_accumulation.py
+  h_4eaa2209a71a46 21,258-259,278,280-283,305-314,317-318,345,347-348
+tests/unit/ga_pixels_test.py
+  h_4eaa2209a71a46 140-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7c9aafae79433a000fb0422abb52de46f8d5b0e4",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

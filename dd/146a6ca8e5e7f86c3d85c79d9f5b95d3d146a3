@@ -1,0 +1,247 @@
+.github/ci/loss_validation_reference/ling3-plus-vl/256k_sft_gpu344670243.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1001
+.github/ci/tpu-loss-validation-ling3-flash-64chips-cp8-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 8
+.github/workflows/loss_validation_ling3_flash_64chips_cp8_nightly.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 76
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 170,340,462-466,475-483,504-508,1094,1195,1202,1534
+  s_45ff2d5bba8e50::t_0a1f4aabbfe476 163,167,509-510,1080,1208
+tests/unit/vl_launcher_revision_test.py
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 40,46
+  s_45ff2d5bba8e50::t_79002656690137 33-37,65
+  s_45ff2d5bba8e50::t_ca3d858cbbea84 32
+.github/workflows/loss_validation_ling3_flash_64chips_pallas_main_nightly.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 69
+.github/ci/loss_validation_reference/ling3-tiny-vl-csa/1m_gpu358874281.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1432
+.github/workflows/loss_validation_ling3_plus_fp8_pdb3_256chips.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 152-153
+scripts/pretrain_ling3_tiny_vl.sh
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 834
+scripts/build_gpu_reference_csv.py
+  s_45ff2d5bba8e50::t_79002656690137 1-89
+.github/ci/loss_validation_reference/ling3-tiny-vl/8k_gbs64_gpu339690135.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-3008
+.github/workflows/loss_validation_ling3_tiny_4chips.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 73
+.github/ci/loss_validation_reference/README.md
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-12,17-22,25-41
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 23-24
+  s_45ff2d5bba8e50::t_79002656690137 42-62
+  s_45ff2d5bba8e50::t_0d61f5e842e15c 13-16
+.github/ci/loss_validation_reference/profiles.yaml
+  s_45ff2d5bba8e50::t_c37c63e9227089 6-169
+  s_45ff2d5bba8e50::t_6b7330afb5dec9 1-5
+.github/ci/tpu-loss-validation-64chips-job.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 6
+.github/ci/tpu-loss-validation-ling3-plus-256chips-grain-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 12
+.github/workflows/ling3-plus-vl-sft-validation.yml
+  s_45ff2d5bba8e50::t_2e4014943079b1 39,41,115,118-126,173
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 222
+tests/unit/plus_vl_lr_schedule_test.py
+  s_45ff2d5bba8e50::t_79002656690137 61,339
+.github/ci/loss_validation_reference/ling2/4k_gbs5120.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-101
+scripts/ci/validate_sft_loss.py
+  s_45ff2d5bba8e50::t_79002656690137 10,99
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 6,11
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 9
+  s_45ff2d5bba8e50::t_05180d17358310 12
+.github/workflows/loss_validation_ling3_tiny_cp2_4chips.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 73
+.github/ci/loss_validation_reference/ling3-plus-vl/8k_gpu342798190.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-2256
+.github/ci/loss_validation_reference/ling3-tiny-vl-csa/1m_gpu358501096.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-7294
+.github/workflows/loss_validation_ling3_flash_64chips_cp16_nightly.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 77
+.github/workflows/loss_validation_ling3_flash_64chips_reusable.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 157
+.github/workflows/ling3-tiny-vl-gbs1024-reusable.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 105,111-112,118,122,207,221
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 108
+docs/guides/monitoring_and_debugging/understand_logs_and_metrics.md
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 379,455,510
+scripts/ci/ling3_plus_vl_sft_validation.py
+  s_45ff2d5bba8e50::t_79002656690137 15,53,55-61,73-80,276-284,293-302
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 14
+  s_45ff2d5bba8e50::t_2e4014943079b1 8,16-18
+  s_45ff2d5bba8e50::t_5f3262cdbf7f27 303
+.github/workflows/loss_validation_ling3_tiny_sft.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 11,58
+.github/workflows/ling3-tiny-vl-256k-gbs32.yml
+  s_45ff2d5bba8e50::t_2e4014943079b1 68,70,141,143,179
+.github/ci/loss_validation_reference/ling3-plus-vl/256k_gpu341151471.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-4082
+.github/ci/tpu-loss-validation-ling3-tiny-4chips-jobset.yaml
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 82-85,106-107
+tests/unit/plus_vl_loss_check_test.py
+  s_45ff2d5bba8e50::t_79002656690137 215-219,328-332,360,409-412,446
+  s_45ff2d5bba8e50::t_ab35a9861ef9dd 413
+.github/ci/loss_validation_reference/ling3-tiny-vl/8k_gbs1024_gpu339065393.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-3313
+.github/workflows/loss_validation_ling3_flash_256chips_256k_manual.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 81-82
+.github/workflows/ling3-tiny-vl-fp8-singlehost.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 54
+.github/ci/loss_validation_reference/ling3-air-vl-csa/256k_sft_gpu358872011.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1001
+scripts/compare_loss.py
+  s_45ff2d5bba8e50::t_79002656690137 37,53
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 36
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 38-41
+  s_45ff2d5bba8e50::t_31690a202c5577 20,25,48,182,482
+specs/gh-1239/TECH.md
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 408
+.github/ci/loss_validation_reference/ling3-tiny/8k_sft_gpu342689738.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1001
+tests/unit/build_reference_losses_ling3_plus_vl_test.py
+  s_45ff2d5bba8e50::t_79002656690137 21-25,32-40
+  s_45ff2d5bba8e50::t_be0412ee1e60e0 41
+.github/ci/loss_validation_reference/ling3-tiny-vl/8k_gbs1024_gpu340884083.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1001
+.github/ci/tpu-loss-validation-ling3-flash-64chips-pallas-main-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 19
+.github/ci/loss_validation_reference/ling3-tiny-vl/8k_e768_gpu356823161.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1001
+scripts/ci/verify_sft_fixture.py
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 6,12
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 10
+  s_45ff2d5bba8e50::t_79002656690137 11,53
+  s_45ff2d5bba8e50::t_774a17862e2b0a 13
+.github/ci/loss_validation_reference/ling3-flash/256k_gbs32.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-2528
+scripts/ci/run_ling3_tiny_sft.sh
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 5
+.github/ci/tpu-loss-validation-ling3-flash-128chips-256k-ag-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 28
+scripts/plot_loss_validation.py
+  s_45ff2d5bba8e50::t_79002656690137 20,46-47,80
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 19
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 21-23
+  s_45ff2d5bba8e50::t_5fe5201eac755f 5,110
+.github/workflows/hlo_loss_validation_ling3.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 193
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_45ff2d5bba8e50::t_79002656690137 21,50
+.github/workflows/ling3-plus-vl-validation.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 159,200,205
+.github/ci/tpu-loss-validation-ling3-plus-256chips-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 15,17
+scripts/ci/ling_loss_validation_preflight.py
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 4,11
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 8,13-15
+  s_45ff2d5bba8e50::t_79002656690137 12
+  s_45ff2d5bba8e50::t_58a2e75e7360ab 214-225,227,231
+.github/workflows/loss_validation_ling3_plus_256chips_grain.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 78-79
+.github/ci/tpu-loss-validation-16chips-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 10
+tests/unit/plus_vl_sft_workflow_test.py
+  s_45ff2d5bba8e50::t_79002656690137 349
+tests/unit/gpu_reference_csv_test.py
+  s_45ff2d5bba8e50::t_79002656690137 1-53
+.github/ci/loss_validation_reference/ling3-flash/gbs256_500step.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-501
+.github/ci/tpu-loss-validation-ling3-flash-64chips-cp4-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 21
+.github/workflows/loss_validation_ling3_flash_128chips_256k_ag_nightly.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 162-163
+.github/workflows/loss_validation_ling3_flash_128chips_256k_nightly.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 86-87
+.github/workflows/loss_validation_ling3_tiny_reusable.yml
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 157,283,294-295
+  s_45ff2d5bba8e50::t_2df4b23fd89f28 41
+.github/workflows/ling3-tiny-vl-256k-gbs32-reusable.yml
+  s_45ff2d5bba8e50::t_2e4014943079b1 67,69,244,313-329,376,388-389
+tests/unit/ling3_tiny_vl_256k_accuracy_test.py
+  s_45ff2d5bba8e50::t_2e4014943079b1 317
+  s_45ff2d5bba8e50::t_79002656690137 620,663
+  s_45ff2d5bba8e50::t_05ecd44485b5ed 314-316,318,617-619
+.github/ci/loss_validation_reference/ling3-plus/8k_gbs1024.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1001
+.github/ci/loss_validation_reference/ling3-tiny/8k_varlen_gbs16.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1000
+.github/workflows/central-vl-256k-sft-reusable.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 172-173,176,182-186
+.github/ci/tpu-loss-validation-16chips-job.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 6
+.github/ci/tpu-loss-validation-64chips-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 5
+.github/ci/loss_validation_reference/ling3-tiny-vl-csa/256k_sft_gpu360218609.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1001
+.github/ci/tpu-loss-validation-ling3-flash-64chips-cp16-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 8
+.github/workflows/hlo_loss_validation_ling3_reusable.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 91
+  s_45ff2d5bba8e50::t_f7461f3b2c7145 84,88
+.github/ci/loss_validation_reference/ling3-flash/gbs256_1000step.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1100
+.github/workflows/ling3-tiny-vl-singlehost.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 39,101,156,226-227,362,511,753
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 221-223
+.github/workflows/loss_validation_ling3_flash_64chips_cp4_nightly.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 69
+.github/workflows/loss_validation_ling3_plus_bf16_pdb3_256chips.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 139-140
+scripts/ci/gpu_reference.py
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 1-8,12,51
+  s_45ff2d5bba8e50::t_79002656690137 9-11,13-50,52-54
+tests/unit/ling3_tiny_vl_e768_loss_validation_test.py
+  s_45ff2d5bba8e50::t_79002656690137 264-267
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_45ff2d5bba8e50::t_79002656690137 63
+.github/workflows/loss_validation_ling3_tiny_vl_e768_reusable.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 115,174
+.github/workflows/ling3-plus-vl-256k-reusable.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 904,941
+.github/ci/loss_validation_reference/ling3-tiny-vl/256k_gpu341408521.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1076
+scripts/plot_log_diff.py
+  s_45ff2d5bba8e50::t_2d491c4c0bd6e3 34
+  s_45ff2d5bba8e50::t_79002656690137 35,201-204,248,252-253,270-272,562,564,566
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 36-38
+  s_45ff2d5bba8e50::t_0f258fdf051ed7 13-14,701
+.github/ci/loss_validation_reference/ling3-plus-vl/8k_gpu342928450.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1001
+.github/ci/tpu-loss-validation-ling3-flash-64chips-jobset.yaml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 8,10
+.github/ci/loss_validation_reference/ling3-tiny-vl/8k_bf16_gpu340567427.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1001
+scripts/ci/ling3_plus_vl_256k_validation.py
+  s_45ff2d5bba8e50::t_79002656690137 28
+.github/workflows/loss_validation_ling3_plus_256chips_reusable.yml
+  s_45ff2d5bba8e50::t_7a0971ec3aa5b8 437-438
+.github/ci/loss_validation_reference/ling3-tiny-vl/8k_mxfp8_gpu340537414.csv
+  s_45ff2d5bba8e50::t_c37c63e9227089 1-1022
+docs/guides/ling3_plus_vl_sft.md
+  s_45ff2d5bba8e50::t_c05b7904ca18cb 101,127,134-138
+scripts/submit/k8s_templates.py
+  s_45ff2d5bba8e50::t_6d0a34ac6ee3b1 670-674
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dd146a6ca8e5e7f86c3d85c79d9f5b95d3d146a3",
+  "prompts": {},
+  "sessions": {
+    "s_45ff2d5bba8e50": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25940-e971-7490-a759-8920f5904cc9",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0d61f5e842e15c": 9,
+    "t_2d491c4c0bd6e3": 9,
+    "t_2e4014943079b1": 9,
+    "t_79002656690137": 9,
+    "t_7a0971ec3aa5b8": 9,
+    "t_c37c63e9227089": 9
+  }
+}

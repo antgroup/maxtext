@@ -1,0 +1,16 @@
+src/maxtext/trainers/pre_train/aot_diagnostics.py
+  h_4eaa2209a71a46 1-114
+src/maxtext/trainers/pre_train/train_compile.py
+  h_4eaa2209a71a46 386-389
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "bf284bf25fa017ee9d6187ac149f8189d283c602",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

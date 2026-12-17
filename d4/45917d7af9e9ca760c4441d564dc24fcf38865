@@ -1,0 +1,23 @@
+tests/unit/ling3_processor_config_test.py
+  s_b85bfe9b522366::t_4155f53d682730 153
+  s_b85bfe9b522366::t_aa291b9d78409d 153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d445917d7af9e9ca760c4441d564dc24fcf38865",
+  "prompts": {},
+  "sessions": {
+    "s_b85bfe9b522366": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa0-c16a-75e1-9614-efd311678adb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_4155f53d682730": 24
+  }
+}

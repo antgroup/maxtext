@@ -1,0 +1,24 @@
+.github/workflows/loss_validation_ling3_flash_64chips_manual.yml
+  s_3b92ab9695b27e::t_6bde6424ace56f 29,35
+.github/workflows/loss_validation_ling3_flash_64chips_reusable.yml
+  s_3b92ab9695b27e::t_6bde6424ace56f 51,61,93,163
+tests/unit/cp_loss_validation_config_test.py
+  s_3b92ab9695b27e::t_6bde6424ace56f 287-288,324-325,345,363-365
+  s_3b92ab9695b27e::t_8dd69289573893 332-334,361
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "b0ab072790504496dc71d0a9b2330036139b31ee",
+  "prompts": {},
+  "sessions": {
+    "s_3b92ab9695b27e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22178-bec4-73c1-9aee-bab3a8a2aa78",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  }
+}

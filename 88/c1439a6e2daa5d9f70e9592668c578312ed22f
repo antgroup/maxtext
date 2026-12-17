@@ -1,0 +1,16 @@
+.agents/skills/gke-partial-training-data-sync/scripts/plan_window.py
+  h_4eaa2209a71a46 13-16,23,25-26,44,74-75
+.agents/skills/gke-partial-training-data-sync/scripts/plan_window_test.py
+  h_4eaa2209a71a46 3-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "88c1439a6e2daa5d9f70e9592668c578312ed22f",
+  "prompts": {},
+  "humans": {
+    "h_4eaa2209a71a46": {
+      "author": "Yitrus <citrusyi@163.com>"
+    }
+  }
+}

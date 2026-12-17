@@ -1,0 +1,24 @@
+.github/workflows/diagnose_tiny_vl_sparse_once.yml
+  s_03dc5d4b63cbd1::t_11ad784237ff96 1-27
+.github/workflows/ling3_tiny_vl_4chips_reusable.yml
+  s_03dc5d4b63cbd1::t_11ad784237ff96 129,131,137-142
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6a1e185cb20ef183d92bac9addec3f0a29e3b547",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11ad784237ff96": 11
+  }
+}

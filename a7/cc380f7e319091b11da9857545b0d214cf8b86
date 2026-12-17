@@ -1,0 +1,26 @@
+src/maxtext/configs/base.yml
+  h_8411564378d751 300
+src/maxtext/configs/types.py
+  h_8411564378d751 1015,4245-4249
+src/maxtext/layers/moe.py
+  h_8411564378d751 38,3316,3324-3325,3340,3349-3383,3402-3424,3461-3462
+src/maxtext/trainers/pre_train/moe_aux.py
+  h_8411564378d751 222,226-233,466-487,489
+src/maxtext/trainers/pre_train/router_metrics.py
+  h_8411564378d751 99-116
+src/maxtext/utils/maxtext_utils.py
+  h_8411564378d751 579
+tests/unit/gmoe_test.py
+  h_8411564378d751 1-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a7cc380f7e319091b11da9857545b0d214cf8b86",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

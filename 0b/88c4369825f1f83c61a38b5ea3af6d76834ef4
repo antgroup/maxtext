@@ -1,0 +1,23 @@
+scripts/alignment/validate_vldata_aot_config.py
+  s_21b7ac1d6df6f2::t_7dbc9d76550731 32,46-50
+tests/unit/vldata_aot_config_test.py
+  s_21b7ac1d6df6f2::t_7dbc9d76550731 62-72
+scripts/submit/submit.py
+  s_21b7ac1d6df6f2::t_7dbc9d76550731 1055
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0b88c4369825f1f83c61a38b5ea3af6d76834ef4",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

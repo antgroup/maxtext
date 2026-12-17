@@ -1,0 +1,81 @@
+src/maxtext/layers/linears.py
+  s_0e509c30b922a5::t_ef2984d197ac3a 264,554-556
+  s_0e509c30b922a5::t_06c220e6718889 553,557
+  s_0e509c30b922a5::t_f3ef2b3f3c0fb5 34,158,210-211,332,376
+src/maxtext/layers/embeddings.py
+  s_0e509c30b922a5::t_ef2984d197ac3a 156-157,199
+  s_0e509c30b922a5::t_f3ef2b3f3c0fb5 28,137-138
+src/maxtext/optimizers/optimizers.py
+  s_0e509c30b922a5::t_50f839476ed8b7 108
+  s_0e509c30b922a5::t_226b2b20c9b1a0 284
+  s_0e509c30b922a5::t_ef2984d197ac3a 107,285-287
+src/maxtext/layers/moe.py
+  s_0e509c30b922a5::t_f3ef2b3f3c0fb5 34,707
+  s_0e509c30b922a5::t_f6ebaf0baa4ca4 572,621-622,706,708,851
+  s_0e509c30b922a5::t_ef2984d197ac3a 3027-3029
+src/maxtext/layers/elr_scales.py
+  s_0e509c30b922a5::t_ef2984d197ac3a 1-14,25-26,41
+  s_0e509c30b922a5::t_2e88c54be24988 15-21,23-24,27-40,42-52
+  s_0e509c30b922a5::t_60f057fee06f6f 22
+src/maxtext/trainers/pre_train/router_metrics.py
+  s_0e509c30b922a5::t_60f057fee06f6f 114-115
+src/maxtext/layers/attention_mla.py
+  s_0e509c30b922a5::t_06c220e6718889 709,748
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_06c220e6718889 1034
+  s_0e509c30b922a5::t_226b2b20c9b1a0 1031-1033
+src/maxtext/models/ling3.py
+  s_0e509c30b922a5::t_f3ef2b3f3c0fb5 34,456-457,486-487
+  s_0e509c30b922a5::t_8cefc9703c2de0 157-171
+  s_0e509c30b922a5::t_06c220e6718889 92,101
+src/maxtext/layers/attention_kda.py
+  s_0e509c30b922a5::t_06c220e6718889 375,939
+third_party/optax_muon/_muon.py
+  s_0e509c30b922a5::t_ef2984d197ac3a 2076,2301-2304
+  s_0e509c30b922a5::t_50f839476ed8b7 2292-2293,2295-2299
+  s_0e509c30b922a5::t_2e88c54be24988 177-178,181,188-196
+src/maxtext/layers/decoders.py
+  s_0e509c30b922a5::t_f3ef2b3f3c0fb5 755
+  s_0e509c30b922a5::t_06c220e6718889 491
+src/maxtext/layers/normalizations.py
+  s_0e509c30b922a5::t_06c220e6718889 47,60-62,68-71,77,250,263
+src/maxtext/optimizers/elr.py
+  s_0e509c30b922a5::t_8cefc9703c2de0 238-249
+  s_0e509c30b922a5::t_f6ebaf0baa4ca4 96-97,119,137,139-140,362-363,399,561
+  s_0e509c30b922a5::t_60f057fee06f6f 300-303,521,567-568
+  s_0e509c30b922a5::t_226b2b20c9b1a0 95,132-134,398
+  s_0e509c30b922a5::t_ef2984d197ac3a 130-131,135-136,138,562-566
+  s_0e509c30b922a5::t_7cc9217909993e 191-197,287-288,307-308
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_f6ebaf0baa4ca4 2272-2273,4628-4637,4646-4649
+  s_0e509c30b922a5::t_226b2b20c9b1a0 2268-2270
+  s_0e509c30b922a5::t_754ba7a6022d2a 4638-4645
+  s_0e509c30b922a5::t_2e88c54be24988 2271
+  s_0e509c30b922a5::t_06c220e6718889 2274,4650-4651
+third_party/optax_muon/__init__.py
+  s_0e509c30b922a5::t_2e88c54be24988 25
+src/maxtext/utils/muon_utils.py
+  s_0e509c30b922a5::t_226b2b20c9b1a0 165-167
+src/maxtext/utils/parameter_stats.py
+  s_0e509c30b922a5::t_7cc9217909993e 134-135
+  s_0e509c30b922a5::t_754ba7a6022d2a 165-166,168
+  s_0e509c30b922a5::t_60f057fee06f6f 31,41-43,159-160
+  s_0e509c30b922a5::t_f3ef2b3f3c0fb5 90,133,139-144
+  s_0e509c30b922a5::t_709dd74021d39c 32-40,44-46,84-85,89,132,136-138,150,158,161-164,167,169-171
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0cfb4660d0e8b85dbce82c5e686110b3d6f22c98",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}
