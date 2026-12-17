@@ -1,0 +1,54 @@
+tests/unit/test_data_processing_test.py
+  s_ac3c44e8dccd88::t_5357c89f07cad9 1-363
+tests/unit/kda_compact_config_test.py
+  s_ac3c44e8dccd88::t_5357c89f07cad9 6,35-36,54-71
+  s_ac3c44e8dccd88::t_9bdea78657b079 72-73
+src/maxtext/configs/base.yml
+  s_ac3c44e8dccd88::t_10a26bc9a7928d 1204,1214-1217,1365-1367
+src/maxtext/configs/types.py
+  s_ac3c44e8dccd88::t_aadbfe6510ef44 945-946,2108-2124,2808-2809,3304,5899-5900,5902-5903,5917-5925,5984-5996
+src/maxtext/input_pipeline/test_data_processing.py
+  s_ac3c44e8dccd88::t_549f4e949426fb 1-186
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_ac3c44e8dccd88::t_1dd52ef223aba4 1546-1576,1624
+src/maxtext/trainers/pre_train/train.py
+  s_3164da288756cb::t_1c3e47b0a7f4c6 55,403,405,407-413,532,920-924,1429-1430,1467-1468,1475-1491,1616-1621,1640,1828-1836
+src/maxtext/trainers/pre_train/train_compile.py
+  s_ac3c44e8dccd88::t_9aadc4ce7dab25 37,185-199,320,388-397
+src/maxtext/utils/maxtext_utils.py
+  s_ac3c44e8dccd88::t_40ed07d82b71f1 166-172,336,366-367,369-377,380-381,385,391,393
+src/maxtext/utils/per_dataset_loss.py
+  s_ac3c44e8dccd88::t_20252b9f66f384 96-122
+src/maxtext/utils/sharding.py
+  s_ac3c44e8dccd88::t_f8a2081f8f9545 159-164
+src/maxtext/utils/train_utils.py
+  s_ac3c44e8dccd88::t_5824511b58ad30 119-120,129-146,192,200-201,236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "e7a650d0751e7c6e715af046ee21f2c865a10d8d",
+  "prompts": {},
+  "sessions": {
+    "s_3164da288756cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283dc-ee96-7aa0-b830-15913ae13019",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a0bf2ce436007": 110,
+    "t_5357c89f07cad9": 110
+  }
+}
