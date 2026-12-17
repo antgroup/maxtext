@@ -1,0 +1,25 @@
+tests/unit/sft_mask_cpu_ci_test.py
+  s_2d6448c9785df8::t_a22e3fb45d1681 1-62
+tools/sft_mask_e2e/verify_mock.py
+  s_2d6448c9785df8::t_db30ca35627aa1 198-204,295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "bbec602db618e40e084c745415f691292cb6dfd3",
+  "prompts": {},
+  "sessions": {
+    "s_2d6448c9785df8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28239-8401-75b3-83f0-62b4ecabdb26",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a22e3fb45d1681": 12,
+    "t_db30ca35627aa1": 12
+  }
+}

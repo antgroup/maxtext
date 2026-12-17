@@ -1,5 +1,5 @@
 tests/unit/tiny_vl_gbs1024_loss_check_test.py
-  s_d2d4ecf2d242f7::t_a19f61aece1eef 212-214,217,221,235
+  s_d2d4ecf2d242f7::t_387b545368d7d1 212-214,217,221,235
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -13,10 +13,13 @@ tests/unit/tiny_vl_gbs1024_loss_check_test.py
         "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
         "model": "gpt-6.3-astra"
       },
-      "human_author": "mingliang.gml <mingliang.gml@antgroup.com>"
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
     }
   },
   "trace_turns": {
-    "t_a19f61aece1eef": 7
+    "t_1062ff2535cddf": 4,
+    "t_563179eed82ac1": 3,
+    "t_596720e2660b08": 9,
+    "t_ae7f3eb2db669d": 6
   }
 }

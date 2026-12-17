@@ -1,0 +1,19 @@
+src/maxtext/kernels/megablox/ops.py
+  s_abe518754735e6::t_b68d59148942ab 121-136,157
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e579331c783f388e145e485dbf362b80680360ac",
+  "prompts": {},
+  "sessions": {
+    "s_abe518754735e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259bb-462d-7712-98be-26e96bcf65a2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+src/maxtext/trainers/pre_train/train.py
+  s_0e509c30b922a5::t_8f33b8a23a7f14 1506-1526
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "92eaa02564959f222f97ffa9360a2c3a054678bb",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8f33b8a23a7f14": 19
+  }
+}

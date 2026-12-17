@@ -1,0 +1,37 @@
+src/maxtext/optimizers/optimizers.py
+  s_0e509c30b922a5::t_787ce9c1ed0252 285-288
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_cfa552dd59af71 1032-1036
+third_party/optax_muon/_muon.py
+  s_0e509c30b922a5::t_787ce9c1ed0252 1944,1963-1966,2067,2116-2117,2218-2220,2323
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_cfa552dd59af71 2274-2277,4629-4638
+src/maxtext/utils/parameter_stats.py
+  s_0e509c30b922a5::t_46478940a4d721 82
+src/maxtext/utils/maxtext_utils.py
+  s_0e509c30b922a5::t_4d26fdb3de248f 2025-2026
+  s_0e509c30b922a5::t_787ce9c1ed0252 1761,1990-1991,2006,2027
+src/maxtext/trainers/pre_train/train.py
+  s_0e509c30b922a5::t_46478940a4d721 957-958,960-961,963-966,968-970,1020-1021
+  s_0e509c30b922a5::t_4d26fdb3de248f 956
+src/maxtext/optimizers/elr.py
+  s_0e509c30b922a5::t_07c0a548207b56 94-100,395,399-408,411,414-419,430-432,440-443,448-449,461-466,473,475-479,490-491,513-521,534-536,539
+  s_0e509c30b922a5::t_4d26fdb3de248f 396-398,444-447,460
+  s_0e509c30b922a5::t_de0e3d3f7cd3c6 472
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c478d02dd0487d8013e13b6afd9ff6850a7dbd9e",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}

@@ -1,5 +1,11 @@
 src/maxtext/input_pipeline/vl_global_batch.py
   s_373ee26b3c9709::t_0b58d349020026 807-810
+  s_373ee26b3c9709::t_80ebdabc69e0a6 807-810
+  s_373ee26b3c9709::t_b8106b5ba24624 807-810
+  s_373ee26b3c9709::t_9211cfc16dec6b 807-810
+  s_d06fb8c0fac291::t_3b2eb7058b9afc 807-810
+  s_d06fb8c0fac291::t_7f05a0185ecbf1 807-810
+  s_d06fb8c0fac291::t_139c7ad3336705 807-810
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -12,6 +18,14 @@ src/maxtext/input_pipeline/vl_global_batch.py
         "tool": "codex",
         "id": "01a1d2c9-269c-7690-9fae-5e1e558678e0",
         "model": "gpt-6.2-sol"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }

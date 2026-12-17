@@ -1,0 +1,36 @@
+src/maxtext/common/checkpointing.py
+  h_773e121151bb2e 48,2637-2644
+src/maxtext/configs/base.yml
+  h_773e121151bb2e 457-461
+src/maxtext/configs/types.py
+  h_773e121151bb2e 1069-1075,3069-3070,4884-4929
+src/maxtext/layers/moe.py
+  h_773e121151bb2e 39,1208-1212,1235-1242,1249-1276,1474-1476,1761-1762,1768,1771,2250-2254,2257-2261,2302-2303,2317-2318,2973-2974,2992-3003,3041,3055-3057,3059-3062,3109-3110,3182-3186,3200,3227-3228,3236-3237,3251-3254,3256-3269
+src/maxtext/models/ling3.py
+  h_773e121151bb2e 374-375
+src/maxtext/optimizers/elr.py
+  h_773e121151bb2e 155
+src/maxtext/optimizers/optimizers.py
+  h_773e121151bb2e 28,75-88,108-109
+src/maxtext/trainers/pre_train/moe_gain_metrics.py
+  h_773e121151bb2e 1-162
+src/maxtext/trainers/pre_train/router_metrics.py
+  h_773e121151bb2e 40,47
+src/maxtext/trainers/pre_train/train.py
+  h_773e121151bb2e 59,85,404-406,763-764,1085-1087,1122-1123,1171-1182,1284-1290,1302-1308,1324,1326,1332,1352-1353,1371-1372,1416-1418,1420,1424-1425,1449-1450,1534-1535
+src/maxtext/utils/moe_gain.py
+  h_773e121151bb2e 1-60
+src/maxtext/utils/muon_utils.py
+  h_773e121151bb2e 92-95
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "caba24e600c5b99baa61579eb1d7844b4f81144a",
+  "prompts": {},
+  "humans": {
+    "h_773e121151bb2e": {
+      "author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}

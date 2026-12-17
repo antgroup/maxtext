@@ -1,0 +1,29 @@
+tools/sft_mask_e2e/README.md
+  s_2d6448c9785df8::t_fa19ed71fadf0b 1,3-5,12,24,38,59
+tools/sft_mask_e2e/verify_mock.py
+  s_2d6448c9785df8::t_fa19ed71fadf0b 287-295
+tools/sft_mask_e2e/reference.json
+  s_2d6448c9785df8::t_fa19ed71fadf0b 2-3
+.github/ci/unit-tests-cpu-jobset.yaml
+  s_2d6448c9785df8::t_fa19ed71fadf0b 18,134-145
+  s_2d6448c9785df8::t_d2f188345fc760 146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "24a8796ee0932327a601cfbee52267b6ae7cd307",
+  "prompts": {},
+  "sessions": {
+    "s_2d6448c9785df8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28239-8401-75b3-83f0-62b4ecabdb26",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_fa19ed71fadf0b": 12
+  }
+}
