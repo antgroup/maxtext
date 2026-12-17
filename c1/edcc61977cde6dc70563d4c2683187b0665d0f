@@ -1,0 +1,53 @@
+.github/ci/hf-conversion-watcher-per-run.yaml
+  s_3ede4e20289463::t_72dff9cb0a797e 5,96
+deploy/hf-conversion/README.md
+  s_3ede4e20289463::t_b13b4c99a58cca 347-351,356-360
+docs/guides/checkpointing_solutions/multi_tier_checkpointing.md
+  s_3ede4e20289463::t_5bb7a5a6583fdf 182-199,292,295-298
+scripts/_lib/eval_conv_gate.sh
+  s_3ede4e20289463::t_7453d026080695 131
+scripts/submit/hf_watcher.py
+  s_3ede4e20289463::t_47a8caf208ec16 19,191
+scripts/submit/k8s_templates.py
+  s_3ede4e20289463::t_410b7cedacca42 178-220,328,943-946,963-964
+scripts/submit/mtc_merger.py
+  s_3ede4e20289463::t_6a0cf56685a484 12,16,46-69,183
+scripts/submit/presets.py
+  s_3ede4e20289463::t_ca077a9468ac0a 606,832-833
+scripts/submit/submit.py
+  s_3ede4e20289463::t_ec742f78aa5cd9 58-67,1421-1424
+src/maxtext/checkpoint_conversion/utils/hf_publish.py
+  s_3ede4e20289463::t_c1a4a314816264 325-334
+src/maxtext/common/checkpoint_retention.py
+  s_3ede4e20289463::t_c22cc99e5ec915 80-91,99-100,141-142,147-151,205,240
+src/maxtext/deploy/hf_conversion/ais_commit.py
+  s_3ede4e20289463::t_01835457214cdb 653-656,669,747
+src/maxtext/deploy/hf_conversion/watcher.py
+  s_3ede4e20289463::t_3a7a3486b4e52d 348-356,493-495
+tests/unit/checkpoint_retention_test.py
+  s_3ede4e20289463::t_5c336871b259de 172-174,178,183-184,263-305,465-493
+tests/unit/deploy/hf_conversion/ais_commit_test.py
+  s_3ede4e20289463::t_cd64ef71f5bca8 346-347,350
+tests/unit/deploy/hf_conversion/publish_manifest_last_test.py
+  s_3ede4e20289463::t_abb20d9138ceb7 117-127
+tests/unit/deploy/hf_conversion/watcher_test.py
+  s_3ede4e20289463::t_8f26c2055b59ff 750-754,756,903,907
+tests/unit/submit_mtc_merger_test.py
+  s_3ede4e20289463::t_267edcafbe64f0 53-129,314
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c1edcc61977cde6dc70563d4c2683187b0665d0f",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
