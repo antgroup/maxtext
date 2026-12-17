@@ -1,0 +1,47 @@
+docs/guides/checkpointing_solutions/multi_tier_checkpointing.md
+  s_3ede4e20289463::t_3de04718ddf7c5 202,206-208,294
+docs/guides/sft_pack_dataloader.md
+  s_3ede4e20289463::t_9c031c71d1fff5 284
+scripts/submit/mtc_merger.py
+  s_3ede4e20289463::t_9cf0dc81c876fe 139,183
+src/maxtext/common/checkpointing.py
+  s_3ede4e20289463::t_b89208753dd9e6 658,732-733,1007
+src/maxtext/configs/base.yml
+  s_3ede4e20289463::t_87c01eb9c8e2d3 79
+src/maxtext/configs/types.py
+  s_3ede4e20289463::t_bc7f3446dae416 390
+src/maxtext/deploy/mtc_backup_merger.py
+  s_3ede4e20289463::t_8d6212c6005947 71
+tests/unit/checkpoint_retention_test.py
+  s_3ede4e20289463::t_05b8fd3ffb58c1 231-235,514-519
+tests/unit/checkpointing_test.py
+  s_c1c7248eba6f6e::t_55ab2bd4ebbb06 2482,2599-2600,2609,2612-2614
+tests/unit/mtc_backup_merger_test.py
+  s_3ede4e20289463::t_2699b1ea7e44e7 888-889
+tests/unit/submit_mtc_merger_test.py
+  s_c1c7248eba6f6e::t_1ab72f12a548f2 287
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a0295c4eb10fd17b1bb69ce7289870ef53ebe37c",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    },
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

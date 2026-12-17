@@ -1,0 +1,110 @@
+tests/unit/hlo/hlo_native_memory_search_test.py
+  s_bb99297cd9fc99::t_55fcd5fbb8f30e 207-209
+  s_bb99297cd9fc99::t_dafc1b4ed520dd 17,24-25,43-56,59,61-70,76,78,80,99,142,166-170,198-202,205-206
+  s_bb99297cd9fc99::t_93e47d1ab1e587 203-204
+tests/unit/hlo/hlo_memory_region_constraints_test.py
+  s_bb99297cd9fc99::t_e37f196aae128c 56-57
+  s_bb99297cd9fc99::t_cb9c2426d7a7d6 67-69
+tests/unit/hlo/hlo_pre_memory_test.py
+  s_bb99297cd9fc99::t_b4e582e1e64c30 191,217-218,238-241,387-391
+  s_bb99297cd9fc99::t_33c65ea86f07ea 180-185
+  s_bb99297cd9fc99::t_f42a39218f1ea3 392
+tests/unit/hlo/hlo_memory_pressure_test.py
+  s_bb99297cd9fc99::t_4ab0c0c3fe135f 8-9,12,88-91,95-96,98-100
+  s_bb99297cd9fc99::t_93e47d1ab1e587 97
+  s_bb99297cd9fc99::t_783330dad9ddaf 102-103
+  s_bb99297cd9fc99::t_0bc41776bf8f84 101
+tests/unit/hlo/hlo_last_consumer_test.py
+  s_bb99297cd9fc99::t_93e47d1ab1e587 192-211
+  s_bb99297cd9fc99::t_67056b804f56b7 14,19,32,36,81,107-108,122,124-125,128,130,138,140,186,235,237-239,258,260,329,331
+  s_bb99297cd9fc99::t_b5418585412393 18,20,27,29-30,55-58,84-86,126,133,142,148-152,154,157,161,163,173,189-190,281,314-315
+  s_bb99297cd9fc99::t_50fccceba60c4f 31,191
+tests/unit/hlo/memory_preparation_probe.cc
+  s_bb99297cd9fc99::t_e03812320fbc3b 107,116,141,768-772
+  s_bb99297cd9fc99::t_8ba2c02b215f13 73,102,700-717,900
+  s_bb99297cd9fc99::t_f370be260ea38c 720-725
+tests/unit/hlo/hlo_memory_optimization_test.py
+  s_bb99297cd9fc99::t_ce66d06f52d2d2 160-161,175-176,432
+src/maxtext/configs/base.yml
+  s_bb99297cd9fc99::t_e7a12655951221 1053,1055
+src/maxtext/configs/types.py
+  s_bb99297cd9fc99::t_36900ccd51e5fa 3536
+src/maxtext/tools/hlo/bindings/pass_codec.cc
+  s_bb99297cd9fc99::t_5cb45f24f2a22d 421-431,454,552
+src/maxtext/tools/hlo/memory/module_memory.cc
+  s_bb99297cd9fc99::t_8700bf879d7139 16,2155-2158,2160-2174
+src/maxtext/tools/hlo/passes/execution/pre_stage.cc
+  s_bb99297cd9fc99::t_eede1db3efd216 15,21-25,214
+src/maxtext/tools/hlo/passes/memory_optimization/README.md
+  s_bb99297cd9fc99::t_6f8d2bf96227db 11,26-73,86,117-118,126
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.cc
+  s_bb99297cd9fc99::t_40fe94e4bda18e 198-207,209-256,259-261,287-288,292-299,342-344,346,400-403,507-514,517-549,551-555,558-577,607-608,769-771
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.h
+  s_bb99297cd9fc99::t_2d1b1dbaf3b7bd 48-49,55-56,134,191-194,235
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.py
+  s_bb99297cd9fc99::t_4402ba2b340029 15,18
+src/maxtext/tools/hlo/passes/memory_optimization/model.py
+  s_bb99297cd9fc99::t_747fabd0a3cab5 10,22,24
+src/maxtext/tools/hlo/passes/memory_optimization/motion.cc
+  s_bb99297cd9fc99::t_b2d9348d4fe183 9,16-18,126-127,160,181,187,197,270,310,317,431-432,504-507,543-581,649,687-692,704-732,734-762,764-765,806-854,856-868,885-890,892
+src/maxtext/tools/hlo/passes/memory_optimization/motion.h
+  s_bb99297cd9fc99::t_139546603a4c20 10,15,45-46,53,56-57,61-62,64-69,91-92,98-99,127,138-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6ceee2cf3ad6cfef80f5dbcf2afc933f6cb83f71",
+  "prompts": {},
+  "sessions": {
+    "s_bb99297cd9fc99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d9d-f98a-77c2-9488-677d4dc2fcab",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1f79c2bb751860": 1,
+    "t_288a62ce381378": 1,
+    "t_33c65ea86f07ea": 1,
+    "t_4ab0c0c3fe135f": 1,
+    "t_50afde2b453bd1": 1,
+    "t_51b7e12c0742ca": 1,
+    "t_55fcd5fbb8f30e": 1,
+    "t_5f3c016e3ff269": 1,
+    "t_60224eb1bf5014": 1,
+    "t_6629e714e52715": 1,
+    "t_6657107029fc44": 1,
+    "t_67056b804f56b7": 1,
+    "t_70c704e7e3557d": 1,
+    "t_71661e4b1e0f7a": 1,
+    "t_75c9d11ffa063e": 1,
+    "t_783330dad9ddaf": 1,
+    "t_7870815520cede": 1,
+    "t_8b90bee4c8eda0": 1,
+    "t_8ba2c02b215f13": 1,
+    "t_91b922d9dab812": 1,
+    "t_93e47d1ab1e587": 1,
+    "t_a64448edcc80cc": 1,
+    "t_a982afc8e65ab4": 1,
+    "t_b4e582e1e64c30": 1,
+    "t_b5418585412393": 1,
+    "t_c29a10417d10fa": 1,
+    "t_cb9c2426d7a7d6": 1,
+    "t_ce66d06f52d2d2": 1,
+    "t_d2c0601a9d4aa9": 1,
+    "t_d56043df11c2f5": 1,
+    "t_d58b3898bcc5f0": 1,
+    "t_d71a470c9097af": 1,
+    "t_dafc1b4ed520dd": 1,
+    "t_dd5c32d731df87": 1,
+    "t_e03812320fbc3b": 1,
+    "t_e37f196aae128c": 1,
+    "t_e5c5f96dea8d24": 1,
+    "t_f370be260ea38c": 1,
+    "t_f710fb6d7679a7": 1,
+    "t_f9a2ff0729eac5": 1
+  }
+}

@@ -186,6 +186,11 @@ tests/unit/tiny_vl_ci_review_test.py
   s_89c701a292eeab::t_d6c6f12cd685dc 155-156,163,169-170,192-193,202-203,241,251,257,431
   s_89c701a292eeab::t_3b4098f7a6b6f8 92,169
   s_89c701a292eeab::t_185585ebd96f6c 183-185
+  s_89c701a292eeab::t_9b05b445682dbf 153-154,188-189,198-199
+  s_89c701a292eeab::t_1cca5f8e954349 197
+  s_89c701a292eeab::t_81f28bffc0391a 190-191,200-201
+  s_89c701a292eeab::t_0eb31c3e715c5d 155-156,163,169-170,192-193,202-203,241,251,257,431
+  s_89c701a292eeab::t_3804628b6d51ad 183-185
 tests/unit/tiny_vl_compact_workflow_test.py
   s_373ee26b3c9709::t_f0f432ea72bbfa 182-189
   s_373ee26b3c9709::t_cb58e2e594ae2e 182-189
@@ -308,6 +313,7 @@ src/maxtext/input_pipeline/vl_global_batch.py
   s_89c701a292eeab::t_32f982b244ce99 942,970-984,988,1013,1052-1059
   s_d06fb8c0fac291::t_3b2eb7058b9afc 807-810
   s_d06fb8c0fac291::t_7f05a0185ecbf1 807-810
+  s_d06fb8c0fac291::t_139c7ad3336705 807-810
 tests/unit/ling3_vl_failed_frames_test.py
   s_373ee26b3c9709::t_07fa8f78dac27b 19
 src/maxtext/input_pipeline/antvl/ratio_dataset.py
