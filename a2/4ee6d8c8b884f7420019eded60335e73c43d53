@@ -1,0 +1,22 @@
+.github/workflows/ling3_tiny_vl_csa_1m_enhance.yml
+  s_ac3c44e8dccd88::t_37baae758297a2 132,134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a24ee6d8c8b884f7420019eded60335e73c43d53",
+  "prompts": {},
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_37baae758297a2": 110
+  }
+}
