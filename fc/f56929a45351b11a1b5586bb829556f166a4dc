@@ -1,0 +1,24 @@
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_d6ca383d29d208 756
+.github/workflows/ling3-plus-vl-fp8-validation.yml
+  s_86541acb3813ec::t_d6ca383d29d208 221-223,226-229
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "fcf56929a45351b11a1b5586bb829556f166a4dc",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_d6ca383d29d208": 57
+  }
+}
