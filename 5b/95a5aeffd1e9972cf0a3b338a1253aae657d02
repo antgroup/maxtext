@@ -1,30 +1,68 @@
 tests/unit/tiny_vl_csa_1m_loss_test.py
   s_ac3c44e8dccd88::t_d33507c51cde80 11,17-56
   s_ac3c44e8dccd88::t_a698224b1d308a 57
+  s_ac3c44e8dccd88::t_5a806bd00586fe 11,17-56
+  s_ac3c44e8dccd88::t_45521e3e30fa0d 57
 tests/unit/submit_v2_test.py
   s_ac3c44e8dccd88::t_d3fc3bc2e23255 383-387
   s_ac3c44e8dccd88::t_d33507c51cde80 380,392,396-399,453,455-456,461-558,672-673,681-684,698,701,710-723
+  s_ac3c44e8dccd88::t_0a735bdb4de48d 392,396,398-399,453,455-456,467-499
+  s_ac3c44e8dccd88::t_7379c18669d4ab 502-528
+  s_ac3c44e8dccd88::t_5af7e61646c223 672-673,681-684,698,701,710-719
+  s_ac3c44e8dccd88::t_5a806bd00586fe 529-558
+  s_ac3c44e8dccd88::t_9a131f53518438 720-723
+  s_ac3c44e8dccd88::t_f17db999db9e00 461-465
+  s_ac3c44e8dccd88::t_d539646a495821 380,397
+  s_1be56b2bf4eda7::t_e09316bc7dfebd 466
+  s_ac3c44e8dccd88::t_41683deac12136 500-501
 scripts/datasets/ling3_tiny_vl_csa_1m_enhance.yml
   s_ac3c44e8dccd88::t_d33507c51cde80 1-2358
+  s_ac3c44e8dccd88::t_4fe333a6fd69ff 1-2358
 scripts/submit/v2/ling_loss_validation.py
   s_ac3c44e8dccd88::t_d33507c51cde80 14,129-130,248-253,256-263,296-307,341-342,351,375-378,388-389
   s_ac3c44e8dccd88::t_d3fc3bc2e23255 372
+  s_ac3c44e8dccd88::t_7e8498d2cddd10 129-130,256-263,296-297,303-307,351,372,375-378,388-389
+  s_ac3c44e8dccd88::t_f17db999db9e00 298-300,341-342
+  s_ac3c44e8dccd88::t_927f1864a1831a 14,248-253
+  s_ac3c44e8dccd88::t_b42ce2e71923e9 301-302
 scripts/datasets/ling3_supervalid_v3_bt2.yml
   s_ac3c44e8dccd88::t_d33507c51cde80 1-39
+  s_ac3c44e8dccd88::t_6895a30e2116cc 2-39
+  s_ac3c44e8dccd88::t_927f1864a1831a 1
 .github/workflows/ling3_tiny_vl_csa_1m_enhance.yml
   s_ac3c44e8dccd88::t_d33507c51cde80 1-294
+  s_ac3c44e8dccd88::t_4c81cb7c581fac 27-40,75-78
+  s_ac3c44e8dccd88::t_40dab7c88a4ab6 1,3-8,14-22,41-46,48-49,51-59,61-68,70-74,79-81,92,94,96-97,110-113,118,123-124,127-134,136,140-143,145,147-149,169-181,183-198,200-227,229,233-248,250-254,256-257,259-265,275-276,280,290-294
+  s_ac3c44e8dccd88::t_8a3bdb8f5b4207 23-26,50,69,82-90,93,95,114,119-122,135,150-151,161,249,255,258,266-274,277-279,281-289
+  s_ac3c44e8dccd88::t_78af1b42eb77f7 146,152,154,160,166-168
+  s_ac3c44e8dccd88::t_43848458f2d9d2 162-165
+  s_ac3c44e8dccd88::t_4eaaa9c9e756ee 2,9-13,47,60,91,98-109,115-117,125-126,137-139,144,153,155-159,182,199,228,230-232
 .github/workflows/aot_compile_ling3_reusable.yml
   s_ac3c44e8dccd88::t_d33507c51cde80 606-625
+  s_ac3c44e8dccd88::t_89ca45b704260f 606-624
+  s_ac3c44e8dccd88::t_6bfc7720e236bd 625
 scripts/submit/v2/cli.py
   s_ac3c44e8dccd88::t_d33507c51cde80 155-162,165,269
+  s_ac3c44e8dccd88::t_7e8498d2cddd10 155-162,165,269
 scripts/ci/tiny_vl_csa_1m_loss.py
   s_ac3c44e8dccd88::t_d33507c51cde80 19,82-121
   s_ac3c44e8dccd88::t_a2d066679cf474 122-123
+  s_ac3c44e8dccd88::t_c495e167531b37 19,82-84,87-96,98-117,121
+  s_ac3c44e8dccd88::t_36ecae54487fd8 85-86,97,118-120
+  s_ac3c44e8dccd88::t_ef2063d6a88eaf 122-123
 scripts/submit/v2/launch_maxtext.py
   s_ac3c44e8dccd88::t_d33507c51cde80 96-100,104-120
   s_ac3c44e8dccd88::t_aedb20b4f68abc 121-122
+  s_ac3c44e8dccd88::t_7e8498d2cddd10 96-100,104
+  s_ac3c44e8dccd88::t_cf29df24c047d6 105-120
+  s_ac3c44e8dccd88::t_8152d9c0ec255e 121-122
 .github/ci/experiments/ling3_tiny_vl_csa_1m_enhance.yaml
   s_ac3c44e8dccd88::t_d33507c51cde80 1-252
+  s_5f22cbd6739c5e::t_1e520997ca0ccf 11-12
+  s_ac3c44e8dccd88::t_927f1864a1831a 28,209-210
+  s_ac3c44e8dccd88::t_4e9ea00a0072ef 55-56,98-99
+  s_ac3c44e8dccd88::t_cf2cbdf2097911 138
+  s_ac3c44e8dccd88::t_34506fbc66d0b4 1-10,13-27,29-54,57-97,100-137,139-208,211-252
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -32,6 +70,22 @@ scripts/submit/v2/launch_maxtext.py
   "base_commit_sha": "5b95a5aeffd1e9972cf0a3b338a1253aae657d02",
   "prompts": {},
   "sessions": {
+    "s_1be56b2bf4eda7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ee2-092d-7db1-9186-49273bb40d8b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_5f22cbd6739c5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f14-5843-7533-80e6-47c77b6b7780",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_ac3c44e8dccd88": {
       "agent_id": {
         "tool": "codex",
