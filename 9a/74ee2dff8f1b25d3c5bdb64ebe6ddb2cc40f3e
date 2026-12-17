@@ -1,0 +1,24 @@
+.github/ci/experiments/README.md
+  s_03dc5d4b63cbd1::t_c565f2ed81f494 68
+tests/unit/tiny_loss_storage_render_test.py
+  s_03dc5d4b63cbd1::t_c565f2ed81f494 161-163
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9a74ee2dff8f1b25d3c5bdb64ebe6ddb2cc40f3e",
+  "prompts": {},
+  "sessions": {
+    "s_03dc5d4b63cbd1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26489-b930-7fb2-bd31-ba9ac342ae93",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "XianHe1016 <xianhe.xh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c565f2ed81f494": 45
+  }
+}

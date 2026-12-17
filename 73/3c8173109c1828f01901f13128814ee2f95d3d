@@ -1,0 +1,22 @@
+pyproject.toml
+  s_7629514d3dd574::t_c04b949fa8ea00 42,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "733c8173109c1828f01901f13128814ee2f95d3d",
+  "prompts": {},
+  "sessions": {
+    "s_7629514d3dd574": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2304b-e075-7063-ab2e-8350bbf1d768",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c04b949fa8ea00": 10
+  }
+}
