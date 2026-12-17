@@ -1,0 +1,24 @@
+scripts/ci/baselines/central-vl-256k-sft/maxvl_14l_vldata.yaml
+  s_ad6377fb18a58e::t_c91a530bafb721 2024
+.github/workflows/ling3_max_vl_14l_csa.yml
+  s_ad6377fb18a58e::t_c91a530bafb721 108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "80da2686441408e8ba7e6260335816464047b86b",
+  "prompts": {},
+  "sessions": {
+    "s_ad6377fb18a58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ae-a579-7270-a9df-d2e33c4be17e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_c91a530bafb721": 31
+  }
+}

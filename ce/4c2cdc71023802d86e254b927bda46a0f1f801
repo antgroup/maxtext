@@ -1,0 +1,25 @@
+tests/unit/sft/sft_pack_datasource_test.py
+  s_ad6377fb18a58e::t_3a9ace619ad641 214-221,224-231
+  s_ad6377fb18a58e::t_660b6051ea8e15 222-223
+src/maxtext/input_pipeline/antvl/sft_dataset.py
+  s_ad6377fb18a58e::t_0dc0d8ef403222 204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "ce4c2cdc71023802d86e254b927bda46a0f1f801",
+  "prompts": {},
+  "sessions": {
+    "s_ad6377fb18a58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ae-a579-7270-a9df-d2e33c4be17e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_3a9ace619ad641": 30
+  }
+}

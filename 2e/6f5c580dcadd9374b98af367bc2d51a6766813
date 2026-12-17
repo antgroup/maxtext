@@ -1,0 +1,21 @@
+src/maxtext/input_pipeline/antvl/offline_pack_gcs_prepare.py
+  s_ad6377fb18a58e::t_c19414b2e5368d 133,137-151
+tests/unit/antvl/offline_pack_objects_test.py
+  s_ad6377fb18a58e::t_891d234f8c040d 173-192
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2e6f5c580dcadd9374b98af367bc2d51a6766813",
+  "prompts": {},
+  "sessions": {
+    "s_ad6377fb18a58e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a278ae-a579-7270-a9df-d2e33c4be17e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

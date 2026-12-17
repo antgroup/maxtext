@@ -1,0 +1,75 @@
+.github/ci/experiments/ling3_tiny_vl_csa_1m_enhance.yaml
+  s_ac3c44e8dccd88::t_71f53b07547c03 211-217
+.github/workflows/ling3_tiny_vl_csa_1m_enhance.yml
+  s_ac3c44e8dccd88::t_8a354c54731750 4-5,24,27-46,61-79,90-94,129-131,134-137,140-144,163-164,169-172,196-216,232,325-330,346-351,354-355,357-360
+.github/workflows/tiny_vl_csa_east_check.yml
+  s_ac3c44e8dccd88::t_0fe3eb98300e4a 1-17
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_ac3c44e8dccd88::t_44f3dea0d381c1 82,85-87
+scripts/datasets/ling3_supervalid_v3_bt2.yml
+  s_ac3c44e8dccd88::t_59d37b7c8842b5 3-4,6,41-74
+scripts/submit/k8s_templates.py
+  s_ac3c44e8dccd88::t_b83b00e38a357a 238-246,270
+scripts/submit/v2/ling_loss_validation.py
+  s_ac3c44e8dccd88::t_ef3ce6630d893b 8,79-82,170-173,175,184,211
+src/maxtext/common/checkpointing.py
+  s_ac3c44e8dccd88::t_741b32638c9db6 2831-2834,2836-2838,2840-2845,2850-2852,2855-2866,2871
+src/maxtext/common/metric_logger.py
+  s_ac3c44e8dccd88::t_f56699e5d519e1 42,172-175
+src/maxtext/configs/base.yml
+  s_ac3c44e8dccd88::t_0ec37c172d59c2 1208-1213,1216
+src/maxtext/configs/types.py
+  s_ac3c44e8dccd88::t_4f815c5f1f49ea 2101,2103,2115-2120,2800-2803,2805-2807,5433-5437,5850-5854,5869,5876,5936,5940-5944,5946,5948
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_ac3c44e8dccd88::t_41da962d63874c 271-272,289,293-300,307-344
+src/maxtext/input_pipeline/test_data_processing.py
+  s_ac3c44e8dccd88::t_3f8bc118eb5321 18-20,22,25-26,34,123-185,220-258,261-278,280-288,292-296,298-299,303-308,310-325
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_ac3c44e8dccd88::t_4eaa2c265bce7b 411-416,420,552-556,562,734
+src/maxtext/layers/dsa_cost_model.py
+  s_ac3c44e8dccd88::t_d518e407ffef5d 1,25-30,39-43,46,49-54,56,64-73,87-103,109-110,112-118,123-128,130-136,139,142-143,147-150,162-211,223-225,228-231,233-247,249-260
+src/maxtext/trainers/pre_train/train.py
+  s_ac3c44e8dccd88::t_2d929845283f26 104,919-923,925-928,1478-1495,1638,1830-1847
+src/maxtext/trainers/pre_train/train_compile.py
+  s_ac3c44e8dccd88::t_dd8abbfdeb995e 47,190,195-196
+src/maxtext/utils/maxtext_utils.py
+  s_ac3c44e8dccd88::t_37789d8c2cefa5 50,108-112,379-380
+src/maxtext/utils/per_dataset_loss.py
+  s_ac3c44e8dccd88::t_7609f864c92042 96,100-106
+src/maxtext/utils/train_utils.py
+  s_ac3c44e8dccd88::t_bbcac61783fab6 236
+tests/unit/dsa_standalone/cost_model_test.py
+  s_ac3c44e8dccd88::t_62ab411532ea41 9,18-47
+tests/unit/host_cpu_sharding_test.py
+  s_ac3c44e8dccd88::t_f84388c8359893 26-33,259-284
+tests/unit/kda_compact_config_test.py
+  s_ac3c44e8dccd88::t_3f829f56012f3c 36,60,69-70
+tests/unit/metric_logger_test.py
+  s_ac3c44e8dccd88::t_39c34b4c6d1d74 3,386-411
+tests/unit/submit_mtc_validation_test.py
+  s_ac3c44e8dccd88::t_a6ee1f5ff175ad 92-99
+tests/unit/submit_v2_test.py
+  s_ac3c44e8dccd88::t_cb989144fe301f 220-224,232-238,251-252,254-256,261,274-281,285-300
+tests/unit/test_data_processing_test.py
+  s_ac3c44e8dccd88::t_4058aa92170bce 31,36,68-76,92,96-158,176-190,411-412,414-415,456-546
+tests/unit/tiny_vl_csa_1m_loss_test.py
+  s_ac3c44e8dccd88::t_839acea38a5931 22,28,35,37,40-47,54
+tests/unit/vl_cost_balanced_placement_test.py
+  s_ac3c44e8dccd88::t_bddd2023811ea6 109-110,120-122,130,132-162,165-246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0c7a69ae7547e7da94ad6af7beed8b18e49beccf",
+  "prompts": {},
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
