@@ -1,0 +1,25 @@
+src/maxtext/configs/base.yml
+  s_98ccef42ac61c1::t_23119a6e1d8d85 235
+src/maxtext/configs/types.py
+  s_98ccef42ac61c1::t_e33bbf192e4ae1 1207
+src/maxtext/layers/moe.py
+  s_98ccef42ac61c1::t_449e40fd580fb9 1567,1855,1864,1961-1962,1998-1999,2264-2267,2344-2347,2412,3067,3155-3159,3245,3401-3403,3441,3447,3467-3468
+src/maxtext/utils/muon_utils.py
+  s_98ccef42ac61c1::t_9390c9bb282420 159-161
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "07088093fe0e07ea5fc6c9d0df2859b48084988e",
+  "prompts": {},
+  "sessions": {
+    "s_98ccef42ac61c1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a218ce-a571-7050-af0c-40f3601e5fe1",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

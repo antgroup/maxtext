@@ -1,0 +1,37 @@
+tests/unit/batch_schedule_test.py
+  s_17f08b24d13429::t_14925bcd4c04cd 1-146
+src/maxtext/common/metric_logger.py
+  s_17f08b24d13429::t_4683de60d0247a 520-527,687-689
+src/maxtext/configs/base.yml
+  s_17f08b24d13429::t_2fe772401b8345 803-807,1173-1177
+src/maxtext/configs/types.py
+  s_17f08b24d13429::t_34e32ece3267cb 2013-2015,2322-2326,4832-4833,5056-5065
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_17f08b24d13429::t_f77ce29fd3b0fc 105
+src/maxtext/trainers/pre_train/train.py
+  s_17f08b24d13429::t_35fdd67c7cf914 47,1136-1137,1140,1384-1388,1422-1437,1446-1447,1487-1488,1493-1497,1534,1568,1588-1598,1631-1636,1641,1673,1718
+src/maxtext/utils/batch_schedule.py
+  s_17f08b24d13429::t_125f1c457e1bc5 1-202
+src/maxtext/utils/fixed_eval.py
+  s_17f08b24d13429::t_69c97768a0e34e 1-131
+src/maxtext/utils/maxtext_utils.py
+  s_17f08b24d13429::t_bc8957dcf9eea1 2028-2029,2037-2038,2086-2089
+tests/unit/fixed_eval_test.py
+  s_17f08b24d13429::t_8ae37a57d4000e 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3e7b1368b8458d3aa6a26f001a13c4f35a250efe",
+  "prompts": {},
+  "sessions": {
+    "s_17f08b24d13429": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14025-f23b-7412-9716-04d2dd4e54ee",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

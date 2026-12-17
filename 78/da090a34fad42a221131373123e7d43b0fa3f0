@@ -1,0 +1,130 @@
+tests/unit/kda_compact_config_test.py
+  s_ac3c44e8dccd88::t_ec07472c945ab9 35-36
+  s_5f22cbd6739c5e::t_65302ad2993d59 6,54-71
+  s_5f22cbd6739c5e::t_aab63099787b43 72-73
+tests/unit/test_data_processing_test.py
+  s_1be56b2bf4eda7::t_e09316bc7dfebd 1-16,18-32,34,36-99,169-363
+  s_ac3c44e8dccd88::t_a3b457ecc1f819 106-110
+  s_ac3c44e8dccd88::t_b769896e62e419 17,35,112,114,125,153,160-161,165-168
+  s_ac3c44e8dccd88::t_2a06f2d1434fa7 120,122-124,144-152,154,156
+  s_ac3c44e8dccd88::t_a66291cbea53ad 121,130
+  s_ac3c44e8dccd88::t_ced2cdd4920a84 162-164
+  s_ac3c44e8dccd88::t_7f17c219ea585b 33,100-105,111,113,115-119,126-129,131-143,155,157-159
+src/maxtext/configs/base.yml
+  s_5f22cbd6739c5e::t_2a88ea215be3a6 1198,1208-1211,1359-1361
+src/maxtext/configs/types.py
+  s_5f22cbd6739c5e::t_d2799cd298c3d6 942-943,2098-2114,2793-2794,3286,5830-5831,5833-5834,5848-5856,5915-5927
+src/maxtext/input_pipeline/vl_global_batch.py
+  s_ac3c44e8dccd88::t_43c8a2d85363b6 1507-1537,1585
+src/maxtext/trainers/pre_train/train_compile.py
+  s_ac3c44e8dccd88::t_765ac4f3bbba1d 37,185-199,320,388-397
+src/maxtext/utils/maxtext_utils.py
+  s_ac3c44e8dccd88::t_c01464a299810e 166-172,336,366-367,369-377,380-381,385,391,393
+src/maxtext/utils/train_utils.py
+  s_ac3c44e8dccd88::t_4d32ff01bf913b 119-120,129-146,192,200-201,236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "78da090a34fad42a221131373123e7d43b0fa3f0",
+  "prompts": {},
+  "sessions": {
+    "s_1be56b2bf4eda7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ee2-092d-7db1-9186-49273bb40d8b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_5f22cbd6739c5e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f14-5843-7533-80e6-47c77b6b7780",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0a735bdb4de48d": 30,
+    "t_0c2195a3c2c3f7": 40,
+    "t_1e520997ca0ccf": 8,
+    "t_1ef4162db7c592": 3,
+    "t_1f116535987e35": 30,
+    "t_2a06f2d1434fa7": 40,
+    "t_34506fbc66d0b4": 17,
+    "t_36ecae54487fd8": 43,
+    "t_3ddf522c32b2b1": 16,
+    "t_40dab7c88a4ab6": 17,
+    "t_43848458f2d9d2": 26,
+    "t_4a29dff940284c": 15,
+    "t_4c2331d8616af3": 30,
+    "t_4c81cb7c581fac": 43,
+    "t_4e9ea00a0072ef": 26,
+    "t_4eaaa9c9e756ee": 26,
+    "t_4fe333a6fd69ff": 17,
+    "t_544f97c2dc29b1": 30,
+    "t_56a878b529d797": 15,
+    "t_5869aeab5a4c65": 30,
+    "t_5a806bd00586fe": 43,
+    "t_5af7e61646c223": 30,
+    "t_5b7559f64eff68": 5,
+    "t_5e10725d481ae5": 30,
+    "t_5f0770564c6053": 30,
+    "t_65302ad2993d59": 8,
+    "t_6591cd03f3764f": 36,
+    "t_67eb65fa1ac67b": 16,
+    "t_6895a30e2116cc": 30,
+    "t_6ad80922406771": 30,
+    "t_6f0ddf6b4ac1ba": 30,
+    "t_7379c18669d4ab": 43,
+    "t_7501be17ddf8e5": 30,
+    "t_78af1b42eb77f7": 17,
+    "t_7e8498d2cddd10": 30,
+    "t_7f17c219ea585b": 37,
+    "t_87d136673280cf": 30,
+    "t_89ca45b704260f": 43,
+    "t_8a3bdb8f5b4207": 43,
+    "t_9260177387138e": 15,
+    "t_927f1864a1831a": 43,
+    "t_93d0b379e46345": 30,
+    "t_953c4c5c5c659a": 14,
+    "t_9875f16d599e75": 16,
+    "t_9a131f53518438": 30,
+    "t_9c820c1d543a18": 14,
+    "t_a3b457ecc1f819": 37,
+    "t_a66291cbea53ad": 37,
+    "t_abe9a98ca36198": 37,
+    "t_b769896e62e419": 37,
+    "t_ba7be97d338339": 30,
+    "t_bd8ada8a39a7e3": 26,
+    "t_c0328b5688e900": 16,
+    "t_c1983fad25598b": 43,
+    "t_c2a86307fa31f4": 30,
+    "t_c495e167531b37": 43,
+    "t_ced2cdd4920a84": 37,
+    "t_cf29df24c047d6": 30,
+    "t_cf2cbdf2097911": 17,
+    "t_cfb16bce2daf63": 8,
+    "t_d00cd9ab665705": 15,
+    "t_d539646a495821": 43,
+    "t_d6b5ea13177263": 36,
+    "t_db9cd21af63bc6": 16,
+    "t_e09316bc7dfebd": 5,
+    "t_eb59569ae29831": 30,
+    "t_ec07472c945ab9": 30,
+    "t_f17db999db9e00": 43,
+    "t_f22283b1abda7e": 30,
+    "t_f80e997769e453": 16,
+    "t_f9971cc881af60": 36
+  }
+}

@@ -1,0 +1,28 @@
+src/maxtext/utils/maxtext_utils.py
+  s_ba9cd0085a9b91::t_954882e6b471a6 2055,2060,2070-2072,2112-2113,2115,2180-2181,2186-2187,2189-2191
+src/maxtext/optimizers/elr.py
+  s_ba9cd0085a9b91::t_954882e6b471a6 41
+src/maxtext/configs/types.py
+  s_ba9cd0085a9b91::t_954882e6b471a6 2539-2547,3889-3892,3902-3903,3915-3921,3928-3929
+  s_ba9cd0085a9b91::t_1d9f3db09b2ca3 3926-3927
+src/maxtext/configs/base.yml
+  s_ba9cd0085a9b91::t_954882e6b471a6 1078
+src/maxtext/optimizers/optimizers.py
+  s_ba9cd0085a9b91::t_954882e6b471a6 285
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "aa5839256a9a7a63cdc53fab07d64dc3471b3e18",
+  "prompts": {},
+  "sessions": {
+    "s_ba9cd0085a9b91": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0f715-294a-78a1-883b-75a04ee08644",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}

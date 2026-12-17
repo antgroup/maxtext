@@ -1,0 +1,21 @@
+src/maxtext/layers/attention_kda.py
+  s_960d78d5289c5c::t_86d6f4987cd107 423,439-442
+tests/unit/ling3_initialization_test.py
+  s_960d78d5289c5c::t_88f4fb42353e5b 202-204
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "aefcf8a5ec2155e5012075ea38d033e7046602dc",
+  "prompts": {},
+  "sessions": {
+    "s_960d78d5289c5c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259af-31ac-7600-b50a-2c4d6dafdbcc",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

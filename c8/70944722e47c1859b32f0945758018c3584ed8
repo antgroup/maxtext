@@ -1,0 +1,19 @@
+src/maxtext/kernels/megablox/pallas_mosaic_tpu_v2_gmm_kernel.py
+  s_abe518754735e6::t_aaa9c1560aca38 415-420
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c870944722e47c1859b32f0945758018c3584ed8",
+  "prompts": {},
+  "sessions": {
+    "s_abe518754735e6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a259bb-462d-7712-98be-26e96bcf65a2",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

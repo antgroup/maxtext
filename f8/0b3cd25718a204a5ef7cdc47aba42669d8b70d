@@ -1,0 +1,18 @@
+src/maxtext/configs/types.py
+  h_8411564378d751 4246-4254
+src/maxtext/layers/moe.py
+  h_8411564378d751 3349-3352,3354,3356,3359-3361,3405-3406,3412-3414
+tests/unit/gmoe_test.py
+  h_8411564378d751 40-43,48,60-64,67-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f80b3cd25718a204a5ef7cdc47aba42669d8b70d",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

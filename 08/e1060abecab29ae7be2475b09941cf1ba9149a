@@ -1,0 +1,14 @@
+.github/workflows/convert-maxvl-14l-dcp.yml
+  h_4f36b96570ed5b 28-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "08e1060abecab29ae7be2475b09941cf1ba9149a",
+  "prompts": {},
+  "humans": {
+    "h_4f36b96570ed5b": {
+      "author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

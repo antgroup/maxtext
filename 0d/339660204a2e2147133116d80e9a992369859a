@@ -1,0 +1,14 @@
+src/maxtext/trainers/pre_train/train.py
+  h_773e121151bb2e 1531-1553
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "0d339660204a2e2147133116d80e9a992369859a",
+  "prompts": {},
+  "humans": {
+    "h_773e121151bb2e": {
+      "author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  }
+}
