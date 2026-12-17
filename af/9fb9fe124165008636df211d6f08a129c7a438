@@ -1,0 +1,51 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "af9fb9fe124165008636df211d6f08a129c7a438",
+  "prompts": {},
+  "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0ed86362ab1771": 3,
+    "t_23775d184e8e1d": 3,
+    "t_2988b35e04e051": 3,
+    "t_32ac06abb24704": 2,
+    "t_33dea6780d6df3": 3,
+    "t_3cf8a33cd705fd": 3,
+    "t_435ada4ade9ce7": 3,
+    "t_5300ae80f76ee2": 3,
+    "t_5ec8e0d1a0280e": 3,
+    "t_754283d23c2081": 3,
+    "t_77e0b9a2acdaf5": 3,
+    "t_80d73ec3edf4c6": 3,
+    "t_8c978959a7d4d6": 3,
+    "t_967a09a81348cd": 3,
+    "t_ac74ef4a4bc215": 3,
+    "t_adcb6ed3857e33": 2,
+    "t_aee7a3e42383e2": 3,
+    "t_b9a2d5b318db44": 3,
+    "t_c848243eef6d24": 2,
+    "t_cca3339fd5d679": 3,
+    "t_cd9700beabed03": 3,
+    "t_db396f12e60576": 3,
+    "t_e2c762ebb3aea8": 3,
+    "t_f051a37b9239fe": 3
+  }
+}
