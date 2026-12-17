@@ -1,3 +1,5 @@
+tests/unit/hlo/hlo_last_consumer_test.py
+  s_bb99297cd9fc99::t_50fccceba60c4f 38
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -5,47 +7,55 @@
   "base_commit_sha": "af9fb9fe124165008636df211d6f08a129c7a438",
   "prompts": {},
   "sessions": {
-    "s_80810cbfd622e3": {
+    "s_bb99297cd9fc99": {
       "agent_id": {
         "tool": "codex",
-        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
-        "model": "gpt-6.3-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
-    "s_d06fb8c0fac291": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
+        "id": "01a27d9d-f98a-77c2-9488-677d4dc2fcab",
         "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
     }
   },
   "trace_turns": {
-    "t_0ed86362ab1771": 3,
-    "t_23775d184e8e1d": 3,
-    "t_2988b35e04e051": 3,
-    "t_32ac06abb24704": 2,
-    "t_33dea6780d6df3": 3,
-    "t_3cf8a33cd705fd": 3,
-    "t_435ada4ade9ce7": 3,
-    "t_5300ae80f76ee2": 3,
-    "t_5ec8e0d1a0280e": 3,
-    "t_754283d23c2081": 3,
-    "t_77e0b9a2acdaf5": 3,
-    "t_80d73ec3edf4c6": 3,
-    "t_8c978959a7d4d6": 3,
-    "t_967a09a81348cd": 3,
-    "t_ac74ef4a4bc215": 3,
-    "t_adcb6ed3857e33": 2,
-    "t_aee7a3e42383e2": 3,
-    "t_b9a2d5b318db44": 3,
-    "t_c848243eef6d24": 2,
-    "t_cca3339fd5d679": 3,
-    "t_cd9700beabed03": 3,
-    "t_db396f12e60576": 3,
-    "t_e2c762ebb3aea8": 3,
-    "t_f051a37b9239fe": 3
+    "t_1f79c2bb751860": 1,
+    "t_288a62ce381378": 1,
+    "t_33c65ea86f07ea": 1,
+    "t_4ab0c0c3fe135f": 1,
+    "t_50afde2b453bd1": 1,
+    "t_51b7e12c0742ca": 1,
+    "t_55fcd5fbb8f30e": 1,
+    "t_5f3c016e3ff269": 1,
+    "t_60224eb1bf5014": 1,
+    "t_6629e714e52715": 1,
+    "t_6657107029fc44": 1,
+    "t_67056b804f56b7": 1,
+    "t_70c704e7e3557d": 1,
+    "t_71661e4b1e0f7a": 1,
+    "t_75c9d11ffa063e": 1,
+    "t_783330dad9ddaf": 1,
+    "t_7870815520cede": 1,
+    "t_8b90bee4c8eda0": 1,
+    "t_8ba2c02b215f13": 1,
+    "t_91b922d9dab812": 1,
+    "t_93e47d1ab1e587": 1,
+    "t_a64448edcc80cc": 1,
+    "t_a982afc8e65ab4": 1,
+    "t_b4e582e1e64c30": 1,
+    "t_b5418585412393": 1,
+    "t_c29a10417d10fa": 1,
+    "t_cb9c2426d7a7d6": 1,
+    "t_ce66d06f52d2d2": 1,
+    "t_d2c0601a9d4aa9": 1,
+    "t_d56043df11c2f5": 1,
+    "t_d58b3898bcc5f0": 1,
+    "t_d71a470c9097af": 1,
+    "t_dafc1b4ed520dd": 1,
+    "t_dd5c32d731df87": 1,
+    "t_e03812320fbc3b": 1,
+    "t_e37f196aae128c": 1,
+    "t_e5c5f96dea8d24": 1,
+    "t_f370be260ea38c": 1,
+    "t_f710fb6d7679a7": 1,
+    "t_f9a2ff0729eac5": 1
   }
 }
