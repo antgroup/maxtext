@@ -1,0 +1,55 @@
+tests/unit/hlo/hlo_memory_pressure_test.py
+  s_bb99297cd9fc99::t_76ede49e1ebb6d 114
+  s_bb99297cd9fc99::t_055fd172802736 105-107
+  s_bb99297cd9fc99::t_a5862c9bcacb09 93-104,108-113,115-116
+tests/unit/hlo/hlo_memory_optimization_test.py
+  s_bb99297cd9fc99::t_865f70326b557a 37,39-132
+  s_bb99297cd9fc99::t_11565967b70529 38
+  s_bb99297cd9fc99::t_055fd172802736 133-138
+tests/unit/hlo/memory_preparation_probe.cc
+  s_bb99297cd9fc99::t_4e02e9846ef1dd 84-89,100-108,110-111
+src/maxtext/tools/hlo/passes/memory_optimization/README.md
+  s_f16e5717516e25::t_7006c785a73fd6 30-40,56-60
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.cc
+  s_bb99297cd9fc99::t_fd7b39426d6da5 7,11,48-54,158,225,228-233,402-405,734,736-807
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.h
+  s_bb99297cd9fc99::t_7810ac277c6043 3,29-37,49-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "2967ae341fa695689325af2af2a127ad435d9ac8",
+  "prompts": {},
+  "sessions": {
+    "s_bb99297cd9fc99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d9d-f98a-77c2-9488-677d4dc2fcab",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_f16e5717516e25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27edc-7d7a-7142-bc88-67e11286871d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_055fd172802736": 18,
+    "t_11565967b70529": 18,
+    "t_3889e5254b33fc": 18,
+    "t_3a79e16f5d3a62": 18,
+    "t_40bc88cbcb2b96": 18,
+    "t_4e02e9846ef1dd": 18,
+    "t_6abe035dd9bde3": 18,
+    "t_76ede49e1ebb6d": 18,
+    "t_7a4e105295f38d": 18,
+    "t_865f70326b557a": 18,
+    "t_a5862c9bcacb09": 18,
+    "t_e1785f592868db": 10
+  }
+}
