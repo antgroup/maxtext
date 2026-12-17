@@ -1,0 +1,30 @@
+tests/unit/submit_v2_test.py
+  s_ac3c44e8dccd88::t_da5d3f5c7f08cd 84-95,277-281,320-321,327-328
+  s_ac3c44e8dccd88::t_b1db0fac3a88e5 397-399
+scripts/submit/v2/ling_loss_validation.py
+  s_ac3c44e8dccd88::t_8142d9dab243e7 59-64
+  s_ac3c44e8dccd88::t_9c6c5f9ee95d45 58,65-66,68,99-100,115,122-129,147,305-306,319,337-338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d78f0bba520e59aaad3a4386d004ed24953b009e",
+  "prompts": {},
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_298e8c517e8966": 110,
+    "t_8142d9dab243e7": 110,
+    "t_9c6c5f9ee95d45": 110,
+    "t_b1db0fac3a88e5": 110,
+    "t_da5d3f5c7f08cd": 110
+  }
+}

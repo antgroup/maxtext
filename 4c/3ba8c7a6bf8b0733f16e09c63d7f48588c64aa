@@ -1,0 +1,71 @@
+tests/unit/batch_plan_test.py
+  s_ac3c44e8dccd88::t_c7947a69700aed 1-116
+  s_ac3c44e8dccd88::t_7bbf216cda91b1 33,55
+  s_ac3c44e8dccd88::t_641e98499cca73 1-32,34-54,56-83,86,92-104
+  s_ac3c44e8dccd88::t_2e60fd5960a1c8 84-85,87-91,105-107
+  s_ac3c44e8dccd88::t_a3ee8955334c4b 108-116
+tests/unit/host_cpu_sharding_test.py
+  s_ac3c44e8dccd88::t_c7947a69700aed 28-36,357-406
+  s_ac3c44e8dccd88::t_5a60a28361efe4 355-356
+  s_ac3c44e8dccd88::t_9cef21ee429fbd 29-34
+  s_ac3c44e8dccd88::t_4478b8c8b5adfe 28,35,262-263,357-380
+  s_ac3c44e8dccd88::t_9e96ee30c066ce 36,381-406
+tests/unit/lazy_alignment_test.py
+  s_ac3c44e8dccd88::t_c7947a69700aed 1662-1663
+  s_ac3c44e8dccd88::t_9e96ee30c066ce 1662-1663
+src/maxtext/configs/base.yml
+  s_ac3c44e8dccd88::t_9955af83647726 1477
+  s_ac3c44e8dccd88::t_0444d7f99d97bd 1477
+src/maxtext/configs/types.py
+  s_ac3c44e8dccd88::t_fe263420ffcd71 4054-4056,4074,5783-5799
+  s_ac3c44e8dccd88::t_2af51e33a083ed 4054-4056,4074,5783-5799
+src/maxtext/input_pipeline/batch_plan.py
+  s_ac3c44e8dccd88::t_921aeac55be5c1 1-152
+  s_ac3c44e8dccd88::t_39d37034472d41 1-152
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_ac3c44e8dccd88::t_7a694f51e04285 271-272,289,293-300,307-352
+  s_ac3c44e8dccd88::t_4dc61454392fbb 272,289,293,295-296,298-300,307-339,341-343,345-352
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_ac3c44e8dccd88::t_b61ebbc967b97c 177-180
+  s_ac3c44e8dccd88::t_cd9dd517f11a7e 177-180
+src/maxtext/input_pipeline/lazy_batch_plan.py
+  s_ac3c44e8dccd88::t_d1ee548ca5f6e6 1-152
+  s_ac3c44e8dccd88::t_0275556f9813d6 1-152
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_ac3c44e8dccd88::t_a29dc5704e2e31 24,58-65,77-82,85,119,619-620,674-677,960-966,968-969,1005,1167-1177
+  s_ac3c44e8dccd88::t_9bae318e0a246c 24,58-65,77-82,85,119,619-620,674-677,960-966,968-969,1005,1167-1177
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_ac3c44e8dccd88::t_ff4216ffe00078 60-61,63-65
+  s_ac3c44e8dccd88::t_30e1d31208c9f1 60-61,63-65
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_ac3c44e8dccd88::t_f52973eaf73300 77,546-562,568-570,706,734,737-740
+  s_ac3c44e8dccd88::t_14f87c61e1b4ea 77,546-562,568-570,706,734,737-740
+src/maxtext/trainers/pre_train/train.py
+  s_ac3c44e8dccd88::t_59f83d94a36f94 1939-1944
+  s_ac3c44e8dccd88::t_022788feda9b7e 1939-1944
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4c3ba8c7a6bf8b0733f16e09c63d7f48588c64aa",
+  "prompts": {},
+  "humans": {
+    "h_44a71ae2c427b5": {
+      "author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_5a60a28361efe4": 110,
+    "t_c7947a69700aed": 110
+  }
+}
