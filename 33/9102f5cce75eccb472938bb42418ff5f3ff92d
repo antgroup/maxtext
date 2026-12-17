@@ -1,0 +1,26 @@
+tests/unit/submit_v2_test.py
+  s_d2d4ecf2d242f7::t_4031499788112e 67,164-176
+  s_d2d4ecf2d242f7::t_ed7cd1dc2e3fd6 177-178
+scripts/submit/v2/ling_loss_validation.py
+  s_d2d4ecf2d242f7::t_1150a7158a4da0 167,246-247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "339102f5cce75eccb472938bb42418ff5f3ff92d",
+  "prompts": {},
+  "sessions": {
+    "s_d2d4ecf2d242f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "mingliang.gml <mingliang.gml@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1150a7158a4da0": 16,
+    "t_4031499788112e": 16
+  }
+}
