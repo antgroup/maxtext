@@ -7,10 +7,26 @@ tests/unit/hlo/hlo_last_consumer_test.py
   "base_commit_sha": "af9fb9fe124165008636df211d6f08a129c7a438",
   "prompts": {},
   "sessions": {
+    "s_80810cbfd622e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27cf6-ed8b-7820-94c3-6aa937543d1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
     "s_bb99297cd9fc99": {
       "agent_id": {
         "tool": "codex",
         "id": "01a27d9d-f98a-77c2-9488-677d4dc2fcab",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_d06fb8c0fac291": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f31-cd48-7062-beb8-f7a1fe6f77d5",
         "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
