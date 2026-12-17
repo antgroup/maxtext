@@ -1,0 +1,33 @@
+.github/ci/experiments/ling3_max_vl_14l_csa_256k_64chips_central_sft.yaml
+  s_31e7929be784fd::t_23c049fe484da5 144-148
+.github/workflows/ling3_max_vl_14l_csa.yml
+  s_31e7929be784fd::t_d7421ba39e0125 11,130,132
+src/maxtext/layers/attention_mla.py
+  s_31e7929be784fd::t_d304f095abd82b 467,1173-1177,1214-1240,1242-1246
+src/maxtext/layers/kl_probe.py
+  s_31e7929be784fd::t_9932c2f7d11a9e 62-63,69-78,93-98
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_31e7929be784fd::t_56b9f7b7e51db3 263-268,271,284-289
+src/maxtext/utils/gradient_accumulation.py
+  s_31e7929be784fd::t_7e60d0c4c303e2 48
+tests/unit/kl_probe_test.py
+  s_31e7929be784fd::t_0f8ebeb29cb5b3 102
+tests/unit/maxvl_14l_csa_test.py
+  s_31e7929be784fd::t_766ce04dd5757f 148,178-179,181-182
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c90671e4cd5f55d2ba057fad3611fcf55139e7d2",
+  "prompts": {},
+  "sessions": {
+    "s_31e7929be784fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f44-243f-7f13-ac7c-1c31cdb64919",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}
