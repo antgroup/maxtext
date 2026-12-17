@@ -1,0 +1,22 @@
+src/maxtext/configs/base.yml
+  h_8411564378d751 364
+src/maxtext/configs/types.py
+  h_8411564378d751 609
+src/maxtext/layers/initializers.py
+  h_8411564378d751 96,107-115
+src/maxtext/models/models.py
+  h_8411564378d751 195,549
+tests/unit/ling3_initialization_test.py
+  h_8411564378d751 240-257
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "62ddb16dee94bab6da9f211c3448bbc4a0a1fd66",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

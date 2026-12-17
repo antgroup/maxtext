@@ -1,0 +1,41 @@
+src/maxtext/common/checkpointing.py
+  s_532dfa7caa696b::t_af7c73e8cc0964 2227,2462-2471,2474,2482-2511
+src/maxtext/configs/base.yml
+  s_532dfa7caa696b::t_6b422f28a147d1 1613-1615
+src/maxtext/configs/types.py
+  s_532dfa7caa696b::t_00d5556d9966e7 4488-4492
+src/maxtext/layers/attention_kda.py
+  s_532dfa7caa696b::t_aa2debed362ca9 461,510-517
+src/maxtext/layers/attention_mla.py
+  s_532dfa7caa696b::t_8e86c5defe3d15 1581,1603-1604,1668-1673
+src/maxtext/layers/decoders.py
+  s_532dfa7caa696b::t_a2a387cd2f7cd0 433,458,1278-1279,1317-1320,1339-1341,1380-1411,1480-1485,1491-1492,1501-1502,1510-1511,1520-1521,1524-1557
+src/maxtext/layers/nnx_wrappers.py
+  s_532dfa7caa696b::t_1afd031609cdd6 489-493,563-567
+src/maxtext/models/ling3.py
+  s_532dfa7caa696b::t_729d7d8e95ad9a 34,56-164,385,446-448,458-459,472,490,533-534,695-778,874-878
+src/maxtext/optimizers/optimizers.py
+  s_532dfa7caa696b::t_0bbc3443f6f32b 238-241,262
+src/maxtext/trainers/pre_train/train_compile.py
+  s_532dfa7caa696b::t_e31857eed3af95 25-26,119-120,133-208
+src/maxtext/utils/maxtext_utils.py
+  s_532dfa7caa696b::t_d284005b0c79e8 1842
+src/maxtext/utils/muon_utils.py
+  s_532dfa7caa696b::t_f885e41f228b79 85-86,99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b434e6e978f4d4e4b7fd7c049d9a094a6c476598",
+  "prompts": {},
+  "sessions": {
+    "s_532dfa7caa696b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a258d9-74dd-7b70-9fe8-ffd4158714f7",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "acture <acture@U-L9PQ93WC-2246.local>"
+    }
+  }
+}

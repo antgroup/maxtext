@@ -1,0 +1,19 @@
+deploy/jobsets/ling32-e768-pr33-1000s-e1-1110n-r1.yaml
+  s_21b7ac1d6df6f2::t_b26b7bd9edf054 1-466
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "4a2a565847712f5d50d22d69fcb915b06002eae3",
+  "prompts": {},
+  "sessions": {
+    "s_21b7ac1d6df6f2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2120a-f934-73e3-ab7e-a76d1819fe25",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "Zhonghui Jiang <jiangzhonghui.jzh@antgroup.com>"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+src/maxtext/layers/attention_kda.py
+  h_8411564378d751 423,439-442
+src/maxtext/layers/initializers.py
+  h_8411564378d751 86,94-102,124-125,127-128,146
+tests/unit/ling3_initialization_test.py
+  h_8411564378d751 186-187,203-205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d123b7d28d4cebdf435bf2a5f0d9780e64bf2c5f",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

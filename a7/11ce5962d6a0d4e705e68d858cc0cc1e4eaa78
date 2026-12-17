@@ -1,0 +1,32 @@
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_86541acb3813ec::t_8660a60875f5bf 222-226,243-244,257
+.github/ci/experiments/ling3_plus_vl_8k_fp8_loss_validation.yaml
+  s_86541acb3813ec::t_a55a0e92024e28 32
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_8660a60875f5bf 1183-1189,1191-1195
+  s_86541acb3813ec::t_428fd53cdba735 1190
+scripts/submit/v2/loss_validation_tpu_worker.sh
+  s_86541acb3813ec::t_a55a0e92024e28 72-75,77-78,83-86
+tests/unit/submit_v2_test.py
+  s_86541acb3813ec::t_8660a60875f5bf 13,117,119
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a711ce5962d6a0d4e705e68d858cc0cc1e4eaa78",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8660a60875f5bf": 42,
+    "t_a55a0e92024e28": 42
+  }
+}

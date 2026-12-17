@@ -1,0 +1,20 @@
+tests/unit/fixed_eval_test.py
+  s_17f08b24d13429::t_3c4e78744cbf91 6-7,9,48-83
+  s_17f08b24d13429::t_c4910bedefbee4 84
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "7917d916de0026228dd09bfe6ec317db436809f4",
+  "prompts": {},
+  "sessions": {
+    "s_17f08b24d13429": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a14025-f23b-7412-9716-04d2dd4e54ee",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}

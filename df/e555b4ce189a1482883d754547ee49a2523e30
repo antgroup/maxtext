@@ -1,0 +1,64 @@
+src/maxtext/configs/base.yml
+  s_0e509c30b922a5::t_027bbaa82ee576 1033
+src/maxtext/layers/embeddings.py
+  s_0e509c30b922a5::t_caa42111c320da 138-145,180,183,185
+src/maxtext/layers/linears.py
+  s_0e509c30b922a5::t_caa42111c320da 160,213,336,382,562
+src/maxtext/optimizers/elr.py
+  s_0e509c30b922a5::t_f4ef470c050bea 99-100,256-258,465-466,468-469,647-654
+  s_0e509c30b922a5::t_b48f290b1137c4 289,365,397
+src/maxtext/utils/parameter_stats.py
+  s_0e509c30b922a5::t_b48f290b1137c4 186
+  s_0e509c30b922a5::t_7c584e0bf64c48 37,48,57-58,62,64-65,69,71,78,120,181-185,187-188,214-215,217-220
+src/maxtext/configs/types.py
+  s_0e509c30b922a5::t_a351bcaeb7e337 4653-4657
+  s_0e509c30b922a5::t_027bbaa82ee576 57,2269-2275,2287-2289,2291-2293,4658-4661,4664-4665,4678-4682
+src/maxtext/layers/attention_kda.py
+  s_0e509c30b922a5::t_a351bcaeb7e337 150-151,153
+  s_0e509c30b922a5::t_caa42111c320da 84-86,409
+  s_0e509c30b922a5::t_5ac4944ba7a6cf 144-145,149,152,154
+src/maxtext/layers/attention_mla.py
+  s_0e509c30b922a5::t_caa42111c320da 748
+src/maxtext/models/ling3.py
+  s_0e509c30b922a5::t_caa42111c320da 92,102
+  s_0e509c30b922a5::t_5ac4944ba7a6cf 173-175
+src/maxtext/trainers/pre_train/router_metrics.py
+  s_0e509c30b922a5::t_caa42111c320da 117-119
+src/maxtext/optimizers/optimizers.py
+  s_0e509c30b922a5::t_f4ef470c050bea 288
+src/maxtext/layers/decoders.py
+  s_0e509c30b922a5::t_caa42111c320da 491,758
+src/maxtext/layers/moe.py
+  s_0e509c30b922a5::t_caa42111c320da 574,647-650,868
+src/maxtext/layers/normalizations.py
+  s_0e509c30b922a5::t_caa42111c320da 48,64-66,69-70,80-81,255,269
+  s_0e509c30b922a5::t_a351bcaeb7e337 61-62
+src/maxtext/layers/elr_scales.py
+  s_0e509c30b922a5::t_a351bcaeb7e337 68,73-75
+  s_0e509c30b922a5::t_5ac4944ba7a6cf 23,38-50,53-55,59-60,67,69-72,76-80,83-88,93-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dfe555b4ce189a1482883d754547ee49a2523e30",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_027bbaa82ee576": 239,
+    "t_5ac4944ba7a6cf": 239,
+    "t_7c584e0bf64c48": 239,
+    "t_a351bcaeb7e337": 239,
+    "t_b48f290b1137c4": 239,
+    "t_caa42111c320da": 239,
+    "t_f4ef470c050bea": 239
+  }
+}

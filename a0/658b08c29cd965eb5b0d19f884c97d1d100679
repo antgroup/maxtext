@@ -1,0 +1,31 @@
+src/maxtext/common/goodput.py
+  s_0e509c30b922a5::t_2a81ef16469c6f 25-26,29,31,58-60,156-173,178-179,181-185,196-198,215,221-252,354-355,435,443-532,535-544
+src/maxtext/common/vertex_tensorboard.py
+  s_0e509c30b922a5::t_2a81ef16469c6f 18-23,25-27,30,35,52,59-60,63-86,92-108,124-164,175,178-182,185,187,189,192-196,198-207,213-222,229-230,233-235,242-781,788-857,859-864,881-883,905-909,976-977,989-1029,1031,1034-1066,1069,1071-1075,1105-1115,1119-1139,1141,1143-1155,1184,1191-1192,1195-1196,1203-1204,1206-1217,1219,1221,1227-1230,1233-1242,1244-1247,1249-1252,1254-1271,1273-1379,1381,1385-1386,1388-1394
+src/maxtext/common/gcloud_stub.py
+  s_0e509c30b922a5::t_2a81ef16469c6f 529-531
+src/maxtext/trainers/pre_train/train.py
+  s_0e509c30b922a5::t_4337cb09451d65 1544,1621-1629
+src/maxtext/common/metric_logger.py
+  s_0e509c30b922a5::t_2a81ef16469c6f 32,461-462
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a0658b08c29cd965eb5b0d19f884c97d1d100679",
+  "prompts": {},
+  "sessions": {
+    "s_0e509c30b922a5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1e2bf-1b00-7e51-b82c-27630973ae1f",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "qishizrh <zhengruiheng.zrh@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2a81ef16469c6f": 3,
+    "t_4337cb09451d65": 3
+  }
+}

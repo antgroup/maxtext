@@ -1,0 +1,14 @@
+src/maxtext/input_pipeline/lazy_data_processing.py
+  h_8411564378d751 827-828
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "819c919cc1f1a53346a8aaa7f1025db7fec6d9df",
+  "prompts": {},
+  "humans": {
+    "h_8411564378d751": {
+      "author": "真文 <tianchangxin.tcx@antgroup.com>"
+    }
+  }
+}
