@@ -1,0 +1,59 @@
+.github/ci/experiments/ling3_tiny_vl_csa_1m_enhance.yaml
+  s_3164da288756cb::t_0425927560f0e5 26,210-211
+.github/workflows/ling3_tiny_vl_csa_1m_enhance.yml
+  s_3164da288756cb::t_2cd6a0df833644 35-42,73-80,100-101,141-146,150-152,157-159,161,163,169,186-193,264-296
+scripts/datasets/ling3_tiny_vl_csa_1m_enhance.yml
+  s_3164da288756cb::t_4662d6f56f186d 1,51-55,861,863-1665
+scripts/datasets/ling3_tiny_vl_csa_1m_enhance_pack.json
+  s_3164da288756cb::t_b67a44a3c99b5b 1
+src/maxtext/configs/base.yml
+  s_3164da288756cb::t_c2b2e6414a5ab6 883-884,1466
+src/maxtext/configs/types.py
+  s_3164da288756cb::t_1d255c18b0e699 2465-2468,4052-4054,4072,5735-5751
+src/maxtext/input_pipeline/batch_plan.py
+  s_3164da288756cb::t_7168bb156de07c 1-152
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_3164da288756cb::t_58e922b1abf2d8 307-314
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_3164da288756cb::t_8274f2d9e350df 177-180
+src/maxtext/input_pipeline/lazy_batch_plan.py
+  s_3164da288756cb::t_051548894d9734 1-152
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_3164da288756cb::t_c59b25a375d031 24,57-64,76-81,84,118,601-602,656-659,942-948,950-951,987,1149-1159
+src/maxtext/input_pipeline/test_data_processing.py
+  s_3164da288756cb::t_10bbda70067895 26,123,132,137,228-231,244,254,258-265
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_3164da288756cb::t_9ac7138e422973 60-61,63-65
+src/maxtext/input_pipeline/vl_row_placement.py
+  s_3164da288756cb::t_b385ee2f5325d7 77,407-408,414,546-560,568-570,706,734,737-740
+src/maxtext/layers/dsa_cost_model.py
+  s_3164da288756cb::t_5f85c8e001ac26 153-163
+src/maxtext/trainers/pre_train/train.py
+  s_3164da288756cb::t_cb48dc0f9de56e 1580,1960-1961,1971-1976
+tests/unit/batch_plan_test.py
+  s_3164da288756cb::t_6122b8bd2f3610 1-116
+tests/unit/host_cpu_sharding_test.py
+  s_3164da288756cb::t_15a34d32d8a1af 34,286-311
+tests/unit/lazy_alignment_test.py
+  s_3164da288756cb::t_1e239a7c4fb828 1662-1663
+tests/unit/submit_v2_test.py
+  s_3164da288756cb::t_62ad8b967de37d 223-224,232-249,297-298,302-307,501-514
+tests/unit/test_data_processing_test.py
+  s_3164da288756cb::t_b9da638ad4af9d 34,413-414,416,455-458,460-461,505,510-511,515,557-590
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "34c38e6e1983c98093eaa401e003fdb476ac739e",
+  "prompts": {},
+  "sessions": {
+    "s_3164da288756cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283dc-ee96-7aa0-b830-15913ae13019",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
