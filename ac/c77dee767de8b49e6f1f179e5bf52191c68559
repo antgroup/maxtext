@@ -1,0 +1,42 @@
+tests/unit/checkpointing_test.py
+  s_3ede4e20289463::t_346a1f70db1bb3 1137
+tests/unit/mtc_config_test.py
+  s_3ede4e20289463::t_346a1f70db1bb3 123,127,135-145,155
+  s_3ede4e20289463::t_df7afa2a31237d 128-134
+tests/unit/mtc_backup_merger_test.py
+  s_3ede4e20289463::t_df7afa2a31237d 540-549
+  s_3ede4e20289463::t_346a1f70db1bb3 30,489-538
+  s_3ede4e20289463::t_1d28e09c6a0e03 539
+docs/guides/checkpointing_solutions/multi_tier_checkpointing.md
+  s_3ede4e20289463::t_5670bbd8eb89c5 176-180,218-219,244-269,275-280
+src/maxtext/checkpoint_conversion/mtc_backup_to_orbax.py
+  s_3ede4e20289463::t_4b7dace95f221d 492-503,538
+src/maxtext/common/checkpointing.py
+  s_3ede4e20289463::t_4408b5ed1d8219 1064-1065,2865-2867
+src/maxtext/configs/base.yml
+  s_3ede4e20289463::t_7227d9ec76846c 71
+src/maxtext/utils/max_utils.py
+  s_3ede4e20289463::t_09357fda34e6db 617-631,656
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "acc77dee767de8b49e6f1f179e5bf52191c68559",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_346a1f70db1bb3": 25,
+    "t_4ae53639af9045": 24,
+    "t_df7afa2a31237d": 26,
+    "t_eca63b20e806ee": 24
+  }
+}
