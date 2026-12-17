@@ -1,0 +1,45 @@
+tests/unit/hlo/hlo_memory_pressure_test.py
+  s_bb99297cd9fc99::t_a5862c9bcacb09 97
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.cc
+  s_bb99297cd9fc99::t_fd7b39426d6da5 888-889,907,933
+src/maxtext/tools/hlo/passes/memory_optimization/hlo_pass.h
+  s_bb99297cd9fc99::t_7810ac277c6043 31-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "aa8bac3fee8951843d4da0117d5a7f8c0d018399",
+  "prompts": {},
+  "sessions": {
+    "s_bb99297cd9fc99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d9d-f98a-77c2-9488-677d4dc2fcab",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_f16e5717516e25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27edc-7d7a-7142-bc88-67e11286871d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_055fd172802736": 18,
+    "t_11565967b70529": 18,
+    "t_3889e5254b33fc": 18,
+    "t_3a79e16f5d3a62": 18,
+    "t_40bc88cbcb2b96": 18,
+    "t_4e02e9846ef1dd": 18,
+    "t_6abe035dd9bde3": 18,
+    "t_76ede49e1ebb6d": 18,
+    "t_7a4e105295f38d": 18,
+    "t_865f70326b557a": 18,
+    "t_a5862c9bcacb09": 18,
+    "t_e1785f592868db": 10
+  }
+}
