@@ -1,0 +1,29 @@
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_ce14d2e80eed45 64,210,217-222,362-378,696,699,978,980-985,988,992-995,1032,1048,1052-1053,1085
+.github/workflows/ling3-plus-vl-fp8-validation.yml
+  s_86541acb3813ec::t_8d7124baa2847b 16,35,61,93,117,137,145,237
+tests/unit/hlo_ci/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_ce14d2e80eed45 217,224-229,372-388
+tests/unit/plus_vl_checkpoint_defaults_test.py
+  s_86541acb3813ec::t_ce14d2e80eed45 77,79-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b6d57ee7b9ed6ac98df187fd7d199cc5bcba7dd9",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_8d7124baa2847b": 46,
+    "t_ce14d2e80eed45": 45
+  }
+}

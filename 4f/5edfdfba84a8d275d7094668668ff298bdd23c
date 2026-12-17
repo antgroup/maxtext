@@ -1,0 +1,26 @@
+scripts/submit/v2/launch_maxtext.py
+  s_d2d4ecf2d242f7::t_45567849113c18 46
+tests/unit/submit_v2_test.py
+  s_d2d4ecf2d242f7::t_f8b0f5d97dfc3f 91-93,97-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4f5edfdfba84a8d275d7094668668ff298bdd23c",
+  "prompts": {},
+  "sessions": {
+    "s_d2d4ecf2d242f7": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f4b-a2d5-70f0-8200-514e9e8e7625",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "mingliang.gml <mingliang.gml@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_45567849113c18": 15,
+    "t_99e304c12b775b": 15,
+    "t_f8b0f5d97dfc3f": 15
+  }
+}
