@@ -1,0 +1,41 @@
+tests/unit/hlo/hlo_memory_estimator_test.py
+  s_cbce43b3ab642d::t_5af11956896ac5 78-101
+tests/unit/hlo/hlo_memory_optimization_test.py
+  s_cbce43b3ab642d::t_968d4159aafec2 146-151
+  s_cbce43b3ab642d::t_128e9d39992a6a 109-145,152
+src/maxtext/tools/hlo/analysis/reuse_analysis.h
+  s_bb99297cd9fc99::t_9c838bc2312ad1 5,19-33,36-45,61,74,89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "3af2603d8944bd90ab80c00d14f8b81c5a564486",
+  "prompts": {},
+  "sessions": {
+    "s_bb99297cd9fc99": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27d9d-f98a-77c2-9488-677d4dc2fcab",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_cbce43b3ab642d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28313-a497-7f20-9bb2-04587ad2b641",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_074e3997865834": 2,
+    "t_128e9d39992a6a": 2,
+    "t_5af11956896ac5": 2,
+    "t_968d4159aafec2": 3,
+    "t_99f7001f12f280": 34,
+    "t_c6f339ad410f53": 2,
+    "t_fda0f60ec48a0e": 2
+  }
+}

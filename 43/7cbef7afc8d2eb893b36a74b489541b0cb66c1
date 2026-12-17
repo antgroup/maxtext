@@ -1,0 +1,49 @@
+tests/unit/attention_replay_format_test.py
+  s_ec16fdda0cb88d::t_92c720717bd37a 32-44,59,64,87-88,90,109-110,113,121,135,145,147-153,158,161-167,194,208-291,294,296-297,318-320,343-353,361-365,384
+tests/unit/nonfinite_diagnostics_test.py
+  s_ec16fdda0cb88d::t_92c720717bd37a 127-171,174,189-192,208-210,215-218,226-233,249
+src/maxtext/common/attention_replay.py
+  s_ec16fdda0cb88d::t_50d5534f830046 99-101,104-106,155,171,197-198,231,238,249,312-314,324,388-389,414,445,454,470-471,515,541-542
+src/maxtext/common/attention_replay_format.py
+  s_ec16fdda0cb88d::t_895df030b1967b 62,145-156,187
+src/maxtext/common/kda_replay.py
+  s_ec16fdda0cb88d::t_9b66f7b1292be6 64-72,107,110-112
+src/maxtext/common/metric_logger.py
+  s_ec16fdda0cb88d::t_19c658d4541b2e 206
+src/maxtext/common/nonfinite_diagnostics.py
+  s_ec16fdda0cb88d::t_df1fa1677b84a7 84,143,167,211,244-248,261-268,274-284,288,337,383,387-398,400,409-412,446,454-457,464-465,472,511,514,518,574,583-584,624
+src/maxtext/common/operator_replay_format.py
+  s_ec16fdda0cb88d::t_f88f9b35351681 110,116,131,180
+src/maxtext/configs/types.py
+  s_ec16fdda0cb88d::t_0e03fa750e9a91 3793-3807,3817-3820
+src/maxtext/kernels/megablox/ops.py
+  s_ec16fdda0cb88d::t_fef212c254f8bd 303-310,956-959,996-999
+src/maxtext/layers/attention_kda.py
+  s_ec16fdda0cb88d::t_9a93c8c2751e4b 86-88,134,148,217,223-225,231-234,599,628-635,637-641,645-647,1002-1020,1057,1060-1063,1096,1102-1106
+src/maxtext/layers/dsa_production.py
+  s_ec16fdda0cb88d::t_5daf518ef77ce8 198,215-220,237-244
+src/maxtext/layers/moe.py
+  s_ec16fdda0cb88d::t_f4c64a46f2fae3 109-112,115-116,1765-1766,1770-1771,2008-2015,2488-2494
+src/maxtext/tools/replay_attention_nan.py
+  s_ec16fdda0cb88d::t_5a6945fb01e8e7 19,31,57,100,107-111,126,133-141,145,153,157-165,179,218,226,244-246,250,265,270,278-283,292,300,304,334,336,339,345,366,392-408
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "437cbef7afc8d2eb893b36a74b489541b0cb66c1",
+  "prompts": {},
+  "sessions": {
+    "s_ec16fdda0cb88d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e7c-81cf-7781-bf7a-e951c4855ff3",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_92c720717bd37a": 14,
+    "t_f2dc3be3d73f63": 14
+  }
+}

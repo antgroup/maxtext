@@ -1,0 +1,51 @@
+docs/guides/loss_validation_submit_v2_design.md
+  s_86541acb3813ec::t_023c736e71418e 19
+  s_86541acb3813ec::t_c555af37d962ff 18
+.github/workflows/ling3-plus-vl-fp8-validation.yml
+  s_86541acb3813ec::t_3f5f750010b4d3 404-406
+.github/ci/experiments/README.md
+  s_86541acb3813ec::t_023c736e71418e 14-15
+.github/workflows/loss_validation_ling3_reusable.yml
+  s_86541acb3813ec::t_de835eba1318a3 1277-1279,1283,1287
+  s_86541acb3813ec::t_023c736e71418e 1632
+  s_86541acb3813ec::t_3f5f750010b4d3 174,177-188,371,392-397,461-462,1103,1142,1144,1186,1257,1261,1263-1271,1273,1295,1307,1626,1634,1642,1653
+  s_86541acb3813ec::t_76cd1bf248f741 1065-1066,1101-1102,1104-1110,1175,1243,1256,1258,1260,1284,1286,1308-1309
+  s_86541acb3813ec::t_8ff8290a149992 1285
+tests/unit/plus_vl_loss_check_test.py
+  s_86541acb3813ec::t_61744afc1e5212 52,54-61,64,72,74-75,149-153,155-158
+  s_86541acb3813ec::t_04b1b052c8dd63 87,96,98,121,154
+.github/workflows/README.md
+  s_86541acb3813ec::t_023c736e71418e 43-50
+tests/unit/tiny_vl_gbs1024_loss_check_test.py
+  s_86541acb3813ec::t_61744afc1e5212 30,74-75,103-109
+  s_86541acb3813ec::t_e581d0773258ca 110-111
+tests/unit/ling3_plus_vl_workflow_test.py
+  s_86541acb3813ec::t_61744afc1e5212 1345-1349,1351-1352,1354-1357,1361-1364,1371-1373,1384,1392,1394,1396-1398,1407-1411
+  s_86541acb3813ec::t_04b1b052c8dd63 1178-1185,1214,1231,1238,1260,1307-1312,1314-1316,1326,1334,1344,1353,1358,1395,1400,1415,1420-1421,1424-1426,1448,1460
+  s_86541acb3813ec::t_de835eba1318a3 1350,1374-1376,1416-1417
+  s_86541acb3813ec::t_f3e5a9b268ecc8 1313
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "4da7f0f80b72d008ee66d3285c069401a98f38f3",
+  "prompts": {},
+  "sessions": {
+    "s_86541acb3813ec": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25ebf-66b9-77f1-830c-d46dbcab65e4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "brightcoder01 <bright.gong@outlook.com>"
+    }
+  },
+  "trace_turns": {
+    "t_023c736e71418e": 52,
+    "t_04b1b052c8dd63": 51,
+    "t_3f5f750010b4d3": 51,
+    "t_61744afc1e5212": 50,
+    "t_76cd1bf248f741": 50,
+    "t_de835eba1318a3": 52
+  }
+}

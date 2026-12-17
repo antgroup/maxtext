@@ -1,0 +1,54 @@
+docs/guides/checkpointing_solutions/multi_tier_checkpointing.md
+  s_3ede4e20289463::t_80bc4e67b8c175 242
+tests/unit/checkpointing_test.py
+  s_3ede4e20289463::t_9f82c472ed27f2 43,2576-2579
+docs/guides/sft_pack_dataloader.md
+  s_3ede4e20289463::t_28d195fe03aa38 256-260,339
+deploy/hf-conversion/README.md
+  s_3ede4e20289463::t_28d195fe03aa38 323-333
+tests/unit/mtc_backup_merger_test.py
+  s_3ede4e20289463::t_e7bf3f3b40587f 761
+  s_3ede4e20289463::t_1c0a0ccc33323e 911,914,917,919
+scripts/submit/mtc_merger.py
+  s_3ede4e20289463::t_831537af0672e0 112-115,158
+tests/unit/submit_mtc_merger_test.py
+  s_3ede4e20289463::t_831537af0672e0 155-156,162-163
+tests/unit/checkpoint_retention_test.py
+  s_3ede4e20289463::t_e7bf3f3b40587f 39,66-67
+  s_3ede4e20289463::t_28d195fe03aa38 278,280-286,337
+  s_3ede4e20289463::t_335cd4b691c286 29,127,139,158-159,161-163,316,364-369,372-379,382-384,388,390,393-396,400-405,408-411,413-427,429,433-445,462-464,467,469-479,486-490,492,497-498
+tests/unit/deploy/hf_conversion/watcher_test.py
+  s_3ede4e20289463::t_d6baa306ee691a 515,518-519
+src/maxtext/deploy/hf_conversion/ais_commit.py
+  s_3ede4e20289463::t_143885015577c7 314,363-368,372,404,512,641-645,648,665,742-743
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5618f61c20e647f27077d43102564504997820a8",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_12e4103a68900a": 16,
+    "t_1c0a0ccc33323e": 16,
+    "t_28d195fe03aa38": 17,
+    "t_335cd4b691c286": 16,
+    "t_3b8bd5627d7ca1": 16,
+    "t_517cd1f34bd61d": 16,
+    "t_80bc4e67b8c175": 17,
+    "t_831537af0672e0": 17,
+    "t_9f82c472ed27f2": 16,
+    "t_b302444723cf97": 17,
+    "t_d6baa306ee691a": 17,
+    "t_e7bf3f3b40587f": 17
+  }
+}
