@@ -1,0 +1,22 @@
+tests/unit/fp8_metric_aux_test.py
+  s_c4be94f3e5cf86::t_905bfede678c2d 34,504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "33985d1a99732683e6f3be5d575cd67a354774d1",
+  "prompts": {},
+  "sessions": {
+    "s_c4be94f3e5cf86": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28795-2d39-7db0-90cc-7ae9ee1e254e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "东羲 <liudonglai.ldl@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_905bfede678c2d": 2
+  }
+}
