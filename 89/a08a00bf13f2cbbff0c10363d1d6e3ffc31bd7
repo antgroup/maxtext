@@ -1,0 +1,28 @@
+tests/unit/kda_compact_config_test.py
+  s_ac3c44e8dccd88::t_1818ec9e602b88 46-59,61-69
+tests/unit/test_data_processing_test.py
+  s_ac3c44e8dccd88::t_1818ec9e602b88 423-446
+src/maxtext/configs/base.yml
+  s_ac3c44e8dccd88::t_850be878f2826d 1375-1376
+src/maxtext/configs/types.py
+  s_ac3c44e8dccd88::t_d9451f4b2ef820 945-946,6003-6004,6010-6011
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "89a08a00bf13f2cbbff0c10363d1d6e3ffc31bd7",
+  "prompts": {},
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1818ec9e602b88": 133
+  }
+}
