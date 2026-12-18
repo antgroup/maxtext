@@ -1,13 +1,27 @@
 docs/guides/data_input_pipeline/lazy_data_megatron_alignment.md
   s_3164da288756cb::t_6238aa349a63a7 250-273
+  s_f16e5717516e25::t_0053aa91e1a203 250-256,261-266,272-273
 src/maxtext/input_pipeline/_lazy_gcs_index.py
   s_3164da288756cb::t_6e167f0255b125 24,31-33,40-51,72-91,148-149
+  s_ac3c44e8dccd88::t_3f9a976c4da173 31-33,40-51,72-77,78-82,87-88,90-91,148-149
 src/maxtext/input_pipeline/_lazy_index_cache.py
   s_3164da288756cb::t_ffb1be39858582 11-25,57-105,126,187
+  s_ac3c44e8dccd88::t_6d3e08a62ba6a7 57-87,89-105
 src/maxtext/input_pipeline/lazy_bin_index_preparation.py
   s_3164da288756cb::t_553af744fc9cc5 19,35,342-343,361-367,378-379,381,386-387,389-394,418,424-426,446-488,491-496,508,514-516,523,573
+  s_f16e5717516e25::t_08c5a8b10c193b 19,35,342-343,361-367,378-379,381,386-387,389-394,418,424-426,446-488,491-496,508,514-516,523,573
 tests/unit/lazy_bin_index_preparation_test.py
   s_3164da288756cb::t_bdbf9239e4a78b 6,990-1239
+  s_f16e5717516e25::t_07b6a76f2130cb 992-993,995-998,1000-1031,1033-1062,1104-1105,1107-1109,1111-1113,1209-1239
+  s_f16e5717516e25::t_0dedb133fa93fd 990-991,1032
+  s_f16e5717516e25::t_dde309deb2a621 994,999,1110
+  s_f16e5717516e25::t_ca53efa7c213c6 1083
+  s_f16e5717516e25::t_7de9005e602fac 6,1063-1065,1069-1072,1074-1075,1077-1082,1084-1089
+  s_f16e5717516e25::t_a46db754c6d2a2 1066-1068,1073,1076,1090
+  s_f16e5717516e25::t_9d8c6afe99e868 1093-1103
+  s_f16e5717516e25::t_fec64e02016711 1091-1092
+src/maxtext/input_pipeline/_lazy_datasource.py
+  s_ac3c44e8dccd88::t_6f11419cf41009 613-618,620-630,648-652,736-738
 ---
 {
   "schema_version": "authorship/3.0.0",
@@ -19,6 +33,22 @@ tests/unit/lazy_bin_index_preparation_test.py
       "agent_id": {
         "tool": "codex",
         "id": "01a283dc-ee96-7aa0-b830-15913ae13019",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_f16e5717516e25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27edc-7d7a-7142-bc88-67e11286871d",
         "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
