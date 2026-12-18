@@ -1,0 +1,300 @@
+tests/unit/deploy/hf_conversion/watcher_test.py
+  s_3ede4e20289463::t_94b8892c02626c 846-847,990-991
+  s_3ede4e20289463::t_1ea166402f4d19 685-687,733-735,891-905,907-908,976-978
+  s_3ede4e20289463::t_61cf40c9babaf0 873-890,943-944
+  s_3ede4e20289463::t_d52f4189cada9c 52
+  s_3ede4e20289463::t_3513c3bedecc31 955-956,975
+  s_3ede4e20289463::t_f45344141e8dd8 909
+  s_3ede4e20289463::t_d6baa306ee691a 518,521-522
+  s_3ede4e20289463::t_8f26c2055b59ff 753-757,759,906,910
+  s_3ede4e20289463::t_2ef514b842a481 141-145,150
+  s_3ede4e20289463::t_78ee0c1b63bb77 32,913-936,938-944
+  s_3ede4e20289463::t_2a43a61b374fce 248,251-252,262,264-265,269-270,840,859,867,937,1011,1067-1068,1073,1077
+tests/unit/checkpointing_test.py
+  s_3ede4e20289463::t_d1f8ffec33b107 573-579
+  s_3ede4e20289463::t_13de454eba0a14 571-572,580,589-593,594-600,605-609
+  s_3ede4e20289463::t_d3492de023047b 29,553-556,557-569
+  s_3ede4e20289463::t_1ea166402f4d19 581-588,601-604
+  s_3ede4e20289463::t_aca32a3aa93316 1201,1234,2537-2539,2541,2546-2547
+  s_3ede4e20289463::t_71edb7d4f9f42b 2542-2545
+  s_3ede4e20289463::t_61cf40c9babaf0 21
+  s_3ede4e20289463::t_0207d2756c12f6 570
+  s_3ede4e20289463::t_9f82c472ed27f2 43,2673-2675
+  s_3ede4e20289463::t_90b675d1c8239d 536,1156-1200
+  s_c1c7248eba6f6e::t_55ab2bd4ebbb06 2540,2657-2658,2667,2670-2672
+  s_3ede4e20289463::t_b6c07cb40c800e 1202-1233,2142,2154,2163
+  s_3ede4e20289463::t_8ad863d5072d33 1128-1155
+tests/unit/checkpoint_retention_test.py
+  s_3ede4e20289463::t_9fb4449141752a 30,55-61,76-77,85-102,108-118,121-125,126,129-139,141-144,145-146,176-187,190,273-277,281,284-287,289-291,294-296,528-531,536-542,555-556,558-561,563
+  s_3ede4e20289463::t_941ae0d4f04318 278-280,282-283,288,292-293,532,535,557,562
+  s_3ede4e20289463::t_63c66567218243 544,552-554,592-593
+  s_3ede4e20289463::t_41881004de941c 533-534,564-566,568-572,582-591,594-596,598-601,603-609,613-626
+  s_3ede4e20289463::t_d1f8ffec33b107 103-107,573-580,610-612
+  s_3ede4e20289463::t_e58faa35c3439f 119-120,127,567,597
+  s_3ede4e20289463::t_54fe06c66572b7 627-628
+  s_3ede4e20289463::t_f45344141e8dd8 221
+  s_3ede4e20289463::t_d3492de023047b 23,210-212,216-220,222-230
+  s_3ede4e20289463::t_3513c3bedecc31 196-201,205-206,231-260,266,269-274
+  s_3ede4e20289463::t_aca32a3aa93316 207,209,215
+  s_3ede4e20289463::t_1982d3e87c813b 267-268
+  s_3ede4e20289463::t_e7bf3f3b40587f 39,66-67
+  s_3ede4e20289463::t_28d195fe03aa38 543,545-551,602
+  s_3ede4e20289463::t_335cd4b691c286 29,128,140,188-189,191-193,581,629-634,637-644,647-649,653,655,658-661,665-670,673-676,678-686,718-723,725,729-741,758-760,763,765-775,782-786,788,793-794
+  s_3ede4e20289463::t_5c336871b259de 202-204,208,213-214,297-319,508-527,687-699,706-717
+  s_c1c7248eba6f6e::t_0f2a7b2c63b2b7 320-334,475,479-490,505-507
+  s_3ede4e20289463::t_05b8fd3ffb58c1 261-265,700-705
+  s_3ede4e20289463::t_44ac5f719e0d76 335-375,476-478,491-504
+  s_3ede4e20289463::t_7f5e197fbb75d2 72,376-474
+src/maxtext/common/checkpoint_retention.py
+  s_3ede4e20289463::t_483d572e283dfc 5-6,11,23,30-35,58-60,66-67,71-74,79-83,98-101,139-140,151-154,188-190,206-207,208,213,215,234,237,273-274,282-296,302-305,317,358
+  s_3ede4e20289463::t_c22cc99e5ec915 85-87,91-95,97,106,149-150,173-177,229,276
+  s_3ede4e20289463::t_da7ade93d6ca41 84,96,105,125-126
+  s_3ede4e20289463::t_45a82131221de8 88-90,155-172,258,260
+  s_3ede4e20289463::t_a3e2132e5a7996 75-78,238-240,251-257,259,261
+src/maxtext/common/checkpoint_selection.py
+  s_3ede4e20289463::t_7af46b38e64b80 11-13,15-19,24-33,36
+src/maxtext/common/checkpointing.py
+  s_3ede4e20289463::t_6fbcb0f1eaebaa 2782,2854-2857,2875,2895-2897
+  s_3ede4e20289463::t_4408b5ed1d8219 1057-1058
+  s_3ede4e20289463::t_58f66b8626dc80 1832-1834,2780,2847,2948-2950,2952-2957,2960,2964-2965,3004,3007
+  s_3ede4e20289463::t_b89208753dd9e6 659,732-733,1005
+  s_3ede4e20289463::t_193f163af809e3 1701,1738,1746-1747,1752,1755,1768,1780,1783,1786,1791,1794
+src/maxtext/deploy/hf_conversion/watcher.py
+  s_3ede4e20289463::t_7db91d4cb3e24c 37-40,48-49,434-453,460,464-466,570
+  s_3ede4e20289463::t_3a7a3486b4e52d 349-350,354-360
+  s_3ede4e20289463::t_e2fe6c72d1a6cd 533-542
+  s_3ede4e20289463::t_ffa94fddd2917b 329-331,351-353,470-483,493,504-507,544-547,589-595,597-601
+  s_3ede4e20289463::t_baef6e1c2f7bd2 484-492,494-503
+src/maxtext/deploy/mtc_backup_merger.py
+  s_3ede4e20289463::t_b7fecb36008692 697
+  s_3ede4e20289463::t_1d406fa20d6d1c 28,398-401,410,413,426,428-429,452,516,518,523,527,596-597,605-606,775-784,846,861,866-876,913
+  s_3ede4e20289463::t_8d6212c6005947 71
+  s_3ede4e20289463::t_e268645b6e4d58 608-610,791-794,862-863,878,887-889,894,896-902
+  s_3ede4e20289463::t_6efa1573b5b850 29-31,278,328-329,337-342,347,378,459,461-463,465-468
+docs/guides/sft_pack_dataloader.md
+  s_3ede4e20289463::t_2ee50d4d3e325d 239-240,274-283,422-425,433-434,450-453
+  s_3ede4e20289463::t_28d195fe03aa38 256-260,339
+  s_3ede4e20289463::t_9c031c71d1fff5 284
+tests/unit/deploy/hf_conversion/ais_commit_test.py
+  s_3ede4e20289463::t_1982d3e87c813b 342-344,404-406,409-410,412-419
+  s_3ede4e20289463::t_71edb7d4f9f42b 329-341
+  s_3ede4e20289463::t_fa82b22ff18faf 420-422
+  s_3ede4e20289463::t_cd64ef71f5bca8 407-408,411
+  s_3ede4e20289463::t_4a235fe93ef843 345-365
+  s_3ede4e20289463::t_8b679ecadc1080 24,366-403
+  s_3ede4e20289463::t_8ff10c9b8101f4 28,423-432
+tests/unit/mtc_backup_merger_test.py
+  s_3ede4e20289463::t_3513c3bedecc31 969,1103,1115,1117
+  s_3ede4e20289463::t_1c0a0ccc33323e 1118,1121,1124,1126
+  s_3ede4e20289463::t_df7afa2a31237d 685-694
+  s_3ede4e20289463::t_346a1f70db1bb3 30,531-569,653-663
+  s_3ede4e20289463::t_1d28e09c6a0e03 664
+  s_3ede4e20289463::t_430e4b3b82d2de 119,128,172,289,304-305,308-309,570-633,909,936
+  s_3ede4e20289463::t_2699b1ea7e44e7 967-968
+  s_3ede4e20289463::t_b4e0a6084479bf 288,306-307,311-348,634-652
+  s_3ede4e20289463::t_c7e900fb72aaae 665-684
+deploy/hf-conversion/README.md
+  s_3ede4e20289463::t_f45344141e8dd8 383-386
+  s_3ede4e20289463::t_2ee50d4d3e325d 9,168,181,360,366-369,375-377
+  s_3ede4e20289463::t_28d195fe03aa38 343-344
+  s_3ede4e20289463::t_b13b4c99a58cca 361-365,370-374
+  s_3ede4e20289463::t_eebd578c3cb347 322-334,356-358
+  s_3ede4e20289463::t_695dd2aba18653 345-347,389-395
+  s_3ede4e20289463::t_0815503de2072e 336-342,396-419
+tests/unit/mtc_backup_to_orbax_test.py
+  s_3ede4e20289463::t_1982d3e87c813b 229-247
+src/maxtext/deploy/hf_conversion/ais_commit.py
+  s_3ede4e20289463::t_b37c8d14dfa117 66-78,639-640,646-647,649-652,663-668,670,740-741,743,752-756
+  s_3ede4e20289463::t_143885015577c7 314,363-368,372,404,512,641-645,648
+  s_3ede4e20289463::t_01835457214cdb 653-656,669
+  s_3ede4e20289463::t_771e52554c7b91 744,747-749
+  s_3ede4e20289463::t_20c04c85affd32 742,745-746,750-752
+scripts/submit/mtc_merger.py
+  s_3ede4e20289463::t_831537af0672e0 109,111-112,145
+  s_3ede4e20289463::t_c2993897721ba7 6-7,38,42
+  s_3ede4e20289463::t_6a0cf56685a484 12,45-60,62,66-69
+  s_3ede4e20289463::t_9cf0dc81c876fe 110,144
+  s_3ede4e20289463::t_e2da5354c514ac 16,61,63-65,103-104,124-126
+tests/unit/submit_mtc_merger_test.py
+  s_3ede4e20289463::t_831537af0672e0 323,329-330
+  s_3ede4e20289463::t_816d476702919e 24,202,204,206,221-242
+  s_3ede4e20289463::t_fa3375a888151f 283
+  s_3ede4e20289463::t_267edcafbe64f0 89-121,156-173,175-180,182-200
+  s_3ede4e20289463::t_13b6180d13e6fc 18-19,35-68
+  s_c1c7248eba6f6e::t_1ab72f12a548f2 322
+  s_3ede4e20289463::t_3a5fe87bc1430e 122-155,174,181,332,336-347,369,386-387,443,491,528
+tests/unit/mtc_config_test.py
+  s_3ede4e20289463::t_346a1f70db1bb3 123,127,135-145,155
+  s_3ede4e20289463::t_df7afa2a31237d 128-134
+docs/guides/checkpointing_solutions/multi_tier_checkpointing.md
+  s_3ede4e20289463::t_5670bbd8eb89c5 176-180,270,296-309,313-315,317-322,341-343
+  s_3ede4e20289463::t_7b3b8f2b8a9f28 324-326,328-329,334-336
+  s_3ede4e20289463::t_5bb7a5a6583fdf 233-236,330-333
+  s_3ede4e20289463::t_f59e31c489ff98 182-187
+  s_3ede4e20289463::t_3de04718ddf7c5 230-232,316
+  s_3ede4e20289463::t_cc90436df9caa5 188-196,310-312,340
+  s_3ede4e20289463::t_bd6f64eeb9c81e 198-228,237,271-272,327,344
+src/maxtext/checkpoint_conversion/mtc_backup_to_orbax.py
+  s_3ede4e20289463::t_4b7dace95f221d 514-517,519-525
+  s_3ede4e20289463::t_29c4a6c84655f3 62,80,105-109,404-411,413-433,518,536,549,553-557,565-568
+src/maxtext/configs/base.yml
+  s_3ede4e20289463::t_7227d9ec76846c 79
+  s_3ede4e20289463::t_87c01eb9c8e2d3 87
+src/maxtext/utils/max_utils.py
+  s_3ede4e20289463::t_09357fda34e6db 617-631,655
+  s_3ede4e20289463::t_aba7da01a97a21 644-645
+scripts/submit/hf_watcher.py
+  s_3ede4e20289463::t_201860a649bbbc 238-246,265
+  s_3ede4e20289463::t_c2993897721ba7 17-18,20,47-55,132,170,173,183-185,190,220-234,255-256,261,270,288,291-293
+  s_3ede4e20289463::t_47a8caf208ec16 19,191
+scripts/submit/submit.py
+  s_3ede4e20289463::t_201860a649bbbc 55,1514
+  s_3ede4e20289463::t_c2993897721ba7 1582
+  s_3ede4e20289463::t_ec742f78aa5cd9 58-67,1402-1405
+scripts/submit/presets.py
+  s_3ede4e20289463::t_201860a649bbbc 606
+  s_3ede4e20289463::t_ca077a9468ac0a 609,894
+  s_3ede4e20289463::t_6c98c3f4977227 895-896,992
+.github/ci/hf-conversion-watcher-per-run.yaml
+  s_3ede4e20289463::t_72dff9cb0a797e 5,96
+scripts/submit/k8s_templates.py
+  s_3ede4e20289463::t_410b7cedacca42 185-195,204-205,208-217,220-222,228-231,233-241,349,1027-1030,1047-1048
+  s_3ede4e20289463::t_276c6b9d06792c 196-203,218-219,223-227,232,351
+src/maxtext/checkpoint_conversion/utils/hf_publish.py
+  s_3ede4e20289463::t_c1a4a314816264 325-331,338-339
+  s_3ede4e20289463::t_27b2290b0eacc3 332-337
+tests/unit/deploy/hf_conversion/publish_manifest_last_test.py
+  s_3ede4e20289463::t_abb20d9138ceb7 117-119,121-125,127-129
+  s_3ede4e20289463::t_eb7b12d1c4a8c7 120,126
+tests/unit/spike_monitor_test.py
+  s_3ede4e20289463::t_62c52a584d29f6 411-413
+.github/ci/tpu-1024chips-ling3-antdata-fullstate-job.yaml
+  s_3ede4e20289463::t_29a4f18fe7fd5c 117-118
+.github/ci/tpu-1024chips-ling3-docker-antdata-job.yaml
+  s_3ede4e20289463::t_848780c528f9f6 106-107
+.github/ci/tpu-1024chips-ling3-flash-antdata-job.yaml
+  s_3ede4e20289463::t_b6a2d8574508bb 120-121
+.github/ci/tpu-1024chips-ling3-flash-docker-antdata-job.yaml
+  s_3ede4e20289463::t_a428060bb5770a 106-107
+.github/ci/tpu-128chips-ling3-antdata-job.yaml
+  s_3ede4e20289463::t_792075edcd1102 119-120
+.github/ci/tpu-128chips-ling3-flash-antdata-job.yaml
+  s_3ede4e20289463::t_b6aba9736c5d66 120-121
+.github/ci/tpu-2048chips-ling3-flash-docker-antdata-job.yaml
+  s_3ede4e20289463::t_0516064a246595 106-107
+.github/ci/tpu-256chips-ling3-antdata-job.yaml
+  s_3ede4e20289463::t_08206edc10d702 119-120
+.github/ci/tpu-256chips-ling3-flash-antdata-job.yaml
+  s_3ede4e20289463::t_8712762a993415 120-121
+.github/ci/tpu-4chips-docker-test-job.yaml
+  s_3ede4e20289463::t_ac07e4e9eca86c 82-83
+.github/ci/tpu-4chips-ling3-job.yaml
+  s_3ede4e20289463::t_bb863ced357b78 95-96
+.github/ci/tpu-512chips-ling3-antdata-job.yaml
+  s_3ede4e20289463::t_dc2ebd82262643 119-120
+.github/ci/tpu-512chips-ling3-docker-antdata-job.yaml
+  s_3ede4e20289463::t_2e446da5d8aae3 106-107
+.github/ci/tpu-512chips-ling3-flash-antdata-job.yaml
+  s_3ede4e20289463::t_1d8a1064536f5b 120-121
+.github/ci/tpu-512chips-ling3-flash-docker-antdata-job.yaml
+  s_3ede4e20289463::t_8c97c5130b5bc4 107-108
+.github/ci/tpu-64chips-ling3-antdata-fullstate-job.yaml
+  s_3ede4e20289463::t_7d7b33c57f5647 118-119
+.github/ci/tpu-64chips-ling3-antdata-job.yaml
+  s_3ede4e20289463::t_2795542af3cc2d 117-118
+.github/ci/tpu-64chips-ling3-flash-docker-antdata-job.yaml
+  s_3ede4e20289463::t_d55065c75b628a 106-107
+.github/ci/tpu-64chips-ling3-flash-job.yaml
+  s_3ede4e20289463::t_7a93e4ff8a5ec8 113-114
+.github/ci/tpu-64chips-ling3-job.yaml
+  s_3ede4e20289463::t_cdf6029b406dca 110-111
+scripts/_lib/eval_conv_gate.sh
+  s_3ede4e20289463::t_fe43afb60e038f 59-68
+scripts/submit_docker_test_4chips_job.sh
+  s_3ede4e20289463::t_f62caaf1fa3ec8 40
+scripts/submit_ling3_1024chips_antdata_fullstate_job.sh
+  s_3ede4e20289463::t_59daecb969bf4c 138
+scripts/submit_ling3_1024chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_67ae7780cb487a 157
+scripts/submit_ling3_128chips_antdata_job.sh
+  s_3ede4e20289463::t_85f894cb0d2655 131
+scripts/submit_ling3_256chips_antdata_job.sh
+  s_3ede4e20289463::t_59348af2273939 144
+scripts/submit_ling3_512chips_antdata_job.sh
+  s_3ede4e20289463::t_ad98129d6d3fc9 145
+scripts/submit_ling3_64chips_antdata_fullstate_job.sh
+  s_3ede4e20289463::t_25b89f838f44d6 121
+scripts/submit_ling3_64chips_antdata_job.sh
+  s_3ede4e20289463::t_f94030997b5e20 116
+scripts/submit_ling3_64chips_job.sh
+  s_3ede4e20289463::t_8c073eb404df7f 117
+scripts/submit_ling3_flash_1024chips_antdata_job.sh
+  s_3ede4e20289463::t_96abb1252ac105 155
+scripts/submit_ling3_flash_1024chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_dd1cc9690fb484 182
+scripts/submit_ling3_flash_128chips_antdata_job.sh
+  s_3ede4e20289463::t_840e06c00987c3 167
+scripts/submit_ling3_flash_2048chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_2ae89dc7bd0e8f 182
+scripts/submit_ling3_flash_256chips_antdata_job.sh
+  s_3ede4e20289463::t_87453cb622ff06 160
+scripts/submit_ling3_flash_512chips_antdata_job.sh
+  s_3ede4e20289463::t_6fe1c62e8c0acf 155
+scripts/submit_ling3_flash_512chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_57280c6285a258 176
+scripts/submit_ling3_flash_64chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_e0ba8fd8944be0 172
+scripts/submit_ling3_flash_64chips_job.sh
+  s_3ede4e20289463::t_69dfe42af3cbaf 149
+scripts/submit_ling3_job.sh
+  s_3ede4e20289463::t_e19d5a444fdccb 111
+scripts/submit_ling3_tiny_512chips_docker_antdata_job.sh
+  s_3ede4e20289463::t_fed93d6058bc0d 152
+src/maxtext/trainers/pre_train/train.py
+  s_3ede4e20289463::t_26fdd754c34168 1643
+tests/unit/mtc_logical_shard_validation_test.py
+  s_3ede4e20289463::t_4d5841900f5457 89-92
+src/maxtext/configs/types.py
+  s_3ede4e20289463::t_bc7f3446dae416 396
+tests/unit/inference_assets_test.py
+  s_3ede4e20289463::t_85da58626d3267 676-677,685
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "54783aaf742d5ab38323384589d1a17b3c983993",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    },
+    "s_c1c7248eba6f6e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23fa9-0ceb-72e3-9a1d-8816e2dadbf2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_13de454eba0a14": 11,
+    "t_16abc7ce02ea44": 11,
+    "t_401aaf176fdedd": 11,
+    "t_4067f815d7fe05": 11,
+    "t_41881004de941c": 11,
+    "t_63c66567218243": 11,
+    "t_8eaf9c0b1b8843": 11,
+    "t_941ae0d4f04318": 13,
+    "t_94b8892c02626c": 11,
+    "t_9fb4449141752a": 11,
+    "t_a39a2e97e23536": 14,
+    "t_d1f8ffec33b107": 14,
+    "t_e58faa35c3439f": 13
+  }
+}

@@ -1,0 +1,41 @@
+tests/unit/pretrain_eval_schedule_test.py
+  s_feb331817515cf::t_c81fed17d4953a 5,7,24-55
+tests/unit/lazy_alignment_test.py
+  s_feb331817515cf::t_9b5c9df5843ac0 3-5,265
+  s_feb331817515cf::t_cdb5093531774b 387-392
+  s_feb331817515cf::t_1c28b279d97756 15,309-386,393-396
+  s_feb331817515cf::t_35b1e0b5966153 264,266,271,280,283-287,289-308
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_feb331817515cf::t_c9b02e134064fb 103-105
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_feb331817515cf::t_9f6e945786b0cc 56,287-310,318-320,344-345,401,1219-1220,1282,1288,1302-1323,1328
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "c228b1794bad84ca15d8353dca4695e4121cdb18",
+  "prompts": {},
+  "sessions": {
+    "s_feb331817515cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27ef0-32f0-75d1-982b-b458124ccb35",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ruanmowen <ant_ruanmowen@MacBook-Air.local>"
+    }
+  },
+  "trace_turns": {
+    "t_026ab6a98210b4": 13,
+    "t_153862345b3f49": 13,
+    "t_1c28b279d97756": 13,
+    "t_212776fc8c618d": 10,
+    "t_35b1e0b5966153": 10,
+    "t_5e6e0d32b8a938": 13,
+    "t_9b5c9df5843ac0": 10,
+    "t_c2465c1788f083": 13,
+    "t_c81fed17d4953a": 13,
+    "t_cdb5093531774b": 13,
+    "t_e5e4aee1295fb2": 13
+  }
+}

@@ -1,0 +1,23 @@
+src/maxtext/layers/attention_mla.py
+  s_31e7929be784fd::t_2f9977dacb03ab 1219-1221
+src/maxtext/layers/dsa_production.py
+  s_31e7929be784fd::t_ce03b32fb92fc5 1169-1174,1192,1245-1246,1326-1327,1421-1425
+tests/unit/dsa_mla_tops_test.py
+  s_31e7929be784fd::t_469085ccc174e7 58-81
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "67d1df937904dff0e825bc5e0936e71bc6c87122",
+  "prompts": {},
+  "sessions": {
+    "s_31e7929be784fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f44-243f-7f13-ac7c-1c31cdb64919",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}
