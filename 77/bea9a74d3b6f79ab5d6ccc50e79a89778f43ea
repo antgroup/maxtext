@@ -1,0 +1,19 @@
+.github/workflows/tiny_vl_csa_central2_check.yml
+  s_ac3c44e8dccd88::t_2b4dd93fad0ce8 1,4,11,15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "77bea9a74d3b6f79ab5d6ccc50e79a89778f43ea",
+  "prompts": {},
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

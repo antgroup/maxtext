@@ -1,0 +1,33 @@
+tests/unit/kl_probe_test.py
+  s_31e7929be784fd::t_a03f428689de1a 1-84
+src/maxtext/layers/attention_mla.py
+  s_31e7929be784fd::t_e0a6d5c6d7d8ff 1202-1210,1230-1232
+src/maxtext/layers/kl_probe.py
+  s_31e7929be784fd::t_b5c59d2692bbf8 1-153
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_31e7929be784fd::t_895cf08e82ff27 41-42,260-262
+src/maxtext/utils/gradient_accumulation.py
+  s_31e7929be784fd::t_97c3607183f514 48-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "5852186b1e5de464357a7e92caf5b541041992b6",
+  "prompts": {},
+  "sessions": {
+    "s_31e7929be784fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f44-243f-7f13-ac7c-1c31cdb64919",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2fa0b99ea28eb0": 13,
+    "t_7ebae03e2df0f2": 12,
+    "t_a03f428689de1a": 12,
+    "t_d2318f399b4db4": 12
+  }
+}

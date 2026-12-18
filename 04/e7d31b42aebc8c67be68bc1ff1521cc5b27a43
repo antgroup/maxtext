@@ -1,0 +1,49 @@
+.github/workflows/ling3_tiny_vl_csa_1m_enhance.yml
+  s_ac3c44e8dccd88::t_b2ba1f33e23b9f 191,281,286-289
+tests/unit/antvl/nlp_sharing_test.py
+  s_ac3c44e8dccd88::t_e1f1c664ae18f6 192-213,229,256
+tests/unit/antvl/build_nlp_source_lengths_test.py
+  s_ac3c44e8dccd88::t_e1f1c664ae18f6 50-51
+tests/unit/antvl/lazy_segment_cache_test.py
+  s_ac3c44e8dccd88::t_78910e2e92d2a9 415,419
+tools/antvl/DUMP_AND_PARITY.md
+  s_ac3c44e8dccd88::t_e1f1c664ae18f6 690-699
+src/maxtext/configs/types.py
+  s_3164da288756cb::t_120f087585b145 1895-1897
+src/maxtext/input_pipeline/antvl/config.py
+  s_ac3c44e8dccd88::t_1fadf577c93de2 10
+src/maxtext/input_pipeline/antvl/lazy_segment_cache.py
+  s_ac3c44e8dccd88::t_4c90565df9b8e4 18,93
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_3164da288756cb::t_e259d7c2058ca8 14,345-346,351-352
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "04e7d31b42aebc8c67be68bc1ff1521cc5b27a43",
+  "prompts": {},
+  "sessions": {
+    "s_3164da288756cb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283dc-ee96-7aa0-b830-15913ae13019",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_43a3a101e901c5": 118,
+    "t_78910e2e92d2a9": 118,
+    "t_b2ba1f33e23b9f": 118,
+    "t_e1f1c664ae18f6": 118
+  }
+}
