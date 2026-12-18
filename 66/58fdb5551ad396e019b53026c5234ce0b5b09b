@@ -1,0 +1,27 @@
+src/maxtext/input_pipeline/_lazy_blending.py
+  s_ac3c44e8dccd88::t_2c5d359bbfbef4 318-321
+src/maxtext/input_pipeline/antvl/lazy_segment_cache.py
+  s_ac3c44e8dccd88::t_603f0768b27796 62,94-96,154,156
+src/maxtext/input_pipeline/antvl/preprocessing_coordinator.py
+  s_ac3c44e8dccd88::t_ad5016db97199e 172,184
+src/maxtext/input_pipeline/input_pipeline_utils.py
+  s_ac3c44e8dccd88::t_6484ab0af0e2ad 912-922,945-946,948,1097-1105,1117
+src/maxtext/input_pipeline/vl_data_processing.py
+  s_ac3c44e8dccd88::t_cdf1ccf3f2b10b 784-787
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6658fdb5551ad396e019b53026c5234ce0b5b09b",
+  "prompts": {},
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}

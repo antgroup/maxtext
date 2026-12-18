@@ -1,0 +1,37 @@
+tests/unit/host_cpu_sharding_test.py
+  s_ac3c44e8dccd88::t_86737018fbcc37 387-390,398-401
+  s_ac3c44e8dccd88::t_1c5f8a8d504928 383,386,391-394,403-422,425
+tests/unit/lazy_alignment_test.py
+  s_ac3c44e8dccd88::t_f95af9d036a8b3 1655
+  s_ac3c44e8dccd88::t_5a1c5bc1d70a45 1652-1654
+tests/unit/batch_plan_test.py
+  s_ac3c44e8dccd88::t_86737018fbcc37 128-146
+  s_ac3c44e8dccd88::t_1c5f8a8d504928 65-87,90-92,95,98-99,101-102,104-108,110-112,115-117,125-127,147-173
+  s_ac3c44e8dccd88::t_f95af9d036a8b3 17,24-26,96,118-124
+src/maxtext/common/data_loader.py
+  s_ac3c44e8dccd88::t_6e82f1aa2fe686 84-86
+src/maxtext/input_pipeline/host_cpu_sharding.py
+  s_ac3c44e8dccd88::t_8dd1afc7e67f1f 15,155-162,371,383-392,395-400,404,406-407
+src/maxtext/input_pipeline/input_pipeline_interface.py
+  s_ac3c44e8dccd88::t_751cc0edad7891 34,178-183
+src/maxtext/input_pipeline/lazy_batch_plan.py
+  s_ac3c44e8dccd88::t_d2a3f251c11e9f 16,19-25,27-28,32-33,37-39,41-54,60-72,77,79,83,85,87-92,95-97,102-105,109-116,118-311
+src/maxtext/input_pipeline/lazy_data_processing.py
+  s_ac3c44e8dccd88::t_8c8c9cd7a650ec 24,59-60,62-64,66-72,552-573,585,609,630,698-730,814,861,914-959,1114-1121,1251-1252,1257-1261,1264,1280
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d400c78a2a81f19a2338daefbe53199641d220ea",
+  "prompts": {},
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  }
+}
