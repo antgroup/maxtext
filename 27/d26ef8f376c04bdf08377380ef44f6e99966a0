@@ -1,0 +1,23 @@
+.github/ci/experiments/ling3_tiny_vl_csa_256k_central_sft.yaml
+  s_31e7929be784fd::t_4e0ce9d840dd26 115-116
+src/maxtext/layers/attention_mla.py
+  s_31e7929be784fd::t_c7e04ae3b085fc 461
+tests/unit/loss_validation_workflow_test.py
+  s_31e7929be784fd::t_309bdf4411ac26 127-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "27d26ef8f376c04bdf08377380ef44f6e99966a0",
+  "prompts": {},
+  "sessions": {
+    "s_31e7929be784fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f44-243f-7f13-ac7c-1c31cdb64919",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}
