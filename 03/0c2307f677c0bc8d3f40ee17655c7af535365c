@@ -1,0 +1,19 @@
+tests/unit/inference_assets_test.py
+  s_3ede4e20289463::t_85da58626d3267 676-677,685
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "030c2307f677c0bc8d3f40ee17655c7af535365c",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

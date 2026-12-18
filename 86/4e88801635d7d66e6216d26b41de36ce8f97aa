@@ -1,0 +1,25 @@
+deploy/hf-conversion/README.md
+  s_3ede4e20289463::t_0815503de2072e 336-342,396-419
+src/maxtext/common/checkpoint_retention.py
+  s_3ede4e20289463::t_a3e2132e5a7996 75-78,238-240,251-257,259,261
+src/maxtext/deploy/hf_conversion/watcher.py
+  s_3ede4e20289463::t_baef6e1c2f7bd2 484-492,494-503
+tests/unit/checkpoint_retention_test.py
+  s_3ede4e20289463::t_7f5e197fbb75d2 72,347-445
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "864e88801635d7d66e6216d26b41de36ce8f97aa",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}
