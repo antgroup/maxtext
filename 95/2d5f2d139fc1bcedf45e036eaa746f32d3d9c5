@@ -1,0 +1,23 @@
+src/maxtext/trainers/pre_train/moe_aux.py
+  s_31e7929be784fd::t_8e91d128497cfa 227-235
+src/maxtext/trainers/pre_train/train.py
+  s_31e7929be784fd::t_7127c0ab48c6d8 752-753
+tests/unit/maxvl_14l_csa_test.py
+  s_31e7929be784fd::t_7fb6699b9b152b 25,52-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "952d5f2d139fc1bcedf45e036eaa746f32d3d9c5",
+  "prompts": {},
+  "sessions": {
+    "s_31e7929be784fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f44-243f-7f13-ac7c-1c31cdb64919",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

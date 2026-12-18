@@ -1,0 +1,37 @@
+docs/guides/checkpointing_solutions/multi_tier_checkpointing.md
+  s_3ede4e20289463::t_bd6f64eeb9c81e 198-228,237,271-272,327,344
+scripts/submit/k8s_templates.py
+  s_3ede4e20289463::t_276c6b9d06792c 196-203,216-217,221-225,230,349
+scripts/submit/mtc_merger.py
+  s_3ede4e20289463::t_e2da5354c514ac 16,61,63-65,103-104,124-126
+scripts/submit/presets.py
+  s_3ede4e20289463::t_6c98c3f4977227 833-834,930
+src/maxtext/deploy/mtc_backup_merger.py
+  s_3ede4e20289463::t_6efa1573b5b850 29-31,278,328-329,337-342,347,378,459,461-463,465-468
+src/maxtext/utils/max_utils.py
+  s_3ede4e20289463::t_aba7da01a97a21 644-645
+tests/unit/checkpointing_test.py
+  s_3ede4e20289463::t_8ad863d5072d33 1128-1155
+tests/unit/deploy/hf_conversion/ais_commit_test.py
+  s_3ede4e20289463::t_8ff10c9b8101f4 28,423-432
+tests/unit/mtc_backup_merger_test.py
+  s_3ede4e20289463::t_c7e900fb72aaae 665-684
+tests/unit/submit_mtc_merger_test.py
+  s_3ede4e20289463::t_3a5fe87bc1430e 122-155,174,181,332,336-347,369,386-387,443,491,528
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d3772ee9dbb512631bbab87b55321df3998e51f2",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  }
+}

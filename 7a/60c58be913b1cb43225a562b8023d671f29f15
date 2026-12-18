@@ -1,0 +1,67 @@
+scripts/submit/v2/cli.py
+  s_ac3c44e8dccd88::t_729e7efebb091d 44,49
+.github/workflows/ling3_tiny_vl_csa_1m_enhance.yml
+  s_ac3c44e8dccd88::t_729e7efebb091d 154-163,187-193,199-201,251,405,407,410,415
+tests/unit/test_data_processing_test.py
+  s_ac3c44e8dccd88::t_ca172bf3d7c6b6 58-60,118-139,551-557
+  s_ac3c44e8dccd88::t_11f5d7de2af633 69-72,77,92-117,142,203,620
+scripts/datasets/ling3_supervalid_v3_bt2.yml
+  s_ac3c44e8dccd88::t_729e7efebb091d 5-75
+scripts/submit/k8s_templates.py
+  s_ac3c44e8dccd88::t_729e7efebb091d 241-251,253-254
+.github/ci/experiments/README.md
+  s_ac3c44e8dccd88::t_ca172bf3d7c6b6 51-71
+tests/unit/submit_v2_test.py
+  s_ac3c44e8dccd88::t_54ade11dbf56a1 494,497,508,513,548-549,552,572,576-577,592-600,613,617-630,639,818-822,828-831
+tests/unit/kda_compact_config_test.py
+  s_ac3c44e8dccd88::t_ca172bf3d7c6b6 40
+  s_ac3c44e8dccd88::t_11f5d7de2af633 75
+scripts/submit/v2/ling_loss_validation.py
+  s_ac3c44e8dccd88::t_729e7efebb091d 118-121,132-141,143-145,147-156,158-166,172-174,201,316,319-320
+  s_ac3c44e8dccd88::t_ca172bf3d7c6b6 122-131,146,157,167-171
+tests/unit/submit_mtc_validation_test.py
+  s_ac3c44e8dccd88::t_54ade11dbf56a1 92-93,96,99
+.github/ci/experiments/ling3_tiny_vl_csa_1m_enhance.yaml
+  s_ac3c44e8dccd88::t_729e7efebb091d 205-214
+src/maxtext/configs/base.yml
+  s_ac3c44e8dccd88::t_b400b591af5394 888,1214-1227
+src/maxtext/configs/pyconfig.py
+  s_ac3c44e8dccd88::t_a6ad0ccd97928c 48,117-129,132,295-299,302-304,356-357,432-439
+src/maxtext/configs/types.py
+  s_ac3c44e8dccd88::t_539bc8fa62e8c8 2120,2122,2128,2132-2162,2854,5556,5558-5559,5993,5995,5997,6012,6019,6082,6084-6086,6089-6092
+src/maxtext/input_pipeline/test_data_processing.py
+  s_ac3c44e8dccd88::t_9625d7cb1773f1 91,98,216,219-220,223,233-234,238,246
+src/maxtext/trainers/pre_train/train.py
+  s_ac3c44e8dccd88::t_463d78ce4060b6 927,929,1486,1494,1643,1838
+src/maxtext/trainers/pre_train/train_compile.py
+  s_ac3c44e8dccd88::t_ff0e8dd94ee5ae 189,193
+src/maxtext/utils/maxtext_utils.py
+  s_ac3c44e8dccd88::t_74c0452b9577f0 109,379
+src/maxtext/utils/test_scan.py
+  s_ac3c44e8dccd88::t_531b6997638012 46,50,83
+src/maxtext/utils/train_utils.py
+  s_ac3c44e8dccd88::t_535a8a60f79e05 236
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "7a60c58be913b1cb43225a562b8023d671f29f15",
+  "prompts": {},
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_11f5d7de2af633": 130,
+    "t_54ade11dbf56a1": 130,
+    "t_729e7efebb091d": 130,
+    "t_8846b8ec4702c9": 130,
+    "t_ca172bf3d7c6b6": 130
+  }
+}
