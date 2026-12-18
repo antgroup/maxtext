@@ -1,0 +1,81 @@
+tests/unit/inference_assets_test.py
+  s_3ede4e20289463::t_d40747f5c39b9d 27,111,617,714
+  s_3ede4e20289463::t_8c1f7ec5514ed1 665-673
+docs/guides/checkpointing_solutions/checkpoint_policy.md
+  s_3ede4e20289463::t_8c1f7ec5514ed1 144-150
+  s_3ede4e20289463::t_9a4ff747c63fbc 127-143,151-163
+tests/unit/checkpoint_selection_test.py
+  s_3ede4e20289463::t_d40747f5c39b9d 10
+  s_3ede4e20289463::t_8c1f7ec5514ed1 30-38
+tests/unit/checkpointing_test.py
+  s_3ede4e20289463::t_8c1f7ec5514ed1 548-552,556-565
+  s_3ede4e20289463::t_d40747f5c39b9d 42,477,547,553-555,2535,2560
+tests/unit/checkpoint_retention_test.py
+  s_3ede4e20289463::t_d40747f5c39b9d 29,602
+scripts/submit/hf_watcher.py
+  s_3ede4e20289463::t_d9917f4d253c5c 19
+tests/unit/checkpoint_policy_test.py
+  s_3ede4e20289463::t_54fe812cc24f28 218-234,249-258,260-262,273-291,301-322,333-335
+  s_3ede4e20289463::t_8c1f7ec5514ed1 235-248,259,263-272,292-300,323-332
+  s_3ede4e20289463::t_4f3409c5406710 336-345
+scripts/submit/checkpoint_config.py
+  s_3ede4e20289463::t_8c1f7ec5514ed1 36-38
+  s_3ede4e20289463::t_d9917f4d253c5c 1-35,39-48,50-68,70-81,85-190
+  s_3ede4e20289463::t_33930f4fc99494 49,69,82-84
+scripts/submit/presets.py
+  s_3ede4e20289463::t_d9917f4d253c5c 8,744
+scripts/submit/mtc_merger.py
+  s_3ede4e20289463::t_8c1f7ec5514ed1 16-17
+  s_3ede4e20289463::t_d9917f4d253c5c 14,21,61,103,118
+scripts/submit/k8s_templates.py
+  s_3ede4e20289463::t_d9917f4d253c5c 18,24
+  s_3ede4e20289463::t_8c1f7ec5514ed1 19-23
+src/maxtext/common/checkpoint_schedule.py
+  s_3ede4e20289463::t_78ae0136c5fef5 29-30,34-37,39,41,43-49
+src/maxtext/common/checkpointing.py
+  s_3ede4e20289463::t_eb059e0ad4d55c 988-989,994,998-999,1006,1043-1044,1046-1047,1057,1073-1074,1076,2766,2768,2815,2822-2823,2826
+src/maxtext/configs/base.yml
+  s_3ede4e20289463::t_397cfc2cd9d677 63-64
+src/maxtext/configs/checkpoint_legacy.py
+  s_3ede4e20289463::t_2f9164718da6c6 1-134
+src/maxtext/configs/checkpoint_policy.py
+  s_3ede4e20289463::t_7fa99f6e8b552f 17,118-130,167-180
+src/maxtext/configs/checkpoint_resolver.py
+  s_3ede4e20289463::t_538ac00123d115 1-50
+src/maxtext/configs/pyconfig.py
+  s_3ede4e20289463::t_e4de84292ad87c 33-34,118,121-125,136,291-295,299,347-348,430,439,457-461,481-483
+src/maxtext/configs/types.py
+  s_3ede4e20289463::t_64a9d192c747ed 51-52,62,4630-4644,4650,6167-6172
+src/maxtext/input_pipeline/sft_epoch.py
+  s_3ede4e20289463::t_fcebf78c86a658 456-458,464,473,491,519-521
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "6279f12059c67e41cbbef9bf7b08e86da97fb17c",
+  "prompts": {},
+  "sessions": {
+    "s_3ede4e20289463": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27789-ee9f-7fd1-87a5-d7ca28fd6263",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "FENP <yuanyongjie.yyj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_33930f4fc99494": 104,
+    "t_4f3409c5406710": 104,
+    "t_516033e92b0ed0": 104,
+    "t_54fe812cc24f28": 104,
+    "t_7950178e84e28a": 104,
+    "t_8c1f7ec5514ed1": 104,
+    "t_9a4ff747c63fbc": 104,
+    "t_a4623cdc0856e6": 104,
+    "t_cad76eb6cb20a9": 104,
+    "t_d40747f5c39b9d": 104,
+    "t_d9917f4d253c5c": 104,
+    "t_eadadd319e6c4e": 104
+  }
+}
