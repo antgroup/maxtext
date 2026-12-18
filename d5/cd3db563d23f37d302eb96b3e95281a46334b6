@@ -1,0 +1,23 @@
+.github/ci/experiments/ling3_max_vl_14l_csa_256k_64chips_central_sft.yaml
+  s_31e7929be784fd::t_e3bb4f1841d729 105-107
+.github/ci/experiments/ling3_max_vl_14l_csa_256k_central_sft.yaml
+  s_31e7929be784fd::t_dbbe829619f7c4 104-106
+tests/unit/maxvl_14l_csa_test.py
+  s_31e7929be784fd::t_676f05321f57bf 190-191
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d5cd3db563d23f37d302eb96b3e95281a46334b6",
+  "prompts": {},
+  "sessions": {
+    "s_31e7929be784fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f44-243f-7f13-ac7c-1c31cdb64919",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}

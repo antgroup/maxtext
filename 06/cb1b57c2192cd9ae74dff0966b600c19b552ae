@@ -1,0 +1,30 @@
+tests/unit/pretrain_eval_schedule_test.py
+  s_f3266df3b30191::t_f446c5a7cbb5df 7-9,59-75,77-89,92-102,104-106
+  s_f3266df3b30191::t_38d1d3be0cd418 76,90-91,103,107
+tests/unit/lazy_alignment_test.py
+  s_f3266df3b30191::t_f446c5a7cbb5df 370-387,390-393,396
+  s_f3266df3b30191::t_38d1d3be0cd418 388-389,394-395
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "06cb1b57c2192cd9ae74dff0966b600c19b552ae",
+  "prompts": {},
+  "sessions": {
+    "s_f3266df3b30191": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283ed-5b5c-7ab1-8372-91c5d998cd5b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ruanmowen <ant_ruanmowen@MacBook-Air.local>"
+    }
+  },
+  "trace_turns": {
+    "t_2f87f5e301b2f4": 8,
+    "t_38d1d3be0cd418": 8,
+    "t_64900d33e56245": 6,
+    "t_d25776fd750957": 6,
+    "t_f446c5a7cbb5df": 6
+  }
+}
