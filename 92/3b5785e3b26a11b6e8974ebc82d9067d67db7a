@@ -1,0 +1,32 @@
+tools/antvl/DUMP_AND_PARITY.md
+  s_ac3c44e8dccd88::t_94b6e2e1b22777 688,690-693,701-702,718-719
+tests/unit/antvl/nlp_sharing_test.py
+  s_ac3c44e8dccd88::t_94b6e2e1b22777 186,195
+tools/antvl/build_nlp_source_lengths.py
+  s_ac3c44e8dccd88::t_94b6e2e1b22777 4,7,12-57,75,77
+tests/unit/antvl/build_nlp_source_lengths_test.py
+  s_ac3c44e8dccd88::t_94b6e2e1b22777 47,49
+src/maxtext/configs/types.py
+  s_ac3c44e8dccd88::t_aeca29fc8f7e98 1897,1901-1903,1957-1958
+src/maxtext/input_pipeline/antvl/nlp_dataset.py
+  s_ac3c44e8dccd88::t_25f4cf6d94da50 345,347
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "923b5785e3b26a11b6e8974ebc82d9067d67db7a",
+  "prompts": {},
+  "sessions": {
+    "s_ac3c44e8dccd88": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_94b6e2e1b22777": 120
+  }
+}

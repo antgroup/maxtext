@@ -1,55 +1,36 @@
-tests/unit/submit_v2_test.py
-  s_ac3c44e8dccd88::t_3ca6b703d78e5b 596-597
-  s_ac3c44e8dccd88::t_f66f9d076f9874 512-513,516,585-587,590
-  s_ac3c44e8dccd88::t_d4d264fbd74dcd 514-515,588-589
-  s_ac3c44e8dccd88::t_74e0b9b396deea 792-805
-  s_9262c932d17e23::t_2ee821c7a5e5c8 511,542-548,561-562,564-566,571,584,591,601-616
-  s_ac3c44e8dccd88::t_2ce9afabbc3e0f 593-595,598
-  s_ac3c44e8dccd88::t_fa16f80f63ff95 523-540
-.github/workflows/ling3_tiny_vl_csa_1m_enhance.yml
-  s_ac3c44e8dccd88::t_74e0b9b396deea 35-37,39,41,73-75,77,79,100-101,140-145,150-151,157-159,186-188
-  s_9262c932d17e23::t_55d543d57db16d 24,47-50,85-87,103,148,179-180,185,194-196,220-240,256,382-387,403-408,411-412
-  s_ac3c44e8dccd88::t_d87bb8312ecdf1 414-417
-  s_ac3c44e8dccd88::t_7991b0801f8f0f 146,152,161,189-193,264-296
-  s_ac3c44e8dccd88::t_f66f9d076f9874 4-5,27-34,43-46,65-72,81-84,98-99,102,138-139,149,155-156,160
-  s_ac3c44e8dccd88::t_1cd9e585feff98 163,169
-  s_ac3c44e8dccd88::t_d4d264fbd74dcd 38,40,42,76,78,80
-scripts/datasets/ling3_supervalid_v3_bt2.yml
-  s_9262c932d17e23::t_55d543d57db16d 3-4,6,41-74
-scripts/datasets/ling3_tiny_vl_csa_1m_enhance.yml
-  s_ac3c44e8dccd88::t_1cd9e585feff98 1,51-55,861,863-1665
 .github/ci/experiments/ling3_tiny_vl_csa_1m_enhance.yaml
-  s_ac3c44e8dccd88::t_f66f9d076f9874 207-209,212-213
-  s_ac3c44e8dccd88::t_d4d264fbd74dcd 210-211
-  s_ac3c44e8dccd88::t_1cd9e585feff98 26
+  s_ac3c44e8dccd88::t_84e4d43035f3d9 26,207-213
+.github/workflows/ling3_tiny_vl_csa_1m_enhance.yml
+  s_f16e5717516e25::t_a179ad1c240497 4-5,24,27-50,65-87,98-103,138-146,148-152,155-161,163,169,179-180,185-196,220-240,256,264-296,382-387,403-408,411-412,414-417
+scripts/ci/tiny_vl_csa_1m_loss.py
+  s_ac3c44e8dccd88::t_6f200c59261225 82,85-87
+scripts/datasets/ling3_supervalid_v3_bt2.yml
+  s_ac3c44e8dccd88::t_d2649af53975f8 3-4,6,41-74
+scripts/datasets/ling3_tiny_vl_csa_1m_enhance.yml
+  s_ac3c44e8dccd88::t_31c1e6d5a2023f 1,51-55,861,863-1665
 scripts/datasets/ling3_tiny_vl_csa_1m_enhance_pack.json
-  s_ac3c44e8dccd88::t_1cd9e585feff98 1
+  s_ac3c44e8dccd88::t_bdf2d17e5fbc68 1
 tests/unit/tiny_vl_csa_1m_loss_test.py
-  s_9262c932d17e23::t_2ee821c7a5e5c8 22,28,35,37,40-47,54
+  s_ac3c44e8dccd88::t_71f635eb5ec8a2 22,28,35,37,40-47,54
 ---
 {
   "schema_version": "authorship/3.0.0",
   "git_ai_version": "1.7.9",
   "base_commit_sha": "072a50a15c36dc9d825fbc195e8fc06f799650cc",
   "prompts": {},
-  "humans": {
-    "h_44a71ae2c427b5": {
-      "author": "Henry Huang <henry.hj@antgroup.com>"
-    }
-  },
   "sessions": {
-    "s_9262c932d17e23": {
-      "agent_id": {
-        "tool": "codex",
-        "id": "01a2818e-e1fb-7501-b686-96c4b33e9545",
-        "model": "gpt-6.3-astra"
-      },
-      "human_author": "Henry Huang <henry.hj@antgroup.com>"
-    },
     "s_ac3c44e8dccd88": {
       "agent_id": {
         "tool": "codex",
         "id": "01a27e0b-0468-71b2-af32-49baf49fa71e",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Henry Huang <henry.hj@antgroup.com>"
+    },
+    "s_f16e5717516e25": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27edc-7d7a-7142-bc88-67e11286871d",
         "model": "gpt-6.3-astra"
       },
       "human_author": "Henry Huang <henry.hj@antgroup.com>"
