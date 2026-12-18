@@ -1,0 +1,21 @@
+src/maxtext/trainers/pre_train/indexer_observer.py
+  s_31e7929be784fd::t_679a1179d5f3da 1-67
+src/maxtext/trainers/pre_train/train.py
+  s_31e7929be784fd::t_837b9372144092 71,1294
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "b0deccfc54c54388af8e44db84d8267fe232886c",
+  "prompts": {},
+  "sessions": {
+    "s_31e7929be784fd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f44-243f-7f13-ac7c-1c31cdb64919",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Garrybest <garrybest@foxmail.com>"
+    }
+  }
+}
